@@ -1,29 +1,29 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-* Review the definition of acceleration and discuss the different uses of accelerometers in every-day devices.
-* Explore how the micro:bit measures motion along the X, Y and Z axis using the ``||input:acceleration||`` block in MakeCode.
-* Code the micro:bit to collect and store acceleration values using the data logger blocks.
-* Create a space to race with a start and finish line.
-* Group students to race in heats.
-* Download the data from the micro:bits and analyze the results.
-* Compare student scores to see who the winner is.
-* Debrief on the results.
+* かそくどのていぎをみなおして、にちじょうのそうちでかそくどせんさーがつかわれることなるつかいかたについてはなしあおう。
+* MakeCode の ``||input:acceleration||`` ぶろっくをつかって、micro:bit が X、Y、Z じくにそったうごきをどのようにはかるかさぐろう。
+* でーたろがーぶろっくをつかって、かそくどのあたいをあつめてほぞんするよう micro:bit をこーどしよう。
+* すたーとらいんとふぃにっしゅらいんのあるれーすのばしょをつくろう。
+* せいとをぐるーぷにわけて、ひーとでれーすしよう。
+* micro:bit からでーたをだうんろーどして、けっかをぶんせきしよう。
+* せいとのすこあをくらべて、しょうしゃがだれかをみよう。
+* けっかについてふりかえろう。
 
-## Code
+## こーど
 
-This project will use the Data Logger extension which only works on the micro:bit v2.
+このぷろじぇくとは、micro:bit v2 でしかうごかないでーたろがーかくちょうきのうをつかう。
 
-* Create a new project.
-* Click on **Extensions** in the Toolbox and add the Data Logger Extension.
+* あたらしいぷろじぇくとをつくる。
+* つーるぼっくすの **かくちょうきのう** をくりっくして、でーたろがーかくちょうきのうをくわえる。
 
-![Select Datalogger extension](/static/courses/ucp-science/spoon-race/extension.png)
+![でーたろがー かくちょうを えらぶ](/static/courses/ucp-science/spoon-race/extension.png)
 
-**Note**: The Data Logger extension allows you to collect data from the micro:bit sensors and store in a file on the micro:bit device. Because of this, it is good for long-running experiments, or experiments where the micro:bit is away from the computer. The micro:bit v2 has 512 KB of flash memory, so be careful of how much data you collect - once you reach the limit, you won’t be able to collect any more!
+**ちゅうい**: でーたろがーかくちょうきのうをつかうと、micro:bit せんさーからでーたをあつめて、micro:bit そうちのふぁいるにほぞんできます。このため、ちょうじかんのじっけんや、micro:bit がこんぴゅーたーからはなれているじっけんにてきしています。micro:bit v2 には 512 KB のふらっしゅめもりーがあるので、あつめるでーたのりょうにきをつけてください - せいげんにたっすると、それいじょうあつめられなくなります!
 
-* Log data every 1 second - from the ``||loops:Loops||`` category, drag an ``||loops:every 500ms||`` block out on the workspace.
-* Click on the drop-down menu to change to 1 second (1000 milliseconds).
+* 1びょうごとにでーたをきろくする - ``||loops:Loops||`` かてごりーから、``||loops:every 500ms||`` ぶろっくをわーくすぺーすにひきだそう。
+* どろっぷだうんめにゅーをくりっくして、1びょう (1000みりびょう) にかえよう。
 
 ```blocks
 loops.everyInterval(1000, function () {
@@ -31,9 +31,9 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-* From the ``||datalogger:Data Logger||`` category, drag a ``||datalogger:log data||`` block into the ``||loops:every 1000ms||`` block.
-* In the ``||datalogger:log data||`` block, click on the plus (+) icon twice to add 2 more data fields to the log.
-* Name these columns: "AX", "AY" and "AZ" to represent the three axis of motion (alternately you can name them more descriptive names like "TiltLeftRight", "TiltForwardBack" or "MoveUpDown").
+* ``||datalogger:Data Logger||`` かてごりーから、``||datalogger:log data||`` ぶろっくを ``||loops:every 1000ms||`` ぶろっくのなかにどらっぐしよう。
+* ``||datalogger:log data||`` ぶろっくで、ぷらす (+) あいこんを2かいくりっくして、ろぐにでーたふぃーるどを2つついかしよう。
+* これらのつらになまえをつけよう: 3つのうごきのじくをあらわす "AX"、"AY"、"AZ" (または、"TiltLeftRight"、"TiltForwardBack"、"MoveUpDown" のような、よりせつめいてきななまえをつけてもよい)
 
 ```blocks
 loops.everyInterval(1000, function () {
@@ -45,8 +45,8 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-* From the ``||input:Input||`` category, drag three ``||input:acceleration||`` blocks into the ``||datalogger:log data||`` block, replacing the values of 0.
-* Using the drop-down menus, change the second and third ``||input:acceleration||`` blocks to y and z.
+* ``||input:Input||`` かてごりーから、3つの ``||input:acceleration||`` ぶろっくを ``||datalogger:log data||`` ぶろっくのなかにどらっぐして、0 のあたいをおきかえよう。
+* どろっぷだうんめにゅーをつかって、2ばんめと3ばんめの ``||input:acceleration||`` ぶろっくを y と z にかえよう。
 
 ```blocks
 loops.everyInterval(1000, function () {
@@ -58,14 +58,14 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-Notice in the micro:bit simulator, you can start to see simulated data. Click the **Show data** Simulator button. Try moving your mouse cursor over the on-screen micro:bit to simulate movement and see how the accelerometer values that are logged every 1 second change. Click on the Go back button to return to the editor.
+micro:bit しみゅれーたーで、しみゅれーしょんされたでーたがみえはじめることにきづくだろう。**でーたをひょうじ** しみゅれーたーのぼたんをくりっくしよう。がめんの micro:bit のうえにまうすかーそるをうごかしてうごきをしみゅれーしょんし、1びょうごとにきろくされるかそくどせんさーのあたいがどのようにかわるかみよう。もどるぼたんをくりっくして、えでぃたーにもどろう。
 
-![Simulator with logged data](/static/courses/ucp-science/spoon-race/simulator.png)
+![ろぐされた でーたつき しみゅれーた](/static/courses/ucp-science/spoon-race/simulator.png)
 
-Now that we are collecting accelerometer data, we need a way to start and stop data collection. To do this, we will use a flag. A flag is a Boolean variable - meaning, that it can only hold true or false values. You can think of a flag as a light switch - it is either on or off. Software developers often use feature flags to enable or disable certain features in a product.
+いまやかそくどせんさーのでーたをあつめているので、でーたしゅうしゅうをはじめてやめるほうほうがひつようだ。これをおこなうために、ふらぐをつかう。ふらぐはぶーるへんすうである - つまり、true か false のあたいしかもつことができない。ふらぐは、でんとうのすいっちのようにかんがえることができる - おんかおふのどちらかだ。そふとうぇあかいはつしゃは、せいひんのとくていのきのうをゆうこうにしたりむこうにしたりするために、きのうふらぐをよくつかう。
 
-* From the ``||input:Input||`` category, drag two ``||input:on button pressed||`` blocks onto the workspace.
-* In one of the ``||input:on button pressed||`` blocks, click on the drop-down menu to change to button B.
+* ``||input:Input||`` かてごりーから、2つの ``||input:on button pressed||`` ぶろっくをわーくすぺーすにどらっぐしよう。
+* ``||input:on button pressed||`` ぶろっくの1つで、どろっぷだうんめにゅーをくりっくしてぼたん B にかえよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -76,11 +76,11 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-* In the ``||variables:Variables||`` category, click on the **Make a Variable** button.
-* Name this variable "IsLogging" and press Ok.
-* From the ``||variables:Variables||`` category, drag two ``||variables:Set IsLogging||`` blocks and drop one each into the ``||input:on button A pressed||`` and ``||input:on button B pressed||`` blocks.
-* From the ``||logic:Logic||`` category, drag a ``||logic:true||`` block into the Button A ``||variables:Set IsLogging||`` block replacing the 0.
-* From the ``||logic:Logic||`` category, drag a ``||logic:false||`` block into the Button B ``||variables:Set IsLogging||`` block replacing the 0.
+* ``||variables:Variables||`` かてごりーで、**へんすうをついかする** ぼたんをくりっくしよう。
+* このへんすうに "IsLogging" となまえをつけて、Ok をおそう。
+* ``||variables:Variables||`` かてごりーから、2つの ``||variables:Set IsLogging||`` ぶろっくをどらっぐして、``||input:on button A pressed||`` ぶろっくと ``||input:on button B pressed||`` ぶろっくに1つずつおとそう。
+* ``||logic:Logic||`` かてごりーから、``||logic:true||`` ぶろっくをぼたん A の ``||variables:Set IsLogging||`` ぶろっくのなかにどらっぐして、0 をおきかえよう。
+* ``||logic:Logic||`` かてごりーから、``||logic:false||`` ぶろっくをぼたん B の ``||variables:Set IsLogging||`` ぶろっくのなかにどらっぐして、0 をおきかえよう。
 
 ```blocks
 let IsLogging = false
@@ -92,8 +92,8 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-* From the ``||logic:Logic||`` category, drag a ``||logic:if true then||`` block out into the ``||loops:every 1000ms||`` block to surround the ``||datalogger:log data||`` block.
-* From the ``||variables:Variables||`` category, drag a ``||variables:IsLogging||`` block into the ``||logic:if true then||`` block replacing ``||logic:true||``.
+* ``||logic:Logic||`` かてごりーから、``||logic:if true then||`` ぶろっくを ``||loops:every 1000ms||`` ぶろっくのなかにひきだして、``||datalogger:log data||`` ぶろっくをかこもう。
+* ``||variables:Variables||`` かてごりーから、``||variables:IsLogging||`` ぶろっくを ``||logic:if true then||`` ぶろっくのなかにどらっぐして、``||logic:true||`` をおきかえよう。
 
 ```blocks
 let IsLogging = false
@@ -108,13 +108,13 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-Lastly, let’s add a visual indicator that our micro:bit is logging data.
+さいごに、わたしたちの micro:bit がでーたをきろくしているしかくてきなしひょうをくわえよう。
 
-* From the ``||basic:Basic||`` category, drag a ``||basic:show icon||`` block into the ``||logic:if true then||`` block just above the ``||datalogger:log data||`` block.
-* Using the icon drop-down menu select an image that represents data logging to you.
-* From the ``||basic:Basic||`` category, drag a ``||basic:clear screen||`` block and drop after the ``||basic:show icon||`` block.
+* ``||basic:Basic||`` かてごりーから、``||basic:show icon||`` ぶろっくを、``||datalogger:log data||`` ぶろっくのすぐうえにある ``||logic:if true then||`` ぶろっくのなかにどらっぐしよう。
+* あいこんのどろっぷだうんめにゅーをつかって、あなたにとってでーたきろくをあらわすがぞうをえらぼう。
+* ``||basic:Basic||`` かてごりーから、``||basic:clear screen||`` ぶろっくをどらっぐして、``||basic:show icon||`` ぶろっくののちにおとそう。
 
-Note that the default behavior of the data logger is to append data to the data log file until you download a new program to the micro:bit. If you would like to wipe all previous data from the data log file, you can add a ``||datalogger:delete log||`` block. This will delete all existing data from the log each time you press button A to start the data collection.
+でーたろがーのでふぉるとのふるまいは、あたらしいぷろぐらむを micro:bit にだうんろーどするまで、でーたろぐふぁいるにでーたをついかしつづけることであることにちゅういしよう。でーたろぐふぁいるからいぜんのでーたをすべてけしたいばあいは、``||datalogger:delete log||`` ぶろっくをくわえることができる。これにより、でーたしゅうしゅうをはじめるためにぼたん A をおすたびに、きぞんのでーたがすべてろぐからさくじょされる。
 
 ```blocks
 let IsLogging = false
@@ -124,7 +124,7 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-Your complete code should look something like this:
+かんせいしたこーどは、このようにみえるはずである:
 
 ```blocks
 let IsLogging = false
@@ -148,83 +148,83 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-Sample code file: https://makecode.microbit.org/_Ur50YwCAxeEf
+さんぷるこーどふぁいる: https://makecode.microbit.org/_Ur50YwCAxeEf
 
-Try it out in the simulator by pressing the A button to start collecting data, and press the B button to stop data collection.
+A ぼたんをおしてでーたしゅうしゅうをはじめて、B ぼたんをおしてでーたしゅうしゅうをやめることで、しみゅれーたーでためしてみよう。
 
-![Data collection run in simulator](/static/courses/ucp-science/spoon-race/sim-data.gif)
+![しみゅれーたで うごく でーた しゅうしゅう](/static/courses/ucp-science/spoon-race/sim-data.gif)
 
-Download the code onto the micro:bit, and then connect the micro:bit to a battery pack.
+こーどを micro:bit にだうんろーどして、それから micro:bit をでんちぱっくにつなごう。
 
-## Let’s Race!
+## れーす しよう!
 
-After coding the micro:bit, assemble it together on a spoon. You can either place it by itself, or construct some sort of carrier to make it easier to carry with a spoon. Just be sure you can access the A and B buttons.
+micro:bit をこーどしたのち、すぷーんのうえにくみたてよう。そのままおくこともできるし、すぷーんではこびやすくするためになんらかのきゃりあをつくることもできる。A と B のぼたんにあくせすできることだけはたしかめよう。
 
-A micro:bit paper holder that comes with the Go Kit:
+Go きっとについてくる micro:bit のかみほるだー:
 
-![Spoon with a micro:bit and paper holder](/static/courses/ucp-science/spoon-race/spoon-1.jpg)
+![micro:bitと かみの ほるだーつきの すぷーん](/static/courses/ucp-science/spoon-race/spoon-1.jpg)
 
-Affixing the micro:bit to an egg:
+micro:bit をたまごにとりつける:
 
-![Spoon with egg attached to micro:bit](/static/courses/ucp-science/spoon-race/spoon-2.jpg)
+![micro:bitに たまごが ついた すぷーん](/static/courses/ucp-science/spoon-race/spoon-2.jpg)
 
-Carrying it loose:
+ゆるくはこぶ:
 
-![Spoon with just a micro:bit](/static/courses/ucp-science/spoon-race/spoon-3.jpg)
+![micro:bitだけの すぷーん](/static/courses/ucp-science/spoon-race/spoon-3.jpg)
 
-When you are ready to race, press button A to start the race, and press button B to end the race. Do not press the buttons again until you can download your data from the micro:bit.
+れーすのじゅんびができたら、ぼたん A をおしてれーすをはじめて、ぼたん B をおしてれーすをおえよう。micro:bit からでーたをだうんろーどできるまで、ぼたんをふたたびおさないようにしよう。
 
-## Analyze the Data
+## でーたを ぶんせきする
 
-After the race, plug your micro:bit back into a computer using the USB cable. Use the file explorer, navigate to the MICROBIT drive, and double click the **MY_DATA.htm** file.
+れーすののち、USB けーぶるをつかって micro:bit をこんぴゅーたーにふたたびつなごう。ふぁいるえくすぷろーらーをつかって、MICROBIT どらいぶへいき、**MY_DATA.htm** ふぁいるをだぶるくりっくしよう。
 
-![Finding the MY_DATA.HTM file](/static/courses/ucp-science/spoon-race/my-data-htm.png)
+![MY_DATA.HTM ふぁいるを みつけるところ](/static/courses/ucp-science/spoon-race/my-data-htm.png)
 
-You will see your data from the race in a table format.
+れーすのでーたをおもてのけいしきでみることになる。
 
-![Viewing the MY_DATA.HTM file as a table](/static/courses/ucp-science/spoon-race/my-data-table.png)
+![MY_DATA.HTM ふぁいるを ひょうとして みるところ](/static/courses/ucp-science/spoon-race/my-data-table.png)
 
-You can click to see a visual preview of the data as well.
+でーたのしかくてきなぷれびゅーをみるためにくりっくすることもできる。
 
-![Viewing the MY_DATA.HTM file as a graph](/static/courses/ucp-science/spoon-race/my-data-graph.png)
+![MY_DATA.HTM ふぁいるを ぐらふとして みるところ](/static/courses/ucp-science/spoon-race/my-data-graph.png)
 
-Click the Download button to download your data to a **microbit.csv** file, then open it with Excel. Create a line chart for the data table with time on the X axis.
+だうんろーどぼたんをくりっくして、でーたを **microbit.csv** ふぁいるにだうんろーどし、それから Excel でひらこう。X じくにじかんをとって、でーたおもてのおれせんぐらふをつくろう。
 
-![Spreadsheet with line chart on x-axis](/static/courses/ucp-science/spoon-race/spreadsheet-1.png)
+![xじくの おれせん ぐらふつき すぷれっどしーと](/static/courses/ucp-science/spoon-race/spreadsheet-1.png)
 
-Perform the following calculations:
+つぎのけいさんをおこなおう:
 
-* Calculate Time Elapsed: End_Time – Start_Time
+* けいかじかんをけいさんする: おわりじかん – はじまりじかん
 
-![Spreadsheet of elapsed time](/static/courses/ucp-science/spoon-race/spreadsheet-2.png)
+![けいか じかんの すぷれっどしーと](/static/courses/ucp-science/spoon-race/spreadsheet-2.png)
 
-* Calculate the difference between the acceleration values for AX, AY and AZ columns: Maximum_Value – Minimum_Value
+* AX、AY、AZ つらのかそくどのあたいのさをけいさんする: さいだいち – さいしょうち
 
-![Spreadsheet of max/min difference of acceleration](/static/courses/ucp-science/spoon-race/spreadsheet-3.png)
+![かそくどの さいだい/さいしょうの さの すぷれっどしーと](/static/courses/ucp-science/spoon-race/spreadsheet-3.png)
 
-* Calculate the average of the three axis of movement: Average(AX, AY, AZ)
+* 3つのうごきのじくのへいきんをけいさんする: へいきん(AX, AY, AZ)
 
-![Spreadsheet of average of 3-axis movement](/static/courses/ucp-science/spoon-race/spreadsheet-4.png)
+![3じくの うごきの へいきんの すぷれっどしーと](/static/courses/ucp-science/spoon-race/spreadsheet-4.png)
 
-* Compare each student’s time and average spread of motion results in a table. The student with the shortest time, and the lowest average acceleration value spread wins the race!
+* かくせいとのじかんと、うごきのけっかのへいきんのひろがりをおもてでくらべよう。じかんがいちばんみじかく、かそくどのへいきんのひろがりがいちばんちーさいせいとがれーすのしょうしゃだ!
 
-![Spreadsheet of time and average variance](/static/courses/ucp-science/spoon-race/spreadsheet-5.png)
+![じかんと へいきんの ばらつきの すぷれっどしーと](/static/courses/ucp-science/spoon-race/spreadsheet-5.png)
 
 
-See sample result data: https://aka.ms/SpoonRaceExcel
+さんぷるけっかでーたをみよう: https://aka.ms/SpoonRaceExcel
 
-## Debrief
+## ふりかえり
 
-Discuss the results of the experiment:
+じっけんのけっかについてはなしあおう:
 
-* What was the pattern for the most successful racers?
-* Were there instances where the data collection failed?
-* Were there outlier data points in any of the races?
-* What could that indicate?
-* Are there any other ways you might calculate the winning criteria?
+* いちばんせいこうしたれーさーにはどのようなぱたーんがあったか?
+* でーたしゅうしゅうがしっぱいしたばあいはあったか?
+* どのれーすにもはずれあたいのでーたてんはあったか?
+* それはなにをしめしているかのうせいがあるか?
+* しょうりのじょうけんをけいさんするほかのほうほうはあるか?
 
 ## ~button /courses/ucp-science/spoon-race/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 ```package

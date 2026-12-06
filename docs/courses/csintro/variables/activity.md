@@ -1,23 +1,23 @@
-# Activity: Scorekeeper
+# 活動: 得点記録
 
-This micro:bit activity guides you to create a program with three variables that will keep score for a game of _Rock Paper Scissors_.
+この micro:bit かつどうでは、_じゃんけん_ げーむのすこあをほじする3つのへんすうをもつぷろぐらむのさくせいをあんないします。
 
-To do this, you will need to create variables for the parts of scorekeeping that change over the course of a gaming session. What are those variables? 
+これをおこなうには、げーむせっしょんのかていでへんかするすこあほじのぶぶんのためのへんすうをさくせいするひつようがあります。それらのへんすうはなんですか? 
 
-* The number of times the first player wins
-* The number of times the second player wins
-* the number of times the players tie
+* さいしょのぷれいやーがかつかいすう
+* 2ばんめのぷれいやーがかつかいすう
+* ぷれいやーがひきわけるかいすう
 
-First, let's consider the names of our variables. In general, variable names should clearly describe what type of information they hold. They should be clear and easy for a reader to understand regardless of their familiarity with your program.
+まず、へんすうのなまえをかんがえよう。いっぱんに、へんすうめいはほじするじょうほうのたいぷをめいかくにせつめいすべきです。ぷろぐらむへのなじみにかんけいなく、どくしゃにとってめいかくでりかいしやすいものであるべきです。
 	
-In MakeCode, from the Variables menu, make and name these three variables: `PlayerAWins`, `PlayerBWins`, `PlayersTie`.
+MakeCode で、へんすうめにゅーから、つぎの3つのへんすうをさくせいしてなまえをつけよう: `PlayerAWins`、`PlayerBWins`、`PlayersTie`。
 
-![Make a new variable](/static/courses/csintro/variables/make-a-variable.png)
+![あたらしい へんすうを つくる](/static/courses/csintro/variables/make-a-variable.png)
 
-![Set new variable name](/static/courses/csintro/variables/new-variable.png)
+![あたらしい へんすうの なまえを せってい](/static/courses/csintro/variables/new-variable.png)
 
-## Initializing the variable value 
-It is important to give your variables an initial value. The initial value is the value the variable will hold each time the program starts. For our counter program, we will give each variable the value 0 (zero) at the start of the program.
+## 変数の値を初期化する 
+へんすうにしょきちをあたえることがじゅうようです。しょきちは、ぷろぐらむがかいしするたびにへんすうがほじするあたいです。かうんたーぷろぐらむでは、ぷろぐらむのかいしじにかくへんすうにあたい 0 (ぜろ) をあたえます。
 
 ```blocks
 let PlayerAWins = 0
@@ -25,35 +25,35 @@ let PlayerBWins = 0
 let PlayersTie = 0
 ```
 
-## Updating the variable value
+## 変数の値を更新する
 
-In our program, we want to keep track of the number of times each player wins and the number of times they tie. We can use the buttons A and B to do this.
+わたしたちのぷろぐらむでは、かくぷれいやーがかつかいすうとひきわけるかいすうをついせきしたいです。ぼたん A と B をつかってこれをおこなえます。
 
-Pseudocode:
+ぎじこーど:
 
-* Press button A to record a win for player A
-* Press button B to record a win for player B
-* Press both button A and button B together to record a tie
+* ぼたん A をおしてぷれいやー A のしょうりをきろくする
+* ぼたん B をおしてぷれいやー B のしょうりをきろくする
+* ぼたん A とぼたん B のりょうほうをいっしょにおしてひきわけをきろくする
 	
-We already initialized these variables and now need to code to update the values at each round of the game.
+これらのへんすうはすでにしょきかしました。つぎに、げーむのかくらうんどであたいをこうしんするこーどがひつようです。
 
-* Each time the scorekeeper presses button A to record a win for Player A, we want to add 1 to the current value of the variable `PlayerAWins`.
-* Each time the scorekeeper presses button B, to record a win for Player B, we want to add 1 to the current value of the variable `PlayerBWins`.
-* Each time the scorekeeper presses both button A and button B at the same time to record a tie, we want to add 1 to the current value of the variable `PlayersTie`.
+* とくてんきろくしゃがぼたん A をおしてぷれいやー A のしょうりをきろくするたびに、へんすう `PlayerAWins` のげんざいのあたいに 1 をくわえたい。
+* とくてんきろくしゃがぼたん B をおしてぷれいやー B のしょうりをきろくするたびに、へんすう `PlayerBWins` のげんざいのあたいに 1 をくわえたい。
+* とくてんきろくしゃがぼたん A とぼたん B のりょうほうをどうじにおしてひきわけをきろくするたびに、へんすう `PlayersTie` のげんざいのあたいに 1 をくわえたい。
 	
-From the Input menu, drag 3 of the 'on button A pressed' event handlers to your Programming Workspace.
+にゅうりょくめにゅーから、『ぼたん A がおされたとき』いべんとはんどらーを3つぷろぐらみんぐわーくすぺーすにどらっぐしよう。
 
-![onButtonPressed A](/static/courses/csintro/variables/on-button-pressed.png)
+![ぼたん A が おされたとき](/static/courses/csintro/variables/on-button-pressed.png)
 
-Leave one block with 'A'. Use the drop-down menu in the block to choose 'B' for the second block and 'A+B' for the third block.
+1つのぶろっくは『A』のままにしよう。ぶろっくのどろっぷだうんめにゅーをつかって、2ばんめのぶろっくには『B』を、3ばんめのぶろっくには『A+B』をせんたくしよう。
 
-From the Variables menu, drag 3 of the 'change PlayersTie by 1' blocks to your Programming Workspace.
+へんすうめにゅーから、『PlayersTie を 1 だけかえる』ぶろっくを3つぷろぐらみんぐわーくすぺーすにどらっぐしよう。
 
-![Change variable](/static/courses/csintro/variables/change-variable.png)
+![へんすうを かえる](/static/courses/csintro/variables/change-variable.png)
 
-Place one change block into each of the Button Pressed blocks. 
+かくぼたんおうかぶろっくのなかにへんこうぶろっくを1つずつはいちしよう。 
 
-Choose the appropriate variable from the pull down menus in the change blocks.
+へんこうぶろっくのぷるだうんめにゅーからてきせつなへんすうをせんたくしよう。
 
 ```blocks
 let PlayerAWins = 0
@@ -70,18 +70,18 @@ input.onButtonPressed(Button.AB, () => {
    PlayersTie += 1
 })
 ```
-## User feedback
-Whenever the scorekeeper presses button A, button B, or both buttons together, we will give the user visual feedback acknowledging that the user pressed a button. We can do this by coding our program to display:
+## ユーザーのフィードバック
+とくてんきろくしゃがぼたん A、ぼたん B、またはりょうほうのぼたんをいっしょにおすたびに、ゆーざーがぼたんをおしたことをしらせるしかくてきなふぃーどばっくをあたえます。これをおこなうには、ぷろぐらむにつぎのひょうじをさせるこーどをかけます:
 
-* an 'A' each time the user presses button A to record a win for Player A, 
-* a 'B' for each time the user presses button 'B' to record a win for Player B,
-* a 'T' for each time the user presses both button A and button B together to record a tie. 
+* ぷれいやー A のしょうりをきろくするためにゆーざーがぼたん A をおすたびに『A』、 
+* ぷれいやー B のしょうりをきろくするためにゆーざーがぼたん『B』をおすたびに『B』、
+* ひきわけをきろくするためにゆーざーがぼたん A とぼたん B のりょうほうをいっしょにおすたびに『T』。 
 
-We can display an 'A', 'B', or 'T' using either the 'show leds' block or the 'show string' block.
+『LEDひょうじ』ぶろっくか『もじれつをひょうじ』ぶろっくのどちらかをつかって『A』、『B』、『T』をひょうじできます。
 
-![Show LEDs](/static/courses/csintro/variables/show-leds.png)
+![LED を ひょうじ](/static/courses/csintro/variables/show-leds.png)
 
-In this example, we have used the 'show leds' block.
+このれいでは、『LEDひょうじ』ぶろっくをつかいました。
 
 ```blocks
 let PlayerAWins = 0
@@ -122,15 +122,15 @@ input.onButtonPressed(Button.AB, () => {
    basic.clearScreen()
 })
 ```
-Notice that we added a 'clear screen' block after showing 'A', 'B', or 'T'. 
-What do you think would happen if we did not clear the screen? Try it.
+『A』、『B』、『T』をひょうじしたのちに『がめんをけす』ぶろっくをついかしたことにちゅうもくしよう。 
+がめんをけさなかったらなにがおこるとおもいますか? ためしてみよう。
 
-## Showing the final values of the variables
+## 変数の最後の値を表示する
 
-To finish our program, we can add code that tells the micro:bit to display the final values of our variables.
-Since we have already used buttons A and B, we can use the 'on shake' event handler block to trigger this event. 
-We can use the 'show string', 'show leds', 'pause', and 'show number' blocks to display these final values in a clear way.
-Here is the complete program.
+ぷろぐらむをかんせいさせるために、へんすうのさいしゅうちを micro:bit にひょうじさせるこーどをついかできます。
+ぼたん A と B はすでにつかっているので、『ふられたとき』いべんとはんどらーぶろっくをつかってこのいべんとをとりがーできます。 
+『もじれつをひょうじ』、『LEDひょうじ』、『いちじていし』、『かずをひょうじ』ぶろっくをつかって、これらのさいしゅうちをめいかくなほうほうでひょうじできます。
+かんせいしたぷろぐらむはこちらです。
 
 ```blocks
 let PlayersTie = 0
@@ -201,35 +201,35 @@ PlayersTie = 0
 
 ### ~ hint
 
-#### Buttons for input
+#### 入力用ボタン
 
-Buttons have been used as human input devices since computers first existed. Watch this video and see how they let the user tell the micro:bit to do something.
+ぼたんはこんぴゅーたーがそんざいしたとうしょからにんげんのにゅうりょくでばいすとしてつかわれてきました。このびでおをみて、ゆーざーが micro:bit になにかをさせるほうほうをみよう。
 
 https://www.youtube.com/watch?v=t_Qujjd_38o
 
 ### ~
 
-## Try it out!
-Download the Scorekeeper program to the micro:bit, and find someone to play *Rock, Paper, Scissors* with you using your micro:bit to act as the Scorekeeper!
+## やってみよう!
+とくてんきろくぷろぐらむを micro:bit にだうんろーどし、micro:bit をとくてんきろくしゃとしてつかって *じゃんけん* をいっしょにあそぶにんをみつけよう!
 
-## 'Adding' on with mathematical operations
-There is more we can do with the input we received using this program. We can use mathematical operations on our variables.
+## 数学の演算で「足し算」
+このぷろぐらむでうけとったにゅうりょくでできることはもっとあります。へんすうにたいしてすうがくえんざんをつかえます。
 
-Example: Perhaps you'd like to keep track of, and show the player the total number of 'rounds' that were played. To do this, we can add the values stored in the variables we created to keep track of how many times each player won and how many times they tied.
+れい: あそんだ『らうんど』のそうすうをついせきし、ぷれいやーにひょうじしたいかもしれません。これをおこなうには、かくぷれいやーがかったかいすうとひきわけたかいすうをついせきするためにさくせいしたへんすうにほぞんされたあたいをくわえられます。
 
-In order to do this, we can add the code to our program under the 'on shake' event handler.
+これをおこなうには、『ふられたとき』いべんとはんどらーのしたにこーどをぷろぐらむについかできます。
 
-* First, display a string to show the player that the following sum represents the total number of rounds played. 
-* Our program will add the values stored in the variables `PlayerAWins`, `PlayerBWins`, and `PlayersTie` and then display the sum of this mathematical operation.
-* The blocks for the mathematical operations adding, subtracting, multiplying, and dividing are listed in the Math section of the Toolbox. 
-**Note:** Even though there are four blocks shown for these four operations, you can access any of the four operations from any of the four blocks, and you can also access the exponent operation from these blocks.
+* まず、つぎのごうけいがあそんだらうんどのそうすうをあらわすことをぷれいやーにしめすもじれつをひょうじする。 
+* わたしたちのぷろぐらむは、へんすう `PlayerAWins`、`PlayerBWins`、`PlayersTie` にほぞんされたあたいをくわえ、そのすうがくえんざんのごうけいをひょうじします。
+* たしざん、ひきざん、かけざん、わりざんのすうがくえんざんのぶろっくは、つーるぼっくすのすうがくせくしょんにいちらんされています。 
+**めも:** これら4つのえんざんのために4つのぶろっくがひょうじされていますが、4つのぶろっくのどれからでも4つのえんざんのいずれにもあくせすでき、これらのぶろっくからるいじょうえんざんにもあくせすできます。
 	
-![Adding block](/static/courses/csintro/variables/adding-block.png)
+![たす ぶろっく](/static/courses/csintro/variables/adding-block.png)
 
-![Operator selector](/static/courses/csintro/variables/operator-selector.png)
+![えんざんし せれくたー](/static/courses/csintro/variables/operator-selector.png)
 
-* Replace the default values of zero with the names of the variables we want to add together.
-Notice that because we are adding three variables together we need a second math block. First we add the values for `PlayerAWins` and `PlayerBWins`, then add `PlayersTie`.
+* ぜろのでふぉるとあたいを、くわえたいへんすうのなまえでおきかえる。
+3つのへんすうをいっしょにくわえているので、2ばんめのすうがくぶろっくがひつようであることにちゅういしよう。まず `PlayerAWins` と `PlayerBWins` のあたいをくわえ、つぎに `PlayersTie` をくわえます。
 	
 ```blocks
 let PlayersTie = 0
@@ -241,27 +241,27 @@ input.onGesture(Gesture.Shake, () => {
    basic.showNumber(PlayerAWins + PlayerBWins + PlayersTie)
 })
 ```
-* Save, download, and try the program again to make sure that it runs correctly and displays the correct numbers for each variable.
+* ぷろぐらむをほぞんし、だうんろーどし、もういちどためして、ただしくじっこうされ、かくへんすうにただしいかずがひょうじされることをかくにんしよう。
 
-Remember that the micro:bit is a device that processes input and displays it as output in some way.  By storing values in variables, you can perform mathematical operations on that data that provides you with useful information. 
+micro:bit はにゅうりょくをしょりし、なんらかのほうほうでしゅつりょくとしてひょうじするでばいすであることをおぼえよう。あたいをへんすうにほぞんすることで、そのでーたにたいしてすうがくえんざんをじっこうし、やくたつじょうほうをえられます。 
 
-What other math operations could provide valuable information from the values stored in these variables? 
+これらのへんすうにほぞんされたあたいから、ほかにどのようなすうがくえんざんがかちあるじょうほうをていきょうできるでしょうか? 
 
-Examples:
+れい:
 
-* Calculate and display a player's wins and/or losses as a percentage of all rounds played.
-* Calculate a display the number of tied games as a percentage of all rounds played.
+* ぷれいやーのしょうりやはいぼくを、あそんだぜんらうんどにたいするわりあいとしてけいさんしてひょうじする。
+* ひきわけたげーむのかずを、あそんだぜんらうんどにたいするわりあいとしてけいさんしてひょうじする。
 
-## Knowledge Check
+## 知識チェック
 
-Questions:
+しつもん:
 
-1. What's the difference between a constant and a variable?
-2. Why is it important to name variables in a clear and meaningful way?
-3. **True or false:** You can only use the default variable names provided in the Variables toolbox drawer.
+1. ていすうとへんすうのちがいはなんですか?
+2. へんすうにめいかくでいみのあるなまえをつけることがなぜじゅうようですか?
+3. **せいご:** へんすうつーるぼっくすのひきだしでていきょうされるでふぉるとのへんすうめいしかつかえません。
 
-Answers:
+こたえ:
 
-1. A constant has a value that doesn't change. A variable has a value that may change.
-2. Variable names should clearly describe what type of information they hold so they are easily recognizable in the program and you can find problems or bugs easier.
-3. **False.** You can make a variable with any name you want/need for a program with the Make a Variable button.
+1. ていすうはへんかしないあたいをもちます。へんすうはへんかするかのうせいのあるあたいをもちます。
+2. へんすうめいは、ほじするじょうほうのたいぷをめいかくにせつめいすべきです。そうすればぷろぐらむでかんたんににんしきでき、もんだいやばぐをみつけやすくなります。
+3. **あやまり。** へんすうをさくせいぼたんで、ぷろぐらむにほしい/ひつようなにんいのなまえでへんすうをつくれます。

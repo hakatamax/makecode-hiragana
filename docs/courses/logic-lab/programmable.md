@@ -1,38 +1,38 @@
-# Programmable logic
+# ぷろぐらむできる ろんり
 
-Logic gates are formed by connecting transistors together on a semiconductor material to make an integrated circuit. The wafers, or chips, of semiconductor contain lots of logic gates that make up different types of devices which work together to read, store, calculate, and transmit digital information.
+ろんりげーとは、はんどうたいざいりょうのうえでとらんじすたーをつなぎあわせてつくられ、しゅうせきかいろをつくります。はんどうたいのうぇはー、つまりちっぷには、でじたるじょうほうをよんだり、ほぞんしたり、けいさんしたり、そうしんしたりするためにいっしょにはたらく、ことなるしゅるいのそうちをつくるたくさんのろんりげーとがはいっています。
 
-Most integrated circuits contain a specific arrangement logic gates at the time they are manufactured. Because of their physical and chemical properties, some semiconductors can let you change connections between the gates after the device is manufactured. By applying special voltages at programming pins, a custom arrangement of gates can be "programmed" into the integrated circuit. These types of semiconductors are part of a category of electronics called _Programmable Logic Devices (PLD)_. There are many different kinds. Some of them you program only once and others you can erase the original gate arrangement and program in new ones multiple times.
+ほとんどのしゅうせきかいろは、せいぞうされたじてんで、ろんりげーとのとくていのはいちをふくんでいます。そのぶつりてき・かがくてきせいしつのため、いちぶのはんどうたいでは、そうちがせいぞうされたあとでげーとどうしのつながりをかえることができます。ぷろぐらみんぐぴんにとくべつなでんあつをかけることで、げーとのちゅうもんとうりのはいちをしゅうせきかいろに「ぷろぐらむ」することができます。このたねのはんどうたいは、_ぷろぐらまぶるろんりでばいす (PLD)_ とよばれるでんしぶひんのなかまのいちぶです。たくさんのことなるしゅるいがあります。いちどだけぷろぐらむできるものもあれば、もとのげーとはいちをけして、あたらしいものをなんどもぷろぐらむできるものもあります。
 
-We can use the @boardname@ to create our own PLD. The digital pins are the inputs for the logic circuits. The logic gates we program are logical expressions in code that combine the digital inputs we read from the pins. The result of the expression is written to a digital output pin.
+@boardname@ をつかって、じぶんの PLD をつくることができます。でじたるぴんがろんりかいろのにゅうりょくです。わたしたちがぷろぐらむするろんりげーとは、ぴんからよみとるでじたるにゅうりょくをくみあわせる、こーどのなかのろんりしきです。しきのけっかは、でじたるしゅつりょくぴんにかきこまれます。
 
-## Board PLD
+## ぼーど PLD
 
-The physical idea of using your board as a PLD looks like this:
+ぼーどを PLD としてつかうぶつりてきなかんがえかたは、このようになります:
 
 ![Board with to logic inputs and one output](/static/courses/logic-lab/pld/mbit-pld.png)
 
-The logic inputs for `A` and `B` are connected to digital input pins. The resulting output `Q` is connected to a digital output pin. We can make a general representation of your board as a PLD by selecting some digital pins to use as inputs and outputs for our programmable logic.
+`A` と `B` のろんりにゅうりょくは、でじたるにゅうりょくぴんにつながっています。けっかのしゅつりょく `Q` は、でじたるしゅつりょくぴんにつながっています。にゅうりょくとしゅつりょくにつかうでじたるぴんをいくつかえらぶことで、ぼーどを PLD としていっぱんてきにあらわすことができます。わたしたちのぷろぐらまぶるろんりのためにつかいます。
 
 ![Generic PLD representation](/static/courses/logic-lab/pld/generic-pld.png)
 
-By "connecting" the pins together with code, we can program virtual logic gates and make the board act like a PLD. With multiple pins and some more code, we can even create a combined logic circuit.
+ぴんをこーどで「つなぐ」ことで、かそうのろんりげーとをぷろぐらむし、ぼーどを PLD のようにふるまいわせることができます。ふくすうのぴんともっとおおくのこーどがあれば、くみあわせろんりかいろをつくることさえできます。
 
 ![Gates inside the PLD diagram](/static/courses/logic-lab/pld/not-and-or.png)
 
 
 
-## Programmable NOT gate
+## ぷろぐらむできる NOT げーと
 
-The **NOT** gate takes the logic value of the input and inverts it at the output. This is a single input gate using just the **P0** pin for input.
+**NOT** げーとは、にゅうりょくのろんりちをとり、しゅつりょくではんてんさせます。これは、にゅうりょくに **P0** ぴんだけをつかうたんいつにゅうりょくげーとです。
 
 ![NOT gate with pin assignments](/static/courses/logic-lab/pld/not-gate-pins.png)
 
-The **NOT** gate is wired using alligator test clips as shown in the following diagram. The output clip is connected to pin **P2**.
+**NOT** げーとは、つぎのずにしめすようにわにくちてすとくりっぷではいせんされます。しゅつりょくくりっぷは **P2** ぴんにつながっています。
 
 ![NOT gate wiring diagram](/static/courses/logic-lab/pld/not-gate-pld.png)
 
-The script to program the **NOT** gate is simply a logical inverse of ``||pins:digital read pin||`` written to an output pin with ``||pins:digital write pin||``.
+**NOT** げーとをぷろぐらむするすくりぷとは、``||pins:digital read pin||`` のろんりてきなぎゃくを、``||pins:digital write pin||`` でしゅつりょくぴんにかきこむだけのものです。
 
 ```block
 if (pins.digitalReadPin(DigitalPin.P0) > 0) {
@@ -42,17 +42,17 @@ if (pins.digitalReadPin(DigitalPin.P0) > 0) {
 }
 ```
 
-## Programmable OR gate
+## ぷろぐらむできる OR げーと
 
-The **OR** gate takes two inputs and makes the output ``true`` if any input is ``true``. The **P0** and **P1** pins are the inputs.
+**OR** げーとは2つのにゅうりょくをうけとり、どちらかのにゅうりょくが ``true`` のときにしゅつりょくを ``true`` にします。**P0** と **P1** ぴんがにゅうりょくです。
 
 ![OR gate with pin assignments](/static/courses/logic-lab/pld/or-gate-pins.png)
 
-The **OR** gate is wired using alligator test clips as shown in this diagram. The output clip is connected to pin **P2**.
+**OR** げーとは、このずにしめすようにわにくちてすとくりっぷではいせんされます。しゅつりょくくりっぷは **P2** ぴんにつながっています。
 
 ![OR gate wiring diagram](/static/courses/logic-lab/pld/or-gate-pld.png)
 
-The script to program an **OR** gate is two ``||pins:digital read pin||`` blocks, evaluated with an ``||logic:or||``, and the result is written to an output pin with ``||pins:digital write pin||``.
+**OR** げーとをぷろぐらむするすくりぷとは、2つの ``||pins:digital read pin||`` ぶろっくを ``||logic:or||`` でひょうかし、けっかを ``||pins:digital write pin||`` でしゅつりょくぴんにかきこむものです。
 
 ```block
 if ((pins.digitalReadPin(DigitalPin.P0) > 0) || pins.digitalReadPin(DigitalPin.P1) > 0) {
@@ -62,17 +62,17 @@ if ((pins.digitalReadPin(DigitalPin.P0) > 0) || pins.digitalReadPin(DigitalPin.P
 }
 ```
 
-## Programmable AND gate
+## ぷろぐらむできる AND げーと
 
-The **AND** gate takes two inputs and makes the output ``true`` if both inputs are ``true``. The **P0** and **P1** pins are the inputs.
+**AND** げーとは2つのにゅうりょくをうけとり、りょうほうのにゅうりょくが ``true`` のときにしゅつりょくを ``true`` にします。**P0** と **P1** ぴんがにゅうりょくです。
 
 ![AND gate with pin assignments](/static/courses/logic-lab/pld/and-gate-pins.png)
 
-The **AND** gate is wired using alligator test clips as shown in the next diagram. The output pin is connected to pin **A2**.
+**AND** げーとは、つぎのずにしめすようにわにくちてすとくりっぷではいせんされます。しゅつりょくぴんは **A2** ぴんにつながっています。
 
 ![AND gate wiring diagram](/static/courses/logic-lab/pld/and-gate-pld.png)
 
-The script for an **AND** gate is two ``||pins:digital read pin||`` blocks, evaluated with an ``||logic:and||``, and the result is written to an output pin with ``||pins:digital write pin||``.
+**AND** げーとのすくりぷとは、2つの ``||pins:digital read pin||`` ぶろっくを ``||logic:and||`` でひょうかし、けっかを ``||pins:digital write pin||`` でしゅつりょくぴんにかきこむものです。
 
 ```block
 if ((pins.digitalReadPin(DigitalPin.P0) > 0) && pins.digitalReadPin(DigitalPin.P1) > 0) {
@@ -82,13 +82,13 @@ if ((pins.digitalReadPin(DigitalPin.P0) > 0) && pins.digitalReadPin(DigitalPin.P
 }
 ```
 
-## Combined logic
+## くみあわせ ろんり
 
-You can program your board to have multiple logic gates that operate on the two inputs. Just combine the three logic gate scripts from above into one ``||loops:forever||`` loop. If you have an expansion connector for your @boardname@, you could program multiple outputs for your logic system. You could also use one extra input pin as an observer pin to test the outputs of your combined logic. The different outputs feedback to the observer pin so it will see what their logic levels are. Here's a schematic for a multiple gate system.
+ぼーどをぷろぐらむして、2つのにゅうりょくではたらくふくすうのろんりげーとをもたせることができます。うえの3つのろんりげーとすくりぷとを1つの ``||loops:forever||`` るーぷにくみあわせるだけです。@boardname@ ようのかくちょうこねくたーをもっているなら、ろんりしすてむのためにふくすうのしゅつりょくをぷろぐらむできます。ついかのにゅうりょくぴんを1つ、かんさつぴんとしてつかって、くみあわせろんりのしゅつりょくをてすとすることもできます。ことなるしゅつりょくはかんさつぴんにふぃーどばっくするので、かんさつぴんはそれらのろんりれべるをみることができます。ふくすうげーとしすてむのかいろずがこれです。
 
 ![micro:bit NOT, AND, OR gate PLD](/static/courses/logic-lab/pld/not-and-or-pld.png)
 
-The combined logic for our multiple gate PLD is programmed like this:
+わたしたちのふくすうげーと PLD のくみあわせろんりは、このようにぷろぐらむされます:
 
 ```blocks
 let A = false
@@ -116,9 +116,9 @@ basic.forever(function () {
 })
 ```
 
-### Logic observer
+### ろんり おぶざーばー
 
-As easy way to see what the outputs of our PLD are, you can use the **P6** pin as a logic observer input and display the letter ``T`` for a ``true`` output value and the letter ``F`` for ``false``.
+わたしたちの PLD のしゅつりょくをみるかんたんなほうほうとして、**P6** ぴんをろんりかんさつにゅうりょくとしてつかい、``true`` のしゅつりょくちにはもじ ``T`` を、``false`` にはもじ ``F`` をひょうじできます。
 
 ```blocks
 basic.forever(function () {
@@ -131,15 +131,15 @@ if (pins.digitalReadPin(DigitalPin.P6) > 0) {
 })
 ```
 
-### Input tests
+### にゅうりょく てすと
 
-You can test different input combinations by connecting the other ends of alligator clip leads on pins **P0** and **P1** to either **GND** or **3V**. The **GND** pin will make a ``false`` input value and **3V** will make a ``true`` input value.
+**P0** と **P1** ぴんのわにくちくりっぷりーどのもういっぽうのはじを、**GND** か **3V** のどちらかにつなぐことで、ことなるにゅうりょくのくみあわせをてすとできます。**GND** ぴんは ``false`` のにゅうりょくちをつくり、**3V** は ``true`` のにゅうりょくちをつくります。
 
-If you have an expansion connector for your @boardname@, you can use the combined logic script and the logic observer code to check each output. Move the other end of the alligator clip lead connected to the observer pin **P6** to each of the outputs **P2**, **P3**, and **P4** to see the result of the logic operation programmed for those pins.
+@boardname@ ようのかくちょうこねくたーをもっているなら、くみあわせろんりすくりぷととろんりかんさつこーどをつかって、かくしゅつりょくをかくにんできます。かんさつぴん **P6** につながったわにくちくりっぷりーどのもういっぽうのはじを、しゅつりょく **P2**、**P3**、**P4** のそれぞれにうごかして、それらのぴんにぷろぐらむされたろんりえんざんのけっかをみてみましょう。
 
-If you just have the @boardname@ by itself, you can test each logic function using only the scripts for each logic gate. Just put the script inside a ``||loops:forever||`` loop and place a ``||basic:show string||`` block with the logic letter after each ``||pins:digital write pin||``.
+@boardname@ だけをもっているなら、かくろんりげーとのすくりぷとだけをつかって、かくろんりかんすうをてすとできます。すくりぷとを ``||loops:forever||`` るーぷのなかにいれて、かく ``||pins:digital write pin||`` ののちに、ろんりのもじをいれた ``||basic:show string||`` ぶろっくをおくだけです。
 
-This is the code for the **NOT** gate:
+これが **NOT** げーとのこーどです:
 
 ```blocks
 basic.forever(function() {
@@ -154,39 +154,39 @@ basic.forever(function() {
 })
 ```
 
-#### NOT truth table
+#### NOT しんりひょう
 
-As an example, here's the truth table with pin voltages for the **NOT** operation:
+れいとして、ぴんでんあつつきの **NOT** えんざんのしんりあたいひょうがこれです:
 
-P0 | P2 | Display
+P0 | P2 | ひょうじ
 -|-|-
 GND | 3V | ``[basic.showString("T")]``
 3V | GND | ``[basic.showString("F")]``
 <br/>
 
-Do test connections for the inputs, then check and record the results for the **OR** and **AND** outputs.
+にゅうりょくのてすとせつぞくをして、**OR** と **AND** のしゅつりょくのけっかをかくにんしてきろくしましょう。
 
-#### OR truth table
+#### OR しんりひょう
 
-P0 | P1 | P3 | Display
+P0 | P1 | P3 | ひょうじ
 -|-|-|-
 GND | GND | ? | ?
 GND | 3V | ? | ?
 3V | GND | ? | ?
 3V | 3V | ? | ?
 
-#### AND truth table
+#### AND しんりひょう
 
-P0 | P1 | P4 | Display
+P0 | P1 | P4 | ひょうじ
 -|-|-|-
 GND | GND | ? | ?
 GND | 3V | ? | ?
 3V | GND | ? | ?
 3V | 3V | ? | ?
 
-### XOR device
+### XOR でばいす
 
-As we learned earlier, the **XOR** gate operation is made up from several other gates. The result `Q` was made from this expression in code:
+まえにまなんだように、**XOR** げーとえんざんは、ほかのいくつかのげーとからつくられます。けっかの `Q` は、こーどのなかでこのしきからつくられました:
 
 ```block
 let A = false
@@ -194,15 +194,15 @@ let B = false
 let Q = (!A && B) || (A && !B)
 ```
 
-We'll make an **XOR** gate by programming a combined logic device for it. This time let's say that the whole @boardname@ is a programmed **XOR** gate. 
+**XOR** げーとを、くみあわせろんりでばいすとしてぷろぐらむしてつくります。こんどは、@boardname@ ぜんたいがぷろぐらむされた **XOR** げーとだといいましょう。 
 
 ![XOR symbol with board image](/static/courses/logic-lab/pld/xor-mbit.png)
 
-Let's use the same wiring diagram as we did for the **OR** gate using **P0** and **P1** as input pins with **P2** as the output pin.
+**P0** と **P1** をにゅうりょくぴん、**P2** をしゅつりょくぴんとしてつかった **OR** げーととおなじはいせんずをつかいましょう。
 
 ![XOR gate wiring diagram](/static/courses/logic-lab/pld/xor-gate-pld.png)
 
-Our logic gate script is a bit different this time. To simplify forming the expression for **XOR**, we'll assign variables to the input and output values. 
+こんかいのろんりげーとすくりぷとはすこしちがいます。**XOR** のしきをつくるのをかんたんにするために、にゅうりょくとしゅつりょくのあたいにへんすうをわりあてます。 
 
 ```blocks
 let A = false
@@ -221,9 +221,9 @@ basic.forever(function () {
 })
 ```
 
-Connect the inputs for **P0** and **P1** according to the **XOR** truth table and see if the outputs in the table match your results.
+**XOR** しんりあたいひょうにしたがって **P0** と **P1** のにゅうりょくをつなぎ、おもてのしゅつりょくとけっかがあうかどうかみてみましょう。
 
-P0 | P1 | P2 | Display
+P0 | P1 | P2 | ひょうじ
 -|-|-|-
 GND | GND | GND | ``[basic.showString("F")]``
 GND | 3V | 3V | ``[basic.showString("T")]``

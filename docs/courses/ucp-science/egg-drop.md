@@ -1,20 +1,20 @@
-# Egg Drop Experiment
+# たまご おとし じっけん
 
-Learn how to modernize this age-old science experiment using the micro:bit to measure acceleration before breaking too many eggs!
+たまごをわりすぎるまえに、このむかしからのかがくじっけんを、micro:bit をつかってかそくどをはかることでげんだいかするほうほうをまなぼう!
 
-## Lesson concept
+## れっすんの かんがえ
 
-### Use the micro:bit to measure force
+### micro:bitを つかって ちからを はかる
 
-Watch this short video to see how to use a micro:bit to detect the force from a fall.
+micro:bit をつかって、らっかからのちからをけんしゅつするほうほうをみるために、このみじかいびでおをみよう。
 
 https://youtu.be/tnDJFdC3Nd4
 
-## Contents
+## なかみ
 
-* [Overview](/courses/ucp-science/egg-drop/overview)
-* [Setup and procedure](/courses/ucp-science/egg-drop/setup-procedure)
-* [Resources](/courses/ucp-science/egg-drop/resources)
+* [がいよう](/courses/ucp-science/egg-drop/overview)
+* [じゅんびとてじゅん](/courses/ucp-science/egg-drop/setup-procedure)
+* [しりょう](/courses/ucp-science/egg-drop/resources)
 
 <br/>
 Contributed by the [Utah Coding Project](https://sites.google.com/view/utahcodingproject) [![CC BY-NC-SA](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)

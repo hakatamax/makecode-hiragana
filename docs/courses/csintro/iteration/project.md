@@ -1,56 +1,56 @@
-# Project: Get loopy!
+# プロジェクト: ループを使おう!
 
-![Birthday Card Project](/static/courses/csintro/iteration/birthday-card.jpg)
+![たんじょうびかーど ぷろじぇくと](/static/courses/csintro/iteration/birthday-card.jpg)
 
-In this project, you will create a program with loops, variables, and parameters, then design and build an object that uses the micro:bit program and sound, display, and motion in some way.
+このぷろじぇくとでは、るーぷ、へんすう、ぱらめーたーをもつぷろぐらむをさくせいし、それから micro:bit ぷろぐらむとおと、ひょうじ、うごきをなんらかのほうほうでつかうぶったいをせっけいしてこうちくします。
 
-## Project expectations
+## プロジェクトに期待すること
 
-Make sure your project meets these specifications:
+ぷろじぇくとがこれらのしようをみたすことをかくにんしよう:
 
-* Use at least three different loops in a meaningful way
-* Use unique variable names that clearly describe what the variable values hold
-* Use sound, display, and motion in a way that’s integral to the program
-* The program should compile and run as intended and include meaningful comments in the code
-* Provide the written Reflection Diary entry (which we’ll talk about after you complete your project)
+* すくなくとも3つのことなるるーぷをいみのあるほうほうでつかう
+* へんすうのあたいがなにをほじするかをめいかくにせつめいするゆにーくなへんすうめいをつかう
+* ぷろぐらむにふかけつなほうほうでおと、ひょうじ、うごきをつかう
+* ぷろぐらむはいとしたとうりにこんぱいるされじっこうされ、こーどにいみのあるこめんとをふくむべきです
+* かかれたふりかえりにっきのえんとりをていきょうする (ぷろじぇくとをかんりょうしたのちにはなします)
 
-## Project ideas
+## プロジェクトのアイデア
 
-There are many different ways to use the three types of loop blocks. Consider following questions to prompt your brainstorming process:
+3しゅるいのるーぷぶろっくをつかうほうほうはたくさんあります。ぶれいんすとーみんぐのぷろせすをうながすためにつぎのしつもんをかんがえよう:
 
-* How will you use loops to create something useful, entertaining, or interesting?
-* What might you make?
+* るーぷをつかって、べんりで、たのしく、またはおもしろいものをどのようにさくせいしますか?
+* なにをつくるかもしれませんか?
 
-Some project suggestions:
+ぷろじぇくとのていあんのれい:
 
-* Create an animated gif (looping image that changes) and add music that matches.
-* Create an animation that repeats for one of the melodies included in MakeCode (like Happy Birthday).
-* Create different animations that run when different buttons are pressed.
-* Create an alarm that includes sound and images. What will set the alarm off? What will make the alarm stop sounding?
-* Use servo motors to create a creature that dances and changes its expression while a song plays.
+* あにめーしょん gif (へんかするるーぷがぞう) をさくせいし、あうおんがくをついかしよう。
+* MakeCode にふくまれるめろでぃの1つ (はっぴーばーすでーなど) のためにくりかえされるあにめーしょんをさくせいしよう。
+* ことなるぼたんがおされたときにじっこうされることなるあにめーしょんをさくせいしよう。
+* おととがぞうをふくむあらーむをさくせいしよう。なにがあらーむをならしますか? なにがあらーむのおとをとめますか?
+* さーぼもーたーをつかって、うたがさいせいされているまにおどり、ひょうじょうをかえるいきものをさくせいしよう。
 
-### Project example: Hat Man
+### プロジェクトの例: 帽子男
 
-![Hat Man](/static/courses/csintro/iteration/hatman.png)
+![ぼうし おとこ](/static/courses/csintro/iteration/hatman.png)
 _Hat Man Project_
 
-[**micro:bit Hat Man**](https://youtu.be/Xvybu_T5IL8)
+[**micro:bit ぼうしおとこ**](https://youtu.be/Xvybu_T5IL8)
 https://youtu.be/Xvybu_T5IL8
 <br/>
 
-[**micro:bit Hat Man - inside view**](https://youtu.be/ZfKgFQjygQQ)
+[**micro:bit ぼうしおとこ - うちがわのようす**](https://youtu.be/ZfKgFQjygQQ)
 https://youtu.be/ZfKgFQjygQQ
 <br/>
 
-This project uses the micro:bit light sensor to display a happy face when it is sunny, and a frowning face when it is dark. The micro:bit is connected to a servo mounted on the inside of the container, and the smile and frown are attached to plastic coffee stirrers with tape and hot glue.
+このぷろじぇくとは、micro:bit のひかりせんさーをつかって、はれているときにうれしいかおをひょうじし、くらいときにしかめっめんをひょうじします。micro:bit はようきのうちがわにとりつけられたさーぼにせつぞくされ、えがおとしかめっめんは、てーぷとねつせっちゃくざいでぷらすちっくのこーひーまどらーにとりつけられています。
 
-## Journal Entry
+## ジャーナル記入
 
-Write a short reflection of about 150–300 words, addressing the following points:
+やく150〜300ごのみじかいふりかえりをかき、つぎのてんにこたえよう:
 
-* Explain how you decided on your particular "loopy" idea. What brainstorming ideas did you come up with?
-* What type of loops did you use? For, While, and/or Repeat 
-* What was something that was surprising to you about the process of creating this program?
-* Describe a difficult point in the process of designing this program, and explain how you resolved it.
-* What feedback did your beta testers give you? How did that help you improve your loop demo?
-* Publish your MakeCode program and include the link.
+* とくていの「るーぷ」あいであをどのようにきめたかせつめいしよう。どのようなぶれいんすとーみんぐのあいであをかんがえだしましたか?
+* どのようなたいぷのるーぷをつかいましたか? For、While、くりかえし 
+* このぷろぐらむをさくせいするかていでおどろいたことはなんでしたか?
+* このぷろぐらむのせっけいかていでこんなんだったてんをせつめいし、どのようにかいけつしたかをせつめいしよう。
+* べーたてすたーはどんなふぃーどばっくをあたえてくれましたか? それはるーぷでものかいぜんにどのようにやくたちましたか?
+* MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。

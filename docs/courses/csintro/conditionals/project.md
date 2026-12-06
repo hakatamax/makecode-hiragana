@@ -1,51 +1,51 @@
-# Project: Board Game
+# プロジェクト: ボードゲーム
 
-![Close-up of game tokens](/static/courses/csintro/conditionals/game-pieces.jpg)
+![げーむの こまの くろーずあっぷ](/static/courses/csintro/conditionals/game-pieces.jpg)
 
-## Introduction
+## はじめに
 
-Many board games use an electronic toy to signal moves, or provide clues. There are some funny examples online if you search for “electronic board game”. Here are some examples:
+おおくのぼーどげーむは、うごきをしらせたり、ひんとをていきょうしたりするためにでんしおもちゃをつかいます。「electronic board game」でけんさくすると、おんらいんにおもしろいれいがいくつかあります。れいはこちらです:
 
-[Dark Tower](https://youtu.be/cxrY7MWEkwE) (featuring Orson Welles): This is an example of a circular board game in which the pieces start on the edges and move in toward the middle.
+[Dark Tower](https://youtu.be/cxrY7MWEkwE) (Orson Welles しゅつえん): これは、こまがはじからはじまってちゅうおうにむかってすすむえんけいのぼーどげーむのれいです。
 
-[Stop Thief Electronic Board Game commercial 1979](https://www.youtube.com/watch?v=q3wpPRdDy4E): This board game uses a device to give audio clues that help you to figure out what to do on the game board. It’s a good example of how you might use sound as a clue.
+[Stop Thief Electronic Board Game のこまーしゃる 1979](https://www.youtube.com/watch?v=q3wpPRdDy4E): このぼーどげーむは、げーむぼーどでなにをすべきかをみつけるのにやくたつおんせいのひんとをあたえるでばいすをつかいます。おとをひんととしてつかうほうほうのよいれいです。
 
-## Assignment
+## 課題
 
-Create an original board game project in which micro:bit is a central feature. The rules of your board game should use Conditionals.
+micro:bit がちゅうしんてきなきのうであるおりじなるのぼーどげーむぷろじぇくとをさくせいしよう。ぼーどげーむのるーるはじょうけんぶんをつかうべきです。
 
-Come up with:
+つぎのものをかんがえだそう:
 
-* A set of written rules (how to play)
-* A game board
-* A program for the micro:bit
-* Photo documentation of the different game pieces, cards, or other components of the game with the micro:bit included as well as a screenshot of your micro:bit code. Each photo should have a caption that describes what the photo is documenting.
-* Reflection: A text entry describing your game-making process from brainstorming ideas, through construction, programming, and beta testing.
+* かかれたるーるのせっと (あそびほう)
+* げーむぼーど
+* micro:bit ようのぷろぐらむ
+* micro:bit もふくめた、げーむのさまざまなこま、かーど、そのほかのようそのうつしんどきゅめんとと、micro:bit こーどのすくりーんしょっと。かくうつしんには、そのうつしんがなにをきろくしているかをせつめいするきゃぷしょんをつけるべきです。
+* ふりかえり: あいであのぶれいんすとーみんぐから、こうちく、ぷろぐらみんぐ、べーたてすとまでのげーむつくりのぷろせすをせつめいするてきすとえんとり。
 
-The micro:bit needs to work in conjunction with the game board and/or game pieces and should be a central feature of the game. Ideally, it should be more than a simple substitute for a six-sided die.
+micro:bit はげーむぼーどやげーむのこまとれんけいしてきのうするひつようがあり、げーむのちゅうしんてきなきのうであるべきです。りそうてきには、たんなる6めんだいすのだいたいいじょうのものであるべきです。
 
-The micro:bit might:
+micro:bit はつぎのことをするかもしれません:
 
-* Simulate the results of a battle between two pieces
-* Randomly point in a different direction of travel
-* Generate a result based on its current incline
-* Point randomly at players and eliminate them
-* Display a dynamic score
-* ...let your imagination run wild!
+* 2つのこまのまのたたかいのけっかをしみゅれーとする
+* らんだむにことなるいどうほうこうをさす
+* げんざいのかたむきにもとづいてけっかをせいせいする
+* らんだむにぷれいやーをさしてだつらくさせる
+* どうてきなすこあをひょうじする
+* ...そうぞうりょくをじゆうにはたらかせよう!
 
-Try to code your micro:bit to do something original. Here is one example:
+micro:bit におりじなるななにかをさせるこーどをかいてみよう。れいはこちらです:
 
-![Close-up of game tokens](/static/courses/csintro/conditionals/battle-pieces.jpg)
+![げーむの こまの くろーずあっぷ](/static/courses/csintro/conditionals/battle-pieces.jpg)
 
-### Battle pieces
+### バトルの駒
 
-In this example, pieces start out at full strength and lose points based on random events on the board.
+このれいでは、こまはさいだいのつよさからはじまり、ぼーどうえのらんだむないべんとにもとづいてぽいんとをうしないます。
 
-Rules: When two pieces meet on the same space, they battle.
+るーる: 2つのこまがおなじますでであうと、たたかいます。
 
-* Press A to enter the strength of piece A.
-* Then press B to enter the strength of piece B.
-* Shake the micro:bit to determine the winner of the battle, which is proportionately random to the strength of each piece.
+* A をおしてこま A のつよさをにゅうりょくする。
+* つぎに B をおしてこま B のつよさをにゅうりょくする。
+* micro:bit をふってたたかいのしょうしゃをけっていする。しょうしゃはかくこまのつよさにひれいしてらんだむです。
 
 ```blocks
 let p2 = 0
@@ -67,35 +67,35 @@ input.onGesture(Gesture.Shake, () => {
 })
 ```
 
-Solution link: [Battle Pieces Project](https://makecode.microbit.org/_0fx9hY9EbM5T)
+かいけつりんく: [Battle Pieces ぷろじぇくと](https://makecode.microbit.org/_0fx9hY9EbM5T)
 
 ### ~ hint
 
-#### Bonus
+#### ボーナス
 
-The micro:bit uses its accelerometer to detect when you're shaking it. How does an accelerometer actually work?
+micro:bit はかそくどせんさーをつかって、ふっているときをけんしゅつします。かそくどせんさーはじっさいにどのようにきのうするのでしょうか?
 
 https://www.youtube.com/watch?v=byngcwjO51U
 
 ### ~
 
-### Space Race
+### スペースレース
 
-How to win: Starting from Earth, your goal is to progress to Mars. The first person to reach Mars is the winner.
+かちほう: ちきゅうからはじめて、もくひょうはかせいにすすむことです。さいしょにかせいにとうたつしたにんがしょうしゃです。
 
-Rules:
+るーる:
 
-* Shake the micro:bit to randomize how far you get to advance.
-* If you land on a pink square, press B on the micro:bit until your previous roll number appears. Then press A and B at the same time to see whether or not you move based upon the number on the square.
-* Up to four players.
+* micro:bit をふって、どれだけすすめるかをらんだむにする。
+* ぴんくのますにとまったら、まえのろーるのかずがでるまで micro:bit の B をおそう。つぎに A と B をどうじにおして、ますのかずにもとづいてうごくかどうかをみよう。
+* さいだい4にんのぷれいやー。
 
-![Space race game](/static/courses/csintro/conditionals/space-race.jpg)
+![すぺーす れーす げーむ](/static/courses/csintro/conditionals/space-race.jpg)
 _Finished game_
 
-![micro:bit holder square](/static/courses/csintro/conditionals/microbit-holder.jpg)
+![micro:bit ほるだー しかく](/static/courses/csintro/conditionals/microbit-holder.jpg)
 _micro:bit holder_
 
-![Game pieces](/static/courses/csintro/conditionals/game-pieces.jpg)
+![げーむの こま](/static/courses/csintro/conditionals/game-pieces.jpg)
 _Game pieces_
 
 ```blocks
@@ -136,14 +136,14 @@ basic.showString("SPACE RACE")
 previous_roll = 0
 ```
 
-Solution link: [Space Race Project](https://makecode.microbit.org/_H7kPewAyifhk)
+かいけつりんく: [Space Race ぷろじぇくと](https://makecode.microbit.org/_H7kPewAyifhk)
 
-## Journal Prompt
+## ジャーナルのテーマ
 
-Write a short reflection in your journal (about 150–300 words), addressing the following points:
+じゃーなるにみじかいふりかえり (やく150〜300ご) をかき、つぎのてんにこたえよう:
 
-* Explain how you decided on your particular board game idea.
-* What was something that was surprising to you about the process of creating this game?
-* Describe a difficult point in the process of designing this game, and explain how you resolved it.
-* If you had other people play your game, what feedback did they give you? How did that help you improve your game? What were the Conditionals that you used as part of your game rules?
-* Publish your MakeCode program and include the link.
+* とくていのぼーどげーむのあいであをどのようにきめたかせつめいしよう。
+* このげーむをつくるかていでおどろいたことはなんでしたか?
+* このげーむのせっけいかていでこんなんだったてんをせつめいし、どのようにかいけつしたかをせつめいしよう。
+* ほかのにんにげーむをあそんでもらったばあい、どんなふぃーどばっくをもらいましたか? それはげーむのかいぜんにどのようにやくたちましたか? げーむるーるのいちぶとしてつかったじょうけんぶんはなんでしたか?
+* MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。

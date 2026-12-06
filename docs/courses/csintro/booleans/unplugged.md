@@ -1,25 +1,25 @@
-# Unplugged: Two heads are better than one
+# アンプラグド: 2人で考えよう
 
-A penny, paper, and a pencil
+1ぺにー、かみ、えんぴつ
 
-Most people have used a penny to decide something. Some examples might include: Who goes first in a game, to break a tie, to decide between two activities... 
+ほとんどのにんは、なにかをきめるためにぺにーをつかったことがあります。れいとしては: げーむでだれがさきにいくか、どうてんをやぶる、2つのかつどうのかんできめる... 
 
-A simple penny is the most common binary decision making tool ever! 
+かんたんなぺにーは、しじょうもっともいっぱんてきな2しんすうのいしけっていつーるです! 
 
-When you flip a coin to decide something there are only two possible outcomes, heads or tails. 
-When you flip a coin, the outcome is random. 
+こいんをなげてなにかをきめるとき、けっかは2つしかありません。おもてかうらです。 
+こいんをなげると、けっかはらんだむです。 
 
-However, a common issue with coin tosses is that of trust and fairness. Who gets to flip the coin? Who gets to ‘call’ it? What if it’s a ‘faulty’ coin?
+しかし、こいんなげのいっぱんてきなもんだいは、しんらいとこうへいさです。だれがこいんをなげるのですか? だれが『こーる』するのですか? 『けっかんのある』こいんだったらどうしますか?
  
-Here’s a solution... The double coin toss. 
+かいけつさくはこちらです... だぶるこいんなげ。 
 
-![Two pennies showing heads and tails](/static/courses/csintro/booleans/pennies.png)
+![おもてと うらを みせる 2まいの ぺにー](/static/courses/csintro/booleans/pennies.png)
 
-In a double coin toss, both people have a coin and they flip the coins at the same time. 
+だぶるこいんなげでは、りょうほうのにんがこいんをもち、どうじにこいんをなげます。 
 
-Make a table or list of the possible outcomes if each person flipped a coin at the same time. You should end up with something like this:
+かくじんがどうじにこいんをなげたばあいのかのうなけっかのおもてやりすとをつくろう。つぎのようなものになるはずです:
 
-Example:
+れい:
  
 ```
     Coin A  Coin B
@@ -30,18 +30,18 @@ Example:
     Tails   Tails
 ```
 
-There are 4 possible outcomes.
+かのうなけっかは4つあります。
 
-* For 2 outcomes, the result is the same for both coins, both heads or both tails.
-* For the other 2 outcomes, the result for each coin is different, heads/tails and tails/heads.
+* 2つのけっかでは、りょうほうのこいんのけっかはおなじです。りょうほうともおもてか、りょうほうともうらです。
+* ほかの2つのけっかでは、かくこいんのけっかはことなります。おもて/うらとうら/おもてです。
  
-So, if 2 coins are flipped, the chance that the outcomes will be the same (HH/TT) is equal to the chance that the outcomes will be different (HT/TH).  Both outcomes, coins the same/coins are different have a 2 in 4 or 50% chance of occurring.
+だから、2まいのこいんがなげられたばあい、けっかがおなじ (HH/TT) になるかくりつは、けっかがことなる (HT/TH) かくりつとひとしいです。りょうほうのけっか、こいんがおなじ/こいんがことなるは、4ふんの2、つまり50% のかくりつではっせいします。
 
-Therefore, if Person A wins each time the outcomes are the same and Person B wins each time the outcomes are different, both have an equal chance of winning each double coin flip. With this system, no one person’s outcome, heads or tails, guarantees a win. If Person A’s coin flips to heads, she would win if Person B also flipped heads, but lose if Person B flipped tails.
+したがって、けっかがおなじたびにじんぶつ A がかち、けっかがことなるたびにじんぶつ B がかつばあい、りょうほうともかくだぶるこいんなげでかつかくりつがひとしいです。このしすてむでは、1にんのにんのけっか、おもてかうらが、しょうりをほしょうしません。じんぶつ A のこいんがおもてになったばあい、じんぶつ B もおもてになればかちますが、じんぶつ B がうらになればまけます。
  
-Experiment with this and record the results. Flip your coin twice, keeping track of the outcomes, perhaps by adding another column to their table. If there's another person around who can act as the second coin-flipper, that's all the better.
+これでじっけんし、けっかをきろくしよう。こいんを2かいなげ、けっかをついせきしよう。おそらくおもてにもう1れつついかします。2ばんめのこいんなげやくとしてこうどうできるべつのにんがまわりにいれば、なおよいです。
 
-Example:
+れい:
  
 ```
     Coin A  Coin B   Totals
@@ -52,20 +52,20 @@ Example:
     Tails   Tails
 ```
 
-So, what does this have to do Boolean variables and operators? Think about how you would code a program a double coin flipper. How would you represent each of the 4 different possible double coin flip outcomes?
+では、これはぶーるへんすうとえんざんしとなんのかんけいがありますか? だぶるこいんふりっぱーをぷろぐらむにこーでぃんぐするほうほうをかんがえよう。かく4つのことなるかのうなだぶるこいんなげのけっかをどのようにあらわしますか?
 
-Let’s pseudocode it! 
+ぎじこーどにしよう! 
  
-We can create a Boolean variable to represent whether an outcome is heads or tails. We can make:
+けっかがおもてかうらかをあらわすぶーるへんすうをさくせいできます。つぎをつくれます:
 
-* Heads = True
-* Tails = False
+* おもて = True
+* うら = False
 
-Note: Tails = False can also be thought of as Tails = not true. 
+めも: うら = False は、うら = しんでない、とかんがえることもできます。 
 
-Copy your Heads/Tails table of possible outcomes, but label the columns "Coin A Heads" and "Coin B Heads" and replace each entry of ‘Heads’ with ‘True’ and ‘Tails’ with ‘False’. In the study of logic, this is known as a **truth table.**
+おもて/うらのかのうなけっかのあらをこぴーし、つらに「こいん A おもて」と「こいん B おもて」とらべるをつけ、『おもて』のかくえんとりを『True』に、『うら』を『False』におきかえよう。ろんりのけんきゅうでは、これは **しんりあたいひょう** としてしられています。
 
-We’ll use it to help us pseudocode our program, by adding a third column describing the results of each outcome.
+かくけっかのけっかをせつめいする3ばんめのれつをついかすることで、ぷろぐらむのぎじこーどかをたすけるためにつかいます。
 
 ```
     Coin A  Coin B    Results 
@@ -77,18 +77,18 @@ We’ll use it to help us pseudocode our program, by adding a third column descr
     False   False    If Coin A is false AND Coin B is false, add one to Player A score 
 ``` 
 
-Can we make this code more efficient? Can we combine any of these lines? Try using an OR to combine both conditions in which Player A scores a point. Do the same for both conditions in which Player B scores a point. 
+このこーどをよりこうりつてきにできますか? これらのおこのいずれかをくみあわせられますか? ぷれいやー A がぽいんとをえるりょうほうのじょうけんをくみあわせるために OR をつかってみよう。ぷれいやー B がぽいんとをえるりょうほうのじょうけんについてもおなじことをしよう。 
 
-Combining the conditions in which each player wins gives us: 
+かくぷれいやーがかつじょうけんをくみあわせると、つぎのようになります: 
 
-* If (Coin A is true AND Coin B is true) OR (Coin A is false AND Coin B is false), add one to Player A score. 
-* If (Coin A is true AND Coin B is false) OR (Coin A is false AND Coin B is true), add one to Player B score. 
+* (こいん A がしん AND こいん B がしん) OR (こいん A がぎ AND こいん B がぎ) のばあい、ぷれいやー A のすこあに 1 をくわえる。 
+* (こいん A がしん AND こいん B がぎ) OR (こいん A がぎ AND こいん B がしん) のばあい、ぷれいやー B のすこあに 1 をくわえる。 
 
->**Note:** Just as you do for math expressions with multiple operators, use parentheses to make it clear how the conditions and statements are grouped together.
+>**めも:** ふくすうのえんざんしをもつすうがくしきでおこなうように、じょうけんとぶんがどのようにぐるーぷかされているかをめいかくにするためにかっこをつかおう。
 
-By now, you should be familiar with the MakeCode blocks. As you think through your algorithms, you may even have started to visualize the blocks you might use. Visualizing the blocks as you pseudocode can help with the logical steps of your program. It can also help you to visualize and recognize the big picture of your code as well as the details.
+いまでは、MakeCode ぶろっくになれているはずです。あるごりずむをかんがえぬくなかで、つかうかもしれないぶろっくをしかくかしはじめたかもしれません。ぎじこーどをしながらぶろっくをしかくかすることは、ぷろぐらむのろんりてきなすてっぷにやくたちます。また、こーどのぜんたいぞうとしょうさいのりょうほうをしかくかしにんしきするのにもやくたちます。
 
-Using blocks to start coding these two conditionals as currently written, might look like this: 
+げんざいかかれているように、これら2つのじょうけんぶんのこーでぃんぐをぶろっくではじめると、つぎのようになるかもしれません: 
 
 ```block
 let CoinAHeads = false
@@ -96,7 +96,7 @@ let CoinBHeads = false
 if ((CoinAHeads && CoinBHeads) || (!CoinAHeads && !CoinBHeads)) {}
 ```
 
-Then add one to Player A score.
+つぎに、ぷれいやー A のすこあに 1 をくわえる。
 
 ```block
 let CoinAHeads = false
@@ -104,19 +104,19 @@ let CoinBHeads = false
 if ((CoinAHeads && !CoinBHeads) || (!CoinAHeads && CoinBHeads)) {}
 ```
 
-Then add one to Player B score. 
+つぎに、ぷれいやー B のすこあに 1 をくわえる。 
 
-Though this code will work as we want it to, it’s a lot of code. It is good practice to keep your code as simply as possible. Let’s see how we can do just that. 
+このこーどはのぞむとうりにきのうしますが、たくさんのこーどです。こーどをかのうなかぎりかんたんにたもつことはよいじっせんです。まさにそれをおこなうほうほうをみよう。 
 
-## Booleans and simplifying code 
+## ブール値とコードの簡単化 
 
-A boolean can have only one of two values: **True** or **False.** Conditionals like **'if...then'** check whether a condition is true. Notice that the default condition for the **'if...then'** blocks is true. In other words, the **'if...then'** blocks will check to see whether whatever condition you place there is true.
+ぶーるあたいは2つのあたいのうち1つしかもてません: **True** か **False**。**『もし...なら』** のようなじょうけんぶんは、じょうけんがしんかどうかをちぇっくします。**『もし...なら』** ぶろっくのでふぉるとじょうけんはしんであることにちゅういしよう。いいかえれば、**『もし...なら』** ぶろっくは、そこにおいたじょうけんがなんであれしんかどうかをちぇっくします。
 
 ```block 
 basic.forever(() => { if (true) { } })
 ```
 
-So now we have:
+だから、いまではつがあります:
 
 ```block
 let CoinAHeads = false
@@ -127,7 +127,7 @@ basic.forever(() => {
 })
 ```
 
-Can we simplify it even more? For this particular program, since we are checking to see if the conditions `CoinAHeads` and `CoinBHeads` are the same, whether both true or both false, we can use a logic equals block to simplify our code to: 
+さらにかんたんにできますか? このとくていのぷろぐらむでは、`CoinAHeads` と `CoinBHeads` のじょうけんがおなじかどうか、りょうほうともしんかりょうほうともぎかをちぇっくしているので、ろんりとうごうぶろっくをつかってこーどをつぎのようにかんたんにできます: 
 
 ```block
 let CoinAHeads = false
@@ -135,9 +135,9 @@ let CoinBHeads = false
 if (CoinAHeads == CoinBHeads) {}
 ```
 
-Then add one to Player A score. 
+つぎに、ぷれいやー A のすこあに 1 をくわえる。 
 
-What about our other big block of code for the conditions for a Player B win? We could simplify that to:
+ぷれいやー B のしょうりじょうけんのためのもう1つのおおきなこーどぶろっくはどうですか? それをつぎのようにかんたんにできます:
  
 ```block
 let CoinAHeads = false
@@ -145,9 +145,9 @@ let CoinBHeads = false
 if (CoinAHeads != CoinBHeads) {}
 ```
 
-Then add one to Player B score.
+つぎに、ぷれいやー B のすこあに 1 をくわえる。
 
-We don’t need to do this! Since the only other option to being equal is to be not equal, we can simply do this:
+これはひつようありません! ひとしいことのゆいいつのほかのおぷしょんはひとしくないことなので、たんにつぎのようにできます:
 
 ```block
 let CoinAHeads = false
@@ -164,19 +164,19 @@ basic.forever(() => {
 })
 ```
 
-## Random functions
+## ランダム関数
 
-We use a coin flip to decide things because the result is random, meaning the result happens without any conscious decision or direction. We use dice and game spinners for the same reason. The results are not predetermined or directed in any way.
+けっかがらんだむであるため、わたしたちはものごとをきめるためにこいんなげをつかいます。つまり、けっかはいしきてきなけっていやほうこうなしにおこります。さいころやげーむのすぴなーもおなじりゆうでつかいます。けっかはあらかじめきめられたり、ほうこうづけられたりすることはありません。
 
-So, how do we get a random flip in code? Most computer programming languages have a built in function that will select a random number given a range of values. Microsoft MakeCode has a block for this. And it also has a block for getting a random true or false value.
+では、こーどでらんだむななげをどのようにえますか? ほとんどのこんぴゅーたーぷろぐらみんぐげんごには、あたいのはんいがあたえられたときにらんだむなかずをせんたくするくみこみかんすうがあります。Microsoft MakeCode にはこれのためのぶろっくがあります。また、らんだむなしんかぎのあたいをえるためのぶろっくもあります。
 
-We will call on this built in function to get a random true or false value for each flip of a coin in the next [activity](/courses/csintro/booleans/activity).
+つぎの [かつどう](/courses/csintro/booleans/activity) で、こいんのかくなげについてらんだむなしんかぎのあたいをえるために、このくみこみかんすうをよびだします。
 
-Our basic pseudocode for our 'double coin flipper' could look like this: 
+『だぶるこいんふりっぱー』のきほんてきなぎじこーどはつぎのようになるかもしれません: 
 
-1. Use the random function to get a true/false value for Coin A.
-2. Use the random function to get a true/false value for Coin A.
-3. Compare the current values of Coin A and Coin B.
-4. If the current true/false values of Coin A and Coin B are the same, add a point to Player A’s score.
-5. Otherwise, the current true/false values of Coin A and Coin B must be different, so add a point to Player B’s score.
-6. When players are done with their double coin flipping, show the final scores for each player.
+1. らんだむかんすうをつかってこいん A のしん/ぎのあたいをえる。
+2. らんだむかんすうをつかってこいん A のしん/ぎのあたいをえる。
+3. こいん A とこいん B のげんざいのあたいをひかくする。
+4. こいん A とこいん B のげんざいのしん/ぎのあたいがおなじであれば、ぷれいやー A のすこあにぽいんとをくわえる。
+5. そうでなければ、こいん A とこいん B のげんざいのしん/ぎのあたいはことなっていなければならないので、ぷれいやー B のすこあにぽいんとをくわえる。
+6. ぷれいやーがだぶるこいんなげをおえたら、かくぷれいやーのさいしゅうすこあをひょうじする。

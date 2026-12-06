@@ -1,30 +1,30 @@
-# Coding Activity 1: Marco Polo
+# コーディング活動1: マルコポーロ
 
-![Marco Polo Cartoon](/static/courses/csintro/radio/marco-polo.png)
+![まるこぽーろの まんが](/static/courses/csintro/radio/marco-polo.png)
 
-Marco Polo was the first Westerner to journey to Eastern Asia and document his travels. There is an American game called "Marco Polo", which is a form of call-and-response tag played in a swimming pool. One person closes their eyes and calls "Marco", and the other players must respond "Polo." Using the sound of their voices only, the Marco player must find and tag the Polo players.
+まるこ・ぽーろは、ひがしあじあへたびし、そのりょこうをきろくしたさいしょのせいようじんでした。「まるこぽーろ」とよばれるあめりかのげーむがあり、これはぷーるであそばれるこーるあんどれすぽんすけいしきのおにごっこです。1にんがめをとじて「まるこ」とよび、ほかのぷれいやーは「ぽーろ」とおうとうしなければなりません。こえのおとだけをつかって、まるこのぷれいやーはぽーろのぷれいやーをみつけてたっちしなければなりません。
 
-We will be playing a form of this "Marco Polo" game using the radio on the micro:bits.
+micro:bit のむせんをつかって、この「まるこぽーろ」げーむのいちけいしきをあそびます。
 
-This activity focuses on using Radio blocks to send and receive strings between micro:bits.
+このかつどうは、むせんぶろっくをつかって micro:bit かんでもじれつをそうじゅしんすることにしょうてんをあてています。
 
-## Set Group ID Number
+## グループID番号を設定しよう
 
-When communicating between micro:bits, it is important that the micro:bits involved are all using the same group ID. So, the first thing we will do is set the group ID number.
+micro:bit かんでつうしんするとき、かんよする micro:bit がすべておなじぐるーぷ ID をつかっていることがじゅうようです。だから、さいしょにおこなうことは、ぐるーぷ ID ばんごうをせっていすることです。
 
-* In Microsoft MakeCode, start a new project and name it: **Marco Polo**. Either delete the 'forever' block in the coding Workspace or move it to the side, as it's not used in the activity.
-* Then from the Radio Toolbox, drag a **'radio set group'** block to the coding Workspace and connect into the 'on start' block. In the **'radio set group'** block, leave the default value of 1 for the group ID.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、なまえをつけよう: **まるこぽーろ**。こーでぃんぐわーくすぺーすの『ずっと』ぶろっくをさくじょするか、よこにいどうさせよう。このかつどうではつかわないからです。
+* つぎに、むせんつーるぼっくすから **『むせんぐるーぷをせってい』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『さいしょだけ』ぶろっくにせつぞくしよう。**『むせんぐるーぷをせってい』** ぶろっくでは、ぐるーぷ ID のでふぉるとあたい 1 のままにしよう。
 
 ```blocks
 radio.setGroup(1)
 ```
 
-## Code radio send for button A and button B
+## ボタンAとボタンBの無線送信をコーディング
 
-* Drag two **'on button pressed'** blocks to the coding Workspace. Leave one with the default value A , and use the dropdown menu to change the other button to B.
-* From the Radio Toolbox drawer, drag two **'radio send string'** blocks to the coding Workspace. Place one **'radio send string'** block into the **'on button A pressed'** block, and the other **'radio send string'** block into the 'on button B pressed' block. Then:
->* In the **'on button A pressed'** block, change the default empty string value of the **'radio send string'** block by typing the string: Marco
->* In the **'on button B pressed'** block, change the default empty string value of the **'radio send string'** block by typing the string: Polo
+* 2つの **『ぼたんがおされたとき』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。1つはでふぉるとあたい A のままにし、どろっぷだうんめにゅーをつかってたほうを B にへんこうしよう。
+* むせんつーるぼっくすのひきだしから、2つの **『むせんでもじれつをそうしん』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。1つの **『むせんでもじれつをそうしん』** ぶろっくを **『ぼたん A がおされたとき』** ぶろっくのなかにはいちし、もう1つの **『むせんでもじれつをそうしん』** ぶろっくを『ぼたん B がおされたとき』ぶろっくのなかにはいちしよう。つぎに:
+>* **『ぼたん A がおされたとき』** ぶろっくで、**『むせんでもじれつをそうしん』** ぶろっくのでふぉるとのそらのもじれつあたいを、もじれつ: Marco とにゅうりょくしてへんこうしよう
+>* **『ぼたん B がおされたとき』** ぶろっくで、**『むせんでもじれつをそうしん』** ぶろっくのでふぉるとのそらのもじれつあたいを、もじれつ: Polo とにゅうりょくしてへんこうしよう
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -35,15 +35,15 @@ input.onButtonPressed(Button.B, () => {
 })
 ```
 
-## Code radio received
+## 無線の受け取りをコーディング
 
-* To display the data sent between the micro:bits, drag an **'on radio received (receivedString)'** block to the coding Workspace
-**Note:** There are a lot of blocks in the Radio category that look similar. Make sure you use the **'on radio received'** block with **'receivedString'** value.
-* From the Basic Toolbox drawer, drag a **'show string'** block into the **'on radio received (receivedString)'** block. Then from the Variables Toolbox drawer, drag a **'receivedString'** variable block to replace the default string value of "Hello" in the **'show string'** block.
+* micro:bit かんでそうしんされるでーたをひょうじするために、**『むせんをうけとったとき (receivedString)』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう
+**めも:** むせんかてごりにはにたようなぶろっくがたくさんあります。**『receivedString』** あたいをもつ **『むせんをうけとったとき』** ぶろっくをかならずつかおう。
+* きほんつーるぼっくすのひきだしから、**『もじれつをひょうじ』** ぶろっくを **『むせんをうけとったとき (receivedString)』** ぶろっくのなかにどらっぐしよう。つぎに、へんすうつーるぼっくすのひきだしから、**『receivedString』** へんすうぶろっくをどらっぐして、**『もじれつをひょうじ』** ぶろっくの「Hello」というでふぉるとのもじれつあたいをおきかえよう。
 
-## Complete program
+## 完成したプログラム
 
-Here is the complete Marco Polo program:
+かんせいしたまるこぽーろぷろぐらむはこちらです:
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -58,16 +58,16 @@ input.onButtonPressed(Button.B, () => {
 radio.setGroup(1)
 ```
 
-Solution link: [Marco Polo](https://makecode.microbit.org/_5gs2WR1fM8uy)
+かいけつりんく: [まるこぽーろ](https://makecode.microbit.org/_5gs2WR1fM8uy)
 
-## Mod this!
+## これを改造しよう!
 
-* Add a 'show leds' block to the 'on start' block. We created an image of the initials MP.
-* From the Music Toolbox drawer, drag 2 'play tone' blocks to the coding workspace.
-* Drag one of the 'play tone' blocks to the 'on button A pressed' block, and the other one to the 'on button B pressed' block.
-* Change the default value in the 'play tone' block that is inside the 'on button A pressed' block to the value Low C.
+* 『さいしょだけ』ぶろっくに『LEDひょうじ』ぶろっくをついかしよう。MP のかしらもじのがぞうをさくせいしました。
+* おんがくつーるぼっくすのひきだしから、2つの『おとをならす』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。
+* 『おとをならす』ぶろっくの1つを『ぼたん A がおされたとき』ぶろっくにどらっぐし、もう1つを『ぼたん B がおされたとき』ぶろっくにどらっぐしよう。
+* 『ぼたん A がおされたとき』ぶろっくのなかにある『おとをならす』ぶろっくのでふぉるとあたいを、ひくいどのあたいにへんこうしよう。
 
-Complete Marco Polo program with mods:
+かいぞうつきかんせいしたまるこぽーろぷろぐらむ:
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -91,37 +91,37 @@ basic.showLeds(`
 `)
 ```
 
-Solution link: [Marco Polo With Mod](https://makecode.microbit.org/_7VrHLecATUzR)
+かいけつりんく: [かいぞうつきまるこぽーろ](https://makecode.microbit.org/_7VrHLecATUzR)
 
-# Coding activity 2: Morse Code
+# コーディング活動2: モールス信号
 
-Morse code is a character encoding scheme used in telecommunication that encodes text characters as standardized sequences of two different signal durations called dots and dashes. Morse code is named for Samuel F. B. Morse, an inventor of the telegraph. The first versions were invented in the early 1800s and has been refined since then. In the late 1800s, it was used for early radio communication before it was possible to transmit voice.
+もーるすしんごうは、でんきつうしんでつかわれるもじえんこーでぃんぐほうしきで、てきすともじを、どっととだっしゅとよばれる2つのことなるしんごうじぞくじかんのひょうじゅんかされたしーけんすとしてえんこーどします。もーるすしんごうは、でんしんのはつめいしゃである Samuel F. B. Morse にちなんでなづけられました。さいしょのばーじょんは1800ねんだいしょとうにはつめいされ、それいらいかいりょうされてきました。1800ねんだいこうはんには、おんせいをそうしんできるようになるまえに、しょきのむせんつうしんにつかわれました。
 
-![Morse code alphabet](/static/courses/csintro/radio/morse.png)
+![もーるすしんごうの あるふぁべっと](/static/courses/csintro/radio/morse.png)
 
-This activity focuses on using Radio blocks to send and receive numbers between micro:bits:
+このかつどうは、むせんぶろっくをつかって micro:bit かんでかずをそうじゅしんすることにしょうてんをあてています:
 
-* Depending on the button pressed, a different number value is sent between micro:bits.
-* On receiving a number, the micro:bit will display a different image unique to the number sent.
-* One number will represent a dot, another a dash, and another a space or stop.
+* おされたぼたんにおうじて、ことなるかずのあたいが micro:bit かんでそうしんされます。
+* かずをうけとると、micro:bit はそうしんされたかずにこゆうのことなるがぞうをひょうじします。
+* 1つのかずはどっとを、べつのかずはだっしゅを、べつのかずはすぺーすやていしをあらわします。
 
-## Set the group ID
+## グループIDを設定しよう
 
-* In Microsoft MakeCode, start a new project and name it: **Morse code**. Either delete the 'forever' block in the coding Workspace or move it to the side, as it's not used in the activity.
-* Set the Radio group ID number, following the same steps as the previous activity. Then add a **'show string'** block to the **'on start'** block to identify the program. In this example, the default string value of **Hello** is changed to the value **Morse Code**.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、なまえをつけよう: **もーるすしんごう**。こーでぃんぐわーくすぺーすの『ずっと』ぶろっくをさくじょするか、よこにいどうさせよう。このかつどうではつかわないからです。
+* まえのかつどうとおなじすてっぷにしたがって、むせんぐるーぷ ID ばんごうをせっていしよう。つぎに、ぷろぐらむをしきべつするために **『もじれつをひょうじ』** ぶろっくを **『さいしょだけ』** ぶろっくについかしよう。このれいでは、**Hello** というでふぉるとのもじれつあたいが **もーるすしんごう** というあたいにへんこうされます。
 
 ```blocks
 radio.setGroup(1)
 basic.showString("Morse Code")
 ```
 
-## Code the buttons
+## ボタンをコーディングしよう
 
-* Drag three **'on button pressed'** blocks to the coding workspace. Leave one with the default value A, change the value in the second block to **B**, and change the value in the third block to **A+B**.
-* From the Radio Toolbox drawer, drag three **'radio send number'** blocks to the coding workspace and place one **'radio send number'** block into each of the **'on button pressed'** blocks.
->* In the **'on button A pressed'** block, leave the default number value of the **'radio send number'** block as 0.
->* In the **'on button B pressed'** block, change the default number value of the **'radio send number'** block to the value 1.
->* In the **'on button A+B pressed'** block, change the default number value of the **'radio send number'** block to the value 2.
+* 3つの **『ぼたんがおされたとき』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。1つはでふぉるとあたい A のままにし、2ばんめのぶろっくのあたいを **B** にへんこうし、3ばんめのぶろっくのあたいを **A+B** にへんこうしよう。
+* むせんつーるぼっくすのひきだしから、3つの **『むせんでかずをそうしん』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、かく **『ぼたんがおされたとき』** ぶろっくのなかに **『むせんでかずをそうしん』** ぶろっくを1つずつはいちしよう。
+>* **『ぼたん A がおされたとき』** ぶろっくで、**『むせんでかずをそうしん』** ぶろっくのでふぉるとのすうちを 0 のままにしよう。
+>* **『ぼたん B がおされたとき』** ぶろっくで、**『むせんでかずをそうしん』** ぶろっくのでふぉるとのすうちをあたい 1 にへんこうしよう。
+>* **『ぼたん A+B がおされたとき』** ぶろっくで、**『むせんでかずをそうしん』** ぶろっくのでふぉるとのすうちをあたい 2 にへんこうしよう。
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -135,18 +135,18 @@ input.onButtonPressed(Button.AB, () => {
 })
 ```
 
-## Code radio received
+## 無線の受け取りをコーディング
 
-* From the Radio Toolbox drawer, drag an 'on radio received (receivedNumber)' event handler to the coding Workspace.
+* むせんつーるぼっくすのひきだしから、『むせんをうけとったとき (receivedNumber)』いべんとはんどらーをこーでぃんぐわーくすぺーすにどらっぐしよう。
 
-**Note:** There are a lot of blocks in the Radio category that look similar. Make sure you use the block with the **'receivedNumber'** value.
+**めも:** むせんかてごりにはにたようなぶろっくがたくさんあります。**『receivedNumber』** あたいをもつぶろっくをかならずつかおう。
 
-* Since we will display a different image depending on the number value received, we need a logic block. From the Logic Toolbox drawer, drag an 'if…then…else' block to the coding Workspace and place it in the 'on radio received (receivedNumber)' event handler.
+* うけとったかずのあたいにおうじてことなるがぞうをひょうじするので、ろんりぶろっくがひつようです。ろんりつーるぼっくすのひきだしから、『もし…なら…そうでなければ』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『むせんをうけとったとき (receivedNumber)』いべんとはんどらーのなかにはいちしよう。
 
-In order to know whether to display a dot, a dash, or a space/stop image, we need to compare the number received to the values 0, 1, and 2.
+どっと、だっしゅ、すぺーす/ていしのがぞうのどれをひょうじするかをしるために、うけとったかずをあたい 0、1、2 とひかくするひつようがあります。
 
-* From the Logic Toolbox drawer, drag a **'0=0'** comparison hexagon block onto the coding Workspace and drop it into the **'if…then'** block replacing the default value of **"true"**.
-* From the Variables Toolbox drawer, drag a **'receivedNumber'** variable block onto the coding Workspace and drop it into the first slot of the equals comparison block. Leave the default value of 0 in the second slot.
+* ろんりつーるぼっくすのひきだしから、**『0=0』** ひかくろっかっけいぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、でふぉるとあたい **「true」** をおきかえて **『もし…なら』** ぶろっくのなかにおとそう。
+* へんすうつーるぼっくすのひきだしから、**『receivedNumber』** へんすうぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、とうごうひかくぶろっくのさいしょのすろっとにおとそう。2ばんめのすろっとのでふぉるとあたい 0 はそのままにしよう。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -156,7 +156,7 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-* From the Basic Toolbox, drag a 'show leds' block to the coding Workspace and drop it under the 'if…then' clause. Then create an image to represent a dot.
+* きほんつーるぼっくすから、『LEDひょうじ』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『もし…なら』ふしのしたにおとそう。つぎに、どっとをあらわすがぞうをさくせいしよう。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -172,13 +172,13 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-### Try it!
+### やってみよう!
 
-Download the program to the micro:bit and press button A on the sending micro:bit. Does this cause a dot to be displayed on the receiving micro:bit?
+ぷろぐらむを micro:bit にだうんろーどし、そうしんがわの micro:bit のぼたん A をおそう。これにより、じゅしんがわの micro:bit にどっとがひょうじされますか?
 
-However, pressing button A again does not appear to send another dot as the image on the receiving micro:bit does not appear to change.
+しかし、ぼたん A をふたたびおしても、じゅしんがわの micro:bit のがぞうがかわらないので、べつのどっとがそうしんされていないようです。
 
-**Challenge question:** How can we fix this? **Answer:** Add a 'pause' block and a 'clear screen' block after the 'show leds' block.
+**ちゃれんじもんだい:** これをどのようになおせますか? **こたえ:** 『LEDひょうじ』ぶろっくののちに『いちじていし』ぶろっくと『がめんをけす』ぶろっくをついかしよう。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -196,24 +196,24 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-Try running the program again.
-Now, each time the sender presses button A, you see a dot appear.
+ぷろぐらむをふたたびじっこうしてみよう。
+いまでは、そうしんしゃがぼたん A をおすたびに、どっとがひょうじされるのがみえます。
 
-![micro:bit dot display](/static/courses/csintro/radio/microbit-dot-display.png)
+![micro:bit どっと ひょうじ](/static/courses/csintro/radio/microbit-dot-display.png)
 
-## Code the other received images
+## 他の受け取った画像をコーディングしよう
 
-Now we need to specify what to display if we receive a 1 or 2.
+つぎに、1 や 2 をうけとったばあいになにをひょうじするかをしていするひつようがあります。
 
-* In the **'if…then…else'** block, select the plus (+) icon to create an **'else if'** clause.
-* Right-click on the equals comparison block in the 'if' clause and select Duplicate to create a copy.
-* Then, drag this new equals comparison block into the 'else if' clause.
-* Change the value in the second slot of the equals comparison block from 0 to 1. We don't have to test **'receivedNumber'** value in the third **'else'** clause—if the value is not 0 or 1, then it must be 2, since there are only three possibilities.
-* From the Basic Toolbox drawer, drag **'show leds'**, **'pause'**, and **'clear screen'** blocks to the **'else if'** and **'else'** clauses. Then, modify the **'show leds'** images displayed:
->* For the **'else if (receivedNumber=1)'**, show a dash.
->* For the **'else'** clause (which is when the **'receivedNumber'** variable equals 2), show a full screen of lights.
+* **『もし…なら…そうでなければ』** ぶろっくで、ぷらす (+) あいこんをせんたくして **『そうでなければ もし』** ふしをさくせいしよう。
+* 『もし』ふしのとうごうひかくぶろっくをみぎくりっくし、「ふくせい」をせんたくしてこぴーをさくせいしよう。
+* つぎに、このあたらしいとうごうひかくぶろっくを『そうでなければ もし』ふしにどらっぐしよう。
+* とうごうひかくぶろっくの2ばんめのすろっとのあたいを 0 から 1 にへんこうしよう。3ばんめの **『そうでなければ』** ふしでは **『receivedNumber』** あたいをてすとするひつようはありません — あたいが 0 でも 1 でもないばあい、かのうせいは3つしかないので、それは 2 でなければなりません。
+* きほんつーるぼっくすのひきだしから、**『LEDひょうじ』**、**『いちじていし』**、**『がめんをけす』** ぶろっくを **『そうでなければ もし』** と **『そうでなければ』** ふしにどらっぐしよう。つぎに、ひょうじされる **『LEDひょうじ』** のがぞうをへんこうしよう:
+>* **『そうでなければ もし (receivedNumber=1)』** のばあいは、だっしゅをひょうじしよう。
+>* **『そうでなければ』** ふし (これは **『receivedNumber』** へんすうが 2 にひとしいばあい) のばあいは、ひかりでいっぱいのがめんをひょうじしよう。
 
-## Complete program
+## 完成したプログラム
 
 ```blocks
 
@@ -265,25 +265,25 @@ radio.setGroup(1)
 basic.showString("Morse Code")
 ```
 
-Solution link: [Morse Code](https://makecode.microbit.org/_846Kyk4619yh)
+かいけつりんく: [もーるすしんごう](https://makecode.microbit.org/_846Kyk4619yh)
 
-## Try it!
+## やってみよう!
 
-Download your program to the micro:bit. Press buttons A, B, and A+B together on the sending micro:bit to see the associated image on the receiving micro:bit.
+ぷろぐらむを micro:bit にだうんろーどしよう。そうしんがわの micro:bit のぼたん A、B、A+B をいっしょにおして、じゅしんがわの micro:bit にかんれんするがぞうをみよう。
 
-## Mod this!
+## これを改造しよう!
 
-**A final else**
+**さいごのそうでなければ**
 
-In a conditional that might receive a number of different values, it is good coding practice to have a catch-all 'else' clause. In the example, if any number value other than the ones we coded for (0,1, and 2) is received, we can signal the user that an error has occurred by using a 'show icon' block to display an X.
+さまざまなことなるあたいをうけとるかのうせいのあるじょうけんぶんでは、すべてのばあいにたいおうする『そうでなければ』ふしをもつことがよいこーでぃんぐのじっせんです。このれいでは、こーでぃんぐしたもの (0、1、2) いがいのかずのあたいをうけとったばあい、『あいこんをひょうじ』ぶろっくをつかって X をひょうじし、えらーがはっせいしたことをゆーざーにしらせられます。
 
-**The pause and clear screen**
+**いちじていしとがめんをけす**
 
-* Rather than repeat these lines of code three times, we can move the **'pause'** block and the **'clear screen'** block outside of the edited **'if…then…else'** block and inside the **'on radio received (receivedNumber)'** block.
+* これらのこーどおこなを3かいくりかえすのではなく、**『いちじていし』** ぶろっくと **『がめんをけす』** ぶろっくを、へんしゅうした **『もし…なら…そうでなければ』** ぶろっくのそとにいどうし、**『むせんをうけとったとき (receivedNumber)』** ぶろっくのなかにいれられます。
 
-Now our program runs as we designed it to run and is more efficient, too! Download the revised program to the micro:bits and test it out.
+これで、ぷろぐらむはせっけいしたとうりにじっこうされ、よりこうりつてきでもあります! かいていしたぷろぐらむを micro:bit にだうんろーどしててすとしよう。
 
-### Complete program with mod
+### 改造つき完成プログラム
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -330,23 +330,23 @@ radio.setGroup(1)
 basic.showString("Morse Code")
 ```
 
-Solution link: [Morse Code With Mod](https://makecode.microbit.org/_fWpDXK1hFFC9)
+かいけつりんく: [かいぞうつきもーるすしんごう](https://makecode.microbit.org/_fWpDXK1hFFC9)
 
-## Knowledge Check
+## 知識チェック
 
-**Questions:**
+**しつもん:**
 
-1. Using the radio blocks, what information can you send to a micro:bit?
-2. Why did we all have to set our 'radio set group' block to a default value of 1?
-3. Why was it important to set a final catch-all 'else' clause in the conditional you used for the Morse code activity?
-4. When editing code, why do we look for lines of code that repeat?
+1. むせんぶろっくをつかって、micro:bit にどのようなじょうほうをそうしんできますか?
+2. なぜぜんいんが『むせんぐるーぷをせってい』ぶろっくをでふぉるとあたい 1 にせっていしなければならなかったのですか?
+3. もーるすしんごうかつどうでつかったじょうけんぶんに、さいごのすべてのばあいにたいおうする『そうでなければ』ふしをせっていすることがなぜじゅうようでしたか?
+4. こーどをへんしゅうするとき、なぜくりかえされるこーどおこなをさがすのですか?
 
-**Answers:**
+**こたえ:**
 
-1. You can send a number, a string, or a string/number combination. You can also give a micro:bit instructions on what to do when it receives a radio message.
-2. So that the micro:bits would all be using the same group ID number and could send and receive messages.
-3. So that it would display an error message if it received a number value beyond 0, 1, or 2.
-4. To make code more efficient and to reduce the number of lines of code needed.
+1. かず、もじれつ、またはもじれつ/かずのくみあわせをそうしんできます。また、むせんめっせーじをうけとったときになにをするかを micro:bit にしじすることもできます。
+2. micro:bit がすべておなじぐるーぷ ID ばんごうをつかい、めっせーじをそうじゅしんできるようにするためです。
+3. 0、1、2 をこえるかずのあたいをうけとったばあいにえらーめっせーじをひょうじするためです。
+4. こーどをよりこうりつてきにし、ひつようなこーどおこのかずをへらすためです。
 
 ```package
 radio

@@ -1,36 +1,36 @@
-# Activity: Rock, paper, scissors
+# 活動: じゃんけん
 
-In this micro:bit activity, you will create a *Rock, Paper, Scissor* game program with conditionals. In *Unit 3: Variables*, you coded your micro:bit to keep score, and in this unit you will code to play *Rock, Paper, Scissors* with the micro:bit.
+この micro:bit かつどうでは、じょうけんぶんをつかって *じゃんけん* げーむぷろぐらむをさくせいします。*ゆにっと3: へんすう* では、すこあをほじするように micro:bit をこーでぃんぐしました。このゆにっとでは、micro:bit と *じゃんけん* をあそぶようにこーでぃんぐします。
 
-![Rock, paper, scissors](/static/courses/csintro/conditionals/rock-paper-scissors-items.png)
+![じゃんけん](/static/courses/csintro/conditionals/rock-paper-scissors-items.png)
 
-## Introduction
+## はじめに
 
-Let's come up with some pseudocode to describe the behavior of the classic *Rock, Paper, Scissors* game. Your code might look something like this:
+こてんてきな *じゃんけん* げーむのどうさをせつめいするぎじこーどをかんがえてみよう。こーどはつぎのようになるかもしれません:
 
->Example pseudocode:
+>ぎじこーどのれい:
 
->On shake: choose random number from 0-2
->IF random number = 0, THEN display rock icon,
->ELSE if random number = 1, THEN display paper icon,
->ELSE display scissors icon.
+>ふられたとき: 0〜2 かららんだむなかずをえらぶ
+>もし らんだむなかず = 0 なら、そのとき いわのあいこんをひょうじする、
+>そうでなくて らんだむなかず = 1 なら、そのとき かみのあいこんをひょうじする、
+>そうでなければ はさみのあいこんをひょうじする。
 
-Because there are only three possibilities, we don’t need to do a separate check to see if random number = 2. So, we just use ELSE.
+かのうせいは3つしかないので、らんだむなかず = 2 かどうかをべつにちぇっくするひつようはありません。だから、そうでなければだけをつかいます。
 
 ## micro:bit
 
-You should now have the information you need in order to begin coding a Rock, Paper, Scissors game on your own. If you get stuck, or if you would prefer to work along with a tutorial, you can find one here: [rock, paper, scissors](/projects/rock-paper-scissors) (steps 1 through 4)
+これで、じぶんでじゃんけんげーむのこーでぃんぐをはじめるのにひつようなじょうほうがえられたはずです。いきつまったばあい、またはちゅーとりあるにそってさぎょうしたいばあいは、ここにあります: [じゃんけん](/projects/rock-paper-scissors) (すてっぷ1から4)
 
-Once you've finished, play a few games against your program!
+おわったら、じぶんのぷろぐらむといくつかげーむをあそんでみよう!
 
-The solution code can be found here: [Rock Paper Scissors](https://makecode.microbit.org/_D2DCDoJbEYat)
+かいけつこーどはこちらにあります: [じゃんけん](https://makecode.microbit.org/_D2DCDoJbEYat)
 
-## Ideas for Mods
+## 改造のアイデア
 
-* Add a way to keep score: Steps 5 through 7 in the tutorial
-* Mod the game to use different images or to add more options like ‘Rock Paper Scissors Lizard Spock’, Step 8 in the tutorial
+* すこあをほじするほうほうをついかする: ちゅーとりあるのすてっぷ5から7
+* ことなるがぞうをつかうようにげーむをかいぞうする、または『じゃんけん・とかげ・すぽっく』のようなせんたくしをついかする: ちゅーとりあるのすてっぷ8
 
-Here's an example mod:
+かいぞうのれいはこちらです:
 
 ```blocks
 let hand = 0

@@ -1,31 +1,31 @@
-# Radio and Communication
+# 無線と通信
 
-![Combo Box Example](/static/courses/csintro/radio/combo-box.png)
+![こんぼぼっくすの れい](/static/courses/csintro/radio/combo-box.png)
 
-This lesson covers the use of more than one micro:bit to share and combine data. You will send and receive numbers and strings in a series of guided activities, then create a project that makes use of the micro:bit's powerful Radio blocks.
+このれっすんでは、ふくすうの micro:bit をつかってでーたをきょうゆうしくみあわせるほうほうをあつかいます。いちれんのがいどつきかつどうでかずともじれつをそうじゅしんし、それから micro:bit のきょうりょくなむせんぶろっくをかつようするぷろじぇくとをさくせいします。
 
-**Please note that this lesson is centered around the micro:bit's communication capabilities, so testing the code in this lesson will require two micro:bits.**
+**このれっすんは micro:bit のつうしんきのうをちゅうしんとしているので、このれっすんのこーどのてすとには2つの micro:bit がひつようであることにちゅういしてください。**
 
-## Lesson objectives
+## レッスンの目標
 
-You will...
-* Understand how to use the Radio blocks to send and receive data between micro:bits
-* Understand the specific types of data that can be sent over the Radio
+あなたはつぎのことをします...
+* micro:bit かんででーたをそうじゅしんするためにむせんぶろっくをつかうほうほうをりかいする
+* むせんでそうしんできるでーたのぐたいてきなたいぷをりかいする
 
-## Lesson structure
+## レッスンの構成
 
-* Introduction: Radio & communication
-* micro:bit Activity: Marco Polo & Morse Code
-* Project: Radio
-* Assessment: Rubric 
-* Standards: Listed
+* しょうかい: むせんとつうしん
+* micro:bit かつどう: まるこぽーろともーるすしんごう
+* ぷろじぇくと: むせん
+* ひょうか: るーぶりっく 
+* きじゅん: いちらんあり
 
-## Lesson plan
+## レッスンプラン
 
-1. [**Overview**: Radio and communications](/courses/csintro/radio/overview)
-2. [**Activity**: Marco Polo and Morse code](/courses/csintro/radio/activity)
-3. [**Project**: Radio project](/courses/csintro/radio/project)
+1. [**がいよう**: むせんとつうしん](/courses/csintro/radio/overview)
+2. [**かつどう**: まるこぽーろともーるすしんごう](/courses/csintro/radio/activity)
+3. [**ぷろじぇくと**: むせんぷろじぇくと](/courses/csintro/radio/project)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/radio/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/radio/standards)

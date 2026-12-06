@@ -1694,25 +1694,25 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Boolean elements</h1><p>Whether creating equations in Boolean algebra or using them in your programs, you'll form both simple and complex logical expressions that use basic operations to combine the logical conditions.</p>
-<h2>Notation</h2><p>Boolean (logical) equations are expressed in a way similar to mathematical equations. Variables in Boolean expressions though, have only two possible values, <code>true</code> or <code>false</code>. For an equation using a logical expression, the equivalent sides of the equal sign ,<code>=</code>, will be only <code>true</code> or <code>false</code> too.</p>
-<p>The following list shows the basic notation elements for variables and operators in Boolean expressions:</p>
+        <h1>ぶーる ようそ</h1><p>ぶーるだいすうでしきをつくるときも、ぷろぐらむでつかうときも、きほんのえんざんをつかってろんりじょうけんをくみあわせる、かんたんなしきとふくざつなしきのりょうほうをつくることになります。</p>
+<h2>ひょうきほう</h2><p>ぶーる (ろんり) しきは、すうがくのしきとおなじようなほうほうであらわされます。ただし、ぶーるしきのへんすうがもてるあたいは <code>true</code> か <code>false</code> の2つだけです。ろんりしきをつかうしきでは、とうごう <code>=</code> のひとしいりょうへんも <code>true</code> か <code>false</code> だけになります。</p>
+<p>つぎのりすとは、ぶーるしきのへんすうとえんざんしのきほんのひょうきようそをしめしています:</p>
 <ul>
-<li><code>~A</code>: the inverse (<strong>NOT</strong>) of <code>A</code>, when <code>A</code> is <code>true</code>, <code>~A</code> is <code>false</code></li>
-<li><code>A + B</code>: the value of <code>A</code> <strong>OR</strong> <code>B</code></li>
-<li><code>A · B</code>: the value of <code>A</code> <strong>AND</strong> <code>B</code></li>
-<li><code>A ⊕ B</code>: the value of the exclusive OR (<strong>XOR</strong>) of <code>A</code> with <code>B</code></li>
-<li><code>Q</code>: equivalent result (OUTPUT) value of a logical expression</li>
+<li><code>~A</code>: <code>A</code> のぎゃく (<strong>NOT</strong>)。<code>A</code> が <code>true</code> のとき、<code>~A</code> は <code>false</code></li>
+<li><code>A + B</code>: <code>A</code> <strong>OR</strong> <code>B</code> のあたい</li>
+<li><code>A · B</code>: <code>A</code> <strong>AND</strong> <code>B</code> のあたい</li>
+<li><code>A ⊕ B</code>: <code>A</code> と <code>B</code> のはいたてき OR (<strong>XOR</strong>) のあたい</li>
+<li><code>Q</code>: ろんりしきとひとしいけっか (しゅつりょく) のあたい</li>
 </ul>
-<p>A resulting value, <code>Q</code>, from a logical expression in is shown like:</p>
+<p>ろんりしきからえられるけっかのあたい <code>Q</code> は、つぎのようにしめされます:</p>
 <p><code>Q</code> = <code>A + B</code></p>
-<p>An equation to show logically equivalent expressions (where both sides have the same resulting value) can look like this:</p>
+<p>ろんりてきにひとしいしき (りょうへんがおなじけっかのあたいをもつ) をしめすしきは、つぎのようにみえます:</p>
 <p><code>~(A + B)</code> = <code>~A · ~B</code></p>
-<h2>Logical operators</h2><p>All Boolean expressions result from a combination of conditions and operators. These operators join individual conditions together and evaluate into a single <code>true</code> or <code>false</code> condition. The following are the basic logical operators. Their use in both Boolean algebra and in code is shown along with their truth table.</p>
-<h3>Identity</h3><p>Identity means that a result value is the same as the condition itself.</p>
+<h2>ろんり えんざんし</h2><p>すべてのぶーるしきは、じょうけんとえんざんしのくみあわせからうまれます。これらのえんざんしは、ここのじょうけんをつなぎあわせて、1つの <code>true</code> または <code>false</code> のじょうけんへとひょうかします。つがきほんのろんりえんざんこです。ぶーるだいすうとこーどのりょうほうでのつかいかたが、しんりあたいひょうといっしょにしめされています。</p>
+<h3>こうとう</h3><p>こうとうとは、けっかのあたいがじょうけんそのものとおなじといういみです。</p>
 <p><code>Q = A</code></p>
 <pre><code class="lang-block">let A = false
-let Q = A</code></pre><h4>Example - Blink LEDs on press</h4><pre><code class="lang-blocks">let A = false
+let Q = A</code></pre><h4>れい - おしたときに LEDを てんめつさせる</h4><pre><code class="lang-blocks">let A = false
 basic.forever(function () {
     A = input.buttonIsPressed(Button.A)
     if (A) {
@@ -1721,7 +1721,7 @@ basic.forever(function () {
         basic.clearScreen()
     }
     basic.pause(100)
-})</code></pre><h4>Truth table</h4><table>
+})</code></pre><h4>しんりひょう</h4><table>
 <thead>
 <tr>
 <th>A</th>
@@ -1737,10 +1737,10 @@ basic.forever(function () {
 <td>T</td>
 </tr>
 </tbody></table>
-<h3>NOT (Negation)</h3><p>The NOT operator is called negation or the inverse. It takes a single logical value and makes it have the opposite value, <code>true</code> goes to <code>false</code> and <code>false</code> goes to <code>true</code>.</p>
+<h3>NOT (ひてい)</h3><p>NOT えんざんしは、ひてい、つまりぎゃくとよばれます。1つのろんりちをとり、はんたいのあたいにします。<code>true</code> は <code>false</code> になり、<code>false</code> は <code>true</code> になります。</p>
 <p><code>Q = ~A</code></p>
 <pre><code class="lang-block">let A = false
-let Q = !(A)</code></pre><h4>Example - Blink LEDs on not pressed</h4><pre><code class="lang-blocks">let A = false
+let Q = !(A)</code></pre><h4>れい - おされていないときに LEDを てんめつさせる</h4><pre><code class="lang-blocks">let A = false
 basic.forever(function () {
     A = input.buttonIsPressed(Button.A)
     if (!(A)) {
@@ -1749,7 +1749,7 @@ basic.forever(function () {
         basic.clearScreen()
     }
     basic.pause(100)
-})</code></pre><h4>Truth table</h4><table>
+})</code></pre><h4>しんりひょう</h4><table>
 <thead>
 <tr>
 <th>A</th>
@@ -1765,11 +1765,11 @@ basic.forever(function () {
 <td>F</td>
 </tr>
 </tbody></table>
-<h3>OR (Disjunction)</h3><p>The OR operator results in <code>true</code> when one or more conditions are <code>true</code>.</p>
+<h3>OR (ろんわ)</h3><p>OR えんざんしは、1ついじょうのじょうけんが <code>true</code> のときに <code>true</code> になります。</p>
 <p><code>Q = A + B</code></p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = A || B</code></pre><h4>Example - Blink on any press</h4><pre><code class="lang-blocks">let A = false
+let Q = A || B</code></pre><h4>れい - どちらかをおしたときに てんめつさせる</h4><pre><code class="lang-blocks">let A = false
 let B = false
 basic.forever(function () {
     A = input.buttonIsPressed(Button.A)
@@ -1780,7 +1780,7 @@ basic.forever(function () {
         basic.clearScreen()
     }
     basic.pause(100)
-})</code></pre><h4>Truth table</h4><table>
+})</code></pre><h4>しんりひょう</h4><table>
 <thead>
 <tr>
 <th>A</th>
@@ -1809,11 +1809,11 @@ basic.forever(function () {
 <td>T</td>
 </tr>
 </tbody></table>
-<h3>AND (Conjunction)</h3><p>The AND operator requires that all conditions are <code>true</code> for the result to be <code>true</code>.</p>
+<h3>AND (ろんせつ)</h3><p>AND えんざんしは、けっかが <code>true</code> になるために、すべてのじょうけんが <code>true</code> であることをもとめます。</p>
 <p><code>Q = A · B</code></p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = A &amp;&amp; B</code></pre><h4>Example - Blink on double press only</h4><pre><code class="lang-blocks">let A = false
+let Q = A &amp;&amp; B</code></pre><h4>れい - 2つともおしたときだけ てんめつさせる</h4><pre><code class="lang-blocks">let A = false
 let B = false
 basic.forever(function () {
     A = input.buttonIsPressed(Button.A)
@@ -1824,7 +1824,7 @@ basic.forever(function () {
         basic.clearScreen()
     }
     basic.pause(100)
-})</code></pre><h4>Truth table</h4><table>
+})</code></pre><h4>しんりひょう</h4><table>
 <thead>
 <tr>
 <th>A</th>
@@ -1853,11 +1853,11 @@ basic.forever(function () {
 <td>T</td>
 </tr>
 </tbody></table>
-<h3>XOR (Exclusive OR)</h3><p>Exclusive OR (XOR) means that only one or the other condition is true. Both conditions can't be true at the same time. XOR is common in Boolean algebra but it has no operator in JavaScript. Its operation can be made from combining a few simple expressions.</p>
+<h3>XOR (はいれつてき OR)</h3><p>はいたてき OR (XOR) は、どちらかいっぽうのじょうけんだけがほんとうといういみです。りょうほうのじょうけんがどうじにほんとうにはなれません。XOR はぶーるだいすうではふつうですが、JavaScript にはえんざんしがありません。そのはたらきは、いくつかのかんたんなしきをくみあわせてつくることができます。</p>
 <p><code>Q = A ⊕ B</code></p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = (A || B) &amp;&amp; !(A &amp;&amp; B)</code></pre><h4>Example - Blink on one press or the other</h4><pre><code class="lang-blocks">let A = false
+let Q = (A || B) &amp;&amp; !(A &amp;&amp; B)</code></pre><h4>れい - かたほうをおしたときに てんめつさせる</h4><pre><code class="lang-blocks">let A = false
 let B = false
 basic.forever(function () {
     A = input.buttonIsPressed(Button.A)
@@ -1868,7 +1868,7 @@ basic.forever(function () {
         basic.clearScreen()
     }
     basic.pause(100)
-})</code></pre><h4>Truth table</h4><table>
+})</code></pre><h4>しんりひょう</h4><table>
 <thead>
 <tr>
 <th>A</th>
@@ -1901,7 +1901,7 @@ basic.forever(function () {
 
 
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/logic-lab/explorer.html"><p>NEXT: Logic Explorer</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/logic-lab/explorer.html"><p>つぎ: ろんりえくすぷろーらー</p>
 </a>
 
     </div>

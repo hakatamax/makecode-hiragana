@@ -1,36 +1,36 @@
-# Arrays
+# 配列
 
-![Cover image](/static/courses/csintro/arrays/cover.jpg)
+![かばーがぞう](/static/courses/csintro/arrays/cover.jpg)
 
-This lesson introduces the fundamental concept of storing and retrieving data in an ordered fashion using Arrays. We'll also look at JavaScript as an alternate way of creating and modifying code. We'll look at the structure of a Melody as a list of notes.
+このれっすんでは、はいれつをつかってでーたをじゅんじょたててほぞんししゅとくするというきほんがいねんをしょうかいします。また、こーどをさくせいしへんこうするべつのほうほうとして JavaScript もみます。おんぷのりすととしてのめろでぃのこうぞうをみます。
  
-## Lesson objectives
+## レッスンの目標
 
-You will...
+あなたはつぎのことをします...
 
-* Explain the steps they would take to sort a series of numbers.
-* Recognize three common sorting algorithms.
-* Practice creating Arrays.
-* Practice storing and retrieving values in Arrays.
-* Learn common Array operations such as setting and getting values by index.
-* Demonstrate understanding and apply skills by creating a musical instrument that uses a micro:bit and a program that correctly and effectively uses Arrays to store data.
+* いちれんのかずをそーとするためにとるすてっぷをせつめいする。
+* 3つのいっぱんてきなそーとあるごりずむをにんしきする。
+* はいれつのさくせいをれんしゅうする。
+* はいれつへのあたいのほぞんとしゅとくをれんしゅうする。
+* いんでっくすによるあたいのせっていやしゅとくなどのいっぱんてきなはいれつそうさをまなぶ。
+* でーたをほぞんするためにはいれつをただしくこうかてきにつかうぷろぐらむと micro:bit をつかったがっきをさくせいすることで、りかいをしめしすきるをおうようする。
  
-## Lesson structure
+## レッスンの構成
 
-* Introduction: Arrays
-* Unplugged Activity: Different sorts
-* micro:bit Activity: Headband charades, Starry Starry Night
-* Project: Make a musical instrument
-* Assessment: Rubric 
-* Standards: Listed
+* しょうかい: はいれつ
+* あんぷらぐどかつどう: さまざまなそーと
+* micro:bit かつどう: へっどばんどしゃれーど、ほしぞらのよる
+* ぷろじぇくと: がっきをつくる
+* ひょうか: るーぶりっく 
+* きじゅん: いちらんあり
  
-## Lesson plan
+## レッスンプラン
 
-1. [**Overview**: Arrays](/courses/csintro/arrays/overview)
-2. [**Unplugged**: Different sorts](/courses/csintro/arrays/unplugged)
-3. [**Activity**: Headband charades](/courses/csintro/arrays/activity)
-4. [**Project**: Musical instrument ](/courses/csintro/arrays/project)
+1. [**がいよう**: はいれつ](/courses/csintro/arrays/overview)
+2. [**あんぷらぐど**: さまざまなそーと](/courses/csintro/arrays/unplugged)
+3. [**かつどう**: へっどばんどしゃれーど](/courses/csintro/arrays/activity)
+4. [**ぷろじぇくと**: がっき](/courses/csintro/arrays/project)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/arrays/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/arrays/standards)

@@ -1,17 +1,17 @@
-# Mini-project
+# ミニプロジェクト
 
-![Ideas](/static/courses/csintro/miniproject/problem-solving.png)
+![あいであ](/static/courses/csintro/miniproject/problem-solving.png)
 
-In this unit, we’re going to review the stuff we’ve covered over the past few weeks, and give you some ideas for an independent “mini-project” that you’ll work on in the next few sessions. We’ll also show you a framework to help you stay on track with your work and give you some structure to guide your progress.
+このゆにっとでは、かこすうしゅうかんであつかったないようをふくしゅうし、つぎのすうかいのせっしょんでとりくむどくりつした「みにぷろじぇくと」のあいであをいくつかしょうかいします。また、さぎょうをきどうにのせ、しんぽをみちびくこうぞうをあたえるためのわくぐみもしめします。
 
-This project is designed to remind you that how you solve problems is just as important as getting the right answer. Programming is all about being patient and working through challenges, and it's really important to recognize and reward the effort and thinking you put into solving problems—not just whether you got it right!
+このぷろじぇくとは、もんだいをどのようにかいけつするかが、ただしいこたえをえることとおなじくらいじゅうようであることをおもいださせるためにせっけいされています。ぷろぐらみんぐはにんたいつよくかだいにとりくむことであり、もんだいかいけつにそそいだどりょくとかんがえをにんしきしてむくいることがほんとうにじゅうようです — ただしくできたかどうかだけではありません!
 
-## Lesson plan
+## レッスンプラン
 
-1. [**Review**: Looking back at what we've learned so far](/courses/csintro/miniproject/review)
-2. [**Project**: Mini-project](/courses/csintro/miniproject/project)
-3. [**Activity**: Collaboratively Independent (Tips for teachers)](/courses/csintro/miniproject/activity)
+1. [**ふくしゅう**: これまでにまなんだことをふりかえる](/courses/csintro/miniproject/review)
+2. [**ぷろじぇくと**: みにぷろじぇくと](/courses/csintro/miniproject/project)
+3. [**かつどう**: きょうりょくしながらじりつする (せんせいへのこつ)](/courses/csintro/miniproject/activity)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/miniproject/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/miniproject/standards)

@@ -1,46 +1,46 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-### The Nervous System Communicates with Muscles through Electrical Waves
+### しんけいけいは でんきの なみで きんにくと つうしんする
 
-Electrical impulses from the brain to the muscles can be observed, measured, and recorded as waves to show that there is a relationship between the circulatory, respiratory, muscular, and nervous systems of the human body.
+のうからきんにくへのでんきしんごうは、なみとしてかんさつ、そくてい、きろくすることができ、じんたいのじゅんかんきけい、こきゅうきけい、きんにくけい、しんけいけいのまに、かんけいがあることをしめすことができる。
 
-#### Sample micro:bit body electrical data graph
+#### micro:bit からだの でんき でーた ぐらふの さむぷる
 
-![Graph of body electrical waves](/static/courses/ucp-science/body-electrical/body-electrical-waves.jpg)
+![からだの でんきの なみの ぐらふ](/static/courses/ucp-science/body-electrical/body-electrical-waves.jpg)
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting data, analyzing data, and reporting results using [MakeCode’s](https://makecode.com) block programming and a [micro:bit](http://microbit.org) with its sensors.
+せいとに、[MakeCode の](https://makecode.com) ぶろっくぷろぐらみんぐと、そのせんさーつきの [micro:bit](http://microbit.org) をつかって、こーでぃんぐ、でーたしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a @boardname@.
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、@boardname@ にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* Create experiments to collect data using @boardname@s and measure voltage in the human body. 
-* Setup different experiments to observe the bodies electrical effect.
-* Code the @boardname@s to collect data remotely over the @boardname@ radios.
-* Analyze the data collected.
-* Report on the findings of the experiments.
+* @boardname@ をつかってでーたをあつめるじっけんをつくり、じんたいのでんあつをはかる。 
+* からだのでんきのこうかをかんさつすることなるじっけんをじゅんびする。
+* @boardname@ のむせんをこえてえんかくででーたをあつめるよう @boardname@ をこーどする。
+* あつめたでーたをぶんせきする。
+* じっけんのはっけんをほうこくする。
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 2 @boardname@s with batteries connected
+* でんちがつながった @boardname@ 2つ
 
-![Two micro:bits together](/static/courses/ucp-science/body-electrical/two-microbits.jpg)
+![いっしょの 2つの micro:bit](/static/courses/ucp-science/body-electrical/two-microbits.jpg)
 
-* A longer USB microbit cable
-* Spreadsheet for data analysis
-* 2 long (36-48” or 100-130 cm) thin wires for electrical body sensors (wire from an old network cable works quite well).
-* Painters tape to tape the wires to the skin on the body.
+* ながめの USB micro:bit けーぶる
+* でーたぶんせきのためのひょうけいさんそふと
+* からだのでんきせんさーようのながい (36-48いんち、または100-130 cm) こまいわいやー 2ほん (ふるいねっとわーくけーぶるのわいやーがとてもよくあいます)
+* わいやーをからだのひふにはるためのがかようてーぷ
 
 ## ~button /courses/ucp-science/body-electrical/setup-procedure
-NEXT: Setup an Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

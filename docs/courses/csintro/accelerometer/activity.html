@@ -1694,25 +1694,25 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Coding Activity: Stand for Health!</h1><p>In our modern world, most of us sit for long stretches of time without ever getting up to stretch our legs. Standing up every so often is good for our physical health.</p>
-<p>We will use the micro:bit’s accelerometer to create a program that will let us know if we have been sitting too long.</p>
+        <h1>コーディング活動: 健康のために立とう!</h1><p>げんだいのせかいでは、わたしたちのほとんどはあしをのばすためにたちあがることなくちょうじかんすわっています。ときどきたちあがることは、からだのけんこうによいことです。</p>
+<p>micro:bit のかそくどせんさーをつかって、すわりすぎているかどうかをしらせるぷろぐらむをさくせいします。</p>
 <ol>
-<li>Inside the Variables Toolbox: Create a variable to keep track of how much time has passed since the program started.<ul>
-<li>Name the variable <strong>TimeStarted</strong>.</li>
-<li>Place the newly created ‘<strong>set TimeStarted</strong>’ block inside the ‘<strong>on start</strong>’ block. </li>
-<li>Set the value of this variable to <strong>0 (zero)</strong> each time the program starts.</li>
-</ul>
-</li>
-</ol>
-<pre><code class="lang-block">let TimeStarted = 0</code></pre><ol>
-<li>From the Logic toolbox: Get and place an ‘<strong>if…else</strong>’ block inside the ‘<strong>forever</strong>’ block.</li>
+<li>へんすうつーるぼっくすのなかで: ぷろぐらむがかいししてからのけいかじかんをついせきするへんすうをさくせいする。</li>
 </ol>
 <ul>
-<li>From the Logic toolbox: Get and place a <strong>comparison</strong> block into the ‘<strong>true</strong>’ space in the ‘<strong>if</strong>’ line of code.</li>
-<li>From the Input Toolbox: Get and place the <strong>acceleration</strong> block into the <strong>left side of the comparison block</strong>.</li>
-<li>In the <strong>acceleration</strong> block: Change the default value of ‘x’ to ‘z’.</li>
-<li>Set the <strong>comparison</strong> block symbol to ‘<strong>less than</strong>’ (&lt;).</li>
-<li>Set the value on the <strong>right-hand side of the comparison block</strong> to <strong>-700</strong>.</li>
+<li>へんすうに <strong>TimeStarted</strong> となまえをつける。</li>
+<li>あたらしくさくせいした『<strong>TimeStarted をせってい</strong>』ぶろっくを『<strong>さいしょだけ</strong>』ぶろっくのなかにはいちする。 </li>
+<li>ぷろぐらむがかいしするたびに、このへんすうのあたいを <strong>0 (ぜろ)</strong> にせっていする。</li>
+</ul>
+<pre><code class="lang-block">let TimeStarted = 0</code></pre><ol>
+<li>ろんりつーるぼっくすから: 『<strong>もし…そうでなければ</strong>』ぶろっくをしゅとくして『<strong>ずっと</strong>』ぶろっくのなかにはいちする。</li>
+</ol>
+<ul>
+<li>ろんりつーるぼっくすから: <strong>ひかく</strong> ぶろっくをしゅとくして、こーどの『<strong>もし</strong>』おこの『<strong>true</strong>』すぺーすにはいちする。</li>
+<li>にゅうりょくつーるぼっくすから: <strong>かそくど</strong> ぶろっくをしゅとくして <strong>ひかくぶろっくのひだりがわ</strong> にはいちする。</li>
+<li><strong>かそくど</strong> ぶろっくで: 『x』のでふぉるとあたいを『z』にへんこうする。</li>
+<li><strong>ひかく</strong> ぶろっくのきごうを『<strong>よりちーさい</strong>』(&lt;) にせっていする。</li>
+<li><strong>ひかくぶろっくのみぎがわ</strong> のあたいを <strong>-700</strong> にせっていする。</li>
 </ul>
 <pre><code class="lang-block">basic.forever(function () {
     if (input.acceleration(Dimension.Z) &lt; -700) {
@@ -1720,18 +1720,18 @@
     } else {
     	
     }
-})</code></pre><h2>Check for Understanding</h2><p>This line of code tells the micro:bit to forever check the acceleration of the micro:bit and if the value of acceleration is less than -700, do something.</p>
-<p>Remember that when the micro:bit is lying flat on a surface with the screen pointing up:</p>
-<p> x is 0, y is 0, z is -1023, and strength is 1023.</p>
-<p>If the micro:bit is lying face up and flat, the Z value will be in this negative range. When your program is done, you can experiment with this number value, making it greater or less than the value used here to see how changing the value affects how the micro:bit reacts.</p>
+})</code></pre><h2>理解度の確認</h2><p>このこーどぎょう、micro:bit にかそくどをずっとちぇっくさせ、かそくどのあたいが -700 よりちーさければ、なにかをするようつたえます。</p>
+<p>micro:bit ががめんをうえにむけてひょうめんにたいらにおかれているときをおもいだそう:</p>
+<p> x は 0、y は 0、z は -1023、strength は 1023 です。</p>
+<p>micro:bit がうわむきでたいらにおかれているばあい、Z あたいはこのふのはんいにあります。ぷろぐらむがかんせいしたら、このすうちでじっけんできます。ここでつかったあたいよりおおきくしたりちーさくしたりして、あたいのへんこうが micro:bit のはんのうにどのようにえいきょうするかをみよう。</p>
 <ol>
-<li>From the Basic Toolbox: Get two ‘show leds’ blocks.</li>
+<li>きほんつーるぼっくすから: 『LEDひょうじ』ぶろっくを2つしゅとくする。</li>
 </ol>
 <ul>
-<li>Place one ‘show leds’ block under the ‘if’ line of code.</li>
-<li>Make an image of a chair in this block to indicate sitting. (Feel free to change it to an image that works for you.)</li>
-<li>Place the other ‘show leds’ block under the ‘else’ line of code. </li>
-<li>Make an image of a person standing in this block. (Feel free to change it to an image that works for you.)</li>
+<li>1つの『LEDひょうじ』ぶろっくをこーどの『もし』おこのしたにはいちする。</li>
+<li>すわっていることをしめすために、このぶろっくにいすのがぞうをつくる。(じゆうに、じぶんにあうがぞうにへんこうしてください。)</li>
+<li>もう1つの『LEDひょうじ』ぶろっくをこーどの『そうでなければ』おこのしたにはいちする。 </li>
+<li>このぶろっくにたっているにんのがぞうをつくる。(じゆうに、じぶんにあうがぞうにへんこうしてください。)</li>
 </ul>
 <pre><code class="lang-block">basic.forever(function () {
     if (input.acceleration(Dimension.Z) &lt; -700) {
@@ -1751,19 +1751,19 @@
             . # . # .
             `)
     }
-})</code></pre><h2>Check for Understanding</h2><p>Now our micro:bit will show the chair image if the micro:bit is lying face up and flat, and a person standing image if the position of the micro:bit changes from lying flat and face up.</p>
-<p>Now, we will add in the time variable to keep track of how long we have been sitting.</p>
+})</code></pre><h2>理解度の確認</h2><p>これで、micro:bit がうわむきでたいらにおかれているばあいはいすのがぞうを、micro:bit のいちがたいらでうわむきからかわったばあいはたっているにんのがぞうをひょうじします。</p>
+<p>つぎに、すわっているじかんをついせきするためにじかんへんすうをついかします。</p>
 <ol>
-<li>From the Logic toolbox: Get and place an ‘<strong>if</strong>’ block directly under the first ‘<strong>show leds</strong>’ block.</li>
+<li>ろんりつーるぼっくすから: さいしょの『<strong>LEDひょうじ</strong>』ぶろっくのしんしたに『<strong>もし</strong>』ぶろっくをしゅとくしてはいちする。</li>
 </ol>
 <ul>
-<li>From the Logic toolbox: Get and place a <strong>comparison</strong> block into the ‘<strong>true</strong>’ space in this ‘if’ line of code.</li>
-<li>From the Math Toolbox: Get and place an <strong>operation</strong> block into the <strong>left side of the comparison block</strong>.</li>
-<li>From the Input…more Toolbox: Get and place a ‘<strong>running time(ms)</strong>’ block into the <strong>left side of the math operation block</strong>.</li>
-<li>Set the <strong>math operation</strong> to <strong>minus (-)</strong>.</li>
-<li>From the Variables Toolbox: Get and place a ‘<strong>TimeStarted</strong>’ block into the <strong>right side of the math operations block</strong>.</li>
-<li>Set the <strong>comparison</strong> block symbol to ‘<strong>greater than</strong>’ <strong>(&gt;)</strong>.</li>
-<li>Set the value on the <strong>right-hand side of the comparison block</strong> to <strong>10000</strong> (ten seconds).</li>
+<li>ろんりつーるぼっくすから: <strong>ひかく</strong> ぶろっくをしゅとくして、この『もし』おこの『<strong>true</strong>』すぺーすにはいちする。</li>
+<li>すうがくつーるぼっくすから: <strong>えんざん</strong> ぶろっくをしゅとくして <strong>ひかくぶろっくのひだりがわ</strong> にはいちする。</li>
+<li>にゅうりょく…そのほかつーるぼっくすから: 『<strong>じっこうじかん (ms)</strong>』ぶろっくをしゅとくして <strong>すうがくえんざんぶろっくのひだりがわ</strong> にはいちする。</li>
+<li><strong>すうがくえんざん</strong> を <strong>まいなす (-)</strong> にせっていする。</li>
+<li>へんすうつーるぼっくすから: 『<strong>TimeStarted</strong>』ぶろっくをしゅとくして <strong>すうがくえんざんぶろっくのみぎがわ</strong> にはいちする。</li>
+<li><strong>ひかく</strong> ぶろっくのきごうを『<strong>よりおおきい</strong>』<strong>(&gt;)</strong> にせっていする。</li>
+<li><strong>ひかくぶろっくのみぎがわ</strong> のあたいを <strong>10000</strong> (10びょう) にせっていする。</li>
 </ul>
 <pre><code class="lang-block">basic.forever(function () {
     if (input.acceleration(Dimension.Z) &lt; -700) {
@@ -1787,19 +1787,19 @@
             . # . # .
             `)
     }
-})</code></pre><h2>Check for Understanding</h2><p>This if statement tells the micro:bit to check the difference between when we started the program and now. If the difference between when the program started and now is greater than 10 seconds, do something.</p>
-<p>We will have the micro:bit flash a message to indicate that you have been sitting longer than the desired time. </p>
-<p>NOTE: We’re using 10 seconds here for demonstration and testing purposes. In reality, you would want to set the time somewhere closer to half an hour, which is 1,800,000 milliseconds.</p>
+})</code></pre><h2>理解度の確認</h2><p>この if ぶんは、micro:bit にぷろぐらむをかいししたときとげんざいのさをちぇっくするようつたえます。ぷろぐらむがかいししたときとげんざいのさが10びょうよりおーきければ、なにかをします。</p>
+<p>きぼうするじかんよりながくすわっていることをしめすために、micro:bit にめっせーじをてんめつさせます。 </p>
+<p>めも: ここではでもんすとれーしょんとてすとのもくてきで10びょうをつかっています。げんじつには、じかんを30ふんにちかいどこかにせっていしたいでしょう。それは 1,800,000 みりびょうです。</p>
 <ol>
-<li>From the Loops Toolbox: Get and place a ‘<strong>repeat</strong>’ block under the <strong>if statement</strong> we just created.</li>
+<li>るーぷつーるぼっくすから: こんさくなした <strong>if ぶん</strong> のしたに『<strong>くりかえす</strong>』ぶろっくをしゅとくしてはいちする。</li>
 </ol>
 <ul>
-<li>From the Basic Toolbox: Get one ‘<strong>show leds</strong>’ block, one ‘<strong>clear screen</strong>’ block, and two ‘<strong>pause</strong>’ blocks.</li>
-<li>Place the ‘<strong>show leds</strong>’ block inside the ‘<strong>repeat</strong>’ block.</li>
-<li>Create an arrow image or an image of your choosing in this block. This image will flash on the micro:bit screen to alert the user that it’s time to stand up!</li>
-<li>Place one of the ‘<strong>pause</strong>’ blocks below this ‘<strong>show leds</strong>’ block.</li>
-<li>Place the ‘<strong>clear screen</strong>’ block just below the ‘<strong>pause</strong>’ block.</li>
-<li>Place the second ‘<strong>pause</strong>’ block just below the ‘<strong>clear screen</strong>’ block.</li>
+<li>きほんつーるぼっくすから: 『<strong>LEDひょうじ</strong>』ぶろっく1つ、『<strong>がめんをけす</strong>』ぶろっく1つ、『<strong>いちじていし</strong>』ぶろっく2つをしゅとくする。</li>
+<li>『<strong>LEDひょうじ</strong>』ぶろっくを『<strong>くりかえす</strong>』ぶろっくのなかにはいちする。</li>
+<li>このぶろっくにやじるしのがぞう、またはせんたくしたがぞうをさくせいする。このがぞうは micro:bit のがめんでてんめつし、たちあがるじかんであることをゆーざーにしらせます!</li>
+<li>『<strong>いちじていし</strong>』ぶろっくの1つをこの『<strong>LEDひょうじ</strong>』ぶろっくのしたにはいちする。</li>
+<li>『<strong>がめんをけす</strong>』ぶろっくを『<strong>いちじていし</strong>』ぶろっくのしんしたにはいちする。</li>
+<li>2ばんめの『<strong>いちじていし</strong>』ぶろっくを『<strong>がめんをけす</strong>』ぶろっくのしんしたにはいちする。</li>
 </ul>
 <pre><code class="lang-blocks">basic.forever(function () {
     if (input.acceleration(Dimension.Z) &lt; -700) {
@@ -1837,19 +1837,19 @@
         basic.clearScreen()
         basic.pause(100)
     }
-})</code></pre><p>In addition to this flashing image, let’s add a message!</p>
+})</code></pre><p>このてんめつするがぞうにくわえて、めっせーじをついかしよう!</p>
 <ol>
-<li>From the Basic Toolbox: Get and place a ‘<strong>show string</strong>’ block below the ‘<strong>repeat</strong>’ loop block.</li>
+<li>きほんつーるぼっくすから: 『<strong>くりかえす</strong>』るーぷぶろっくのしたに『<strong>もじれつをひょうじ</strong>』ぶろっくをしゅとくしてはいちする。</li>
 </ol>
 <ul>
-<li>Write a short message reminding the user to stand up!</li>
-<li>When the user stands up, they will see the person standing image.</li>
-<li>In case the user sits back down again, we need to reset the <strong>TimeStarted</strong> variable to the current program runtime.</li>
-<li>From the Variables Toolbox: Get and place a ‘<strong>set TimeStarted</strong>’ block just below the image of the person standing in the else section of the code.</li>
-<li>From the Input…more Toolbox: Get and place a ‘<strong>running time(ms)</strong>’ block into the right side of the ‘<strong>set TimeStarted</strong>’ block.</li>
+<li>ゆーざーにたちあがるようしらせるみじかいめっせーじをかこう!</li>
+<li>ゆーざーがたちあがると、たっているにんのがぞうがみえます。</li>
+<li>ゆーざーがふたたびすわりなおしたばあいにそなえて、<strong>TimeStarted</strong> へんすうをげんざいのぷろぐらむじっこうじかんにりせっとするひつようがあります。</li>
+<li>へんすうつーるぼっくすから: こーどの else せくしょんのたっているにんのがぞうのしんしたに『<strong>TimeStarted をせってい</strong>』ぶろっくをしゅとくしてはいちする。</li>
+<li>にゅうりょく…そのほかつーるぼっくすから: 『<strong>じっこうじかん (ms)</strong>』ぶろっくをしゅとくして『<strong>TimeStarted をせってい</strong>』ぶろっくのみぎがわにはいちする。</li>
 </ul>
-<p>Note: You can also manually restart the program each time you sit back down by pressing the micro:bit’s reset button or by turning the battery pack on and off (if your battery pack has an on/off switch.)</p>
-<h2>Complete program</h2><p>Here is the complete Stand Up! program:</p>
+<p>めも: micro:bit のりせっとぼたんをおしたり、ばってりーぱっくのおんとおふをきりかえたり (ばってりーぱっくにおん/おふすいっちがあるばあい) して、すわりなおすたびにぷろぐらむをしゅどうでさいきどうすることもできます。</p>
+<h2>完成したプログラム</h2><p>かんせいした Stand Up! ぷろぐらむはこちらです:</p>
 <pre><code class="lang-blocks">let TimeStarted = 0
 basic.forever(function () {
     if (input.acceleration(Dimension.Z) &lt; -700) {
@@ -1888,13 +1888,13 @@ basic.forever(function () {
         basic.pause(100)
         TimeStarted = input.runningTime()
     }
-})</code></pre><p>Solution link: <a target="_blank">https://makecode.microbit.org/S25983-43564-75646-69984</a></p>
-<h2>Knowledge Check</h2><p><strong>Questions:</strong></p>
+})</code></pre><p>かいけつりんく: <a target="_blank">https://makecode.microbit.org/S25983-43564-75646-69984</a></p>
+<h2>知識チェック</h2><p><strong>しつもん:</strong></p>
 <ol>
-<li>What does velocity measure?</li>
-<li>What does acceleration measure?</li>
-<li>In the <strong>Stand for Health!</strong> activity, what did the TimeStarted block measure?</li>
-<li>Using pseudocode, describe what these code blocks do.</li>
+<li>そくどはなにをそくていしますか?</li>
+<li>かそくどはなにをそくていしますか?</li>
+<li><strong>けんこうのためにたとう!</strong> かつどうで、TimeStarted ぶろっくはなにをそくていしましたか?</li>
+<li>ぎじこーどをつかって、これらのこーどぶろっくがなにをするかをせつめいしよう。</li>
 </ol>
 <pre><code class="lang-blocks">basic.forever(function () {
     if (input.acceleration(Dimension.X) &lt; -700) {
@@ -1914,12 +1914,12 @@ basic.forever(function () {
             . # . # .
             `)
     }
-})</code></pre><p><strong>Answers:</strong></p>
+})</code></pre><p><strong>こたえ:</strong></p>
 <ol>
-<li>Velocity measures how fast an object’s position is changing over time, in both speed and direction.</li>
-<li>Acceleration measures an object’s change in velocity.</li>
-<li>The TimeStarted block measured the number of milliseconds that had passed since the start of the program.</li>
-<li>If the micro:bit is lying flat, the screen will display a chair. If its position changes from lying flat, it will show a person standing.</li>
+<li>そくどは、ぶったいのいちがじかんとともにどれだけはやくへんかするかを、はやさとほうこうのりょうほうでそくていします。</li>
+<li>かそくどは、ぶったいのそくどのへんかをそくていします。</li>
+<li>TimeStarted ぶろっくは、ぷろぐらむのかいしいらいけいかしたみりびょうのかずをそくていしました。</li>
+<li>micro:bit がたいらにおかれているばあい、がめんにはいすがひょうじされます。そのいちがたいらからかわると、たっているにんがひょうじされます。</li>
 </ol>
 
     </div>

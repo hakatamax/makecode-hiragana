@@ -1,46 +1,46 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-### Gravity and Inertia
+### じゅうりょくと かんせい
 
-Develop and use a model to describe the role of gravity and inertia in orbital motions of objects
-in our solar system. As you read, focus on systems, an organized group of related objects. In this
-section, it is important to examine how the objects in our solar system are affected by gravity and inertia. Most of the objects that are part of our solar system are constantly orbiting the Sun, the star of our solar system. Mass is a measure of the amount of matter in an object. Everything that has mass also has gravity. Gravity is the attraction of one particle or body to another. You have gravity. Your pencil has gravity. Larger masses have a stronger gravitational force, or the measurement of the pull of gravity, than smaller masses. 
+わたしたちのたいようけいのぶったいのきどううんどうにおける、じゅうりょくとかんせいのやくわりをせつめいするもでるをかいはつしてつかおう。
+よみながら、かんけいするぶったいのそしきかされたあつまりであるしすてむにちゅうもくしよう。このふしでは、
+わたしたちのたいようけいのぶったいがじゅうりょくとかんせいにどのようにえいきょうされるかをしらべることがじゅうようである。わたしたちのたいようけいのいちぶであるぶったいのほとんどは、たいようけいのほしであるたいようのまわりをつねにまわっている。しつりょうは、ぶったいのなかのぶっしつのりょうのしゃくどである。しつりょうをもつすべてのものはじゅうりょくももつ。じゅうりょくは、1つのりゅうしやぶったいがべつのものへのいんりょくである。あなたにはじゅうりょくがある。あなたのえんぴつにもじゅうりょくがある。おおきいしつりょうは、ちーさいしつりょうよりつよいじゅうりょく、つまりじゅうりょくのひっぱりのしゃくどをもつ。 
 
-![Force arrow pushing down on the earth](/static/courses/ucp-science/gravity/push-down.jpg)
+![ちきゅうを したへ おす ちからの やじるし](/static/courses/ucp-science/gravity/push-down.jpg)
 
-The greater the mass of an object, the greater the gravitational pull it has on other objects ([ck12.org - Sixth Grade Science, Gravity and Inertia, p 26](https://eq.uen.org/emedia/items/dae58176-b839-4b26-87e4-09ca5ed98875/1/Grade6RS.pdf)).
+ぶったいのしつりょうがおおきいほど、ほかのぶったいへのいんりょくはおおきくなる ([ck12.org - 6ねんせいかがく、じゅうりょくとかんせい、26ぺーじ](https://eq.uen.org/emedia/items/dae58176-b839-4b26-87e4-09ca5ed98875/1/Grade6RS.pdf))。
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting data, analyzing data, and reporting results using MakeCode’s block programming and a @boardname@ with its sensors.
+せいとに、MakeCode のぶろっくぷろぐらみんぐと、そのせんさーつきの @boardname@ をつかって、こーでぃんぐ、でーたしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a @boardname@ using MakeCode.
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、MakeCode をつかって @boardname@ にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* Create experiments to collect data using @boardname@s and the acceleration sensor on them. 
-* Setup different experiments to observe the gravity effect.
-* Code the @boardname@s to collect data remotely over the @boardname@ radios.
-* Analyze the data collected.
+* @boardname@ と、そのうえのかそくどせんさーをつかってでーたをあつめるじっけんをつくる。 
+* じゅうりょくのこうかをかんさつすることなるじっけんをじゅんびする。
+* @boardname@ のむせんをこえてえんかくででーたをあつめるよう @boardname@ をこーどする。
+* あつめたでーたをぶんせきする。
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 2 @boardname@s with batteries connected
+* でんちがつながった @boardname@ 2つ
 
-![Two micro:bit showing 0 and 6](/static/courses/ucp-science/gravity/06.png)
+![0と 6を みせる 2つの micro:bit](/static/courses/ucp-science/gravity/06.png)
 
-* A longer USB @boardname@ cable
-* Spreadsheet for data analysis
-* Padding for one @boardname@ for gravity testing
+* ながめの USB @boardname@ けーぶる
+* でーたぶんせきのためのひょうけいさんそふと
+* じゅうりょくてすとようの @boardname@ のためのつめもの
 
 ## ~button /courses/ucp-science/gravity/setup-procedure
-NEXT: Setup an Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

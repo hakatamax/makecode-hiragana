@@ -1,8 +1,8 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-### Temperature and Climate
+### おんどと きこう
 
 ```sim
 basic.forever(() => {
@@ -12,39 +12,39 @@ led.plotBarGraph(
 })
 ```
 
-When heat flows into an object, its thermal energy increases and so does its temperature. The amount of temperature increase depends on three things:
+ねつがぶったいにながれこむと、そのねつえねるぎーはふえ、おんどもあがる。おんどのじょうしょうりょうは、3つのことにいぞんする:
 
-1. how much heat was added
-2. the size of the object
-3. the material of which the object is made.
+1. くわえられたねつのりょう
+2. ぶったいのおおきさ
+3. ぶったいがつくられているざいりょう
 
-Thermal energy and temperature are closely related. Both reflect the amount of moving particles of matter as energy. However, temperature is the average measure of that energy, whereas thermal energy is the total energy within a system. Does this mean that matter with a lower temperature has less thermal energy than matter with a higher temperature? Not necessarily ([ck12.org - Thermal Energy](https://www.ck12.org/book/CK-12-Physical-Science-Concepts-For-Middle-School/section/5.10/))...various processes work to moderate Earth's temperature across the globe. Atmospheric circulation brings warm air towards the poles and cold polar air towards the Equator. If the Earth’s atmosphere didn’t move the temperature differences would be much greater ([ck12.org - Effect of Atmospheric Circulation on Climate](https://www.ck12.org/book/CK-12-Earth-Science-Concepts-For-Middle-School/section/8.18/)).
+ねつえねるぎーとおんどはみっせつにかんけいしている。りょうほうとも、えねるぎーとしてのぶっしつのうごくりゅうしのりょうをはんえいする。しかし、おんどはそのえねるぎーのへいきんのしゃくどであり、ねつえねるぎーはしすてむのなかのそうえねるぎーである。これは、おんどがひくいぶっしつは、おんどがたかいぶっしつよりねつえねるぎーがすくないといういみか? かならずしもそうではない ([ck12.org - ねつえねるぎー](https://www.ck12.org/book/CK-12-Physical-Science-Concepts-For-Middle-School/section/5.10/))...様々な過程が、地球全体の地球の温度を和らげるために働く。大気循環は、暖かい空気を極へ、冷たい極の空気を赤道へ運ぶ。地球の大気が動かなければ、温度差はもっと大きくなるだろう ([ck12.org - きこうへのたいきじゅんかんのえいきょう](https://www.ck12.org/book/CK-12-Earth-Science-Concepts-For-Middle-School/section/8.18/))。
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting temperature data, analyzing data, and reporting results using MakeCode’s block programming and a microbit with its sensors.
+せいとに、MakeCode のぶろっくぷろぐらみんぐと、そのせんさーつきの micro:bit をつかって、こーでぃんぐ、おんどでーたのしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a micro:bit using MakeCode. 
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、MakeCode をつかって micro:bit にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。 
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* Create experiments to collect data using microbits and the temperature sensor on them. 
-* Setup different experiments to observe temperature in different environments.
-* Code the microbits to collect data remotely over the microbit radios.
-* Analyze the data collected.
+* micro:bit と、そのうえのおんどせんさーをつかってでーたをあつめるじっけんをつくる。 
+* ことなるかんきょうのおんどをかんさつすることなるじっけんをじゅんびする。
+* micro:bit のむせんをこえてえんかくででーたをあつめるよう micro:bit をこーどする。
+* あつめたでーたをぶんせきする。
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 2 microbits with batteries connected
-* A longer USB microbit cable
-* Spreadsheet for data analysis and a word processor for reporting the findings
+* でんちがつながった micro:bit 2つ
+* ながめの USB micro:bit けーぶる
+* でーたぶんせきのためのひょうけいさんそふとと、はっけんをほうこくするためのわーぷろそふと
 
 ## ~button /courses/ucp-science/temperature/setup-procedure
-NEXT: Setup an Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

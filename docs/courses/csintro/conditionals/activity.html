@@ -1694,27 +1694,27 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Activity: Rock, paper, scissors</h1><p>In this micro:bit activity, you will create a <em>Rock, Paper, Scissor</em> game program with conditionals. In <em>Unit 3: Variables</em>, you coded your micro:bit to keep score, and in this unit you will code to play <em>Rock, Paper, Scissors</em> with the micro:bit.</p>
-<p><img class="ui image" src="/static/courses/csintro/conditionals/rock-paper-scissors-items.png" alt="Rock, paper, scissors" loading="lazy" /></p>
-<h2>Introduction</h2><p>Let's come up with some pseudocode to describe the behavior of the classic <em>Rock, Paper, Scissors</em> game. Your code might look something like this:</p>
+        <h1>活動: じゃんけん</h1><p>この micro:bit かつどうでは、じょうけんぶんをつかって <em>じゃんけん</em> げーむぷろぐらむをさくせいします。<em>ゆにっと3: へんすう</em> では、すこあをほじするように micro:bit をこーでぃんぐしました。このゆにっとでは、micro:bit と <em>じゃんけん</em> をあそぶようにこーでぃんぐします。</p>
+<p><img class="ui image" src="/static/courses/csintro/conditionals/rock-paper-scissors-items.png" alt="じゃんけん" loading="lazy" /></p>
+<h2>はじめに</h2><p>こてんてきな <em>じゃんけん</em> げーむのどうさをせつめいするぎじこーどをかんがえてみよう。こーどはつぎのようになるかもしれません:</p>
 <blockquote>
-<p>Example pseudocode:</p>
+<p>ぎじこーどのれい:</p>
 </blockquote>
 <blockquote>
-<p>On shake: choose random number from 0-2
-IF random number = 0, THEN display rock icon,
-ELSE if random number = 1, THEN display paper icon,
-ELSE display scissors icon.</p>
+<p>ふられたとき: 0〜2 かららんだむなかずをえらぶ
+もし らんだむなかず = 0 なら、そのとき いわのあいこんをひょうじする、
+そうでなくて らんだむなかず = 1 なら、そのとき かみのあいこんをひょうじする、
+そうでなければ はさみのあいこんをひょうじする。</p>
 </blockquote>
-<p>Because there are only three possibilities, we don’t need to do a separate check to see if random number = 2. So, we just use ELSE.</p>
-<h2>micro:bit</h2><p>You should now have the information you need in order to begin coding a Rock, Paper, Scissors game on your own. If you get stuck, or if you would prefer to work along with a tutorial, you can find one here: <a href="/makecode-hiragana/docs/projects/rock-paper-scissors.html">rock, paper, scissors</a> (steps 1 through 4)</p>
-<p>Once you've finished, play a few games against your program!</p>
-<p>The solution code can be found here: <a target="_blank" href="https://makecode.microbit.org/_D2DCDoJbEYat">Rock Paper Scissors</a></p>
-<h2>Ideas for Mods</h2><ul>
-<li>Add a way to keep score: Steps 5 through 7 in the tutorial</li>
-<li>Mod the game to use different images or to add more options like ‘Rock Paper Scissors Lizard Spock’, Step 8 in the tutorial</li>
+<p>かのうせいは3つしかないので、らんだむなかず = 2 かどうかをべつにちぇっくするひつようはありません。だから、そうでなければだけをつかいます。</p>
+<h2>micro:bit</h2><p>これで、じぶんでじゃんけんげーむのこーでぃんぐをはじめるのにひつようなじょうほうがえられたはずです。いきつまったばあい、またはちゅーとりあるにそってさぎょうしたいばあいは、ここにあります: <a href="/makecode-hiragana/docs/projects/rock-paper-scissors.html">じゃんけん</a> (すてっぷ1から4)</p>
+<p>おわったら、じぶんのぷろぐらむといくつかげーむをあそんでみよう!</p>
+<p>かいけつこーどはこちらにあります: <a target="_blank" href="https://makecode.microbit.org/_D2DCDoJbEYat">じゃんけん</a></p>
+<h2>改造のアイデア</h2><ul>
+<li>すこあをほじするほうほうをついかする: ちゅーとりあるのすてっぷ5から7</li>
+<li>ことなるがぞうをつかうようにげーむをかいぞうする、または『じゃんけん・とかげ・すぽっく』のようなせんたくしをついかする: ちゅーとりあるのすてっぷ8</li>
 </ul>
-<p>Here's an example mod:</p>
+<p>かいぞうのれいはこちらです:</p>
 <pre><code class="lang-blocks">let hand = 0
 input.onGesture(Gesture.Shake, () =&gt; {
     hand = randint(0, 3)

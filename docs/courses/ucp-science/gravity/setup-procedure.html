@@ -1694,72 +1694,72 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ol>
-<li>Plan and design the experiments.</li>
-<li>Plan and design data collection documents.</li>
-<li>Program the micro:bits.</li>
-<li>Experiment with different data collections scenarios.</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ol>
+<li>じっけんをけいかくし、せっけいする。</li>
+<li>でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。</li>
+<li>micro:bit をぷろぐらむする。</li>
+<li>ことなるでーたしゅうしゅうのばめんでじっけんする。</li>
 </ol>
-<h2>Code</h2><p>This project will use to micro:bits to collect and record data using MakeCode as described in <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">Data Collection - Option 3</a>.</p>
-<h3>Sender micro:bit code</h3><ol>
-<li>Code the first micro:bit using MakeCode for Microbits.</li>
-<li>Name the project, “Gravity Sender”.</li>
-<li>The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, <code>"GRAVITY SENDER"</code>.</li>
-<li>Set up a radio group using the “radio set group”. Both micro:bits need the same radio group.</li>
+<h2>こーど</h2><p>このぷろじぇくとは、<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">でーたしゅうしゅう - せんたくし 3</a> でせつめいされたように、MakeCode をつかってでーたをあつめてきろくするために、2つの micro:bit をつかう。</p>
+<h3>おくりがわ micro:bit こーど</h3><ol>
+<li>MakeCode for Microbits をつかって、さいしょの micro:bit をこーどしよう。</li>
+<li>ぷろじぇくとに “Gravity Sender” となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。<code>"GRAVITY SENDER"</code>。</li>
+<li>「radio set group」をつかってむせんぐるーぷをせっていしよう。りょうほうの micro:bit におなじむせんぐるーぷがひつようです。</li>
 </ol>
 <pre><code class="lang-blocks">basic.showString("GRAVITY SENDER")
-radio.setGroup(99)</code></pre><h4>Send the data</h4><ol>
-<li>The <code>||basic:forever||</code> event will constantly monitor the “strength” of the acceleration and send the value to any other micro:bits that might be receiving radio signals in the same radio group.</li>
-<li>Open the pull down menu in the acceleration block and and change the <code>x</code> value to the <code>strength</code> value. This maximizes the x, y, and z dimensions of the acceleration into 1 value.</li>
-<li>Add a <code>||led:toggle||</code> block to indicate that data is being sent.</li>
+radio.setGroup(99)</code></pre><h4>でーたを おくる</h4><ol>
+<li><code>||basic:forever||</code> いべんとは、かそくどの「つよさ」をつねにかんさつし、おなじむせんぐるーぷでむせんしんごうをうけとっているかもしれないほかの micro:bit にあたいをおくります。</li>
+<li>かそくどぶろっくのぷるだうんめにゅーをひらいて、<code>x</code> のあたいを <code>strength</code> のあたいにかえよう。これにより、かそくどの x、y、z のじげんが1つのあたいにさいだいかされます。</li>
+<li>でーたがおくられていることをしめすために、<code>||led:toggle||</code> ぶろっくをくわえよう。</li>
 </ol>
 <pre><code class="lang-blocks">basic.showString("GRAVITY SENDER")
 radio.setGroup(99)
 basic.forever(() =&gt; {
     radio.sendNumber(input.acceleration(Dimension.Strength))
     led.toggle(0, 0)
-})</code></pre><h3>Receiver micro:bit code</h3><ol>
-<li>Using MakeCode setup and code the second micro:bit.</li>
-<li>This micro:bit will remain connected to the computer through the USB cable and MakeCode to monitor the data being received.</li>
-<li>Name the project, “Gravity Receiver”.</li>
-<li>The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, <code>"GRAVITY RECEIVER"</code>.</li>
-<li>Set up a radio group using the <code>||radio:radio set group||</code>. Both micro:bits need the same radio group.</li>
+})</code></pre><h3>うけとりがわ micro:bit こーど</h3><ol>
+<li>MakeCode をつかって、2ばんめの micro:bit をじゅんびしてこーどしよう。</li>
+<li>この micro:bit は、USB けーぶると MakeCode でこんぴゅーたーにつながったままになり、うけとるでーたをかんさつします。</li>
+<li>ぷろじぇくとに “Gravity Receiver” となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。<code>"GRAVITY RECEIVER"</code>。</li>
+<li><code>||radio:radio set group||</code> をつかってむせんぐるーぷをせっていしよう。りょうほうの micro:bit におなじむせんぐるーぷがひつようです。</li>
 </ol>
 <pre><code class="lang-blocks">basic.showString("GRAVITY RECEIVER")
-radio.setGroup(99)</code></pre><h4>Code the receive event</h4><ol>
-<li>The <code>||radio:on received number||</code> event will constantly monitor radio signals from the radio group.</li>
-<li>When a value is received from the group it is stored in the <code>gravity</code> variable.</li>
-<li>The <code>||serial:serial write Value||</code> sends 2 pieces of data back to MakeCode through the USB cable. First it sends a label <code>"gravity"</code> and then the value received as gravity from the acceleration method from the first micro:bit. </li>
-<li>Add a <code>||led:toggle||</code> to indicate that it's receiving data. Change <code>x</code> to <code>1</code> so that another LED blinks.</li>
+radio.setGroup(99)</code></pre><h4>うけとり いべんとを こーどする</h4><ol>
+<li><code>||radio:on received number||</code> いべんとは、むせんぐるーぷからのむせんしんごうをつねにかんさつします。</li>
+<li>ぐるーぷからあたいをうけとると、それは <code>gravity</code> へんすうにほぞんされます。</li>
+<li><code>||serial:serial write Value||</code> は、USB けーぶるをこえて MakeCode に2つのでーたをおくりかえします。さいしょにらべる <code>"gravity"</code> をおくり、それからさいしょの micro:bit のかそくどのほうほうからじゅうりょくとしてうけとったあたいをおくります。 </li>
+<li>でーたをうけとっていることをしめすために、<code>||led:toggle||</code> をくわえよう。<code>x</code> を <code>1</code> にかえて、べつの LED がてんめつするようにしよう。</li>
 </ol>
 <pre><code class="lang-blocks">basic.showString("GRAVITY RECEIVER")
 radio.setGroup(99)
 radio.onReceivedNumber(function (receivedNumber) {
     serial.writeValue("gravity", receivedNumber)
     led.toggle(1, 0)
-})</code></pre><h2>Monitoring the data</h2><ol>
-<li><p>With the micro:bit code downloaded from MakeCode to the micro:bit and the USB cable connected it will start receiving data from the first micro:bit.</p>
+})</code></pre><h2>でーたを かんしする</h2><ol>
+<li><p>MakeCode からさいしょの micro:bit にだうんろーどされた micro:bit のこーどと、つながった USB けーぶるで、さいしょの micro:bit からでーたをうけとりはじめます。</p>
 </li>
-<li><p>Under the simulator in MakeCode a purple outlined button shows up "Show data Device".</p>
+<li><p>MakeCode のしみゅれーたーのしたに、むらさきのりんかくのぼたん「Show data Device」があらわれます。</p>
 </li>
-<li><p>By clicking on the <strong>Show data Device</strong> button a window opens up to the right showing values and graph of the gravity data being received (the dips in the graph are 3 tosses of the micro:bit in the air).</p>
+<li><p><strong>でーたをでばいすにひょうじ</strong> ぼたんをくりっくすると、みぎにうぃんどうがひらき、うけとっているじゅうりょくでーたのあたいとぐらふがひょうじされます (ぐらふのおちこみは、micro:bit をくうちゅうに3かいなげたものです)。</p>
 </li>
-<li><p>The <strong>Download</strong> button in the red highlighted box allows the downloading of about the last 20 seconds of recorded data as a CSV file.</p>
+<li><p>あかくきょうちょうされたはこのなかの <strong>だうんろーど</strong> ぼたんは、きろくされたでーたのさいごのやく20びょうを CSV ふぁいるとしてだうんろーどできます。</p>
 </li>
 </ol>
-<p><img class="ui image" src="/static/courses/ucp-science/gravity/toss.png" alt="Toss sensor data" loading="lazy" /></p>
-<p>When the data recorded is downloaded as a CSV spreadsheet file. It is named <code>data.csv</code> (it will usually open in a spreadsheet but sometimes doesn’t and it can be hard to find. A search of the <code>C:\</code> drive might be necessary to find it).</p>
-<p><img class="ui image" src="/static/courses/ucp-science/gravity/export.png" alt="Toss sensor data" loading="lazy" /></p>
-<p>Additional analysis and graphing can be done in a spreadsheet.</p>
-<h2>Data Collection</h2><p>There are several ways to collect data from an experiment. The simplest is having the data display on the LED screen and manually record the data on a paper. Data can also be collected using MakeCode. The third way is using 2 micro:bits with one observing the data and then radioing the results to a second micro:bit can allow the remote collection of data. </p>
-<p>For additional information on data collection, see the <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection.html">Data Collection</a> lesson.</p>
-<h2>Extensions</h2><h3>Sound Wave Sensor</h3><p>Sound causes vibrations which can be detected with the Microbit accelerator. Connect 2 micro:bits using radio signals (see <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">Data Collection - Option 3</a>). The “Gravity Sender” micro:bit can be placed on or near a speaker. It will send a signal to the “Gravity Receiver” micro:bit which can be connected to MakeCode. When the “Gravity Receiver” micro:bit receives a gravity number it is sent to the monitoring data collection using the method <code>serial.writeValue("gravity", gravity)</code>. The sound can be observed in the <strong>Show data Device</strong>. </p>
-<p><img class="ui image" src="/static/courses/ucp-science/gravity/soundvibrations.png" alt="Sound vibrations" loading="lazy" /></p>
-<h3>Earthquake Detector</h3><p>Earthquakes cause vibrations which can be detected with the Microbit accelerator. By placing the "Gravity Sender" micro:bit on a flat surface and having it “feel” minor changes in acceleration it can detect earthquakes or other vibrations in the earth. Connect 2 micro:bits using radio signals (see <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">Data Collection - Option 3</a>). The “Gravity Sender” micro:bit can be placed on or near a speaker. It will send a signal to the “Gravity Receiver” micro:bit which can be connected to MakeCode. When the “Gravity Receiver” micro:bit receives a gravity number it is sent to the monitoring data collection using the method <code>serial.writeValue("gravity", gravity)</code>. The movement of the object connected to the Earth can be observed in the <strong>Show data Device</strong>. Using a conditional statement that detects changes in the received gravity could be implemented to play “music” sound as an alarm when changes in movement are detected.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/gravity/earthquake.png" alt="Earthquake vibrations" loading="lazy" /></p>
-<h3>Skate Park Data or Pinewood Derby.</h3><p>Use the micro:bits to record data from a skater at a skate park or acceleration down a ramp like a Pinewood Derby car. </p>
+<p><img class="ui image" src="/static/courses/ucp-science/gravity/toss.png" alt="なげた せんさー でーた" loading="lazy" /></p>
+<p>きろくされたでーたが CSV ひょうけいさんふぁいるとしてだうんろーどされると、それは <code>data.csv</code> となづけられる (それはふつう、ひょうけいさんそふとでひらくが、ときどきひらかず、みつけるのがむずかしくなることがある。<code>C:\</code> どらいぶのけんさくがひつようかもしれない)。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/gravity/export.png" alt="なげた せんさー でーた" loading="lazy" /></p>
+<p>ついかのぶんせきとぐらふかは、ひょうけいさんそふとでおこなうことができる。</p>
+<h2>でーた しゅうしゅう</h2><p>じっけんからでーたをあつめるほうほうはいくつかある。いちばんかんたんなのは、でーたを LED がめんにひょうじさせて、でーたをかみにてできろくすることである。でーたは MakeCode をつかってあつめることもできる。3ばんめのほうほうは、2つの micro:bit をつかって、1つがでーたをかんさつし、それからけっかを2ばんめにむせんでおくることで、えんかくででーたをあつめることができる。 </p>
+<p>でーたしゅうしゅうについてのついかじょうほうは、<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection.html">でーたしゅうしゅう</a> れっすんをみよう。</p>
+<h2>はってん</h2><h3>おとなみ せんさー</h3><p>おとは、Microbit のかそくどせんさーでけんしゅつできるしんどうをひきおこす。むせんしんごうをつかって2つの micro:bit をつなごう (<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">でーたしゅうしゅう - せんたくし 3</a> をみよう)。「Gravity Sender」 micro:bit は、すぴーかーのうえやちかくにおくことができる。それは「Gravity Receiver」 micro:bit にしんごうをおくり、それは MakeCode につなぐことができる。「Gravity Receiver」 micro:bit がじゅうりょくのかずをうけとると、それは <code>serial.writeValue("gravity", gravity)</code> めそっどをつかって、かんさつでーたしゅうしゅうにおくられる。おとは、<strong>でーたをでばいすにひょうじ</strong> でかんさつできる。 </p>
+<p><img class="ui image" src="/static/courses/ucp-science/gravity/soundvibrations.png" alt="おとの しんどう" loading="lazy" /></p>
+<h3>じしん けんちき</h3><p>じしんは、Microbit のかそくどせんさーでけんしゅつできるしんどうをひきおこす。「Gravity Sender」 micro:bit をたいらなひょうめんにおいて、かそくどのちいさなへんかを「かんじ」させることで、じしんやちきゅうのほかのしんどうをけんしゅつできる。むせんしんごうをつかって2つの micro:bit をつなごう (<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">でーたしゅうしゅう - せんたくし 3</a> をみよう)。「Gravity Sender」 micro:bit は、すぴーかーのうえやちかくにおくことができる。それは「Gravity Receiver」 micro:bit にしんごうをおくり、それは MakeCode につなぐことができる。「Gravity Receiver」 micro:bit がじゅうりょくのかずをうけとると、それは <code>serial.writeValue("gravity", gravity)</code> めそっどをつかって、かんさつでーたしゅうしゅうにおくられる。ちきゅうにつながったぶったいのうごきは、<strong>でーたをでばいすにひょうじ</strong> でかんさつできる。うけとったじゅうりょくのへんかをけんしゅつするじょうけんぶんをじっそうして、うごきのへんかがけんしゅつされたときにけいほうとして「おんがく」のおとをさいせいすることもできる。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/gravity/earthquake.png" alt="じしんの ゆれ" loading="lazy" /></p>
+<h3>すけーと ぱーくの でーた、または Pinewood Derby</h3><p>micro:bit をつかって、すけーとぱーくのすけーたーや、Pinewood Derby のくるまのようなさかをくだるかそくどのでーたをきろくしよう。 </p>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/gravity/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/gravity/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

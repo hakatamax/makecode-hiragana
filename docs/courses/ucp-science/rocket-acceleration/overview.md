@@ -1,46 +1,46 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-The Earth exerts a gravitional force on all objects. A rocket must have a force greater than gravity to lift off. This force, acceleration, can be measured with a @boardname@ in 3 different directions or as a combined force of all three. A two liter soda bottle rocket can be made and then changes in acceleration can be measured as it lifts off and falls back to the earth.
+ちきゅうは、すべてのぶったいにじゅうりょくをおよぼす。ろけっとは、うかびあがるためにじゅうりょくよりおおきいちからをもたなければならない。このちから、かそくどは、@boardname@ で3つのことなるほうこう、または3つすべてのくみあわせちからとしてはかることができる。2りっとるそーだぼとるろけっとをつくることができ、それからうかびあがってちきゅうにおちもどるときのかそくどのへんかをはかることができる。
 
 ### ~hint
 
-#### Rocket Experiment
+#### ろけっと じっけん
 
-Watch a video of building and launching the rocket.
+ろけっとをつくってはっしゃするびでおをみよう。
 
 https://youtu.be/m9ntqxh8FvQ
 
 ### ~
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting data, analyzing data, and reporting results using MakeCode’s block programming and a @boardname@ with its sensors.(MakeCode.org and @boardname@.org)
+せいとに、MakeCode のぶろっくぷろぐらみんぐと、そのせんさーつきの @boardname@ をつかって、こーでぃんぐ、でーたしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。(MakeCode.org と @boardname@.org)
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a @boardname@.
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、@boardname@ にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* Create experiments to collect data using @boardname@s and measure acceleration of a 2 liter pop bottle water rocket.
-* Code the @boardname@s to collect data remotely over the @boardname@ radios.
-* Analyze the data collected.
-* Report on the findings of the experiments.
+* @boardname@ をつかってでーたをあつめるじっけんをつくり、2りっとるぺっとぼとるみずろけっとのかそくどをはかる。
+* @boardname@ のむせんをこえてえんかくででーたをあつめるよう @boardname@ をこーどする。
+* あつめたでーたをぶんせきする。
+* じっけんのはっけんをほうこくする。
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 2 @boardname@s with batteries connected
-* A 2 liter pop bottle rocket with nosecone 
-* A 2 liter pop bottle rocket launcher
-* A longer USB @boardname@ cable
-* Spreadsheet for data analysis
+* でんちがつながった @boardname@ 2つ
+* のーずこーんつきの2りっとるぺっとぼとるろけっと 
+* 2りっとるぺっとぼとるろけっとのはっしゃそうち
+* ながめの USB @boardname@ けーぶる
+* でーたぶんせきのためのひょうけいさんそふと
 
 ## ~button /courses/ucp-science/rocket-acceleration/build
-NEXT: Build
+つぎ: つくる
 ## ~
 
 <br/>

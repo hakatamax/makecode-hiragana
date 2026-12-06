@@ -1,9 +1,9 @@
-# Standards
+# 基準
 
-## CSTA K-12 Computer Science Standards
+## CSTA K-12コンピューターサイエンス基準
 
-* CT.L1:3-05 Demonstrate how 0s and 1s can be used to represent information.
-* CT.L1:6-03 Demonstrate how a string of bits can be used to represent alphanumeric information.
-* CT.L2-14 Examine connections between elements of mathematics and computer science, including binary numbers, logic, sets and functions.
-* CT.L3B-07 Discuss the interpretation of binary sequences in a variety of forms (e.g., instructions, numbers, text, sound, image).
-* CPP.L1:6-06 Implement problem solutions using a block-based visual programming language.
+* CT.L1:3-05 0 と 1 がじょうほうをあらわすためにどのようにつかえるかをしめす。
+* CT.L1:6-03 びっとのもじれつがえいすうじじょうほうをあらわすためにどのようにつかえるかをしめす。
+* CT.L2-14 2しんすう、ろんり、しゅうごう、かんすうをふくむ、すうがくとこんぴゅーたーさいえんすのようそかんのつながりをしらべる。
+* CT.L3B-07 さまざまなけいしき (れい: しじ、かず、てきすと、おと、がぞう) の2しんすうしーけんすのかいしゃくについてはなしあう。
+* CPP.L1:6-06 ぶろっくべーすのびじゅあるぷろぐらみんぐげんごをつかってもんだいのかいけつさくをじっそうする。

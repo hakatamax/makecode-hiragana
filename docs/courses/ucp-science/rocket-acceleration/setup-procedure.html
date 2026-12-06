@@ -1694,68 +1694,68 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ol>
-<li>Plan and design the experiments.</li>
-<li>Use the radio and MakeCode for the data collection method. </li>
-<li>Plan and design data collection documents.</li>
-<li>Program the micro:bits.</li>
-<li>Experiment with different data collection scenarios.</li>
-<li>Report on the findings and observations in the experiments.</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ol>
+<li>じっけんをけいかくし、せっけいする。</li>
+<li>でーたしゅうしゅうのほうほうに、むせんと MakeCode をつかう。 </li>
+<li>でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。</li>
+<li>micro:bit をぷろぐらむする。</li>
+<li>ことなるでーたしゅうしゅうのばめんでじっけんする。</li>
+<li>じっけんのはっけんとかんさつをほうこくする。</li>
 </ol>
-<h2>Code and Data Collection</h2><p>This project will explore 2 different methods of data collection. The first uses a single micro:bit with MakeCode to record the data over a serial connection. The second uses the radio on the micro:bit in the nose cone to transmit the acceleration values back to another micro:bit connected to the computer to collect and record data using MakeCode.</p>
-<h3>Option 1: MakeCode and a USB connection</h3><p>MakeCode allows data to be directly read from the micro:bit when it is attached using USB cable. Data can be sent from the micro:bit to the browser using a serial data connection. The data collected over the serial connection can be graphed and the data can be downloaded. The data can be downloaded as a <em>data.csv</em> file. This allows the collection of data in real time. This file can be opened in a spreadsheet for further analysis. Many different kinds of experiments can be performed using this data logging technique.</p>
-<h3>Option 2: Remote collecting unit sending to receiving unit over radio</h3><p>Two micro:bits can be used to collect and record data using the radio commands. One micro:bit can be setup remotely and the other micro:bit can be used to observe the data. The first micro:bit can send the data it observes to the second micro:bit for the observer to record. Setup 2 micro:bits so they can communicate over the radio they need to be on the same radio group. For additional information see the <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection.html">Data Collection</a> lesson.</p>
-<p>Use 2 micro:bits to collect the data on one and send it to another that is connect to MakeCode using a USB cable the experiment to collect and record data remotely. This allows the collection of acceleration data at a distance.</p>
-<h2>Coding the Radios Method</h2><h3>Sender micro:bit Code</h3><p>The sender micro:bit uses the <code>||basic:on start||</code> event to set up the title on the  micro:bit when started and the radio group.</p>
+<h2>こーどと でーた しゅうしゅう</h2><p>このぷろじぇくとは、2つのことなるでーたしゅうしゅうのほうほうをさぐる。さいしょのほうほうは、しりあるせつぞくででーたをきろくするために、MakeCode と1つの micro:bit をつかう。2ばんめのほうほうは、のーずこーんのなかの micro:bit のむせんをつかって、かそくどのあたいを、でーたをあつめてきろくするためにこんぴゅーたーにつながったべつの micro:bit におくりかえす。</p>
+<h3>せんたくし 1: MakeCodeと USB せつぞく</h3><p>MakeCode をつかうと、USB けーぶるでつながっているとき、micro:bit からでーたをちょくせつよむことができる。でーたは、しりあるでーたせつぞくをつかって micro:bit からぶらうざーにおくることができる。しりあるせつぞくであつめたでーたはぐらふかでき、でーたをだうんろーどできる。でーたは <em>data.csv</em> ふぁいるとしてだうんろーどできる。これにより、りあるたいむででーたをあつめることができる。このふぁいるは、さらなるぶんせきのためにひょうけいさんそふとでひらくことができる。このでーたきろくぎじゅつをつかって、おおくのことなるしゅるいのじっけんをおこなうことができる。</p>
+<h3>せんたくし 2: むせんで うけとりがわに おくる えんかく しゅうしゅう そうち</h3><p>むせんこまんどをつかって、でーたをあつめてきろくするために、2つの micro:bit をつかうことができる。1つの micro:bit はえんかくでじゅんびでき、もう1つの micro:bit はでーたをかんさつするのにつかえる。さいしょの micro:bit は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの micro:bit におくることができる。むせんでつうしんできるよう2つの micro:bit をじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。ついかじょうほうは、<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection.html">でーたしゅうしゅう</a> れっすんをみよう。</p>
+<p>2つの micro:bit をつかって、1つででーたをあつめて、USB けーぶるで MakeCode につながったもう1つにおくり、じっけんがえんかくででーたをあつめてきろくできるようにしよう。これにより、はなれたばしょでかそくどでーたをあつめることができる。</p>
+<h2>むせんを つかう ほうほうの こーでぃんぐ</h2><h3>おくりがわ micro:bit こーど</h3><p>そうしん micro:bit は、<code>||basic:on start||</code> いべんとをつかって、きどうしたときの micro:bit のたいとるとむせんぐるーぷをせっていする。</p>
 <ol>
-<li>Code the first micro:bit using MakeCode.</li>
-<li>Name the project, “Rocket Launch Sender”.</li>
-<li>The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, “ACCEL Z”.</li>
-<li>Add comments to the <code>||basic:on start||</code> event: name of the project, creator, and date created.</li>
-<li>Set up a radio group by giving it a number, or channel, to work on (group <code>10</code> is used in this example).</li>
+<li>MakeCode をつかって、さいしょの micro:bit をこーどしよう。</li>
+<li>ぷろじぇくとに “Rocket Launch Sender” となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。“ACCEL Z”。</li>
+<li><code>||basic:on start||</code> いべんとにこめんとをくわえよう: ぷろじぇくとのなまえ、さくしゃ、さくせいび。</li>
+<li>さぎょうするばんごう、またはちゃんねるをあたえてむせんぐるーぷをせっていしよう (このれいではぐるーぷ <code>10</code> をつかいます)。</li>
 </ol>
 <pre><code class="lang-blocks">// Rocket Acceleration z sender
 // by C Lyman
 // May 2018
 basic.showString("Z ACCEL SENDER")
-radio.setGroup(10)</code></pre><p>Inside the <code>||basic:forever||</code> loop, the acceleration of <code>z</code> is recorded and sent as a number over the radio to the receiver micro:bit.</p>
-<p>The <code>||radio:radio send number||</code> block is used to send the acceleration sensed in the <code>z</code> direction. When the  micro:bit is face up the <code>z</code> direction is up and down. The <code>x</code> direction is right and left. The <code>y</code> direction is forward and backward. The number is sent to all micro:bits on the same channel or group.</p>
+radio.setGroup(10)</code></pre><p><code>||basic:forever||</code> るーぷのなかでは、<code>z</code> のかそくどがきろくされ、かずとしてむせんをこえてじゅしん micro:bit におくられる。</p>
+<p><code>||radio:radio send number||</code> ぶろっくは、<code>z</code> ほうこうにかんじられたかそくどをおくるのにつかわれる。micro:bit がうえをむいているとき、<code>z</code> ほうこうはじょうげである。<code>x</code> ほうこうはみぎとひだりである。<code>y</code> ほうこうはまえとうしろである。そのかずは、おなじちゃんねるやぐるーぷのすべての micro:bit におくられる。</p>
 <pre><code class="lang-blocks">// forever loop to read z acceleration
 basic.forever(() =&gt; {
     radio.sendNumber(input.acceleration(Dimension.Z))
-})</code></pre><h3>Receiver micro:bit Code</h3><p>This receiver micro:bit uses the <code>||basic:on start||</code> event to set up the title on the  micro:bit when started, the radio group.</p>
+})</code></pre><h3>うけとりがわ micro:bit こーど</h3><p>このじゅしん micro:bit は、<code>||basic:on start||</code> いべんとをつかって、きどうしたときの micro:bit のたいとるとむせんぐるーぷをせっていする。</p>
 <ol>
-<li>Code the first micro:bit using MakeCode for micro:bits.</li>
-<li>Name the project, "Rocket Launch Receiver".</li>
-<li>The <code>||basic:on start||</code> event will display the title and function of the  micro:bit in all caps, "ACCEL Z RECEIVER".</li>
-<li>Add comments to the <code>||basic:on start||</code> event: Name the project, creator, and date created.</li>
-<li>Set up a radio group by giving it a number or channel to work on. (Group 10 is used in this example.)</li>
-<li>A <code>||serial:serial write line||</code> is used to send the text <code>"Acceleration"</code>. This opens up the serial port in MakeCode so the purple <strong>Show Data Device</strong> button shows up below the simulator in MakeCode. Clicking this button allows the observation and downloading of the collected data.</li>
+<li>MakeCode for micro:bit をつかって、さいしょの micro:bit をこーどしよう。</li>
+<li>ぷろじぇくとに "Rocket Launch Receiver" となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。"ACCEL Z RECEIVER"。</li>
+<li><code>||basic:on start||</code> いべんとにこめんとをくわえよう: ぷろじぇくとのなまえ、さくしゃ、さくせいび。</li>
+<li>さぎょうするばんごうやちゃんねるをあたえて、むせんぐるーぷをせっていしよう。(このれいではぐるーぷ10をつかいます。)</li>
+<li><code>||serial:serial write line||</code> は、てきすと <code>"Acceleration"</code> をおくるのにつかわれます。これにより MakeCode のしりあるぽーとがひらき、MakeCode のしみゅれーたーのしたにむらさきの <strong>でーたをでばいすにひょうじ</strong> ぼたんがあらわれます。このぼたんをくりっくすると、あつめたでーたのかんさつとだうんろーどができます。</li>
 </ol>
 <pre><code class="lang-blocks">basic.showString("ACCEL Z RECEIVER")
 radio.setGroup(10)
-serial.writeLine("Acceleration")</code></pre><p>The <code>||radio:on received number||</code> event reads the number value from the sending micro:bit. The number is then stored in the variable <code>receivedNumber</code>. The last line uses the serial write command to send the text <code>"z"</code> label and the value of <code>receivedNumber</code> variable back to MakeCode. The data is sampled and send from 10 to 20 times per second.</p>
+serial.writeLine("Acceleration")</code></pre><p><code>||radio:on received number||</code> いべんとは、おくる micro:bit からかずのあたいをよみとる。そのかずは、そののちへんすう <code>receivedNumber</code> にほぞんされる。さいごのぎょう、しりあるかきだしこまんどをつかって、てきすと <code>"z"</code> らべると <code>receivedNumber</code> へんすうのあたいを MakeCode におくりかえす。でーたは、1びょうに10から20かいさんぷるされておくられる。</p>
 <pre><code class="lang-blocks">// onRadio receive &amp; write z value to serial
 radio.onReceivedNumber(function (receivedNumber) {
     serial.writeValue("z", receivedNumber)
-})</code></pre><h2>Data Analysis</h2><p>Sample Graphed data in MakeCode:</p>
-<p><img class="ui image" src="/static/courses/ucp-science/rocket-acceleration/graphed-data.jpg" alt="Graphed data in data viewer" loading="lazy" /></p>
-<p>Download the data collected and observed using the purple download button.
-Sample data from the downloaded <em>data.csv</em> file:</p>
-<p><img class="ui image" src="/static/courses/ucp-science/rocket-acceleration/spreadsheet-view.jpg" alt="Spreadsheet view" loading="lazy" /></p>
-<p>Try graphing the data in different ways in the spreadsheet.</p>
-<h2>Rocket Launch Video</h2><p>Watch the demonstration <a target="_blank" href="https://drive.google.com/open?id=10h-uL7ajoS4_M7vZWW5LqdqSgt7PCj7Q">rocket launch</a> video.</p>
-<h2>Questions</h2><ol>
-<li>Can you observe relationships between the different forces of acceleration?</li>
-<li>Is there a difference between the <code>x</code>, <code>y</code>, and <code>z</code> acceleration forces measured by a  micro:bit?</li>
-<li>When is the strength of the signal stronger?</li>
-<li>What is micro gravity unit of measurement.</li>
-<li>In a spreadsheet, does graphing few seconds compared to several seconds give a different picture of what is happening?</li>
+})</code></pre><h2>でーた ぶんせき</h2><p>MakeCode のぐらふかされたさんぷるでーた:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/rocket-acceleration/graphed-data.jpg" alt="でーた びゅーあに ぐらふされた でーた" loading="lazy" /></p>
+<p>むらさきのだうんろーどぼたんをつかって、あつめてかんさつしたでーたをだうんろーどしよう。
+だうんろーどした <em>data.csv</em> ふぁいるのさんぷるでーた:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/rocket-acceleration/spreadsheet-view.jpg" alt="すぷれっどしーとの すがた" loading="lazy" /></p>
+<p>ひょうけいさんそふとで、ことなるほうほうででーたをぐらふにしてみよう。</p>
+<h2>ろけっと はっしゃ びでお</h2><p>でもんすとれーしょんの <a target="_blank" href="https://drive.google.com/open?id=10h-uL7ajoS4_M7vZWW5LqdqSgt7PCj7Q">ろけっとはっしゃ</a> びでおをみよう。</p>
+<h2>しつもん</h2><ol>
+<li>ことなるかそくどのちからのまのかんけいをかんさつできるか?</li>
+<li>micro:bit ではかった <code>x</code>、<code>y</code>、<code>z</code> のかそくどのちからのまにちがいはあるか?</li>
+<li>しんごうのつよさがよりつよくなるのはいつか?</li>
+<li>びしょうじゅうりょくのそくていたんいはなにか。</li>
+<li>ひょうけいさんそふとで、すうびょうとすうびょうかんをぐらふにすると、おこっていることのことなるえがえられるか?</li>
 </ol>
-<h2>Extensions</h2><h3>Monitoring Freefall</h3><p>Set up the experiment to collect data when a micro:bit is drown several feet or meters. </p>
-<h3>Develop Other Hypotheses and Experiments</h3><p>Research what acceleration on a skateboard at a skate park or other types of movement as in a car. What about a ride at an amusement park?</p>
+<h2>はってん</h2><h3>じゆう らっかの かんし</h3><p>micro:bit がかずふぃーと、またはかずめーとるおとされたときにでーたをあつめるじっけんをじゅんびしよう。 </p>
+<h3>ほかの かせつと じっけんを かんがえる</h3><p>すけーとぼーどでのすけーとぱーくでのかそくどや、くるまのなかのようなほかのしゅるいのうごきについてしらべよう。ゆうえんちののりものはどうか?</p>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/rocket-acceleration/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/rocket-acceleration/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

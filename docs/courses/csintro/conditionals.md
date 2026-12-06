@@ -1,23 +1,23 @@
-# Conditional statements
+# 条件文
 
-![Board game example](/static/courses/csintro/conditionals/cover.jpg)
+![ぼーどげーむの れい](/static/courses/csintro/conditionals/cover.jpg)
 
-This unit introduces the Logic blocks, such as ‘If…then’ and ‘If…then…else’. You will learn what **conditional** statements are, and why and when to use them in a program, practicing skills of creativity, problem solving, and collaboration in the process. You will code a game of “Rock, paper, scissors” with the micro:bit via the programmable buttons and the LED screen. In the final project, you'll be designing, building, and coding your own unique micro:bit-based board game using conditionals.
+このゆにっとでは、『もし…なら』や『もし…なら…そうでなければ』などのろんりぶろっくをしょうかいします。**じょうけんぶん** とはなにか、ぷろぐらむでなぜいつつかうかをまなび、そのかていでそうぞうせい、もんだいかいけつ、きょうりょくのすきるをれんしゅうします。ぷろぐらむかのうなぼたんと LED がめんをつかって、micro:bit で「じゃんけん」げーむをかきます。さいしゅうぷろじぇくとでは、じょうけんぶんをつかってどくじの micro:bit べーすのぼーどげーむをせっけい、こうちく、こーでぃんぐします。
 
-## Lesson objectives
-You will...
+## レッスンの目標
+あなたはつぎのことをします...
 
-* Understand what conditional statements are, and why and when to use them in a program.
-* Learn how to use the Logic blocks 'If...then' and 'If…then...else'.
-* Practice using the Logic blocks so different conditions yield specified outcomes.
-* Demonstrate understanding and apply skill by creating a game that uses a micro:bit and a program that correctly and effectively uses conditionals. 
+* じょうけんぶんとはなにか、ぷろぐらむでなぜいつつかうかをりかいする。
+* ろんりぶろっく『もし...なら』と『もし…なら...そうでなければ』のつかいかたをまなぶ。
+* ろんりぶろっくをつかうれんしゅうをして、ことなるじょうけんがしていされたけっかをもたらすようにする。
+* micro:bit をつかい、じょうけんぶんをただしくこうかてきにつかうぷろぐらむでげーむをさくせいすることで、りかいをしめしすきるをおうようする。 
 
-## Lesson plan
+## レッスンプラン
 
-1. [**Overview**: Conditional statements](/courses/csintro/conditionals/overview)
-2. [**Activity**: Rock, paper, scissors](/courses/csintro/conditionals/activity)
-3. [**Project**: Board game](/courses/csintro/conditionals/project)
+1. [**がいよう**: じょうけんぶん](/courses/csintro/conditionals/overview)
+2. [**かつどう**: じゃんけん](/courses/csintro/conditionals/activity)
+3. [**ぷろじぇくと**: ぼーどげーむ](/courses/csintro/conditionals/project)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/conditionals/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/conditionals/standards)

@@ -1694,41 +1694,41 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Introduction</h1><p>An accelerometer is a device that measures acceleration. Acceleration is itself a measure of how an object’s velocity changes. 
-Velocity describes an object’s current speed in a particular direction. For example, you could describe the velocity of a car as “headed north at 50 mph”.</p>
-<p><img class="ui image" src="/static/courses/csintro/accelerometer/velocity.png" alt="Acceleration Example" loading="lazy" /></p>
-<p>Acceleration is a measure of the rate at which the car’s speed and/or direction changes.
-In all these cases an acceleration occurs:</p>
+        <h1>はじめに</h1><p>かそくどせんさーはかそくどをそくていするでばいすです。かそくどじたいは、ぶったいのそくどがどのようにへんかするかのしゃくどです。 
+そくどは、とくていのほうこうへのぶったいのげんざいのはやさをあらわします。たとえば、くるまのそくどを「きたへじそく50まいるでむかっている」とあらわせます。</p>
+<p><img class="ui image" src="/static/courses/csintro/accelerometer/velocity.png" alt="かそくどの れい" loading="lazy" /></p>
+<p>かそくどは、くるまのはやさやほうこうがへんかするわりあいのしゃくどです。
+これらすべてのばあいにかそくどがはっせいします:</p>
 <ul>
-<li><strong>Direction change</strong>: The car speed continues at 50 mph, yet the car turns to travel in a northeast direction</li>
-<li><strong>Speed change</strong>: The car speed changes to 45 mph and the car continues heading north</li>
-<li><strong>Speed and direction change</strong>: The car speed changes to 65 mph and the car turns to travel in a northeast direction</li>
+<li><strong>ほうこうのへんか</strong>: くるまのはやさはじそく50まいるのままだが、くるまがほくとうほうこうへすすむようにまがる</li>
+<li><strong>はやさのへんか</strong>: くるまのはやさがじそく45まいるにかわり、くるまはきたへすすみつづける</li>
+<li><strong>はやさとほうこうのへんか</strong>: くるまのはやさがじそく65まいるにかわり、くるまがほくとうほうこうへすすむようにまがる</li>
 </ul>
-<p><strong>Acceleration</strong> is <strong>a measure of the rate of these changes over time</strong>.</p>
-<p>Note that whether the car speeds up or slows down, an acceleration occurs. Acceleration doesn't only happen when something speeds up!</p>
-<p><img class="ui image" src="/static/courses/csintro/accelerometer/highvelocitylowaccel.png" alt="High Velocity Low Acceleration Example" loading="lazy" />
-<img class="ui image" src="/static/courses/csintro/accelerometer/lowvelocityhighaccel.png" alt="Low Velocity High Acceleration Example" loading="lazy" /></p>
-<p>You measure acceleration with the <em>milli-g</em>, which is <strong>1/1000 of a g</strong>. A <em>g</em> is as much acceleration as you get from Earth’s gravity.</p>
-<p>The micro:bit measures the acceleration value (<em>milli g-force</em>) in <strong>one of three dimensions</strong> or the combined force in <strong>all directions (x, y, and z)</strong>.</p>
-<p>When the micro:bit is flat on a table with the screen pointing up, the gravity force is aligned with the Z axis of the micro:bit.</p>
-<p><img class="ui image" src="/static/courses/csintro/accelerometer/lowvelocityhighaccel.png" alt="Three Axes Illustration" loading="lazy" /></p>
-<p>If you tilt it up and down, the force will align with the Y axis; this is how we can detect tilting! As the force along Y grows, the micro:bit is tilting more and more vertically.</p>
-<h3>Parameters</h3><ul>
-<li><strong>dimension</strong>: The direction you are checking for acceleration or the total strength of force</li>
-<li><strong>x</strong>: Acceleration in the left and right direction</li>
-<li><strong>y</strong>: Acceleration in the forward and backward direction</li>
-<li><strong>z</strong>: Acceleration in the up and down direction</li>
-<li><strong>strength</strong>: the resulting strength of acceleration from all three dimensions (directions)</li>
+<p><strong>かそくど</strong> は <strong>じかんにたいするこれらのへんかのわりあいのしゃくど</strong> です。</p>
+<p>くるまがはやくなってもおそくなっても、かそくどがはっせいすることにちゅういしよう。かそくどは、なにかがはやくなるときだけおこるのではありません!</p>
+<p><img class="ui image" src="/static/courses/csintro/accelerometer/highvelocitylowaccel.png" alt="そくどが はやく かそくどが ひくい れい" loading="lazy" />
+<img class="ui image" src="/static/courses/csintro/accelerometer/lowvelocityhighaccel.png" alt="そくどが おそく かそくどが たかい れい" loading="lazy" /></p>
+<p>かそくどは <em>みり g</em> でそくていします。これは <strong>g の 1/1000</strong> です。<em>g</em> はちきゅうのじゅうりょくからえられるのとおなじだけのかそくどです。</p>
+<p>micro:bit は、<strong>3つのじげんのうちの1つ</strong> または <strong>すべてのほうこう (x、y、z) のごうけいのちから</strong> でかそくどのあたい (<em>みり g ちから</em>) をそくていします。</p>
+<p>micro:bit ががめんをうえにむけててーぶるのうえにたいらにおかれているとき、じゅうりょくは micro:bit の Z じくにそっています。</p>
+<p><img class="ui image" src="/static/courses/csintro/accelerometer/lowvelocityhighaccel.png" alt="3つの じくの いらすと" loading="lazy" /></p>
+<p>じょうげにかたむけると、ちからは Y じくにそいます。これがかたむきをけんしゅつできるほうほうです! Y にそったちからがおおきくなるにつれて、micro:bit はますますすいちょくにかたむいています。</p>
+<h3>パラメーター</h3><ul>
+<li><strong>じげん</strong>: かそくどをちぇっくするほうこう、またはちからのごうけいのつよさ</li>
+<li><strong>x</strong>: さゆうほうこうのかそくど</li>
+<li><strong>y</strong>: ぜんごほうこうのかそくど</li>
+<li><strong>z</strong>: じょうげほうこうのかそくど</li>
+<li><strong>strength</strong>: 3つのじげん (ほうこう) すべてからのかそくどのけっかのつよさ</li>
 </ul>
-<p>The micro:bit’s accelerometer also measures how fast the micro:bit is speeding up or slowing down as it moves through space.</p>
-<h3>Output</h3><p>The accelerometer feature returns a number that represents the amount of acceleration.</p>
-<p>For example: When the micro:bit is lying flat on a surface with the screen pointing up:</p>
-<p><strong>x</strong> is 0
-<strong>y</strong> is 0
-<strong>z</strong> is -1023
-<strong>strength</strong> is 1023</p>
-<p>On the back of the micro:bit, look closely in the lower left corner for the accelerometer.</p>
-<p><img class="ui image" src="/static/courses/csintro/accelerometer/accelerometer.png" alt="Accelerometer" loading="lazy" /></p>
+<p>micro:bit のかそくどせんさーは、micro:bit がくうかんをいどうしながらはやくなったりおそくなったりするはやさもそくていします。</p>
+<h3>出力</h3><p>かそくどせんさーきのうは、かそくどのりょうをあらわすかずをかえします。</p>
+<p>れい: micro:bit ががめんをうえにむけてひょうめんにたいらにおかれているとき:</p>
+<p><strong>x</strong> は 0
+<strong>y</strong> は 0
+<strong>z</strong> は -1023
+<strong>strength</strong> は 1023</p>
+<p>micro:bit のうらがわで、ひだりしたのすみにあるかそくどせんさーをよくみよう。</p>
+<p><img class="ui image" src="/static/courses/csintro/accelerometer/accelerometer.png" alt="かそくどせんさー" loading="lazy" /></p>
 
     </div>
 

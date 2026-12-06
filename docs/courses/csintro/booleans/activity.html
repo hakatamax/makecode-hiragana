@@ -1694,25 +1694,25 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Activity: Double coin flipper</h1><p><img class="ui image" src="/static/courses/csintro/booleans/fuzzies.jpg" alt="Example Board" loading="lazy" /></p>
-<p>Let's create a program using Boolean variables and operators, using the pseudocode from Lesson A to code a double coin flipper program.</p>
-<p>The pseudocode:</p>
+        <h1>活動: コインを2枚投げる</h1><p><img class="ui image" src="/static/courses/csintro/booleans/fuzzies.jpg" alt="ぼーどの れい" loading="lazy" /></p>
+<p>れっすん A のぎじこーどをつかって、ぶーるへんすうとえんざんしをつかうぷろぐらむをさくせいし、だぶるこいんふりっぱーぷろぐらむをこーでぃんぐしよう。</p>
+<p>ぎじこーど:</p>
 <ul>
-<li>Use the random function to get a true/false value for Coin A.</li>
-<li>Use the random function to get a true/false value for Coin B.</li>
-<li>Compare the current values of Coin A and Coin B.<blockquote>
+<li>らんだむかんすうをつかってこいん A のしん/ぎのあたいをえる。</li>
+<li>らんだむかんすうをつかってこいん B のしん/ぎのあたいをえる。</li>
+<li>こいん A とこいん B のげんざいのあたいをひかくする。<blockquote>
 <ul>
-<li>If the current true/false values of Coin A and Coin B are the same, add a point to Player A's score.</li>
-<li>Otherwise, the current true/false values of Coin A and Coin B must be different, so add a point to Player B's score.</li>
+<li>こいん A とこいん B のげんざいのしん/ぎのあたいがおなじであれば、ぷれいやー A のすこあにぽいんとをくわえる。</li>
+<li>そうでなければ、こいん A とこいん B のげんざいのしん/ぎのあたいはことなっていなければならないので、ぷれいやー B のすこあにぽいんとをくわえる。</li>
 </ul>
 </blockquote>
 </li>
-<li>When players are done with their double coin flipping, show the final scores for each player.</li>
+<li>ぷれいやーがだぶるこいんなげをおえたら、かくぷれいやーのさいしゅうすこあをひょうじする。</li>
 </ul>
 <p> </p>
-<h2>Initialize the Variables</h2><p>In Microsoft MakeCode, have students start a new project and name it something like: Double coin flipper. They can leave the 'on start' block in the coding Workspace but can delete the 'forever' loop block.</p>
+<h2>変数を初期化しよう</h2><p>Microsoft MakeCode で、せいとにあたらしいぷろじぇくとをかいしさせ、つぎのようななまえをつけさせよう: だぶるこいんふりっぱー。『さいしょだけ』ぶろっくはこーでぃんぐわーくすぺーすにのこしておけますが、『ずっと』るーぷぶろっくはさくじょできます。</p>
 <ul>
-<li>For the first step, let's create our variables. From the Variables Toolbox drawer, use the Make a variable button to create each of the following:<blockquote>
+<li>さいしょのすてっぷでは、へんすうをさくせいしよう。へんすうつーるぼっくすのひきだしから、へんすうをさくせいぼたんをつかってつぎのそれぞれをさくせいしよう:<blockquote>
 <ul>
 <li>CoinAHeads</li>
 <li>CoinBHeads</li>
@@ -1721,12 +1721,12 @@
 </ul>
 </blockquote>
 </li>
-<li>Now, we need to initialize the variable values. Put four 'set' variable blocks inside the 'on start' block and use the drop-down menu to set the variable for each block to each of the new variables.</li>
-<li>The initial value of a variable is the value the variable will hold each time the program starts. By default:<blockquote>
+<li>つぎに、へんすうのあたいをしょきかするひつようがあります。4つの『せってい』へんすうぶろっくを『さいしょだけ』ぶろっくのなかにおき、どろっぷだうんめにゅーをつかってかくぶろっくのへんすうをあたらしいへんすうのそれぞれにせっていしよう。</li>
+<li>へんすうのしょきちは、ぷろぐらむがかいしするたびにへんすうがほじするあたいです。でふぉるとでは:<blockquote>
 <ul>
-<li>a string variable is initialized to an empty string: ""</li>
-<li>a number variable is initialized to: 0</li>
-<li>a Boolean is initialized to: false</li>
+<li>もじれつへんすうはそらのもじれつにしょきかされます: ""</li>
+<li>かずへんすうは 0 にしょきかされます</li>
+<li>ぶーるあたいは false にしょきかされます</li>
 </ul>
 </blockquote>
 </li>
@@ -1741,23 +1741,23 @@ basic.showLeds(`
     . # . # .
     . . # # #
     . . . # .
-`)</code></pre><p>Leave the number variables at 0 and initialize the Boolean variables to 'false'. You can find the 'false' hexagon blocks under the Boolean section of the Logic Toolbox drawer. Then add an image for the start screen, so the user knows the program has started and is ready. In the example below, the image is intended to look like two coins.
+`)</code></pre><p>かずへんすうは 0 のままにし、ぶーるへんすうを『false』にしょきかしよう。『false』ろっかっけいぶろっくは、ろんりつーるぼっくすのひきだしのぶーるせくしょんのしたにあります。つぎに、かいしがめんのがぞうをついかして、ぷろぐらむがかいししてじゅんびができたことをゆーざーにしらせよう。したのれいでは、がぞうは2まいのこいんのようにみえることをいとしています。
  </p>
-<h2>Random coin flips</h2><p>Let's use the micro:bit's <em>accelerometer</em> to mimic tossing a coin. The accelerometer measures the acceleration of your micro:bit; this component senses when the micro:bit is moved. It can also detect other actions like shake, tilt, and free fall. When the player shakes the micro:bit, we will code the micro:bit to give each of our Boolean variables a random true/false value.</p>
+<h2>ランダムなコイン投げ</h2><p>micro:bit の <em>かそくどせんさー</em> をつかってこいんなげをもほうしよう。かそくどせんさーは micro:bit のかそくどをそくていします。このようそは、micro:bit がうごかされたときをかんちします。ふる、かたむける、じゆうらっかなどのほかのあくしょんもけんしゅつできます。ぷれいやーが micro:bit をふると、ぶーるへんすうのそれぞれにらんだむなしん/ぎのあたいをあたえるように micro:bit をこーでぃんぐします。</p>
 <ul>
-<li>From the Input Toolbox drawer, drag an <strong>'on shake'</strong> block to the coding Workspace. Drag the two <strong>'Set CoinAHeads'</strong> and <strong>'Set CoinBHeads'</strong> blocks from the <strong>'on start'</strong> block into the <strong>'on shake'</strong> block.</li>
-<li>From the Math Toolbox drawer, drag two 'pick random true or false' blocks to the coding Workspace. Hover over this 'pick random' block and note that its pop-up description mentions coin flipping!</li>
+<li>にゅうりょくつーるぼっくすのひきだしから、<strong>『ふられたとき』</strong> ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。2つの <strong>『CoinAHeads をせってい』</strong> と <strong>『CoinBHeads をせってい』</strong> ぶろっくを <strong>『さいしょだけ』</strong> ぶろっくから <strong>『ふられたとき』</strong> ぶろっくのなかにどらっぐしよう。</li>
+<li>すうがくつーるぼっくすのひきだしから、2つの『しんかぎをらんだむにせんたく』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。この『らんだむにせんたく』ぶろっくのうえにほばーし、そのぽっぷあっぷせつめいがこいんなげにげんきゅうしていることにちゅういしよう!</li>
 </ul>
 <pre><code class="lang-blocks">let CoinBHeads = false
 let CoinAHeads = false
 input.onGesture(Gesture.Shake, () =&gt; {
     CoinAHeads = Math.randomBoolean()
     CoinBHeads = Math.randomBoolean()
-})</code></pre><p>Now that the virtual CoinA and CoinB have been virtually flipped, we need to compare the outcomes to see if they are the same or different.</p>
+})</code></pre><p>かそうこいん A とこいん B がかそうてきになげられたので、けっかがおなじかことなるかをひかくするひつようがあります。</p>
 <ul>
-<li>From the Logic Toolbox drawer, drag an 'if...then...else' block to the coding workspace </li>
-<li>Drag the 'if...then...else' block into the 'on shake' block under the 'set' variable blocks</li>
-<li>Drop one each of these 'pick random' blocks to the 'set' variable blocks in the 'on shake' block</li>
+<li>ろんりつーるぼっくすのひきだしから、『もし...なら...そうでなければ』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう </li>
+<li>『もし...なら...そうでなければ』ぶろっくを『ふられたとき』ぶろっくのなかの『せってい』へんすうぶろっくのしたにどらっぐしよう</li>
+<li>これらの『らんだむにせんたく』ぶろっくを、『ふられたとき』ぶろっくの『せってい』へんすうぶろっくに1つずつおとそう</li>
 </ul>
 <pre><code class="lang-blocks">let CoinBHeads = false
 let CoinAHeads = false
@@ -1769,21 +1769,21 @@ input.onGesture(Gesture.Shake, () =&gt; {
     } else {
 
     }
-})</code></pre><p>That completes the first two steps of our pseudocode:</p>
+})</code></pre><p>これでぎじこーどのさいしょの2すてっぷがかんりょうします:</p>
 <ul>
-<li>Use the random function to get a true/false value for Coin A.</li>
-<li>Use the random function to get a true/false value for Coin B.</li>
+<li>らんだむかんすうをつかってこいん A のしん/ぎのあたいをえる。</li>
+<li>らんだむかんすうをつかってこいん B のしん/ぎのあたいをえる。</li>
 </ul>
-<h2>Compare current values of both coins</h2><p>Now that the virtual CoinA and CoinB have been virtually flipped, we need to compare the outcomes to see if they are the same or different, which is the next step of our pseudocode:</p>
-<p>Compare the current values of Coin A and Coin B: If the current true/false values of Coin A and Coin B are the same, add a point to Player A's score. Otherwise, if the current true/false values of Coin A and Coin B are different, add a point to Player B's score.</p>
+<h2>両方のコインの今の値を比べる</h2><p>かそうこいん A とこいん B がかそうてきになげられたので、けっかがおなじかことなるかをひかくするひつようがあります。これはぎじこーどのつぎのすてっぷです:</p>
+<p>こいん A とこいん B のげんざいのあたいをひかくする: こいん A とこいん B のげんざいのしん/ぎのあたいがおなじであれば、ぷれいやー A のすこあにぽいんとをくわえる。そうでなければ、こいん A とこいん B のげんざいのしん/ぎのあたいがことなれば、ぷれいやー B のすこあにぽいんとをくわえる。</p>
 <ul>
-<li>From the Logic Toolbox drawer, drag an <strong>'if…then…else'</strong> block to the coding Workspace. Then, drag the <strong>'if…then…else'</strong> block into the <strong>'on shake'</strong> block under the <strong>'set'</strong> variable blocks.</li>
-<li>Because we were able to visualize our blocks as we wrote our pseudocode, we already know what blocks we will use and also that we have simplified our code as much as possible! We can now simply add this to our current code and provide user feedback by adding some visuals.</li>
-<li>From the Logic Toolbox drawer, in the Comparison section, drag a <strong>'0 = 0'</strong> hexagon block to the coding Workspace and replace the 'true' hexagon in the <strong>'if…then…else'</strong> block. Then, from the Variables Toolbox drawer, drag a <strong>'CoinAHeads'</strong> variable to replace the first 0. You could drag the <strong>'CoinBHeads'</strong> variable to replace the second 0, but another option is to duplicate the <strong>'CoinAHeads'</strong> variable, snap it into the second 0, and use the drop-down menu to select <strong>'CoinBHeads'</strong> option.</li>
-<li>To add a point to Player A's score, go to the Variables Toolbox drawer and drag a <strong>'change (variable) by 1'</strong> block into the <strong>'then'</strong> option and make sure it's set to the <strong>'PlayerAScore'</strong> variable. Then to give a visual cue that Player A got the point, go to the Basic Toolbox drawer, drag a <strong>'show leds'</strong> block and <strong>'pause'</strong> block onto the coding Workspace and connect them into the <strong>'then'</strong> option above the <strong>'change PlayerBScore by 1'</strong> block. In the <strong>'show leds'</strong> block, select the boxes to show the letter A.</li>
-<li>Do the same for Player B in the 'else' option. Instead of dragging the needed blocks from the Toolbox drawers, duplicate the blocks and change the 'show leds' block and 'change PlayerAScore' variable accordingly.</li>
-<li>To signify the end of the on-shake coin toss, let's show the two-coin image on the micro:bit again. From the Basic Toolbox drawer, drag a <strong>'show leds'</strong> block to the coding Workspace and connect it below the conditional blocks. Select the boxes to show the two coins.</li>
-<li>Now, test the code in the Simulator to make sure it works as intended.</li>
+<li>ろんりつーるぼっくすのひきだしから、<strong>『もし…なら…そうでなければ』</strong> ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。つぎに、<strong>『もし…なら…そうでなければ』</strong> ぶろっくを <strong>『ふられたとき』</strong> ぶろっくのなかの <strong>『せってい』</strong> へんすうぶろっくのしたにどらっぐしよう。</li>
+<li>ぎじこーどをかいたときにぶろっくをしかくかできたので、つかうぶろっくはすでにわかっていて、こーどをかのうなかぎりかんたんにしたこともわかっています! これをげんざいのこーどにたんについかし、いくつかのしかくようそをついかしてゆーざーふぃーどばっくをていきょうできます。</li>
+<li>ろんりつーるぼっくすのひきだしのひかくせくしょんから、<strong>『0 = 0』</strong> ろっかっけいぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、<strong>『もし…なら…そうでなければ』</strong> ぶろっくの『true』ろっかっけいをおきかえよう。つぎに、へんすうつーるぼっくすのひきだしから、<strong>『CoinAHeads』</strong> へんすうをどらっぐしてさいしょの 0 をおきかえよう。<strong>『CoinBHeads』</strong> へんすうをどらっぐして2ばんめの 0 をおきかえることもできますが、べつのおぷしょんは、<strong>『CoinAHeads』</strong> へんすうをふくせいし、2ばんめの 0 にはめこみ、どろっぷだうんめにゅーをつかって <strong>『CoinBHeads』</strong> おぷしょんをせんたくすることです。</li>
+<li>ぷれいやー A のすこあにぽいんとをくわえるには、へんすうつーるぼっくすのひきだしにいどうし、<strong>『(へんすう) を 1 だけかえる』</strong> ぶろっくを <strong>『なら』</strong> おぷしょんのなかにどらっぐし、<strong>『PlayerAScore』</strong> へんすうにせっていされていることをかくにんしよう。つぎに、ぷれいやー A がぽいんとをえたというしかくてきなてがかりをあたえるために、きほんつーるぼっくすのひきだしにいどうし、<strong>『LEDひょうじ』</strong> ぶろっくと <strong>『いちじていし』</strong> ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、<strong>『PlayerBScore を 1 だけかえる』</strong> ぶろっくのうえの <strong>『なら』</strong> おぷしょんにせつぞくしよう。<strong>『LEDひょうじ』</strong> ぶろっくで、もじ A をひょうじするぼっくすをせんたくしよう。</li>
+<li>『そうでなければ』おぷしょんでぷれいやー B についてもおなじことをしよう。つーるぼっくすのひきだしからひつようなぶろっくをどらっぐするかわりに、ぶろっくをふくせいし、『LEDひょうじ』ぶろっくと『PlayerAScore をかえる』へんすうをてきぎへんこうしよう。</li>
+<li>ふられたときのこいんなげのおわりをしめすために、micro:bit に2まいのこいんのがぞうをふたたびひょうじさせよう。きほんつーるぼっくすのひきだしから、<strong>『LEDひょうじ』</strong> ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、じょうけんぶろっくのしたにせつぞくしよう。2まいのこいんをひょうじするぼっくすをせんたくしよう。</li>
+<li>つぎに、しみゅれーたーでこーどをてすとして、いとしたとうりにきのうすることをかくにんしよう。</li>
 </ul>
 <pre><code class="lang-blocks">let PlayerBScore = 0
 let PlayerAScore = 0
@@ -1820,16 +1820,16 @@ input.onGesture(Gesture.Shake, () =&gt; {
         . . # # #
         . . . # .
         `)
-})</code></pre><h2>Show each player's score</h2><p>To finish our program, we'll complete the last step of the pseudocode.</p>
-<p>When players are done with their double coin flipping, show the final scores for each player.</p>
-<p>We'll use button A to do this.</p>
+})</code></pre><h2>各プレイヤーの得点を表示しよう</h2><p>ぷろぐらむをかんせいさせるために、ぎじこーどのさいごのすてっぷをかんりょうします。</p>
+<p>ぷれいやーがだぶるこいんなげをおえたら、かくぷれいやーのさいしゅうすこあをひょうじする。</p>
+<p>これをおこなうにはぼたん A をつかいます。</p>
 <ul>
-<li>From the Input Toolbox drawer, drag an 'on button A pressed' block to the coding Workspace. Duplicate the 'show leds' block with the letter A and connect it inside the 'on button A pressed' block. Then, from the Basic Toolbox drawer, drag the 'show number' block to the Workspace and connect it below the 'show leds' block.</li>
-<li>From the Variables Toolbox drawer, drag a 'PlayerAScore' variable to replace the 0.</li>
-<li>Let's add a pause before showing Player B's score. Use the drop-down menu and select 500 ms. Then, follow the previous steps to show Player B's score. Try to complete this without going into the Toolbox! Hint: Use duplicates and drop-down menus.</li>
-<li>The final steps are to add another 500 ms pause and have the micro:bit show the double coins to signify it's ready for another on-shake coin toss.</li>
+<li>にゅうりょくつーるぼっくすのひきだしから、『ぼたん A がおされたとき』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。もじ A の『LEDひょうじ』ぶろっくをふくせいし、『ぼたん A がおされたとき』ぶろっくのなかにせつぞくしよう。つぎに、きほんつーるぼっくすのひきだしから、『かずをひょうじ』ぶろっくをわーくすぺーすにどらっぐし、『LEDひょうじ』ぶろっくのしたにせつぞくしよう。</li>
+<li>へんすうつーるぼっくすのひきだしから、『PlayerAScore』へんすうをどらっぐして 0 をおきかえよう。</li>
+<li>ぷれいやー B のすこあをひょうじするまえにいちじていしをついかしよう。どろっぷだうんめにゅーをつかって 500 ms をせんたくしよう。つぎに、まえのすてっぷにしたがってぷれいやー B のすこあをひょうじしよう。つーるぼっくすにいらずにこれをかんりょうしてみよう! ひんと: ふくせいとどろっぷだうんめにゅーをつかおう。</li>
+<li>さいごのすてっぷは、べつの 500 ms のいちじていしをついかし、micro:bit にだぶるこいんをひょうじさせて、べつのふられたときのこいんなげのじゅんびができたことをしめすことです。</li>
 </ul>
-<p>Here is the complete program for our Double Coin Flipper.</p>
+<p>だぶるこいんふりっぱーのかんせいしたぷろぐらむはこちらです。</p>
 <pre><code class="lang-blocks">let PlayerBScore = 0
 let PlayerAScore = 0
 let CoinBHeads = false
@@ -1870,19 +1870,19 @@ input.onGesture(Gesture.Shake, () =&gt; {
         . . # # #
         . . . # .
         `)
-})</code></pre><p>Solution link: <a target="_blank" href="https:/makecode.microbit.org/_YHuAxKere6vM">Random Coin Toss</a></p>
-<h2>Test, Download, and Play! Try it out!</h2><p>Test your code on the Simulator. Then, download to the micro:bit and try it out! Play a few more rounds of the Double Coin Flip using your new micro:bit Double Coin Flipper!</p>
-<h2>Knowledge Check</h2><p>Questions:</p>
+})</code></pre><p>かいけつりんく: <a target="_blank" href="https:/makecode.microbit.org/_YHuAxKere6vM">らんだむこいんなげ</a></p>
+<h2>テスト、ダウンロード、遊ぼう!やってみよう!</h2><p>しみゅれーたーでこーどをてすとしよう。つぎに、micro:bit にだうんろーどしてためしてみよう! あたらしい micro:bit だぶるこいんふりっぱーをつかって、だぶるこいんなげをさらにかずらうんどあそぼう!</p>
+<h2>知識チェック</h2><p>しつもん:</p>
 <ol>
-<li>How many values can a Boolean have?</li>
-<li>Name the three common Boolean operators we have discussed in this unit?</li>
-<li>Why do we set the initial value of a variable inside the <strong>'on start'</strong> block?</li>
+<li>ぶーるあたいはいくつのあたいをもてますか?</li>
+<li>このゆにっとではなしあった3つのいっぱんてきなぶーるえんざんしのなまえはなんですか?</li>
+<li>なぜ <strong>『さいしょだけ』</strong> ぶろっくのなかでへんすうのしょきちをせっていするのですか?</li>
 </ol>
-<p>Answers:</p>
+<p>こたえ:</p>
 <ol>
-<li>A Boolean data type has only two values: true or false.</li>
-<li>And, Or, Not</li>
-<li>The initial value of a variable is the value the variable will hold each time the program starts.</li>
+<li>ぶーるあたいでーたたいぷは2つのあたいしかもちません: true か false。</li>
+<li>And、Or、Not</li>
+<li>へんすうのしょきちは、ぷろぐらむがかいしするたびにへんすうがほじするあたいです。</li>
 </ol>
 
     </div>

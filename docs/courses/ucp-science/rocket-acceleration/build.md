@@ -1,44 +1,44 @@
-# Build
+# つくる
 
-## Building a Two Liter Soda Bottle Rocket
+## 2りっとる そーだぼとる ろけっとを つくる
 
-The steps here show how to build a two liter soda bottle rocket. The @boardname@ rides inside a nose cone to protect it during flight. Also, you need to make a rocket launch system.
+ここのてじゅんは、2りっとるそーだぼとるろけっとのつくりかたをしめしている。@boardname@ は、ひこうちゅうにまもるためにのーずこーんのなかにはいってのる。また、ろけっとはっしゃしすてむをつくるひつようがある。
 
-### Rocket construction
+### ろけっとの こうちく
 
 | | | |
 |-|-|-|
-| **(1)** Find two 2-liter pop bottles to build the rocket and nose cone.| | ![two liter bottles](/static/courses/ucp-science/rocket-acceleration/two-liter-bottles.jpg) |
-| **(2)** Attach the fins cut from a plastic strawberry container.| | ![rocket fins](/static/courses/ucp-science/rocket-acceleration/rocket-fins.jpg)|
-| **(3)** Paint the 2-liter rocket after the fins are attached.| | ![Painted rocket](/static/courses/ucp-science/rocket-acceleration/painted-rocket.jpg)|
-| **(4)** Cut the nose cone from the bottom of a 2-liter pop bottle.<br/>It slides over the top of the rocket with the @boardname@ packaged inside.| | ![Nose cone](/static/courses/ucp-science/rocket-acceleration/nose-cone.jpg)|
-| **(5)** Put the @boardname@ inside the protective wrapping.| | ![Wrapping for micro:bit](/static/courses/ucp-science/rocket-acceleration/microbit-wrap.jpg)|
-| **(6)** Place the  microbit inside the nose cone.| | ![micro:bit inside nose](/static/courses/ucp-science/rocket-acceleration/microbit-in-nose.jpg)|
-| **(7)** The complete rocket with nose cone attached.| | ![Completed rocket](/static/courses/ucp-science/rocket-acceleration/completed-rocket.jpg)|
-| **(8)** Set the rocket on the launcher.| | ![Rocket on the launcher](/static/courses/ucp-science/rocket-acceleration/rocket-on-launcher.jpg)|
-| **(9)** Pump up the pressure and release the rocket.| | ![Rocket blasting off](/static/courses/ucp-science/rocket-acceleration/blast-off.jpg)|
+| **(1)** ろけっととのーずこーんをつくるために、2りっとるぺっとぼとるを2つみつけよう。| | ![two liter bottles](/static/courses/ucp-science/rocket-acceleration/two-liter-bottles.jpg) |
+| **(2)** ぷらすちっくのいちごようきからきったふぃんをとりつけよう。| | ![rocket fins](/static/courses/ucp-science/rocket-acceleration/rocket-fins.jpg)|
+| **(3)** ふぃんをとりつけたのち、2りっとるろけっとをぬろう。| | ![Painted rocket](/static/courses/ucp-science/rocket-acceleration/painted-rocket.jpg)|
+| **(4)** 2りっとるぺっとぼとるのそこからのーずこーんをきろう。<br/>それは、@boardname@ がなかにつつまれて、ろけっとのうえをすべる。| | ![Nose cone](/static/courses/ucp-science/rocket-acceleration/nose-cone.jpg)|
+| **(5)** @boardname@ をほごようのつつみのなかにいれよう。| | ![Wrapping for micro:bit](/static/courses/ucp-science/rocket-acceleration/microbit-wrap.jpg)|
+| **(6)** micro:bit をのーずこーんのなかにおこう。| | ![micro:bit inside nose](/static/courses/ucp-science/rocket-acceleration/microbit-in-nose.jpg)|
+| **(7)** のーずこーんがとりつけられたかんせいしたろけっと。| | ![Completed rocket](/static/courses/ucp-science/rocket-acceleration/completed-rocket.jpg)|
+| **(8)** ろけっとをはっしゃそうちのうえにおこう。| | ![Rocket on the launcher](/static/courses/ucp-science/rocket-acceleration/rocket-on-launcher.jpg)|
+| **(9)** あつりょくをあげて、ろけっとをはなそう。| | ![Rocket blasting off](/static/courses/ucp-science/rocket-acceleration/blast-off.jpg)|
 
-### Launch system
+### はっしゃ しすてむ
 
-In order to launch the rocket, you need to deliver compressed air to the rocket. There are several ways to make the rocket launcher. Here are some instructions and videos describing ways to do this.
+ろけっとをはっしゃするには、あっしゅくくうきをろけっとにおくるひつようがある。ろけっとはっしゃそうちをつくるほうほうはいくつかある。ここに、そのほうほうをせつめいするせつめいとびでおがある。
 
 ### ~ hint
 
-#### Caution!
+#### ちゅうい!
 
-The bottle rocket is launched when enough pressure builds up to push it off the launcher base. You don't always know when exactly enough pressure exists to push the rocket up. To avoid being hit by the rocket, don't stand too close (you and anyone watching, and especially, don't stand directly over the rocket!) to it while you're adding pressure to the launcher.
+ぼとるろけっとは、はっしゃだいからおしだすのにじゅうぶんなあつりょくがたまるとはっしゃされる。ろけっとをおしあげるのにせいかくにじゅうぶんなあつりょくがいつそんざいするかは、つねにはわからない。ろけっとにあたらないように、はっしゃそうちにあつりょくをくわえているかんは、ろけっとにちかづきすぎないようにしよう (あなたとみているにん、そしてとくに、ろけっとのしんうえにたたないように!)。
 
-It may launch with enough force to hurt you if you're hit by it!
+あたるとけがをするのにじゅうぶんなちからではっしゃするかもしれない!
 
 ### ~ 
 
-* [Air Command Water Rocket instructions](http://www.aircommandrockets.com/rocket_launcher.htm) (shows a variety of instructions)
-* [How To Build The Simplest Water Bottle Rocket Launcher](https://www.youtube.com/watch?v=gyOzvqmUs4c)
-* [Making a Water Bottle Rocket Launcher](https://www.youtube.com/watch?v=gDN9lxgzPlo)
-* [Weekend Project: Compressed Air Rocket](https://www.youtube.com/watch?v=eNFfK5uo6D0)
+* [えあこまんどみずろけっとのせつめい](http://www.aircommandrockets.com/rocket_launcher.htm) (さまざまなせつめいがしめされています)
+* [いちばんかんたんなみずぼとるろけっとはっしゃそうちのつくりかた](https://www.youtube.com/watch?v=gyOzvqmUs4c)
+* [みずぼとるろけっとはっしゃそうちをつくる](https://www.youtube.com/watch?v=gDN9lxgzPlo)
+* [しゅうまつぷろじぇくと: あっしゅくくうきろけっと](https://www.youtube.com/watch?v=eNFfK5uo6D0)
 
 ## ~button /courses/ucp-science/rocket-acceleration/setup-procedure
-NEXT: Setup and Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

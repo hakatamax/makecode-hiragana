@@ -1,70 +1,70 @@
-# Introduction
+# はじめに
 
-The micro:bit is an awesome way to start learning how to code and understand the basics of computer science. You’ll be using the Microsoft MakeCode platform, which lets you create programs by dragging and dropping blocks of code—kind of like building with digital LEGO pieces. It’s easy to use, and with it, you can make the micro:bit 
-respond to different inputs and learn important coding concepts like loops (doing something over and over), if-then statements (making decisions in code), and variables (storing and using information).
+micro:bit は、こーでぃんぐのまなびはじめとこんぴゅーたーさいえんすのきそをりかいするすばらしいほうほうです。Microsoft MakeCode ぷらっとふぉーむをつかいます。これは、こーどのぶろっくをどらっぐあんどどろっぷしてぷろぐらむをつくれるもので、でじたる LEGO ぴーすでくみたてるようなものです。つかいやすく、それをつかって micro:bit を 
+さまざまなにゅうりょくにおうとうさせ、るーぷ (なにかをなんどもくりかえす)、if-then ぶん (こーどでけっていをくだす)、へんすう (じょうほうをほぞんしてつかう) などのじゅうようなこーでぃんぐがいねんをまなべます。
 
-A lot of people focus on the micro:bit's 5x5 LED display because it’s a quick way to see your program in action. But there’s so much more you can do! Think of the micro:bit as the “brain” behind all kinds of physical creations. It can control things you build in real life—not just what happens on its tiny screen.
+おおくのにんは micro:bit の 5x5 LED でぃすぷれいにちゅうもくします。ぷろぐらむのどうさをすばやくかくにんできるからです。しかし、できることはもっとたくさんあります! micro:bit を、あらゆるしゅるいのぶつりてきなそうさくのはいごにある「のう」とかんがえてください。ちいさながめんでおこることだけでなく、げんじつでつくるものをせいぎょできます。
 
-Your creations don’t need to be super complicated. You can make awesome stuff using everyday materials like cardboard, paper, or whatever else you have around. Since the micro:bit is lightweight and has lots of built-in sensors, it’s easy to add to your designs. Just think ahead about where the micro:bit will fit in your project.
+あなたのそうさくはちょうふくざつであるひつようはありません。だんぼーる、かみ、そのほかてもとにあるものなどのにちじょうのざいりょうをつかってすばらしいものがつくれます。micro:bit はけいりょうでおおくのせんさーがないぞうされているので、せっけいにくわえやすいです。ぷろじぇくとのどこに micro:bit がいるかをまえもってかんがえてください。
 
-For this first project, we’re going to make something creative where the micro:bit acts as the “face” of your animal. We’re starting this way to show that this class is all about making, building, and creating things with your hands. If you have an art room or crafting supplies nearby, that’s perfect! You’ll be able to use those to bring your ideas to life.
+このさいしょのぷろじぇくとでは、micro:bit がどうぶつの「かお」としてきのうするそうぞうてきなものをつくります。このくらすが、てをつかってものをつくり、こうちくし、そうぞうすることについてのものだということをしめすために、このほうほうではじめます。ちかくにびじゅつしつやこうさくようひんがあればかんぺきです! それらをつかってあいであをじつげんできます。
 
-Some common making supplies to gather:
+あつめるいっぱんてきなこうさくようひん:
 
-* pizza boxes
-* scrap cardboard
-* colored construction paper
-* colored duct tape
-* scissors
-* pipe cleaners
-* stickers
-* feathers
-* string
-* markers
+* ぴざのはこ
+* だんぼーるのきれはし
+* いろつきこうさくようかみ
+* いろつきがむてーぷ
+* はさみ
+* ぱいぷくりーなー
+* すてっかー
+* はね
+* ひも
+* まーかー
 
-![Maker materials](/static/courses/csintro/making/maker-materials.png)
+![めいかーの ざいりょう](/static/courses/csintro/making/maker-materials.png)
 
-# Activity: Design Thinking
+# 活動: デザインシンキング
 
-![Design thinking](/static/courses/csintro/making/design-thinking.png)
+![でざいん しんきんぐ](/static/courses/csintro/making/design-thinking.png)
 
-Note: The project later in this unit will use the work you have done in this activity, so it's important not to skip it.
+めも: このゆにっとののちのぷろじぇくとでは、このかつどうでいったさぎょうをつかうので、すきっぷしないことがじゅうようです。
 
-**Objective:** To introduce a process of design that starts with talking to another person. Whatever you build with code should serve a purpose or fill a need. Sometimes what you build will make the world more beautiful, or help somebody else. Our design process, based on a process called design thinking, will give you a specific framework for thinking purposefully about design. 
+**もくひょう:** ほかのにんとはなすことからはじまるせっけいのぷろせすをしょうかいすること。こーどでつくるものはなんでも、もくてきにやくたつか、にーずをみたすべきです。ときには、つくるものがせかいをよりうつくしくしたり、ほかのにんをたすけたりします。でざいんしんきんぐとよばれるぷろせすにもとづくわたしたちのせっけいぷろせすは、もくてきをもってせっけいについてかんがえるためのとくていのわくぐみをあたえます。 
 
-**Overview:** In this activity, you will interview a friend or a family member about their ideal pet. You should take notes. The first step in coding by design involves understanding someone else’s needs. Then, you can create prototypes that get you closer and closer to the best solution.
+**がいよう:** このかつどうでは、ゆうじんやかぞくにりそうのぺっとについていんたびゅーします。めもをとるべきです。せっけいによるこーでぃんぐのさいしょのすてっぷは、たにんのにーずをりかいすることです。そののち、さいりょうのかいけつさくにどんどんちかづくしさくひんをつくれます。
 
-**Materials:** A partner, and something to take notes on
+**ざいりょう:** ぱーとなーと、めもをとるもの
 
-**Getting started:**
-The goal of this activity is to gather information from your partner that will help you to design a micro:bit pet for your partner.
+**はじめほう:**
+このかつどうのもくひょうは、ぱーとなーのための micro:bit ぺっとのせっけいにやくたつじょうほうをぱーとなーからあつめることです。
 
-**5 minutes:** Interview your partner. The goal is to find out what your partner considers to be their ideal pet. You should mostly listen, and ask questions to keep your partner talking for the entire time. Here are some questions to start with:
+**5ふん:** ぱーとなーにいんたびゅーしよう。もくひょうは、ぱーとなーがりそうのぺっととかんがえるものをしることです。おもにききやくになり、ぱーとなーがずっとはなしつづけられるようにしつもんしよう。はじめるためのしつもんのれい:
 
-* Do you have a pet? What is it?
-* What do you like about your pet? What do you dislike?
-* Is there anything you wish your pet could do? Why?
-* Tell me about your ideal pet.
+* ぺっとをかっていますか? なんですか?
+* ぺっとのなにがすきですか? なにがきらいですか?
+* ぺっとにできたらいいのにとおもうことはありますか? なぜ?
+* りそうのぺっとについておしえてください。
 
-The goal is to find out more about your partner by asking questions. Try to ask “Why?” as much as possible. Your partner will tell you about his or her ideal pet, but you are really finding out more about your partner’s likes and dislikes. When we design, we create real things for real people. So we need to start with understanding them first.
+もくひょうは、しつもんすることでぱーとなーについてもっとしることです。できるだけ「なぜ?」ときくようにしよう。ぱーとなーはりそうのぺっとについてはなしてくれますが、あなたはほんとうはぱーとなーのすききらいについてもっとしるのです。せっけいするとき、わたしたちはほんもののにんのためにほんもののものをつくります。だから、まずかれらをりかいすることからはじめるひつようがあります。
 
-**5 minutes:** Review your notes, and circle anything that seems as if it will be important to understanding how to create the ideal pet for your partner. Circle ideas, advice, anything that could be helpful when you start building. Then, you should use what you have discovered about your partner to fill in the blanks:
+**5ふん:** めもをみなおし、ぱーとなーのためのりそうのぺっとをつくるほうほうをりかいするのにじゅうようそうなものにまるをつけよう。あいであ、あどばいす、つくりはじめるときにやくたつものすべてにまるをつけよう。そののち、ぱーとなーについてはっけんしたことをつかってくうらんをうめよう:
 
-"My partner needs a `__________________` because `__________________`."
+「わたしのぱーとなーには `__________________` がひつようです。なぜなら `__________________` だからです。」
 
-This definition statement should draw some conclusions about your partner's need based on the conversation you have had with that person.
+このていぎぶんは、そのにんとまじわしたかいわにもとづいて、ぱーとなーのにーずについていくつかのけつろんをひきだすべきです。
 
-**5 minutes:** Sketch at least 5 ideas of pets that would meet your partner's needs. Stick figures and diagrams are okay. At this point, quantity is more important than quality. You shouldn't limit yourself to real animals; unicorns and mashups are totally fine!
+**5ふん:** ぱーとなーのにーずをみたすぺっとのあいであをすくなくとも5つすけっちしよう。ぼうにんげんやずでもかまいません。このじてんでは、しつよりりょうがじゅうようです。ほんもののどうぶつにせいげんするひつようはありません。ゆにこーんやこんごうぶつでもまったくもんだいありません!
 
-Make sure you keep your notes and sketches! You will use them in the project for this lesson.
+めもとすけっちはかならずほかんしてください! このれっすんのぷろじぇくとでつかいます。
 
-## Examples
+## 例
 
-![Design thinking sketch 1](/static/courses/csintro/making/dt-sketch1.jpg)
+![でざいん しんきんぐ すけっち 1](/static/courses/csintro/making/dt-sketch1.jpg)
 
-![Design thinking sketch 2](/static/courses/csintro/making/dt-sketch2.jpg)
+![でざいん しんきんぐ すけっち 2](/static/courses/csintro/making/dt-sketch2.jpg)
 
-![Design thinking sketch 3](/static/courses/csintro/making/dt-sketch3.jpg)
+![でざいん しんきんぐ すけっち 3](/static/courses/csintro/making/dt-sketch3.jpg)
 
-![Design thinking sketch 4](/static/courses/csintro/making/dt-sketch4.jpg)
+![でざいん しんきんぐ すけっち 4](/static/courses/csintro/making/dt-sketch4.jpg)
 

@@ -1,36 +1,36 @@
-# Project: Screensaver or game
+# プロジェクト: スクリーンセーバーかゲーム
 
-Use what you now know about LEDs, coordinates, and brightness to create your own project: a screensaver, or a game. You should find a way to use coordinates in your program. Even better, use variables to store and update your coordinates.
+LED、ざひょう、あかるさについていましっていることをつかって、じぶんのぷろじぇくとをさくせいしよう: すくりーんせーばーかげーむ。ぷろぐらむでざひょうをつかうほうほうをみつけるべきです。さらによいのは、へんすうをつかってざひょうをほぞんしこうしんすることです。
 
-Your task is to create:
+あなたのかだいはつぎをさくせいすることです:
 
-* A "screen saver" animation using the plot/unplot blocks. You can fill the screen line by line, pausing between each one, or fill it with a random constellation of stars.
+* ぷろっと/ぷろっとかいじょぶろっくをつかった「すくりーんせーばー」あにめーしょん。がめんをぎょうごとにうめ、それぞれのまにいちじていししたり、らんだむなほしのせいざでうめたりできます。
 
-– OR –
+– または –
 
-* A game that uses sprites to manage the x- and y-coordinate values of the different objects.
+* すぷらいとをつかってことなるおぶじぇくとの x ざひょうちと y ざひょうちをかんりするげーむ。
 
-Your project might use variables to store the values of sprites, which are special structures that contain an x- and a y-coordinate together that describe the sprite's location as one LED on the screen.
+ぷろじぇくとは、すぷらいとのあたいをほぞんするためにへんすうをつかうかもしれません。すぷらいとは、がめんじょうの1つの LED としてのすぷらいとのいちをいっしょにせつめいする x ざひょうと y ざひょうをふくむとくべつなこうぞうです。
 
-## Screensavers
-One type of project is a screensaver. A long time ago, computers and televisions used cathode ray tube (CRT) screens for displays. The glass screen of the display was coated on the back with phosphor, a substance that glows when painted with electrons from an electron gun at the other end of the tube. When the same area of the screen was painted (or excited) over and over again by the stream of electrons, that part of the screen would sometimes "freeze" with the same image burned into the phosphor for good. This was called **burn-in.**
+## スクリーンセーバー
+1つのたいぷのぷろじぇくとはすくりーんせーばーです。むかし、こんぴゅーたーやてれびは、がめんにぶらうんかん (CRT) がめんをつかっていました。がめんのがらすがめんは、うらがわにけいこうたいがぬられていました。けいこうたいは、かんのはんたいがわのでんしじゅうからのでんしでぬられるとひかるぶっしつです。がめんのおなじりょういきがでんしのながれによってなんどもぬられる (またはれいきされる) と、そのぶぶんのがめんは、おなじがぞうがけいこうたいにえいきゅうにやきつけられて「ふりーず」することがありました。これは **やきつき** とよばれました。
 
-Normally, if a show was running or if someone was actively using the computer, the display changed often enough that burn-in wasn't a problem. Programmers learned to create a demo screen with an animation that would run whenever the screen was idle. Today, nearly all computers and television sets use LCD displays, which are not affected by burn-in. But you can still find a screen saver in nearly every computer's Settings panel as an opportunity to show off some neat graphics or animation.
+つうじょう、ばんぐみがほうそうされていたり、だれかがこんぴゅーたーをせっきょくてきにつかっていたりすれば、がめんはじゅうぶんにひんぱんにへんかし、やきつきはもんだいになりませんでした。ぷろぐらまーは、がめんがあいどるじょうたいのときにじっこうされるあにめーしょんつきのでもがめんをさくせいすることをまなびました。きょうでは、ほぼすべてのこんぴゅーたーやてれびは LCD がめんをつかっており、やきつきのえいきょうをうけません。しかし、ほとんどのこんぴゅーたーのせっていぱねるには、すてきなぐらふぃっくすやあにめーしょんをみせるきかいとして、すくりーんせーばーがまだあります。
 
-## Project Expectations
+## プロジェクトに期待すること
 
-Make sure your project meets these specifications:
+ぷろじぇくとがこれらのしようをみたすことをかくにんしよう:
 
-* Uses at least three of the different kinds of 'plot', 'unplot', 'toggle', 'point x y' blocks, and uses variables to update the coordinates in some way
-* Uses plotted LEDs in a meaningful way
-* The program compiles and runs as intended and includes meaningful comments in code
-* Provide the written Journal entry reflection (which we'll talk about after you complete your project)
+* 『ぷろっと』、『ぷろっとかいじょ』、『きりかえ』、『x y のてん』ぶろっくのことなるしゅるいのうちすくなくとも3つをつかい、なんらかのほうほうでざひょうをこうしんするためにへんすうをつかう
+* ぷろっとされた LED をいみのあるほうほうでつかう
+* ぷろぐらむはいとしたとうりにこんぱいるされじっこうされ、こーどにいみのあるこめんとをふくむ
+* かかれたじゃーなるえんとりのふりかえりをていきょうする (ぷろじぇくとをかんりょうしたのちにはなします)
 
-## Project Ideas
+## プロジェクトのアイデア
 
-### Firework screensaver
+### 花火スクリーンセーバー
 
-This project uses a for loop with the plot/unplot blocks to create a symmetrical design on the screen. The following sample code uses a subtraction operation to get a variable that decreases as the index variable in the loop increases.
+このぷろじぇくとは、ぷろっと/ぷろっとかいじょぶろっくと for るーぷをつかって、がめんにたいしょうてきなでざいんをさくせいします。つぎのさんぷるこーどは、るーぷのいんでっくすへんすうがぞうかするにつれてげんしょうするへんすうをえるためにひきざんえんざんをつかいます。
 
 ```sim
 basic.forever(() => {
@@ -49,11 +49,11 @@ basic.forever(() => {
 })
 ```
 
-Solution link: [Fireworks Screen Saver](https://makecode.microbit.org/_97A6Ru6LELcP)
+かいけつりんく: [はなびすくりーんせーばー](https://makecode.microbit.org/_97A6Ru6LELcP)
 
-### Cascade screensaver
+### カスケードスクリーンセーバー
 
-This example creates a diagonal cascading effect across the screen. Note the use of a variable (speed) to allow you to easily change the speed of the animation by changing just one number value.
+このれいは、がめんをななめにかすけーどするこうかをさくせいします。あにめーしょんのはやさを1つのすうちをへんこうするだけでかんたんにへんこうできるようにするへんすう (speed) のしようにちゅういしよう。
 
 ```sim
 let reverse = 0
@@ -126,11 +126,11 @@ basic.forever(() => {
 speed = 10
 ```
 
-Solution link: [Cascade](https://makecode.microbit.org/_Y2TU9cgWz07m)
+かいけつりんく: [かすけーど](https://makecode.microbit.org/_Y2TU9cgWz07m)
 
-### Dodge ball game
+### ドッジボールゲーム
 
-This is a Dodge Ball game that uses one sprite (dodger) to try to avoid another sprite (ball). You use the A and B buttons to move the dodger to avoid the balls that are falling from the top of the screen.
+これは、1つのすぷらいと (どっじゃー) がべつのすぷらいと (ぼーる) をさけようとするどっじぼーるげーむです。A と B ぼたんをつかってどっじゃーをうごかし、がめんのうえからおちてくるぼーるをさけます。
 
 ```sim
 let dodger: game.LedSprite = null
@@ -162,7 +162,7 @@ dodger = game.createSprite(2, 4)
 game.setScore(0)
 ```
 
-Here is the complete Dodge Ball program.
+かんせいしたどっじぼーるぷろぐらむはこちらです。
 
 ```blocks
 let dodger: game.LedSprite = null
@@ -193,16 +193,16 @@ ball = game.createSprite(randint(0, 5), 0)
 dodger = game.createSprite(2, 4)
 game.setScore(0)
 ```
-Solution link: [Dodge Ball Game](https://makecode.microbit.org/_E9b733huX2DP)
+かいけつりんく: [どっじぼーるげーむ](https://makecode.microbit.org/_E9b733huX2DP)
 
-## Journal Entry
+## ジャーナル記入
 
-Write a short journal reflection of about 150–300 words, addressing the following points:
+やく150〜300ごのみじかいじゃーなるのふりかえりをかき、つぎのてんにこたえよう:
 
-* Did you do a screensaver? A game? Something different? How did you decide?
-* If you did a game, what is the object of the game?
-* How does your project use coordinates?
-* Describe something in your project that you are proud of.
-* Describe a difficult point in the process of designing this program, and explain how you resolved it.
-* What feedback did your beta testers give you? How did that help you improve your design?
-* Publish your MakeCode program and include the link.	 
+* すくりーんせーばーをしましたか? げーむ? なにかちがうこと? どのようにきめましたか?
+* げーむをしたばあい、げーむのもくてきはなんですか?
+* ぷろじぇくとはざひょうをどのようにつかっていますか?
+* ぷろじぇくとでほこりにおもうことをせつめいしよう。
+* このぷろぐらむのせっけいかていでこんなんだったてんをせつめいし、どのようにかいけつしたかをせつめいしよう。
+* べーたてすたーはどんなふぃーどばっくをあたえてくれましたか? それはせっけいのかいぜんにどのようにやくたちましたか?
+* MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。	 

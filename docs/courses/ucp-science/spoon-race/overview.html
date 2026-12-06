@@ -1694,42 +1694,42 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Overview</h1><h2>Science concept</h2><p>The micro:bit can measure movement through an accelerometer located on the back of the micro:bit - allowing it to detect if you shake, tilt or move the micro:bit in any direction. Many modern electronic devices have accelerometers built-in - including mobile phones, game controllers, and car sensors.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/microbit-accelerometer.png" alt="micro:bit accelerometer" loading="lazy" /></p>
-<p>Acceleration is the change in speed over a given amount of time - for example, it may take a sports car 3 seconds to accelerate from 0 to 60 miles-per-hour. The micro:bit can measure acceleration in any direction using a capacitor which stores and measures electrical energy.</p>
-<p>The micro:bit measures Acceleration along 3 dimensions:</p>
+        <h1>がいよう</h1><h2>かがくの かんがえ</h2><p>micro:bit は、micro:bit のうしろにあるかそくどせんさーでうごきをはかることができる - それにより、micro:bit をあらゆるほうこうにふったり、かたむけたり、うごかしたりしたときをけんしゅつできる。おおくのげんだいのでんしそうちにはかそくどせんさーがくみこまれている - けいたいでんわ、げーむこんとろーらー、くるまのせんさーをふくむ。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/microbit-accelerometer.png" alt="micro:bitの かそくどせんさー" loading="lazy" /></p>
+<p>かそくどは、いっていのじかんにおけるはやさのへんかである - たとえば、すぽーつかーは0からじそく60まいるまでかそくするのに3びょうかかるかもしれない。micro:bit は、でんきえねるぎーをほぞんしてはかるこんでんさーをつかって、あらゆるほうこうのかそくどをはかることができる。</p>
+<p>micro:bit は3つのじげんにそってかそくどをはかる:</p>
 <ul>
-<li>X-axis (tilting left and right)</li>
-<li>Y-axis (tilting forward and backward)</li>
-<li>Z-axis (moving up and down)</li>
+<li>Xじく (さゆうにかたむける)</li>
+<li>Yじく (ぜんごにかたむける)</li>
+<li>Zじく (じょうげにうごかす)</li>
 </ul>
-<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/microbit-axis.png" alt="micro:bit axis diagram" loading="lazy" /></p>
-<p>The acceleration is measured in MakeCode with values between -1023 and +1023. When the micro:bit is laying flat:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/microbit-axis.png" alt="micro:bitの じくの ず" loading="lazy" /></p>
+<p>かそくどは、MakeCode で -1023 から +1023 のまのあたいではかられる。micro:bit がたいらによこたわっているとき:</p>
 <ul>
 <li>X = 0</li>
 <li>Y = 0</li>
 <li>Z = -1023</li>
 </ul>
-<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/simulator-xyz-accel.png" alt="Simulator with XYZ forces" loading="lazy" /></p>
-<p>Move your mouse cursor over the micro:bit simulator to see how the X, Y and Z values change.</p>
-<h2>Project Goal</h2><p>Provide a fun way for students to learn about motion sensing, data collection and analysis using MakeCode’s block programming and a micro:bit with sensors.</p>
-<h2>Prior Knowledge</h2><p>Students need to have a basic knowledge of how to code using block style programming and download a program to a micro:bit using MakeCode.</p>
-<h2>Student Outcomes</h2><p>The objective of the spoon race is to carry an object quickly but with minimal movement. Students will measure the amount of movement of their micro:bits during the race. The student with the fastest time and the least amount of movement wins the race.</p>
-<p>Students will:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/spoon-race/simulator-xyz-accel.png" alt="XYZの ちからつき しみゅれーた" loading="lazy" /></p>
+<p>micro:bit しみゅれーたーのうえにまうすかーそるをうごかして、X、Y、Z のあたいがどのようにかわるかみよう。</p>
+<h2>ぷろじぇくとの もくひょう</h2><p>せいとが、MakeCode のぶろっくぷろぐらみんぐとせんさーつきの micro:bit をつかって、うんどうかんち、でーたしゅうしゅう、ぶんせきについてまなぶたのしいほうほうをていきょうしよう。</p>
+<h2>まえもっての ちしき</h2><p>せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、MakeCode をつかって micro:bit にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。</p>
+<h2>せいとの せいか</h2><p>すぷーんれーすのもくてきは、ぶったいをすばやく、しかしさいしょうのうごきではこぶことである。せいとは、れーすなかのじぶんの micro:bit のうごきのりょうをはかる。じかんがいちばんはやく、うごきのりょうがいちばんすくないせいとがれーすにかつ。</p>
+<p>せいとはつぎをおこないます:</p>
 <ul>
-<li>Understand what acceleration is, and how accelerometers are used to measure motion.</li>
-<li>Code a micro:bit to measure acceleration values.</li>
-<li>Run a micro:bit spoon race to collect data.</li>
-<li>Analyze the results of the data to determine a winner.</li>
+<li>かそくどとはなにか、かそくどせんさーがうごきをはかるのにどのようにつかわれるかをりかいする。</li>
+<li>かそくどのあたいをはかるよう micro:bit をこーどする。</li>
+<li>でーたをあつめるために micro:bit すぷーんれーすをおこなう。</li>
+<li>でーたのけっかをぶんせきして、しょうしゃをきめる。</li>
 </ul>
-<h2>Materials Needed</h2><ul>
-<li>A micro:bit v2, micro-USB cable and battery pack</li>
-<li>A computer with internet access</li>
-<li>A spoon</li>
-<li>Optional - tape or empty plastic egg shell to enclose micro:bit during race</li>
+<h2>ひつような ざいりょう</h2><ul>
+<li>micro:bit v2、micro-USB けーぶる、でんちぱっく</li>
+<li>いんたーねっとにせつぞくできるこんぴゅーたー</li>
+<li>すぷーん</li>
+<li>にんい - れーすなかに micro:bit をつつむてーぷやそらのぷらすちっくたまごのから</li>
 </ul>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/spoon-race/setup-procedure.html"><p>NEXT: Setup an Procedure</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/spoon-race/setup-procedure.html"><p>つぎ: じゅんびとてじゅん</p>
 </a>
 
     </div>

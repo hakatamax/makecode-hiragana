@@ -1694,62 +1694,62 @@
 					</button>
 					
     <div class="ui text">
-        <h2>Unplugged: Different sorts</h2><p>This activity asks you to carefully consider something that comes naturally to you: sorting objects.
+        <h2>アンプラグド: いろいろなソート</h2><p>このかつどうでは、しぜんにおこなうこと、つまりもののそーとをしんちょうにかんがえるようもとめられます。
  </p>
-<h2>Materials</h2><ul>
-<li>Pieces of paper numbered 1–10</li>
+<h2>材料</h2><ul>
+<li>1〜10 のばんごうがつけられたしへん</li>
 </ul>
 <p> </p>
-<h2>Initial Sort</h2><ul>
-<li>Mix up the order of the numbered pieces of paper. Then, put them in a line.</li>
-<li>Place the pieces in numerical order: but you must do this by moving <strong>only one piece of paper at a time</strong> to its proper place.</li>
-<li>Once the papers have been sorted, ask yourself the following:<blockquote>
+<h2>最初のソート</h2><ul>
+<li>ばんごうのつけられたしへんのじゅんじょをまぜよう。つぎに、いちれつにならべよう。</li>
+<li>しへんをすうちじゅんにおこう: しかし、<strong>いちどに1つのしへんだけ</strong> をてきせつなばしょにいどうさせることでおこなわなければなりません。</li>
+<li>かみがそーとされたら、じぶんにつぎのことをたずねよう:<blockquote>
 <ul>
-<li>How did you sort the papers into the right order?</li>
-<li>Did you see a pattern?</li>
-<li>What <strong>exactly</strong> did you do?</li>
+<li>かみをただしいじゅんじょにどのようにそーとしましたか?</li>
+<li>ぱたーんがみえましたか?</li>
+<li><strong>せいかくに</strong> なにをしましたか?</li>
 </ul>
 </blockquote>
 </li>
 </ul>
-<p>Try to be as precise as possible in explaining their thinking. Sometimes it helps to write the steps down, as an algorithm:</p>
+<p>かんがえをせつめいするさいに、できるだけせいかくになるようにしよう。ときどき、あるごりずむとしてすてっぷをかくことがやくたちます:</p>
 <ul>
-<li><em>First, I went to the largest number, then put it in the right place.</em></li>
-<li><em>Then I went to each of the next largest numbers and put them in the right place.</em></li>
+<li><em>まず、さいだいのかずにいどうし、それをただしいばしょにおきました。</em></li>
+<li><em>つぎに、つぎにおおきいかずのそれぞれにいどうし、それらをただしいばしょにおきました。</em></li>
 </ul>
-<p>Think about how you would explain this sorting process you just did to a computer, which can only understand and execute specific commands.</p>
-<h2>Some Different Types of Sorts</h2><p>In computer science, there are certain common strategies, or algorithms, for sorting a collection of values. Try acting out each of these different sorts with the pieces of paper from earlier. We’ll demonstrate three sorting strategies:</p>
+<p>いまいったこのそーとぷろせすを、とくていのこまんどしかりかいしてじっこうできないこんぴゅーたーにどのようにせつめいするかをかんがえよう。</p>
+<h2>いろいろなソートの種類</h2><p>こんぴゅーたーさいえんすでは、あたいのこれくしょんをそーとするためのとくていのいっぱんてきなせんりゃく、つまりあるごりずむがあります。まえのしへんをつかって、これらのことなるそーとのそれぞれをえんじてみよう。3つのそーとせんりゃくをしめします:</p>
 <ul>
-<li>Bubble sort</li>
-<li>Selection sort</li>
-<li>Insertion sort</li>
+<li>ばぶるそーと</li>
+<li>せんたくそーと</li>
+<li>そうにゅうそーと</li>
 </ul>
 <p> </p>
-<h3>Bubble Sort</h3><p>In a bubble sort, each consecutive pair of values is compared and the larger value is swapped to the right. As multiple passes over the array occur, the larger values “bubble” up towards one end, like bubbles in a fizzy pop. Because you have to compare the same pairs of numbers repeatedly, bubble sort is not terribly efficient—although it does have the advantage that if you make a complete pass comparing every consecutive pair and no swaps occur, you can preemptively declare the array sorted and your task is done.</p>
-<h3>Selection Sort</h3><p>In a selection sort, multiple passes over the array are made to determine the smallest number on that pass. That smallest number is then swapped with the number on the end, and the next pass over the remaining unsorted numbers occurs. Because there is no way to tell if you have finished early, selection sort will always take the same number of passes as the number of elements in the array to complete. So, it is even slower than bubble sort, on average.</p>
-<h3>Insertion Sort</h3><p>Imagine that we’re sorting a pile of papers alphabetically. We might place the top paper to the side, starting a new pile, and consider it sorted. Then, we would take the next paper and place it either before or after the previous paper in the sorted pile depending on whether that paper comes before or after it in the alphabet. Every subsequent paper that comes off the unsorted pile we would place right where it belongs in the sorted pile. That way, we only touch each paper once, and after one pass through the array, we are done. At first this seems more efficient than bubble sort and selection sort, but as the sorted pile grows larger, the number of comparisons we have to make to place each paper in the right place also increases. So, insertion sort actually isn’t any more efficient than the other two methods, although it is probably closest to the way a human being would sort an array of elements.
+<h3>バブルソート</h3><p>ばぶるそーとでは、れんぞくするあたいのぺあがひかくされ、よりおおきいあたいがみぎにこうかんされます。はいれつにたいするふくすうのぱすがはっせいするにつれて、よりおおきいあたいがいっぽうのはじにむかって「あわだち」ます。たんさんいんりょうのあわのように。おなじかずのぺあをくりかえしひかくしなければならないので、ばぶるそーとはあまりこうりつてきではありません — ただし、れんぞくするぺあすべてをひかくするかんぜんなぱすをおこない、こうかんがはっせいしないばあい、はいれつがそーとされたとそうきにせんげんでき、たすくがかんりょうするというりてんがあります。</p>
+<h3>選択ソート</h3><p>せんたくそーとでは、そのぱすでさいしょうのかずをけっていするために、はいれつにたいするふくすうのぱすがおこなわれます。そのさいしょうのかずは、それからはじのかずとこうかんされ、のこりのそーとされていないかずにたいするつぎのぱすがはっせいします。そうきにおわったかどうかをしるほうほうがないので、せんたくそーとはつねに、かんりょうするためにはいれつのようそのかずとおなじかずのぱすをとります。だから、へいきんてきには、ばぶるそーとよりさらにおそいです。</p>
+<h3>挿入ソート</h3><p>かみのやまをあるふぁべっとじゅんにそーとしているとそうぞうしよう。いちばんうえのかみをわきにおき、あたらしいやまをはじめ、それをそーとされたとみなすかもしれません。つぎに、つぎのかみをとり、そのかみがあるふぁべっとでぜんかのちかにおうじて、そーとされたやまのまえのかみのぜんかのちにおきます。そーとされていないやまからでてくるこうぞくのかみはすべて、そーとされたやまのぞくするばしょにちょうどおきます。そのほうほうでは、かくしに1かいだけふれ、はいれつにたいする1かいのぱすののち、おわります。さいしょはこれはばぶるそーとやせんたくそーとよりこうりつてきにみえますが、そーとされたやまがおおきくなるにつれて、かくしをただしいばしょにおくためにおこなわなければならないひかくのかずもぞうかします。だから、そうにゅうそーとはじっさいにはほかの2つのほうほうよりこうりつてきではありませんが、おそらくにんげんがようそのはいれつをそーとするほうほうにもっともちかいです。
  </p>
-<h3>Bubble sort algorithm</h3><p>Follow these steps to demonstrate a bubble sort:</p>
+<h3>バブルソートアルゴリズム</h3><p>ばぶるそーとをしめすためにつぎのすてっぷにじゅうおう:</p>
 <ol>
-<li>Compare the first two papers. If the piece of paper on the right has a smaller number than the paper on the left, they should swap places.</li>
-<li>Next, compare the second and third papers. If the paper on the right has a smaller number than the paper on the left, they should swap places.</li>
-<li>When you reach the end, start at the beginning again.</li>
-<li>Continue in this way until you make it through the entire row of numbers without swapping any of them.</li>
+<li>さいしょの2つのかみをひかくしよう。みぎのしへんがひだりのかみよりちーさいかずをもっているばあい、それらはばしょをこうかんすべきです。</li>
+<li>つぎに、2ばんめと3ばんめのかみをひかくしよう。みぎのかみがひだりのかみよりちーさいかずをもっているばあい、それらはばしょをこうかんすべきです。</li>
+<li>おわりにとうたつしたら、さいしょからふたたびはじめよう。</li>
+<li>かずのぎょうぜんたいを、どれもこうかんせずにつうかするまで、このほうほうでつづけよう。</li>
 </ol>
-<p><img class="ui image" src="/static/courses/csintro/arrays/bubble-sort.gif" alt="Bubble Sort Animation" loading="lazy" /></p>
-<h4>In MakeCode:</h4><p>To code a bubble sort, the pseudocode could look like this:</p>
+<p><img class="ui image" src="/static/courses/csintro/arrays/bubble-sort.gif" alt="ばぶるそーと あにめーしょん" loading="lazy" /></p>
+<h4>MakeCodeでは:</h4><p>ばぶるそーとをこーでぃんぐするために、ぎじこーどはつぎのようになるかもしれません:</p>
 <ol>
-<li>Create a variable called <strong>counter</strong>.</li>
-<li>Set the counter to <strong>0</strong>.</li>
-<li>Go through the entire array.</li>
-<li>If the value you are considering is greater than the value to its right, swap them and add one to counter.</li>
-<li>Repeat steps 2 through 4 as long as counter is greater than zero.</li>
+<li><strong>counter</strong> とよばれるへんすうをさくせいする。</li>
+<li>かうんたーを <strong>0</strong> にせっていする。</li>
+<li>はいれつぜんたいをとうる。</li>
+<li>かんがえているあたいがそのみぎのあたいよりおおきいばあい、それらをこうかんし、かうんたーに 1 をくわえる。</li>
+<li>かうんたーが 0 よりおおきいかぎり、すてっぷ2から4をくりかえす。</li>
 </ol>
-<p>Following is an example in MakeCode:</p>
+<p>つぎは MakeCode のれいです:</p>
 <ul>
-<li>Press B to display the array visually. The length of each vertical bar represents each number in the array from left to right.</li>
-<li>Press A to sort the array using Bubble Sort.</li>
-<li>Press A + B to generate new random numbers for the array.</li>
+<li>B をおしてはいれつをしかくてきにひょうじしよう。かくすいちょくばーのながさは、はいれつのかくすうをひだりからみぎへあらわします。</li>
+<li>A をおしてばぶるそーとをつかってはいれつをそーとしよう。</li>
+<li>A+B をおしてはいれつのあたらしいらんだむなかずをせいせいしよう。</li>
 </ul>
 <pre><code class="lang-blocks">let temp = 0
 let row = 0
@@ -1802,25 +1802,25 @@ basic.showLeds(`
     # # # . .
     `)
 list = [4, 2, 5, 1, 3]
-counter = 1</code></pre><h3>Selection Sort algorithm</h3><p>Follow these steps to demonstrate a selection sort:</p>
+counter = 1</code></pre><h3>選択ソートアルゴリズム</h3><p>せんたくそーとをしめすためにつぎのすてっぷにじゅうおう:</p>
 <ol>
-<li>Take the first paper on the left and consider that paper's number the smallest number you have found so far.</li>
-<li>If the next paper in line has a number that is smaller than that number, make that paper's number your new smallest number and continue in this way until you reach the end of the line of papers.</li>
-<li>Move the paper with the smallest number all the way to the left.</li>
-<li>Start over from the second paper in line.</li>
-<li>Keep going, finding the smallest number each time, and making that paper the rightmost paper in the sorted line of papers.</li>
+<li>ひだりのさいしょのかみをとり、そのかみのかずをこれまでにみつけたさいしょうのかずとみなそう。</li>
+<li>つらのつぎのかみがそのかずよりちーさいかずをもっているばあい、そのかみのかずをあたらしいさいしょうのかずとし、つらのおわりにとうたつするまでこのほうほうでつづけよう。</li>
+<li>さいしょうのかずをもつかみをいちばんひだりまでいどうさせよう。</li>
+<li>つらの2ばんめのかみからふたたびはじめよう。</li>
+<li>まいかいさいしょうのかずをみつけ、そのかみをそーとされたかみのつらのもっともみぎのかみにしながら、つづけよう。</li>
 </ol>
-<p><img class="ui image" src="/static/courses/csintro/arrays/selection-sort.gif" alt="Selection Sort Animation" loading="lazy" /></p>
-<h4>In MakeCode:</h4><p>To code a selection sort, the pseudocode could look like this:</p>
+<p><img class="ui image" src="/static/courses/csintro/arrays/selection-sort.gif" alt="せんたくそーと あにめーしょん" loading="lazy" /></p>
+<h4>MakeCodeでは:</h4><p>せんたくそーとをこーでぃんぐするために、ぎじこーどはつぎのようになるかもしれません:</p>
 <ol>
-<li>Find the smallest unsorted value in the array.</li>
-<li>Swap that value with the first unsorted value in the array.</li>
-<li>Repeat steps a and b while the number of unsorted items is greater than zero.</li>
+<li>はいれつでさいしょうのそーとされていないあたいをみつける。</li>
+<li>そのあたいをはいれつのさいしょのそーとされていないあたいとこうかんする。</li>
+<li>そーとされていないあいてむのかずが 0 よりおおきいかん、すてっぷ a と b をくりかえす。</li>
 </ol>
-<p>Following is an example in MakeCode:</p>
+<p>つぎは MakeCode のれいです:</p>
 <ul>
-<li>The inner loop gets smaller as the sorting algorithm runs because the number of unsorted items decreases as you go.</li>
-<li>The index that the inner loop starts at needs to change as the number of sorted items increases, which is why we have to use a separate counter (item) and compute j every time through the inner loop</li>
+<li>そーとされていないあいてむのかずがすすむにつれてげんしょうするので、うちがわのるーぷはそーとあるごりずむがじっこうされるにつれてちーさくなります</li>
+<li>うちがわのるーぷがかいしするいんでっくすは、そーとされたあいてむのかずがぞうかするにつれてへんこうするひつようがあるので、べつのかうんたー (item) をつかい、うちがわのるーぷをとうるたびに j をけいさんしなければなりません</li>
 </ul>
 <pre><code class="lang-blocks">let temp = 0
 let j = 0
@@ -1880,19 +1880,19 @@ basic.showLeds(`
     `)
 list = []
 list = [4, 2, 5, 1, 3]
-min = 1</code></pre><h3>Insertion Sort</h3><p>Follow these steps to demonstrate an insertion sort:</p>
+min = 1</code></pre><h3>挿入ソート</h3><p>そうにゅうそーとをしめすためにつぎのすてっぷにじゅうおう:</p>
 <ol>
-<li>Take the first paper on the left and consider that paper sorted.</li>
-<li>Take the next paper and compare its number to the first paper in the sorted section. If its number is greater than the first paper's, then place it to the right of the paper in the sorted section. Otherwise, place it to the left of the paper in the sorted section.</li>
-<li>Continue down the line, considering each paper in turn and then moving from left to right along the papers in the sorted section until you find the proper place for each paper to go, shifting the other papers to the right to make room.</li>
+<li>ひだりのさいしょのかみをとり、そのかみをそーとされたとみなそう。</li>
+<li>つぎのかみをとり、そのかずをそーとされたせくしょんのさいしょのかみとひかくしよう。そのかずがさいしょのかみのかずよりおおきいばあい、そーとされたせくしょんのかみのみぎにおこう。そうでなければ、そーとされたせくしょんのかみのひだりにおこう。</li>
+<li>れつをくだりつづけ、かくしをじゅんばんにかんがえ、それからそーとされたせくしょんのかみにそってひだりからみぎへいどうし、かくしがいくべきてきせつなばしょをみつけるまで、ほかのかみをみぎにずらしてばしょをつくろう。</li>
 </ol>
-<h4>In MakeCode:</h4><p>To code an insertion sort, the pseudocode could look like this:</p>
+<h4>MakeCodeでは:</h4><p>そうにゅうそーとをこーでぃんぐするために、ぎじこーどはつぎのようになるかもしれません:</p>
 <ol>
-<li>For each element in the unsorted section of the list, compare it against each element in the sorted section of the list until you find its proper place.</li>
-<li>Shift the other elements in the sorted list to the right to make room.</li>
-<li>Insert the element into its proper place in the sorted list.</li>
+<li>そーとされていないりすとのせくしょんのかくようそについて、そーとされたりすとのせくしょんのかくようそとひかくし、てきせつなばしょをみつけるまで。</li>
+<li>そーとされたりすとのほかのようそをみぎにずらしてばしょをつくる。</li>
+<li>ようそをそーとされたりすとのてきせつなばしょにそうにゅうする。</li>
 </ol>
-<p>Following is an example in MakeCode:</p>
+<p>つぎは MakeCode のれいです:</p>
 <pre><code class="lang-blocks">let j = 0
 let row = 0
 let element = 0
@@ -1942,7 +1942,7 @@ basic.showLeds(`
     `)
 list = []
 list = [4, 2, 5, 1, 3]
-j = 1</code></pre><h2>Sidebar</h2><p>In 2008, Illinois Senator Barack Obama was interviewed by Google’s CEO Eric Schmidt, who asks him a computer science interview question. Watch as the interview doesn’t go exactly as planned…</p>
+j = 1</code></pre><h2>サイドバー</h2><p>2008ねん、いりのいしゅうじょういんぎいん Barack Obama は、Google の CEO Eric Schmidt にいんたびゅーされ、こんぴゅーたーさいえんすのめんせつしつもんをされました。いんたびゅーがせいかくにけいかくとうりにはすすまないようすをみよう…</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1951,7 +1951,7 @@ j = 1</code></pre><h2>Sidebar</h2><p>In 2008, Illinois Senator Barack Obama was 
             </div>
         </div>
     </div>
-<p><a target="_blank" href="https://www.youtube.com/watch?v=k4RRi_ntQc8">Barack Obama interviewed by Eric Schmidt</a></p>
+<p><a target="_blank" href="https://www.youtube.com/watch?v=k4RRi_ntQc8">Barack Obama が Eric Schmidt にいんたびゅーされる</a></p>
 
     </div>
 

@@ -1,74 +1,74 @@
-# Introduction
+# はじめに
 
-There are several different data types used in computer programming. We have already used two of these types: 
+こんぴゅーたーぷろぐらみんぐでつかわれるでーたたいぷはいくつかあります。すでにこれらのたいぷのうち2つをつかいました: 
 
-* [String](/types/string) (for text and alphanumeric characters)  
-* [Integer](/types/number) (for integer and decimal values)
+* [もじれつ](/types/string) (てきすととえいすうじよう)  
+* [せいすう](/types/number) (せいすうとしょうすうのあたいよう)
 
-**Boolean** is another type of data. A Boolean data type has only two values: **true** or **false**. In true binary fashion, these two values can be represented by the numbers: 1 = true, and 0 = false.
+**ぶーるあたい** はべつのたいぷのでーたです。ぶーるあたいでーたたいぷは2つのあたいしかもちません: **true** か **false** です。しんの2しんすうらしく、これら2つのあたいはかずであらわせます: 1 = true、0 = false。
 
-Booleans are useful in programming for decision making, often deciding when certain functions and parts of programs should start or stop running. They’re also used in database searches.
+ぶーるあたいは、いしけっていのぷろぐらみんぐにやくたちます。おおくのばあい、とくていのかんすうやぷろぐらむのいちぶがじっこうをかいしまたはていしするじきをけっていします。でーたべーすけんさくにもつかわれます。
 
-Can you think of things in your daily life that have only two values or states? The status must always be one value or the other value.
+にちじょうせいかつで、2つのあたいやじょうたいしかもたないものをかんがえられますか? じょうたいはつねにもういっぽうのあたいでなければなりません。
 
-Examples of Booleans in daily life:
+にちじょうせいかつのなかのぶーるあたいのれい:
 
-* Lights: On or Off
-* Time: AM or PM
-* You: Asleep or Awake
-* Weather: Raining or Not Raining
-* Math: Equal to or Not Equal to
-* Game: Truth or Dare
-* Soda: Coke or Pepsi
-* At the store: Paper or Plastic? Cash or Credit? Chip or Swipe?
+* あかり: おんかおふ
+* じこく: AM か PM
+* あなた: ねむっているかおきている
+* てんき: あめがふっているかふっていない
+* すうがく: ひとしいかひとしくない
+* げーむ: しんみかちょうせん
+* そーだ: こーらかぺぷし
+* みせで: かみかぷらすちっく? げんきんかくれじっと? ちっぷかすわいぷ?
  
 
->**Note:** Arguments could be made that some of these can have more than two values. For example: At the store, you may have brought your own reusable bags or pay by check. Which of these examples best represent Booleans?
+>**めも:** これらのいちぶは2つよりおおくのあたいをもちうるとしゅちょうできます。たとえば: みせで、じぶんのさいりようかのうなふくろをもってきたかもしれませんし、こぎってでしはらうかもしれません。これらのれいのうち、ぶーるあたいをもっともよくあらわすのはどれですか?
 
-In programming, if you have worked with conditionals or loops, you have already worked with this type of logic, just like we’ve done in previous units (Unit 4: Conditionals and Unit 5: Iteration).
+ぷろぐらみんぐでは、じょうけんぶんやるーぷをつかったことがあれば、まえのゆにっとでいったように (ゆにっと4: じょうけんぶんとゆにっと5: くりかえし)、すでにこのたいぷのろんりをつかっています。
 
-* If a certain condition is true, do this; otherwise (if condition is false), do something else.
-* While a certain condition is true, do this.
+* とくていのじょうけんがしんであれば、これをおこない、そうでなければ (じょうけんがぎであれば)、なにかほかのことをおこなう。
+* とくていのじょうけんがしんであるかん、これをおこなう。
 
-## Boolean Operators: AND, OR, and NOT
+## ブール演算子: AND、OR、NOT
 
-To make working with Booleans useful for solving more complex decisions and searches, we can connect two or more Booleans into one decision statement. To do this, we use what are known as **Boolean operators.** The three most common and the ones we will use with the micro:bit are **And, Or,** and **Not.**
+ぶーるあたいをよりふくざつなけっていやけんさくのかいけつにやくたてるために、2ついじょうのぶーるあたいを1つのけっていぶんにせつぞくできます。これをおこなうには、**ぶーるえんざんし** としてしられるものをつかいます。もっともいっぱんてきな3つで、micro:bit でつかうものは **And、Or、** そして **Not** です。
 
-These operators can be used in conditionals and loops, like so:
+これらのえんざんしは、つぎのようにじょうけんぶんやるーぷでつかえます:
 
-* If condition A is true AND condition B is true
-* If condition A is true OR condition B is true
-* While event A has NOT happened
+* じょうけん A がしん AND じょうけん B がしんのばあい
+* じょうけん A がしん OR じょうけん B がしんのばあい
+* いべんと A がまだおこっていないかん
  
-Let’s look at how each of these work.
+これらのそれぞれがどのようにきのうするかをみよう。
 
 ### AND
 
-(Condition A AND Condition B): For this expression to evaluate as true, both conditions in the expression need to be true. So, if both Condition A AND Condition B are true, the expression will evaluate as (or return) true.
+(じょうけん A AND じょうけん B): このしきがしんとひょうかされるためには、しきのりょうほうのじょうけんがしんであるひつようがあります。だから、じょうけん A AND じょうけん B のりょうほうがしんであれば、しきはしんとひょうかされます (またはしんをかえします)。
 
 ### OR
 
-(Condition A OR Condition B): For this expression to evaluate as true, only one of the conditions in the expression needs to be true. If Condition A is true, the expression will return true regardless of whether Condition B is true or false. If Condition B is true, the expression will return as true regardless of whether Condition A is true or false.
+(じょうけん A OR じょうけん B): このしきがしんとひょうかされるためには、しきのじょうけんのうち1つだけがしんであればよいです。じょうけん A がしんであれば、じょうけん B がしんかぎかにかんけいなく、しきはしんをかえします。じょうけん B がしんであれば、じょうけん A がしんかぎかにかんけいなく、しきはしんをかえします。
 
 ### NOT
 
-NOT can be used when checking that a condition is false (or not true). For example:
+NOT は、じょうけんがぎ (またはしんでない) であることをちぇっくするときにつかえます。たとえば:
 
-* (NOT Condition A and Condition B) evaluates as true only if Condition A is false and Condition B is true.
-* (Condition A and NOT Condition B) evaluates as true only if Condition A is true and Condition B is false.
-* (NOT Condition A and NOT Condition B) evaluates as true only if both Condition A and Condition B are true.
+* (NOT じょうけん A and じょうけん B) は、じょうけん A がぎでじょうけん B がしんのばあいにだけしんとひょうかされます。
+* (じょうけん A and NOT じょうけん B) は、じょうけん A がしんでじょうけん B がぎのばあいにだけしんとひょうかされます。
+* (NOT じょうけん A and NOT じょうけん B) は、じょうけん A とじょうけん B のりょうほうがしんのばあいにだけしんとひょうかされます。
 
-NOT is also useful when using a loop. For example, you can use a NOT to check:
+NOT はるーぷをつかうときにもやくたちます。たとえば、NOT をつかってつぎをちぇっくできます:
 
-* While button A is NOT pressed, continue to run this code…
+* ぼたん A がおされていないかん、このこーどをじっこうしつづける…
 
->**Note:** “False” can be thought of as equivalent to “NOT true”.
+>**めも:** 「ぎ」は「しんでない」とひとしいとかんがえられます。
 
-## Sidebar material
+## サイドバーの資料
 
 ![George Boole](/static/courses/csintro/booleans/george-boole.jpg)
 
-_Image credit: Wikimedia Commons_
+_がぞうくれじっと: Wikimedia Commons_
 
-George Boole (2 November 1815 – 8 December 1864) was an English mathematician, educator, philosopher and **logician**. He worked in the fields of differential equations and algebraic **logic**, and is best known as the author of The Laws of Thought (1854) which contains **Boolean** algebra.
+George Boole (1815ねん11がつ2にち – 1864ねん12がつ8にち) は、いぎりすのすうがくしゃ、きょういくしゃ、てつがくしゃ、**ろんりがくしゃ** でした。びぶんほうていしきとだいすう **ろんり** のぶんやではたらき、**ぶーる** だいすうをふくむ The Laws of Thought (1854) のちょしゃとしてもっともよくしられています。
 

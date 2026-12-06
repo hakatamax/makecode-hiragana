@@ -1,49 +1,49 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-* Plan and design the experiments
+* じっけんをけいかくし、せっけいする
 
->What environment will the data be collected in? Does the @boardname@ need to be protected in a ziplock bag? What is the purpose of the experiment?
+>でーたはどのようなかんきょうであつめられるか? @boardname@ はじっぷろっくふくろでほごするひつようがあるか? じっけんのもくてきはなにか?
 
-* Plan and design data collection documents
+* でーたしゅうしゅうのぶんしょをけいかくし、せっけいする
 
->Program the @boardname@s. Experiment with different data collection scenarios. 
+>@boardname@ をぷろぐらむする。ことなるでーたしゅうしゅうのばめんでじっけんする。 
 
 ### ~ hint
 
-#### Direct sunlight and shade experiment
+#### ちょくしゃにっこうと かげの じっけん
 
-Watch this video about an experiment using the temperature sensor to see what effect
-a sun shade has on keeping your car cooler.
+おんどせんさーをつかって、にちよけがくるまをすずしくたもつにどのようなえいきょうがあるかを
+みるじっけんについてのびでおをみよう。
 
 https://youtu.be/pHDYsy6xyE4
 
 ### ~
 
-## Code
+## こーど
 
-This project will start with one @boardname@ and program it to use the @boardname@’s temperature sensor to collect and display the current temperature in Celsius on the @boardname@’s LED display. The data collected can be recorded manually on a paper with a pencil.
+このぷろじぇくとは、1つの @boardname@ からはじめて、@boardname@ のおんどせんさーをつかって、げんざいのおんどをせっしであつめて @boardname@ の LED ひょうじにひょうじするようぷろぐらむする。あつめたでーたは、えんぴつでかみにてできろくできる。
 
-### MakeCode programming environment
+### MakeCode ぷろぐらみんぐ かんきょう
 
-1. Open the MakeCode editor in a browser at: @homeurl@.
-2. Or download and use the [Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) app.
+1. ぶらうざーで MakeCode えでぃたーをひらこう: @homeurl@。
+2. または、[Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) あぷりをだうんろーどしてつかおう。
 
-### Temperature project 1 - LED display
+### おんど ぷろじぇくと 1 - LED ひょうじ
 
-#### on Start event
+#### さいしょだけ いべんと
 
-1. Name the project, "Temperature Collection".
-2. The ``||basic:on start||`` event will display the title and purpose of the @boardname@ in all caps, `"TEMPERATURE"`. The text is put in the ``||basic:show string||`` block (the title is put in the ``||basic:on start||`` event so when the @boardname@ is started up it will show what it is programmed to do. It is done in all CAPS because it is easier to read as it is displayed in the LED display).
+1. ぷろじぇくとに "Temperature Collection" となまえをつけよう。
+2. ``||basic:on start||`` いべんとは、@boardname@ のたいとるともくてきをすべておおもじでひょうじします。`"TEMPERATURE"`。てきすとは ``||basic:show string||`` ぶろっくにいれられます (たいとるは ``||basic:on start||`` いべんとにいれられるので、@boardname@ がきどうしたときに、それがなにをするようぷろぐらむされているかがひょうじされます。LED ひょうじでひょうじされるときによみやすいため、すべておおもじでかかれています)。
 
 ```blocks
 basic.showString("TEMPERATURE COLLECTION")
 ```
 
-#### forever event
+#### ずっと いべんと
 
-In the ``||basic:forever||`` event temperature data can be continually collected from the @boardname@’s temperature sensor. The data can be sent to the  display on the LEDs using a ``||basic:show number||`` block from the ``||basic:Basic||`` toolbox.
+``||basic:forever||`` いべんとでは、@boardname@ のおんどせんさーからおんどでーたをけいぞくてきにあつめることができる。でーたは、``||basic:Basic||`` つーるぼっくすの ``||basic:show number||`` ぶろっくをつかって、LED のひょうじにおくることができる。
 
 ```blocks
 basic.forever(() => {
@@ -51,9 +51,9 @@ basic.forever(() => {
 });
 ```
 
-As data is displayed it can then be recorded on paper for further analysis.
+でーたがひょうじされると、それをさらなるぶんせきのためにかみにきろくできる。
 
-Data can also be displayed graphically using the ``||led:plot bar graph of||`` block from the ``||led:LED||`` toolbox. 
+でーたは、``||led:LED||`` つーるぼっくすの ``||led:plot bar graph of||`` ぶろっくをつかって、ぐらふでひょうじすることもできる。 
 
 ```blocks
 basic.forever(() => {
@@ -63,13 +63,13 @@ basic.forever(() => {
 });
 ```
 
-**Variation:** Instead of using a ``||basic:forever||`` loop, the **A** and **B** buttons could be programmed to display the temperature in either Celsius or Fahrenheit.
+**ばりえーしょん:** ``||basic:forever||`` るーぷをつかうかわりに、**A** と **B** のぼたんを、せっしかかしでおんどをひょうじするようぷろぐらむすることもできます。
 
-### Temperature project 2 - MakeCode and a USB connection
+### おんど ぷろじぇくと 2 - MakeCodeと USB せつぞく
 
-MakeCode allows data to directly read serial data from your @boardname@ for data logging and other fun experiments. This allow the collection of data in real time which can be downloaded in a CSV file for additional analysis in a spreadsheet.
+MakeCode をつかうと、でーたきろくやほかのたのしいじっけんのために、@boardname@ からしりあるでーたをちょくせつよむことができる。これにより、りあるたいむででーたをあつめることができ、ひょうけいさんそふとでのついかぶんせきのために CSV ふぁいるでだうんろーどできる。
 
-With the program downloaded from MakeCode to the @boardname@ and the USB cable left connected and using the ``||serial:serial write value||`` block from the ``|serial:Serial||`` toolbox in the **Advanced** tool section.
+MakeCode から @boardname@ にだうんろーどされたぷろぐらむと、つながったままの USB けーぶるで、**こうど** つーるふしにある ``|serial:Serial||`` つーるぼっくすの ``||serial:serial write value||`` ぶろっくをつかう。
 
 ```blocks
 basic.forever(() => {
@@ -77,23 +77,23 @@ basic.forever(() => {
 });
 ```
 
-When the program is running, a purple **Show data Device** button shows up under the Simulator. By clicking on the button the data being observed can monitored and graphed in the **Show data Device** window. 
+ぷろぐらむがうごいているとき、むらさきの **でーたをでばいすにひょうじ** ぼたんがしみゅれーたーのしたにあらわれる。ぼたんをくりっくすると、かんさつされているでーたを **でーたをでばいすにひょうじ** うぃんどうでかんさつし、ぐらふかできる。 
 
-![show device button](/static/courses/ucp-science/temperature/show-device.png)
+![でばいすを みせる ぼたん](/static/courses/ucp-science/temperature/show-device.png)
 
-The graph is highlighted with the blue box. The **Download** button in the red highlighted box allows the downloading of the recorded data as a CSV file which can be opened in a spreadsheet and analyzed.
+ぐらふはあおいはこできょうちょうされている。あかくきょうちょうされたはこのなかの **だうんろーど** ぼたんは、きろくされたでーたを CSV ふぁいるとしてだうんろーどでき、それはひょうけいさんそふとでひらいてぶんせきできる。
 
-![export data](/static/courses/ucp-science/temperature/export.png)
+![でーたを えくすぽーと](/static/courses/ucp-science/temperature/export.png)
  
-### Temperature project 3 - Remote radio collecting to receiving radio displaying
+### おんど ぷろじぇくと 3 - むせんで あつめて、うけとる むせんに ひょうじ
 
-Two @boardname@s can be used to collect and record data using the radio commands. One @boardname@ can be setup remotely and the other @boardname@ can be used to observe the data. The first @boardname@ can send the data it observes to the second @boardname@ for the observer to record. To set up two @boardname@s so they can communicate over the radio they need to be on the same radio group.
+むせんこまんどをつかって、でーたをあつめてきろくするために、2つの @boardname@ をつかうことができる。1つの @boardname@ はえんかくでじゅんびでき、もう1つの @boardname@ はでーたをかんさつするのにつかえる。さいしょの @boardname@ は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの @boardname@ におくることができる。2つの @boardname@ がむせんでつうしんできるようじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。
 
-#### Radio sending code
+#### むせん そうしん こーど
 
-In the starting of the code the title is displayed, radio group `99` is setup, and the initial ``temperature`` variable is set to `0`.
+こーどのはじまりでは、たいとるがひょうじされ、むせんぐるーぷ `99` がじゅんびされ、さいしょの ``temperature`` へんすうが `0` にせっていされる。
 
-In the ``||basic:forever||`` loop the temperature is collected from the @boardname@ sensor and stored in the ``temperature``variable. The temperature is displayed on the LED display. A radio signal is sent to all @boardname@ radios in group 99. The program pauses for `1000` milliseconds and then loops again.
+``||basic:forever||`` るーぷでは、おんどは @boardname@ せんさーからあつめられ、``temperature`` へんすうにほぞんされる。おんどは LED ひょうじにひょうじされる。ぐるーぷ 99 のすべての @boardname@ むせんにむせんしんごうがおくられる。ぷろぐらむは `1000` みりびょういちじていしし、それからふたたびるーぷする。
 
 ```blocks
 let temperature = 0
@@ -107,11 +107,11 @@ basic.forever(() => {
 })
 ```
 
-#### Radio receiver code
+#### むせん うけとり こーど
 
-In the starting of the code the title is displayed, radio group `99` is setup, and the initial ``temperature`` variable is set to `0`.
+こーどのはじまりでは、たいとるがひょうじされ、むせんぐるーぷ `99` がじゅんびされ、さいしょの ``temperature`` へんすうが `0` にせっていされる。
 
-In the ``||radio:on received number||`` event, the temperature is received from sending the @boardname@ radio. The received temperature is then displayed on the LED display. This is repeated whenever a radio signal is received.
+``||radio:on received number||`` いべんとでは、おんどはおくる @boardname@ のむせんからうけとられる。うけとったおんどは、そののち LED ひょうじにひょうじされる。これは、むせんしんごうがうけとられるたびにくりかえされる。
 
 ```blocks
 let temperature = 0
@@ -122,9 +122,9 @@ radio.onReceivedNumber( function(receivedNumber) {
 })
 ```
 
-#### Radio receiver code with serial Write
+#### しりある しゅつりょくつき むせん うけとり こーど
 
-This code is the same as above but one additional line of code is added to write to the word "Celsius" and the temperature to the MakeCode app to the USB serial connection. This is the same as described in the **Project 2** section above.
+このこーどはあがとおなじだが、「Celsius」というたんごとおんどを、USB しりあるせつぞくで MakeCode あぷりにかきこむついかのこーどぎょうが1ぎょうくわえられている。これは、うえの **ぷろじぇくと 2** のふしでせつめいされたのとおなじである。
 
 ```blocks
 let temperature = 0
@@ -136,26 +136,26 @@ radio.onReceivedNumber( function(receivedNumber) {
 })
 ```
 
-## Extensions
+## はってん
 
-### Fahrenheit conversion
+### かしへの へんかん
 
-Modify the code so it returns temperature values in Fahrenheit. Formula: ``C = (F - 32) / (9/5)``.
+おんどのあたいをかしでかえすようこーどをしゅうせいしよう。しき: ``C = (F - 32) / (9/5)``。
 
-### Outdoor weather station
+### おくがいの てんき すてーしょん
 
-Use a radio connection to collect and record the outside temperature.
+むせんせつぞくをつかって、そとのおんどをあつめてきろくしよう。
 
-### Fridge or deep freeze temperature monitor
+### れいぞうこと れいとうこの おんど もにたー
 
-Use a radio connection to collect and record the outside temperature. It could be set up so it only detects and reports the temperature every minute or a few times an hour. It could be setup to sound an alarm (play a musical sound) if the temperature were to rise above a certain level.
+むせんせつぞくをつかって、そとのおんどをあつめてきろくしよう。1ふんに1かい、または1じかんにすうかいだけおんどをけんしゅつしてほうこくするようじゅんびすることもできる。おんどがあるれべるよりあがったら、けいほうをならす (おんがくのおとをさいせいする) ようじゅんびすることもできる。
 
-### Temperature at different elevations
+### ちがう たかさでの おんど
 
-Several students could use micorbits to observe the temperature at different elevations where the live at set times to see if there are patterns in temperatures at different elevations or regions.
+すうにんのせいとが micro:bit をつかって、すんでいるばしょのことなるひょうこうのおんどをきまったじこくにかんさつし、ことなるひょうこうやちいきのおんどにぱたーんがあるかみることができる。
 
 ## ~button /courses/ucp-science/temperature/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 <br/>

@@ -1,24 +1,24 @@
-# Resources
+# しりょう
 
-## CSTA Standards
+## CSTA きじゅん
 
 https://csteachers.org/k12standards
 
-### Computing Systems
+### こんぴゅーてぃんぐ しすてむ
 
-* 02 - Design projects that combine hardware and software components to collect and exchange data.
-* 03 - Systematically identify and fix problems with computing devices and their components.
+* 02 - でーたをあつめてこうかんするために、はーどうぇあとそふとうぇあのぶひんをくみあわせるぷろじぇくとをせっけいする。
+* 03 - こんぴゅーてぃんぐそうちとそのぶひんのもんだいを、たいけいてきにみつけてなおす。
 
-### Data & Analysis
+### でーたと ぶんせき
 
-* 07 - Represent data using multiple encoding schemes.
-* 08 - Collect data using computational tools and transform the data to make it more useful and reliable.
-* 09 - Refine computational models based on the data they have generated.
+* 07 - ふくすうのふごうかほうしきをつかってでーたをあらわす。
+* 08 - こんぴゅーてぃんぐつーるをつかってでーたをあつめ、そのでーたをへんかんして、よりやくたち、よりしんらいできるものにする。
+* 09 - せいせいしたでーたにもとづいて、こんぴゅーてぃんぐもでるをかいりょうする。
 
-## Other Resources
+## そのほかの しりょう
 
-* Micro:bit Accelerometer Overview – https://youtu.be/UT35ODxvmS0
-* Behind the MakeCode Hardware: Accelerometer – https://youtu.be/byngcwjO51U
-* Microbit.org Classroom Resources – https://microbit.org/teach/classroom-resources
-* MakeCode Reference Documentation – https://makecode.microbit.org/reference
-* Utah Coding Project - https://sites.google.com/view/utahcodingproject
+* Micro:bit かそくどせんさーのがいよう – https://youtu.be/UT35ODxvmS0
+* MakeCode はーどうぇあのうらがわ: かそくどせんさー – https://youtu.be/byngcwjO51U
+* Microbit.org きょうしつりそーす – https://microbit.org/teach/classroom-resources
+* MakeCode りふぁれんすぶんしょ – https://makecode.microbit.org/reference
+* ゆた・こーでぃんぐ・ぷろじぇくと - https://sites.google.com/view/utahcodingproject

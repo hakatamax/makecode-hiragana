@@ -1,50 +1,50 @@
-## Coding Activity 1: Headband charades
+## コーディング活動1: ヘッドバンドシャレード
 
-Create an array of words that can be used as part of a charades-type game.
-This activity is based on a very popular phone app created by the producers of the [Ellen DeGeneres show](https://bits.blogs.nytimes.com/2013/05/03/ellen-degeneres-iphone-game/).
+しゃれーどたいぷのげーむのいちぶとしてつかえるたんごのはいれつをさくせいしよう。
+このかつどうは、[Ellen DeGeneres しょー](https://bits.blogs.nytimes.com/2013/05/03/ellen-degeneres-iphone-game/) のぷろでゅーさーがさくせいしたとてもにんきのあるでんわあぷりにもとづいています。
 
-![Heads up game](/static/courses/csintro/arrays/headband-charades.png)
+![へっずあっぷ げーむ](/static/courses/csintro/arrays/headband-charades.png)
 
-### Set the arrayWords
+### arrayWordsを設定しよう
 
-* In Microsoft MakeCode, start a new project and name it something like **'charades'**. Either delete the 'forever' block in the coding Workspace or move it to the side, as it's not used in the activity.
-* From the Arrays Toolbox drawer, drag a **'set (text list0)'** block onto the Workspace and drop into the **'on start'** block.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、**『しゃれーど』** のようななまえをつけよう。こーでぃんぐわーくすぺーすの『ずっと』ぶろっくをさくじょするか、このかつどうではつかわないのでよこにいどうさせよう。
+* はいれつつーるぼっくすのひきだしから、**『(text list0) をせってい』** ぶろっくをわーくすぺーすにどらっぐし、**『さいしょだけ』** ぶろっくのなかにおとそう。
 
 ```blocks
 let arrayWords = ["a", "b", "c"]
 ```
 
-Notice that the array comes with three string blocks. We'll want more for our charades game.
+はいれつには3つのもじれつぶろっくがついていることにちゅういしよう。しゃれーどげーむにはもっとほしいです。
 
-* Select the **(+)** symbol at the end of the **'array of'** oval block. Add as many values (elements) as you'd like to the array block by continuing to select the **(+)**. For now, we'll add four more values for a total of six values.
+* **『はいれつ』** だえんぶろっくのおわりにある **(+)** きごうをせんたくしよう。**(+)** をせんたくしつづけることで、はいれつぶろっくにほしいだけのあたい (ようそ) をついかしよう。いまは、ごうけい6つのあたいになるよう、さらに4つのあたいをついかします。
 
 ```blocks
 let arrayWords = ["a", "b", "c", "", "", ""]
 ```
 
-* Fill each string with one word. Choose words that will be fun for a game of charades. For example:
+* かくもじれつに1つのたんごをいれよう。しゃれーどげーむにたのしいたんごをえらぼう。たとえば:
 
 ```blocks
 let arrayWords = ["cat", "guitar", "flashlight", "cupcake", "tree", "frisbee"]
 ```
 
-### Code 'on (screen up)'
+### 『(画面が上)のとき』をコーディング
 
-Now, we need a way to access one word at a time from this array of words.
+つぎに、このたんごのはいれつからいちどに1つのたんごにあくせすするほうほうがひつようです。
 
-* We can use the **'show string'** block from the Basic Toolbox drawer and the **'on screen up'** event handler from the Input Toolbox drawer (this is a dropdown menu choice of the **'on shake'** block) to tell the micro:bit to display a word when we tilt the micro:bit up.
+* きほんつーるぼっくすのひきだしの **『もじれつをひょうじ』** ぶろっくと、にゅうりょくつーるぼっくすのひきだしの **『がめんがうえのとき』** いべんとはんどらー (これは **『ふられたとき』** ぶろっくのどろっぷだうんめにゅーのせんたくしです) をつかって、micro:bit をうえにかたむけたときにたんごをひょうじするよう micro:bit につたえられます。
 
-For this version, we'll display the words one at a time in the order they were first placed into the array.
+このばーじょんでは、たんごがさいしょにはいれつにおかれたじゅんじょで、いちどに1つずつひょうじします。
 
-* We'll use the index of the array to keep track of what word to display at any given time, so you'll need to create an **'index'** variable using the Make a Variable button in the Variables Toolbox drawer.
+* はいれつのいんでっくすをつかって、にんいのじてんでひょうじするたんごをついせきするので、へんすうつーるぼっくすのひきだしのへんすうをさくせいぼたんをつかって **『index』** へんすうをさくせいするひつようがあります。
 
-Now, we need a way to access one word at a time from this array of words.
+つぎに、このたんごのはいれつからいちどに1つのたんごにあくせすするほうほうがひつようです。
 
-* We can use the **'show string'** block from the Basic Toolbox drawer, and the **'on screen up'** event handler from the Input Toolbox drawer (this is a drop-down menu choice of the **'on shake'** block) to tell the micro:bit to display a word when we tilt the micro:bit up.
+* きほんつーるぼっくすのひきだしの **『もじれつをひょうじ』** ぶろっくと、にゅうりょくつーるぼっくすのひきだしの **『がめんがうえのとき』** いべんとはんどらー (これは **『ふられたとき』** ぶろっくのどろっぷだうんめにゅーのせんたくしです) をつかって、micro:bit をうえにかたむけたときにたんごをひょうじするよう micro:bit につたえられます。
 
-For this version, we'll display the words one at a time in the order they were first placed into the array.
+このばーじょんでは、たんごがさいしょにはいれつにおかれたじゅんじょで、いちどに1つずつひょうじします。
 
-* We'll use the index of the array to keep track of what word to display at any given time, so you'll need to create an **'index'** variable using the Make a Variable button in the Variables Toolbox drawer.
+* はいれつのいんでっくすをつかって、にんいのじてんでひょうじするたんごをついせきするので、へんすうつーるぼっくすのひきだしのへんすうをさくせいぼたんをつかって **『index』** へんすうをさくせいするひつようがあります。
 
 ```block
 let arrayWords: string[] = []
@@ -54,11 +54,11 @@ input.onGesture(Gesture.ScreenUp, () => {
 })
 ```
 
-* To start the game with the index at zero, add a 'set' variable block to the 'on start' block.
-* Next, add the following:
->* An image as a placeholder for when the program has started. Since charades is a guessing game, we made one that looks like a question mark (?)
->* A countdown to the first word using show number blocks and pause blocks
->* And show the first word in the array
+* げーむをいんでっくすがぜろでかいしするために、『さいしょだけ』ぶろっくに『せってい』へんすうぶろっくをついかしよう。
+* つぎに、つぎをついかしよう:
+>* ぷろぐらむがかいししたときのぷれーすほるだーとしてのがぞう。しゃれーどはすいそくげーむなので、ぎもんふ (?) のようにみえるものをつくりました
+>* かずをひょうじぶろっくといちじていしぶろっくをつかった、さいしょのたんごまでのかうんとだうん
+>* そしてはいれつのさいしょのたんごをひょうじする
 
 ```blocks
 let index = 0
@@ -82,11 +82,11 @@ basic.showNumber(1)
 basic.showString(arrayWords[index])
 ```
 
-### Code 'on (screen down)'
+### 『(画面が下)のとき』をコーディング
 
-So far, we have a start to our game and a way to display the first word. Once that word has been guessed (or passed), we need a way to advance to the next word in the array.
+これまで、げーむのかいしとさいしょのたんごをひょうじするほうほうがあります。そのたんごがすいそくされた (またはぱすされた) ら、はいれつのつぎのたんごにすすむほうほうがひつようです。
 
-* We can do this by changing the index of the array with the **'on screen down'** event handler from the Input Toolbox drawer (this is a dropdown menu choice of the **'on shake'** block) to advance to the next word when we tilt the micro:bit down.
+* これは、にゅうりょくつーるぼっくすのひきだしの **『がめんがしたのとき』** いべんとはんどらー (これは **『ふられたとき』** ぶろっくのどろっぷだうんめにゅーのせんたくしです) ではいれつのいんでっくすをへんこうし、micro:bit をしたにかたむけたときにつぎのたんごにすすむことでおこなえます。
 
 ```block
 let index = 0
@@ -95,37 +95,37 @@ input.onGesture(Gesture.ScreenDown, () => {
 })
 ```
 
-We have a limited number of elements in our array, so to avoid an error, we need to check and make sure we are not already at the end of the array before we change the index.
+はいれつのようそのかずはかぎられているので、えらーをさけるために、いんでっくすをへんこうするまえに、すでにはいれつのおわりにいないことをちぇっくしてかくにんするひつようがあります。
 
-* Under the Arrays Toolbox drawer, drag out a **'length of'** block. The **'length of'** block returns the number of items (elements) in an array. For our array, the length of block will return the value 6. But because computer programmers start counting at zero, the index of the final (6th) element is 5.
+* はいれつつーるぼっくすのひきだしのしたから、**『ながさ』** ぶろっくをどらっぐしよう。**『ながさ』** ぶろっくは、はいれつないのあいてむ (ようそ) のかずをかえします。わたしたちのはいれつでは、ながさぶろっくはあたい 6 をかえします。しかし、こんぴゅーたーぷろぐらまーはぜろからかぞえはじめるので、さいご (6ばんめ) のようそのいんでっくすは 5 です。
 
-Some pseudocode for our algorithm logic:
+あるごりずむろんりのぎじこーどのれい:
 
-When the player places the micro:bit screen down:
+ぷれいやーが micro:bit のがめんをしたにおいたとき:
 
-* Check the current value of the index.
->* **If** the current value of the index is less than the length of the array minus one (see **array bounds** note),
->* **Then** change the value of the index by one,
->* **Else** indicate that it is the end of the game.
+* いんでっくすのげんざいのあたいをちぇっくする。
+>* **もし** いんでっくすのげんざいのあたいが、はいれつのながさから 1 をひいたものよりちーさいばあい (**はいれつのはんい** のめもをみよう)、
+>* **そのとき** いんでっくすのあたいを 1 だけへんこうする、
+>* **そうでなければ** げーむのおわりであることをしめす。
 
-#### Note: Array bounds
+#### メモ: 配列の範囲
 
-Our array has a length 6, so this will mean that as long as the current value of the index is less than 5, we will change the array by one.
+わたしたちのはいれつはながさ 6 なので、これは、いんでっくすのげんざいのあたいが 5 よりちーさいかぎり、はいれつを 1 だけへんこうすることをいみします。
 
-Using **'less than the length of the array minus one'** instead of the actual numbers for our array makes this code more flexible and easier to maintain. We can easily add more elements to our array and not have to worry about changing numbers elsewhere in the code.
+はいれつのじっさいのかずのかわりに **『はいれつのながさから 1 をひいたものよりちーさい』** をつかうことで、このこーどはよりじゅうなんでいじしやすくなります。はいれつにようそをかんたんについかでき、こーどのほかのばしょでかずをへんこうするしんぱいがありません。
 
-#### Coding 'on (screen down)', continued
+#### 『(画面が下)のとき』のコーディング、続き
 
-* From the Logic Toolbox drawer, drag out an **'if…then…else'** block onto the Workspace and drop it into the **'on screen down'** block.
-* From the Logic Toolbox drawer, drag a **'0<0'** comparison block onto the Workspace and drop it into the **'if…then'** clause replacing the default value of **'true'**.
-* From the Variables Toolbox drawer, drag an **'index'** variable block onto the Workspace and drop it into the **first slot of the comparison block.**
-* We need to check that the current index value is less than the length of the array minus one (the last index value).
->* From the Math Toolbox drawer, drag a **'0-0'** operator block onto the Workspace and drop it into the second slot of the comparison block.
->* From the Array Toolbox drawer, drag a 'length of array' block onto the Workspace and drop it into the first slot of the **'0-0'** math operator block.
->* In the **'length of array'** block, use the dropdown menu to select the **'text list'** array.
->* In the second slot of the math operator block, type 1.
->* Drag the **'change index'** block from below the **'if…then…else'** block into the 'then' clause.
->* From the Game Toolbox drawer (under the Advanced Toolbox menu), scroll down to find the **'game over'** block. Drag it onto the Workspace and drop it into the **'else'** clause.
+* ろんりつーるぼっくすのひきだしから、**『もし…なら…そうでなければ』** ぶろっくをわーくすぺーすにどらっぐし、**『がめんがしたのとき』** ぶろっくのなかにおとそう。
+* ろんりつーるぼっくすのひきだしから、**『0<0』** ひかくぶろっくをわーくすぺーすにどらっぐし、でふぉるとあたい **『true』** をおきかえて **『もし…なら』** ふしのなかにおとそう。
+* へんすうつーるぼっくすのひきだしから、**『index』** へんすうぶろっくをわーくすぺーすにどらっぐし、**ひかくぶろっくのさいしょのすろっと** におとそう。
+* いんでっくすのげんざいのあたいが、はいれつのながさから 1 をひいたもの (さいごのいんでっくすあたい) よりちーさいことをちぇっくするひつようがあります。
+>* すうがくつーるぼっくすのひきだしから、**『0-0』** えんざんしぶろっくをわーくすぺーすにどらっぐし、ひかくぶろっくの2ばんめのすろっとにおとそう。
+>* はいれつつーるぼっくすのひきだしから、『はいれつのながさ』ぶろっくをわーくすぺーすにどらっぐし、**『0-0』** すうがくえんざんしぶろっくのさいしょのすろっとにおとそう。
+>* **『はいれつのながさ』** ぶろっくで、どろっぷだうんめにゅーをつかって **『text list』** はいれつをせんたくしよう。
+>* すうがくえんざんしぶろっくの2ばんめのすろっとに、1 とにゅうりょくしよう。
+>* **『index をへんこう』** ぶろっくを **『もし…なら…そうでなければ』** ぶろっくのしたから『なら』ふしのなかにどらっぐしよう。
+>* げーむつーるぼっくすのひきだし (しょうさいつーるぼっくすめにゅーのした) から、したにすくろーるして **『げーむおーばー』** ぶろっくをみつけよう。それをわーくすぺーすにどらっぐし、**『そうでなければ』** ふしのなかにおとそう。
 
 ```blocks
 let index = 0
@@ -139,11 +139,11 @@ input.onGesture(Gesture.ScreenDown, () => {
 })
 ```
 
-### Add some polish
+### 仕上げを加える
 
-To make our game more polished, we'll add two more blocks for smoother game play.
+げーむをよりせんれんさせるために、げーむぷれいをよりすむーずにする2つのぶろっくをついかします。
 
-* In case a word is already scrolling on the screen when a player places the micro:bit screen down, we can stop this animation and clear the screen for the next word by using a **'stop animation'** block from the Led More Toolbox drawer, and a **'clear screen'** block from the Basic...More Toolbox drawer.
+* ぷれいやーが micro:bit のがめんをしたにおいたときに、たんごがすでにがめんをすくろーるしているばあい、LED そのほかつーるぼっくすのひきだしの **『あにめーしょんをていし』** ぶろっくと、きほん...そのほかつーるぼっくすのひきだしの **『がめんをけす』** ぶろっくをつかって、このあにめーしょんをていしし、つぎのたんごのためにがめんをしょうきょできます。
 
 ```blocks
 let index = 0
@@ -159,24 +159,24 @@ input.onGesture(Gesture.ScreenDown, () => {
 })
 ```
 
-## Play the game
+## ゲームを遊ぼう
 
-Download the program to the micro:bits and find someone to play it with.
-There are different ways you can play charades with our program. Following is one way you can play with a group of friends.
+ぷろぐらむを micro:bit にだうんろーどし、いっしょにあそぶにんをみつけよう。
+わたしたちのぷろぐらむでしゃれーどをあそぶほうほうはさまざまです。いかは、ゆうじんのぐるーぷとあそぶ1つのほうほうです。
 
-* With the micro:bit on and held so Player A cannot see the screen, another player starts the program to see the first word.
-* The other players act out this word charades-style for Player A to guess.
-* When Player A guesses correctly or decides to pass on this word, a player places the micro:bit screen down.
-* When ready for the next word, a player turns the micro:bit screen up. Play continues until all the words in the array have been used.
+* micro:bit がおんで、ぷれいやー A ががめんをみられないようにほじされたじょうたいで、べつのぷれいやーがぷろぐらむをかいししてさいしょのたんごをみます。
+* ほかのぷれいやーがこのたんごをしゃれーどすたいるでえんじ、ぷれいやー A がすいそくします。
+* ぷれいやー A がただしくすいそくするか、このたんごをぱすするときめたら、ぷれいやーが micro:bit のがめんをしたにおきます。
+* つぎのたんごのじゅんびができたら、ぷれいやーが micro:bit のがめんをうえにむけます。はいれつのすべてのたんごがつかわれるまでぷれいがつづきます。
  
-## Mod this!
+## これを改造しよう!
 
-* Add a headband to hold the micro:bit on the Players' foreheads (using cardboard, paper, rubber bands, etc.)
-* Add a way to keep score
-* Keep track of the number of correct guesses and passes
-* Add a time limit
+* micro:bit をぷれいやーのひたいにほじするへっどばんどをついかする (だんぼーる、かみ、わごむなどをつかって)
+* すこあをほじするほうほうをついかする
+* ただしいすいそくとぱすのかずをついせきする
+* じかんせいげんをついかする
  
-Headband Charades Complete Program (simple version - no time limit or scoring):
+へっどばんどしゃれーどかんせいぷろぐらむ (かんたんなばーじょん - じかんせいげんやすこあなし):
  
 ```blocks
 let index = 0
@@ -210,29 +210,29 @@ basic.showNumber(1)
 basic.showString(arrayWords[index])
 ```
 
-Solution link: [Headband Charades](https://makecode.microbit.org/_RMa7s7Rj9Cwv)
+かいけつりんく: [へっどばんどしゃれーど](https://makecode.microbit.org/_RMa7s7Rj9Cwv)
 
-![Random stars](/static/courses/csintro/arrays/starry-night.gif)
+![らんだむな ほし](/static/courses/csintro/arrays/starry-night.gif)
 
-## Activity: Starry starry night
+## 活動: 星空の夜
 
-In this micro:bit activity, we will create a set of random constellations on the micro:bit screen. We will use an array filled with numbers to tell us how many stars (dots) should be in each constellation.
+この micro:bit かつどうでは、micro:bit のがめんにらんだむなせいざのせっとをさくせいします。かずでうめられたはいれつをつかって、かくせいざにほし (どっと) がいくつあるべきかをつたえます。
 
-![Starry Night](/static/courses/csintro/arrays/starry-night.png)
+![ほしぞらの よる](/static/courses/csintro/arrays/starry-night.png)
 
-### Code random constellations
+### ランダムな星座をコーディング
 
-* In MakeCode, start a new project and name it something like 'Starry night'. Either delete the 'forever' block in the coding Workspace or move it to the side as it's not used in the activity.
+* MakeCode で、あたらしいぷろじぇくとをかいしし、『ほしぞらのよる』のようななまえをつけよう。こーでぃんぐわーくすぺーすの『ずっと』ぶろっくをさくじょするか、このかつどうではつかわないのでよこにいどうさせよう。
 
-Remember that the 'pick random' block in the Math Toolbox drawer will return a random value between a specified minimum and maximum value. We'll use this to plot a single dot at a random location on the screen by choosing a random number from 0 to 4 for the x axis and a random number from 0 to 4 for the y axis.
+すうがくつーるぼっくすのひきだしの『らんだむをせんたく』ぶろっくは、していされたさいしょうちとさいだいちのまのらんだむなあたいをかえすことをおぼえよう。これをつかって、x じくに 0 から 4 のらんだむなかず、y じくに 0 から 4 のらんだむなかずをせんたくし、がめんのらんだむないちに1つのどっとをぷろっとします。
 
-* From the Led Toolbox drawer, drag a **'plot'** block and connect it inside the 'on start' block. Then, from the Math Toolbox drawer, drop a **'pick random'** block into each of the x and y values and change the range in each from 0 to 4.
+* LED つーるぼっくすのひきだしから、**『ぷろっと』** ぶろっくをどらっぐし、『さいしょだけ』ぶろっくのなかにせつぞくしよう。つぎに、すうがくつーるぼっくすのひきだしから、**『らんだむをせんたく』** ぶろっくを x と y のあたいのそれぞれにおとし、それぞれのはんいを 0 から 4 にへんこうしよう。
 
 ```blocks
 led.plot(randint(0, 4), randint(0, 4))
 ```
 
-* Next, let's create a loop that will repeat the above code four times to create a constellation with four stars using the **'repeat'** block. To keep things simple, we won't check for duplicates, so it's possible you may end up with fewer than four visible stars. That's okay.
+* つぎに、**『くりかえし』** ぶろっくをつかってうえのこーどを4かいくりかえし、4つのほしをもつせいざをさくせいするるーぷをさくせいしよう。かんたんにするために、ちょうふくをちぇっくしないので、ひょうじされるほしが4つみまんになるかのうせいがあります。それでもんだいありません。
 
 ```blocks
 for (let index = 0; index <= 4; index++) {
@@ -240,19 +240,19 @@ for (let index = 0; index <= 4; index++) {
 }
 ```
 
-### Code the array
+### 配列をコーディングしよう
 
-Next, let's create an array with five numbers in it. We will loop through the array and create five separate constellations using the numbers in the array to represent the number of stars in each of the five constellations.
+つぎに、5つのかずをもつはいれつをさくせいしよう。はいれつをるーぷし、はいれつないのかずをつかって5つのせいざのそれぞれのほしのかずをあらわし、5つのべつべつのせいざをさくせいします。
 
-* From the Arrays Toolbox drawer, drag out the 'set list' block onto the Workspace and drop it into the **'on start'** block. Then, select the (+) symbol three times to add more values to the array for a total of five. Type five random numbers from 0 to 25 in your array list since there are up to 25 LEDs on the micro:bit that could be used in your constellation.
+* はいれつつーるぼっくすのひきだしから、『りすとをせってい』ぶろっくをわーくすぺーすにどらっぐし、**『さいしょだけ』** ぶろっくのなかにおとそう。つぎに、(+) きごうを3かいせんたくしてはいれつにあたいをついかし、ごうけい5つにしよう。micro:bit にはせいざにつかえる LED がさいだい25こあるので、はいれつりすとに 0 から 25 のらんだむなかずを5つにゅうりょくしよう。
 
-### Code the A button
+### Aボタンをコーディングしよう
 
-Let's activate our constellations when we press a button.
+ぼたんをおしたときにせいざをゆうこうかしよう。
 
-* From the Inputs Toolbox drawer, drag out an **'on button A pressed'** block onto the Workspace.
-* Drag the **'repeat'** loop from the **'on start'** block into the **'on button A pressed'** block. Instead of repeating 4 times, let's use the values from the array to figure out how many stars to plot on our micro:bit.
-* From the Arrays Toolbox drawer, drag a **'list get value at'** oval block onto the Workspace and drop into the **'repeat'** loop, replacing the default value of 4. When you type a 0, 1, 2, 3, or 4 into the **'get value'** block, it will plot the number of stars indicated by the value held in the specified array index.
+* にゅうりょくつーるぼっくすのひきだしから、**『ぼたん A がおされたとき』** ぶろっくをわーくすぺーすにどらっぐしよう。
+* **『くりかえし』** るーぷを **『さいしょだけ』** ぶろっくから **『ぼたん A がおされたとき』** ぶろっくのなかにどらっぐしよう。4かいくりかえすかわりに、はいれつのあたいをつかって、micro:bit にぷろっとするほしのかずをかいめいしよう。
+* はいれつつーるぼっくすのひきだしから、**『りすとのあたいをしゅとく』** だえんぶろっくをわーくすぺーすにどらっぐし、でふぉるとあたい 4 をおきかえて **『くりかえし』** るーぷのなかにおとそう。**『あたいをしゅとく』** ぶろっくに 0、1、2、3、4 のいずれかをにゅうりょくすると、していされたはいれついんでっくすにほじされたあたいでしめされるかずのほしをぷろっとします。
 
 ```block
 let list = [5, 2, 1, 3, 4]
@@ -262,18 +262,18 @@ for (let index = 0; index < list[0] - 1; index++) {
 }
 ```
 
-### Loop through the array
+### 配列をループする
 
-Now, all we need to do is iterate through the entire array and do the same thing for each of the values. Instead of manually typing in values 0, 1, 2, 3, or 4 into the 'list get value at' block, let's use a variable and another loop to automatically increment the index each time.
+つぎにひつようなのは、はいれつぜんたいをくりかえししょりし、かくちについておなじことをすることです。『りすとのあたいをしゅとく』ぶろっくにあたい 0、1、2、3、4 をしゅどうでにゅうりょくするかわりに、へんすうとべつのるーぷをつかって、まいかいいんでっくすをじどうてきにぞうかさせよう。
 
-* From the Loops Toolbox drawer, drag another **'for loop'** block onto the Workspace and drop into the **'on button A pressed'** block around the existing **'repeat'** loop.
-* From the Variables Toolbox drawer, drag an **'index'** variable block onto the Workspace and drop it into the **'list get value at'** block replacing the default 0 value.
+* るーぷつーるぼっくすのひきだしから、べつの **『for るーぷ』** ぶろっくをわーくすぺーすにどらっぐし、きぞんの **『くりかえし』** るーぷのまわりの **『ぼたん A がおされたとき』** ぶろっくのなかにおとそう。
+* へんすうつーるぼっくすのひきだしから、**『index』** へんすうぶろっくをわーくすぺーすにどらっぐし、でふぉるとの 0 あたいをおきかえて **『りすとのあたいをしゅとく』** ぶろっくのなかにおとそう。
 
-### Test in the simulator
+### シミュレーターでテストしよう
 
-* Notice that if you try this in the simulator, all the stars will be plotted at once because the loops run too fast for us to see. So, we'll need to add a 'pause' block and a 'clear screen' block between each constellation.
+* しみゅれーたーでこれをためすと、るーぷがはやすぎてみえないので、すべてのほしがいちどにぷろっとされることにちゅういしよう。だから、かくせいざのまに『いちじていし』ぶろっくと『がめんをけす』ぶろっくをついかするひつようがあります。
 
-Here is the complete program.
+かんせいしたぷろぐらむはこちらです。
 
 ```blocks
 let list: number[] = []
@@ -289,22 +289,22 @@ input.onButtonPressed(Button.A, () => {
 list = [5, 2, 1, 3, 4]
 ```
 
-Solution link: [Starry Night](https://makecode.microbit.org/_fJMWJPFoK8sH)
+かいけつりんく: [ほしぞらのよる](https://makecode.microbit.org/_fJMWJPFoK8sH)
 
-## Coding Activity 3:Traversing an array
+## コーディング活動3: 配列をたどる
 
-Traversing an array means proceeding through the elements of the array in sequence. You may have noticed that there is a special loop in the Loops Toolbox drawer called **'for element value of list'.** This loop automatically loops through each element of your array in turn to “traverse” through the array.
+はいれつをそうさすることは、はいれつのようそをじゅんばんにすすむことをいみします。るーぷつーるぼっくすのひきだしには、**『りすとのようそのあたいのための for』** とよばれるとくべつなるーぷがあることにきづいたかもしれません。このるーぷは、はいれつのかくようそをじゅんばんにじどうてきにるーぷし、はいれつを「そうさ」します。
 
 ```block
 let list: number[] = []
 for (let value of list) {}
 ```
 
-* In Microsoft MakeCode, start a new project and name it something like **'traversing arrays'.** Either delete the 'forever' block in the coding Workspace or move it to the side as it's not used in the activity.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、**『はいれつのそうさ』** のようななまえをつけよう。こーでぃんぐわーくすぺーすの『ずっと』ぶろっくをさくじょするか、このかつどうではつかわないのでよこにいどうさせよう。
 
-### Complete code
+### 完成したコード
 
-The following code is useful for displaying the values of the elements in your array:
+つぎのこーどは、はいれつのようそのあたいをひょうじするのにやくたちます:
 
 ```blocks
 let list = [5, 2, 1, 3, 4]
@@ -317,20 +317,20 @@ input.onButtonPressed(Button.B, () => {
 })
 ```
 
-Solution link: [Fruit Array 2](https://makecode.microbit.org/_3draPYDEjWkj)
+かいけつりんく: [くだものはいれつ 2](https://makecode.microbit.org/_3draPYDEjWkj)
 
-## Knowledge Check
+## 知識チェック
 
-**Questions:**
+**しつもん:**
 
-1. How would you define the following terms? Array length, array sort, array index, array type
-2. How are arrays different from variables?
-3. Where do you find the Array blocks in MakeCode?
-4. To create an array in MakeCode, what do you need to assign it to?
+1. つぎのようごをどのようにていぎしますか? はいれつのながさ、はいれつのそーと、はいれつのいんでっくす、はいれつのたいぷ
+2. はいれつはへんすうとどのようにことなりますか?
+3. MakeCode のどこにはいれつぶろっくがありますか?
+4. MakeCode ではいれつをさくせいするには、なににわりあてるひつようがありますか?
 
-**Answers:**
+**こたえ:**
 
-1. **Array length**: The total number of items in the collection; **Array sort**: How you could order items in the collection (for example: date, price, name, color, and so on). Three common types of array sorts are: bubble, selection, and insertion; **Array index**: A unique address or location in the collection, e.g., page number in an album, shelf on a bookcase, etc.; **Array type**: The type of item being stored in the collection, e.g., comics, $1 coins, Pokémon cards, numbers, strings, etc.
-2. Variables are used to store a single value; An array can be used to store many values in one place; The information contained in an array is all similar; You can think of arrays like a list of items—like a row of mailboxes or a train of container boxes.
-3. The Array blocks are found under the Advanced Toolbox menu in the Arrays category.
-4. A variable
+1. **はいれつのながさ**: これくしょんないのあいてむのそうすう; **はいれつのそーと**: これくしょんないのあいてむをじゅんじょづけるほうほう (れい: ひづけ、かかく、なまえ、いろなど)。はいれつそーとのいっぱんてきな3つのたいぷは: ばぶる、せんたく、そうにゅう; **はいれつのいんでっくす**: これくしょんないのゆにーくなあどれすやばしょ。れい: あるばむのぺーじばんごう、ほんだなのたななど; **はいれつのたいぷ**: これくしょんにほぞんされているあいてむのたいぷ。れい: まんが、1どるこいん、ぽけもんかーど、かず、もじれつなど。
+2. へんすうはたんいつのあたいをほぞんするためにつかわれます。はいれつは1つのばしょにおおくのあたいをほぞんするためにつかえます。はいれつにふくまれるじょうほうはすべてにています。はいれつは、ゆうびんうけのれつやこんてなぼっくすのれっしゃのような、あいてむのりすととかんがえられます。
+3. はいれつぶろっくは、しょうさいつーるぼっくすめにゅーのしたのはいれつかてごりにあります。
+4. へんすう

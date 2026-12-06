@@ -1,27 +1,27 @@
-# Introduction
+# はじめに
 
-Computer programs are instructions telling the computer how to process input and deliver output. An important part of programming is telling the computer WHEN to perform a certain task. For this, we use something called **conditionals**. Conditionals get their name because a certain condition or rule must be met in order for an action to be carried out.
+こんぴゅーたーぷろぐらむは、こんぴゅーたーににゅうりょくをしょりししゅつりょくをとどけるほうほうをつたえるしじです。ぷろぐらみんぐのじゅうようなぶぶんは、こんぴゅーたーにいつとくていのたすくをじっこうするかをつたえることです。このために、**じょうけんぶん** とよばれるものをつかいます。じょうけんぶんのなまえは、あくしょんがじっこうされるためにはとくていのじょうけんやきそくがみたされなければならないことにゆらいします。
 
-Fortunately, people use conditionals all the time in their daily lives!
+さいわいなことに、ひとびとはにちじょうせいかつでいつもじょうけんぶんをつかっています!
 
-Have you ever heard your parents say:
+おやがこういうのをきいたことがありますか:
 
-* "If you clean your room, you can go out with your friends."
-* "If your homework is done, you can play video games."
-* "If you do your chores all week, you get your allowance, else you are grounded."
+* 「へやをそうじしたら、ともだちとでかけていいよ。」
+* 「しゅくだいがおわったら、びでおげーむをしていいよ。」
+* 「1しゅうかんずっとかじをしたら、おこづかいがもらえる。そうでなければ、がいしゅつきんしだよ。」
 
-These are all conditionals! Conditionals follow the format of IF this, THEN that.
+これらはすべてじょうけんぶんです! じょうけんぶんは、もしこれなら、そのときあれ、というけいしきにしたがいます。
 
-**IF** (condition is met), **THEN** (action performed)
+**もし** (じょうけんがみたされたら)、**そのとき** (あくしょんがじっこうされる)
 
-Try to think of a few conditionals from your own life. Once you've gotten the hang of it, add the ELSE portion of a conditional.
+じぶんのせいかつからじょうけんぶんをいくつかかんがえてみよう。なれてきたら、じょうけんぶんのそうでなければのぶぶんをついかしよう。
 
-**IF** (condition is met), **THEN** (action performed), **ELSE** (different action performed)
+**もし** (じょうけんがみたされたら)、**そのとき** (あくしょんがじっこうされる)、**そうでなければ** (べつのあくしょんがじっこうされる)
 
-Example:
+れい:
 
-* **IF** it is snowing, **THEN** wear boots, **ELSE** wear shoes.
+* **もし** ゆきがふっていたら、**そのとき** ぶーつをはく、**そうでなければ** くつをはく。
 
-The ELSE portion makes sure that a different action is performed in either case. Without the ELSE action, you might end up barefoot!
+そうでなければのぶぶんは、どちらのばあいでもべつのあくしょんがじっこうされることをほしょうします。そうでなければのあくしょんがなければ、はだしになってしまうかもしれません!
 
-![If-Then workflow](/static/courses/csintro/conditionals/flowchart.PNG)
+![もし〜ならの わーくふろー](/static/courses/csintro/conditionals/flowchart.PNG)

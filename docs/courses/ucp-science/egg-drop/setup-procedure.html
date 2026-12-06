@@ -1694,31 +1694,31 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ul>
-<li>Review Newton’s Laws of Motion and make some predictions about what will happen if you drop objects with different mass and acceleration.</li>
-<li>Create hypotheses around what types of designs might minimize force of collision.</li>
-<li>Group students to begin work on egg carriers.</li>
-<li>Code the micro:bit and perform a series of tests dropping the micro:bit in the carriers from a height.</li>
-<li>Once the test results are successful, insert the egg into the carriers and drop from a height.</li>
-<li>Debrief on the results - which carriers were the most successful? Why?</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ul>
+<li>にゅーとんのうんどうのほうそくをみなおして、ことなるしつりょうとかそくどのぶったいをおとしたらなにがおこるかよそくしよう。</li>
+<li>どのようなせっけいがしょうとつのちからをいちばんちーさくできるかについて、かせつをたてよう。</li>
+<li>せいとをぐるーぷにわけて、たまごきゃりあのさぎょうをはじめよう。</li>
+<li>micro:bit をこーどして、きゃりあのなかの micro:bit をたかさからおとすてすとをいちれんおこなおう。</li>
+<li>てすとけっかがせいこうしたら、たまごをきゃりあにいれて、たかさからおとそう。</li>
+<li>けっかについてふりかえろう - どのきゃりあがいちばんせいこうしたか? なぜか?</li>
 </ul>
-<h2>Code</h2><p>This project will use the micro:bit to test the force of collision.</p>
+<h2>こーど</h2><p>このぷろじぇくとは、しょうとつのちからをてすとするために micro:bit をつかう。</p>
 <ul>
-<li>From the <code>||input:Input||</code> Toolbox drawer, drag an <code>||input:on shake||</code> block to the workspace</li>
-<li>Use the drop-down menu to select 8g. This block will detect when a force 8g or greater is exerted on the micro:bit.</li>
+<li><code>||input:Input||</code> つーるぼっくすのひきだしから、<code>||input:on shake||</code> ぶろっくをわーくすぺーすにどらっぐしよう</li>
+<li>どろっぷだうんめにゅーをつかって 8g をえらぼう。このぶろっくは、micro:bit に 8g いじょうのちからがくわわったときをけんしゅつします。</li>
 </ul>
 <pre><code class="lang-blocks">input.onGesture(Gesture.EightG, function () {
 
 })</code></pre>
     <div class="ui info message">
         <div class="content">
-            <h4>Gravitational Force</h4><p>The g-force or gravitational force is a measure of gravitational force where an object at rest on the Earth's surface is subject to 1 g of force. So, 8g = 8 times the normal gravitational force exerted on an object.</p>
+            <h4>じゅうりょく</h4><p>g のちから、つまりじゅうりょくは、ちきゅうのひょうめんでせいししているぶったいが 1 g のちからをうけるじゅうりょくのしゃくどである。つまり、8g = つうじょうの、ぶったいにおよぼされるじゅうりょくの8ばいである。</p>
 
         </div>
     </div>
 <ul>
-<li>From the <code>||basic:Basic||</code> Toolbox drawer, drag a <code>||basic:show leds||</code> block and drop it into the <code>||input:on 8g||</code> block.</li>
-<li>Draw an X or other symbol to indicate that the micro:bit has experienced 8g of force.</li>
+<li><code>||basic:Basic||</code> つーるぼっくすのひきだしから、<code>||basic:show leds||</code> ぶろっくをどらっぐして、<code>||input:on 8g||</code> ぶろっくのなかにおとそう。</li>
+<li>micro:bit が 8g のちからをけいけんしたことをしめすために、X やほかのきごうをえがこう。</li>
 </ul>
 <pre><code class="lang-blocks">input.onGesture(Gesture.EightG, function () {
 basic.showLeds(`
@@ -1728,14 +1728,14 @@ basic.showLeds(`
 . # . # .
 # . . . #
 `)
-})</code></pre><p>Now let’s add some code to reset our experiment.</p>
+})</code></pre><p>こんどは、じっけんをりせっとするこーどをくわえよう。</p>
 <ul>
-<li>From the <code>||input:Input||</code> Toolbox drawer, drag an <code>||input:on button pressed||</code> block to the workspace.</li>
+<li><code>||input:Input||</code> つーるぼっくすのひきだしから、<code>||input:on button pressed||</code> ぶろっくをわーくすぺーすにどらっぐしよう。</li>
 </ul>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
 
 })</code></pre><ul>
-<li>From the <code>||basic:Basic||</code> Toolbox drawer, drag a <code>||basic:clear screen||</code> block and drop it into the <code>||input:on button pressed||</code> block.</li>
+<li><code>||basic:Basic||</code> つーるぼっくすのひきだしから、<code>||basic:clear screen||</code> ぶろっくをどらっぐして、<code>||input:on button pressed||</code> ぶろっくのなかにおとそう。</li>
 </ul>
 <pre><code class="lang-blocks">input.onGesture(Gesture.EightG, function () {
 basic.showLeds(`
@@ -1748,19 +1748,19 @@ basic.showLeds(`
 })
 input.onButtonPressed(Button.A, function () {
 basic.clearScreen()
-})</code></pre><p>Sample code file: <a target="_blank" href="https://makecode.microbit.org/_L96ELqWtrV65">https://makecode.microbit.org/_L96ELqWtrV65</a></p>
-<p>Download the code onto the micro:bit, and then connect the micro:bit to a battery pack.</p>
-<h2>Conducting the Experiment</h2><p>After coding the micro:bit and constructing the egg drop carriers, take turns testing dropping the micro:bit in the carriers from a height. Do the micro:bit lights turn on? If so, that means the force exerted on the micro:bit was at least 8g – a good indication that the egg most likely will break on impact. Continue refining the egg drop carriers until no micro:bit lights turn on when dropped. Then test with an egg!</p>
-<h2>Debrief</h2><p>Discuss the results of the experiment:</p>
+})</code></pre><p>さんぷるこーどふぁいる: <a target="_blank" href="https://makecode.microbit.org/_L96ELqWtrV65">https://makecode.microbit.org/_L96ELqWtrV65</a></p>
+<p>こーどを micro:bit にだうんろーどして、それから micro:bit をでんちぱっくにつなごう。</p>
+<h2>じっけんを おこなう</h2><p>micro:bit をこーどしてたまごおとしきゃりあをくみたてたのち、こうたいできゃりあのなかの micro:bit をたかさからおとすてすとをしよう。micro:bit のらいとはつくか? もしつくなら、それは micro:bit にかかったちからがすくなくとも 8g だったといういみで、たまごがしょうげきでわれるかのうせいがたかいというよいしひょうだ。おとしても micro:bit のらいとがつかなくなるまで、たまごおとしきゃりあをかいりょうしつづけよう。それからたまごでてすとしよう!</p>
+<h2>ふりかえり</h2><p>じっけんのけっかについてはなしあおう:</p>
 <ul>
-<li>Which egg carriers were successful? Which were not?</li>
-<li>Are there patterns you can identify between the carrier designs?</li>
-<li>Were the micro:bit test results a good indication of whether the egg would break or not?</li>
-<li>How might you find out exactly how much g-force would need to be exerted to break the egg?</li>
-<li>Thinking about Newton’s Laws of Motion, what principles can you deduce about how to minimize the force of impact?</li>
+<li>どのたまごきゃりあがせいこうしたか? どれがせいこうしなかったか?</li>
+<li>きゃりあのせっけいのまにみつけられるぱたーんはあるか?</li>
+<li>micro:bit のてすとけっかは、たまごがわれるかどうかのよいしひょうだったか?</li>
+<li>たまごをわるのにどれだけの g のちからがひつようかを、せいかくにしるにはどうすればよいか?</li>
+<li>にゅーとんのうんどうのほうそくについてかんがえると、しょうげきのちからをいちばんちーさくするほうほうについて、どのようなげんりをみちびきだせるか?</li>
 </ul>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/egg-drop/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/egg-drop/resources.html"><p>つぎ: しりょう</p>
 </a>
 
     </div>

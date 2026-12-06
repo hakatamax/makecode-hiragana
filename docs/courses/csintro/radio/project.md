@@ -1,37 +1,37 @@
-# Project: Radio project
+# プロジェクト: 無線プロジェクト
 
-For this project, you'll be coding two micro:bits and making use of the Radio blocks to send and receive data between them. Some projects may even have two separate programs: One that receives data, and one that sends data.
+このぷろじぇくとでは、2つの micro:bit をこーでぃんぐし、むせんぶろっくをつかってそのかんででーたをそうじゅしんします。いちぶのぷろじぇくとでは、2つのべつべつのぷろぐらむがあるばあいもあります: 1つはでーたをうけとり、もう1つはでーたをそうしんします。
 
-## Project Ideas
+## プロジェクトのアイデア
 
-### Stop, thief!
-Design an alarm system for your bedroom that alerts you with a screen animation when someone opens your door. You can mount one micro:bit on your door and use the accelerometer to send a signal over the radio when it is being moved.
+### 止まれ、泥棒!
+だれかがどあをひらけたときにがめんあにめーしょんでしらせる、しんしつようのけいほうしすてむをせっけいしよう。1つの micro:bit をどあにとりつけ、かそくどせんさーをつかって、うごかされているときにむせんでしんごうをそうしんできます。
 
-### Interactive art
-Create a piece of interactive artwork that receives something as input over the radio from another micro:bit, and displays something based on that as output. 
+### インタラクティブアート
+べつの micro:bit からむせんでにゅうりょくとしてなにかをうけとり、それにもとづいてなにかをひょうじするいんたらくてぃぶなげいじゅつさくひんをさくせいしよう。 
 
-### 3-Note keyboard
-This is a simple three-note keyboard that uses wooden paint stirrers and copper tape to make a connection to each of the three pins on the micro:bit.
+### 3音キーボード
+これは、もくせいのかいがかきまぜぼうとどうてーぷをつかって micro:bit の3つのぴんのそれぞれにせつぞくする、かんたんな3おときーぼーどです。
 
-![Keyboard with copper tape](/static/courses/csintro/radio/keyboard-copper-tape.png)
+![どうてーぷつき きーぼーど](/static/courses/csintro/radio/keyboard-copper-tape.png)
 _Keyboard with copper tape connections_
  
-When a key is pressed, it sends a number over the radio to a second micro:bit that plays the appropriate tone. This allows you to use each of the three pins on the first micro:bit to play a different tone.
+きーがおされると、むせんでかずを2ばんめの micro:bit にそうしんし、てきせつなおとをならします。これにより、さいしょの micro:bit の3つのぴんのそれぞれをつかってことなるおとをならせます。
 
-![Second micro:bit that plays notes](/static/courses/csintro/radio/microbit-number-two.png)
+![おんぷを ならす 2つめの micro:bit](/static/courses/csintro/radio/microbit-number-two.png)
 _Second micro:bit that plays the notes_
 
 ### ~ hint
 
-#### Bonus
+#### ボーナス
 
-This project uses touch pin inputs. See how the micro:bit detects a press at a pin or on something connected to a pin in this video:
+このぷろじぇくとはたっちぴんにゅうりょくをつかいます。micro:bit がぴんやぴんにせつぞくされたものへのおうかをどのようにけんしゅつするかを、このびでおでみよう:
 
 https://www.youtube.com/watch?v=GEpZrvbsO7o
 
 ### ~
 
-#### 3-Note keyboard program
+#### 3音キーボードプログラム
 
 ```blocks
 let sound = 0
@@ -96,23 +96,23 @@ basic.showLeds(`
 basic.clearScreen()
 ```
 
-Solution link: [makecode.microbit.org/_iXKbWu8f2H60]()
+かいけつりんく: [makecode.microbit.org/_iXKbWu8f2H60]()
 
-### Radio tennis
-In this project, the tennis racquets alternate displaying a ball on the micro:bit LED screen.  When you swing the racquet, the ball disappears from one micro:bit display and shows up on the other micro:bit's display.
+### 無線テニス
+このぷろじぇくとでは、てにすらけっとが micro:bit の LED がめんにぼーるをこうごにひょうじします。らけっとをふると、ぼーるが1つの micro:bit のがめんからきえ、もう1つの micro:bit のがめんにあらわれます。
 
-![Radio tennis racquets](/static/courses/csintro/radio/radio-tennis-racquets.jpg)
+![むせん てにすの らけっと](/static/courses/csintro/radio/radio-tennis-racquets.jpg)
 _Radio Tennis racquets (made from cardboard)_
 
-## Reflection
+## 振り返り
 
-Write a short reflection of about 150–300 words, addressing the following points:
+やく150〜300ごのみじかいふりかえりをかき、つぎのてんにこたえよう:
 
-* What kind of project did you do? How did you decide what to pick?
-* How does your project use radio communication?
-* Are there separate programs for the Sender and the Receiver micro:bits? Or one program for both?
-* Describe something in your project that you are proud of.
-* Describe a difficult point in the process of designing this program and explain how you resolved it.
-* What feedback did your testers give you? How did that help you improve your design?
-* How would you improve your project, given more time?
-* Publish your MakeCode program and include the link.
+* どのようなぷろじぇくとをおこないましたか? なにをえらぶかをどのようにきめましたか?
+* ぷろじぇくとはむせんつうしんをどのようにつかっていますか?
+* そうしんがわとじゅしんがわの micro:bit ようのべつべつのぷろぐらむがありますか? それともりょうほうに1つのぷろぐらむですか?
+* ぷろじぇくとでほこりにおもうことをせつめいしよう。
+* このぷろぐらむのせっけいかていでこんなんだったてんをせつめいし、どのようにかいけつしたかをせつめいしよう。
+* てすたーはどんなふぃーどばっくをあたえてくれましたか? それはせっけいのかいぜんにどのようにやくたちましたか?
+* もっとじかんがあったら、ぷろじぇくとをどのようにかいぜんしますか?
+* MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。

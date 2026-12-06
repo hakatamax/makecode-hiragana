@@ -1,39 +1,39 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-### Soil, Moisture, Ecosystems, Electricity, and Analog vs Digital
+### つち、すいぶん、せいたいけい、でんき、あなろぐと でじたる
 
-Water also moves through the living organisms. Plants soak up large amounts of water through their roots. The water then moves up the plant and evaporates from the leaves in a process called transpiration. Another name for transpiration is evapotranspiration. The process of transpiration, like evaporation, returns water back into the atmosphere ([ck12.org - Processes of the Water Cycle](https://www.ck12.org/book/CK-12-Earth-Science-Concepts-For-Middle-School/section/6.3/)). This project uses electricity to measure how dry soil has become because of evaporation and transpiration.
+みずは、いきているせいぶつのなかもうごく。しょくぶつはねをとうしてたいりょうのみずをすいあげる。みずはそののち、しょくぶつをうえにうごいて、じょうさんとよばれるかていではからじょうはつする。じょうさんのべつのなまえは、じょうはつさんである。じょうさんのかていは、じょうはつのように、みずをたいきにもどす ([ck12.org - すいじゅんかんのかてい](https://www.ck12.org/book/CK-12-Earth-Science-Concepts-For-Middle-School/section/6.3/))。このプロジェクトは、蒸発と蒸散のために土がどれだけ乾いたかを測るのに電気を使う。
 
-![Moisture meter testing soil](/static/courses/ucp-science/soil-moisture/moisture-meter-plant.jpg)
+![つちを てすとする すいぶんけい](/static/courses/ucp-science/soil-moisture/moisture-meter-plant.jpg)
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting data, analyzing data, and reporting results using [MakeCode’s](https://makecode.com) block programming and a [micro:bit](http://microbit.org) with its sensors.
+せいとに、[MakeCode の](https://makecode.com) ぶろっくぷろぐらみんぐと、そのせんさーつきの [micro:bit](http://microbit.org) をつかって、こーでぃんぐ、でーたしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a micro:bit using MakeCode.
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、MakeCode をつかって micro:bit にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* create experiments to collect data using microbits and reading the voltage on pin(0). 
-* setup different experiments to observe the moisture in soil.
-* analyze the data collected.
-* report on the experiment and the data collected.  
+* micro:bit をつかって、ぴん(0) のでんあつをよんででーたをあつめるじっけんをつくる。 
+* つちのすいぶんをかんさつすることなるじっけんをじゅんびする。
+* あつめたでーたをぶんせきする。
+* じっけんとあつめたでーたについてほうこくする。  
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 1 @boardname@ with batteries connected
-* Wires to make or connect to soil probes
-* Spreadsheet for data analysis
-* Word processor for reporting results
+* でんちがつながった @boardname@ 1つ
+* つちのぷろーぶをつくる、またはつなぐためのわいやー
+* でーたぶんせきのためのひょうけいさんそふと
+* けっかをほうこくするためのわーぷろそふと
 
 ## ~button /courses/ucp-science/soil-moisture/setup-procedure
-NEXT: Setup and Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

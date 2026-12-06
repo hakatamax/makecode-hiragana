@@ -1,26 +1,26 @@
-# Logic explorer
+# ろんり えくすぷろーらー
 
-As a way to see how the basic logical operators work, we'll make a program to test them with all their possible input values.
+きほんのろんりえんざんこがどのようにはたらくかをみるほうほうとして、すべてのかのうなにゅうりょくちでえんざんしをてすとするぷろぐらむをつくります。
 
-## Inputs and output
+## にゅうりょくと しゅつりょく
 
-Make an ``||arrays:array||`` called ``||variables:inputs||`` with two values, ``false`` and ``true``, as logical inputs. Add another variable ``||variables:Q||`` to receive the resulting value of a logical expression as output.
+ろんりにゅうりょくとして ``false`` と ``true`` の2つのあたいをもつ、``||variables:inputs||`` というなまえの ``||arrays:array||`` をつくろう。ろんりしきのけっかのあたいをうけとるしゅつりょくとして、もう1つのへんすう ``||variables:Q||`` をくわえよう。
 
 ```blocks
 let inputs = [false, true]
 let Q = false
 ```
 
-## Single input loop
+## 1つの にゅうりょくの るーぷ
 
-To start with, we'll make a single input test for the variable ``||variables:A||``. The output, in variable ``||variables:Q||``, for the logical operator test will display an icon on the LEDs. A ``true`` value shows a ``t-shirt`` and ``false`` will show a ``small diamond``.
+まず、へんすう ``||variables:A||`` のたんいつにゅうりょくてすとをつくります。ろんりえんざんこてすとのしゅつりょくは、へんすう ``||variables:Q||`` のなかにあり、LED にあいこんをひょうじします。``true`` のあたいは ``t-shirt`` をひょうじし、``false`` は ``small diamond`` をひょうじします。
 
-1. Get a ``||loops:for element||`` loop and put it in the ``||loops:on start||``. Rename the ``||variables:index||`` variable to ``||variables:A||`` and switch the ``||variables:list||`` variable to ``||variables:inputs||``.
-2. Pull a ``||variables:set Q to||`` block into the ``||loops:for element||`` loop and set the value to ``||logic:false||``.
-3. Go find the ``||logic:if then else||`` and put in below the ``||variables:set Q to||``. Pick up a ``||variables:Q||`` from the ``||variables:VARIABLES||`` Toolbox drawer and drop it onto the ``||logic:false||`` to replace it.
-4. Move a ``||basic:show icon||`` inside the ``||logic:if then||`` section and change the image to a ``t-shirt``. This is our image for a ``true`` output.
-5. Move a ``||basic:show icon||`` inside the ``||logic:else||`` section and change the image to a ``small diamond``. This is our image for a ``false`` output.
-6. Just below the ``||logic:if then else||``, put in a ``||loops:pause||``, a ``||basic:clear screen||``, and another ``||basic:pause||`` block. Set the time for each ``||basic:pause||`` to ``500``.
+1. ``||loops:for element||`` るーぷをてにいれて ``||loops:on start||`` のなかにいれよう。``||variables:index||`` へんすうのなまえを ``||variables:A||`` にかえて、``||variables:list||`` へんすうを ``||variables:inputs||`` にきりかえよう。
+2. ``||variables:set Q to||`` ぶろっくを ``||loops:for element||`` るーぷのなかにひきいれて、あたいを ``||logic:false||`` にせっていしよう。
+3. ``||logic:if then else||`` をみつけて、``||variables:set Q to||`` のしたにいれよう。``||variables:VARIABLES||`` つーるぼっくすのひきだしから ``||variables:Q||`` をひろって、``||logic:false||`` のうえにおとしておきかえよう。
+4. ``||basic:show icon||`` を ``||logic:if then||`` のぶぶんのなかにうごかして、がぞうを ``t-shirt`` にかえよう。これが ``true`` しゅつりょくのためのがぞうだ。
+5. ``||basic:show icon||`` を ``||logic:else||`` のぶぶんのなかにうごかして、がぞうを ``small diamond`` にかえよう。これが ``false`` しゅつりょくのためのがぞうだ。
+6. ``||logic:if then else||`` のすぐしたに、``||loops:pause||`` と ``||basic:clear screen||`` と、もう1つの ``||basic:pause||`` ぶろっくをいれよう。かく ``||basic:pause||`` のじかんを ``500`` にせっていしよう。
 
 ```blocks
 let inputs = [false, true]
@@ -38,49 +38,49 @@ for (let A of inputs) {
 }
 ```
 
-## Identity test
+## こうとう てすと
 
-The identity test is simple. It just makes the output have the same logical value as the input. Set the ``||variables:Q||`` output variable to the ``||variables:A||`` variable.
+こうとうてすとはかんたんです。しゅつりょくがにゅうりょくとおなじろんりちをもつようにするだけです。``||variables:Q||`` しゅつりょくへんすうを ``||variables:A||`` へんすうにせっていしよう。
 
 ```block
 let A = false
 let Q = A
 ```
 
-### Identity truth table
+### こうとう しんりひょう
 
-For the Identity test, these output values will show for the inputs:
+こうとうてすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:
 
 A | Q = A
 -|-
 **false** | ``[basic.showIcon(IconNames.SmallDiamond)]``
 **true** | ``[basic.showIcon(IconNames.TShirt)]``
 
-## NOT test
+## NOT てすと
 
-Negation, or inversion, makes the output have the opposite value of the input. So, the output value is NOT the same as the input. Since there are only two possible values, the output is the other value that is NOT the input.
+ひてい、つまりはんてんは、しゅつりょくがにゅうりょくとはんたいのあたいをもつようにします。つまり、しゅつりょくちはにゅうりょくとおなじでは NOT ありません。かのうなあたいは2つしかないので、しゅつりょくはにゅうりょくでは NOT もういっぽうのあたいです。
 
-Replace the ``||logic:false||`` in the ``||variables:Q||`` equation with a ``||logic:not||`` operator. Pull the ``||variables:A||`` variable down from the ``||loops:for element||`` loop and drop it inside the ``||logic:not||`` operator.
+``||variables:Q||`` のしきのなかの ``||logic:false||`` を ``||logic:not||`` えんざんしでおきかえよう。``||loops:for element||`` るーぷから ``||variables:A||`` へんすうをひいてきて、``||logic:not||`` えんざんしのなかにおとそう。
 
 ```block
 let A = false
 let Q = !A
 ```
 
-### NOT truth table
+### NOT しんりひょう
 
-For the NOT test, these output values will show for the inputs:
+NOT てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:
 
 A | ~A
 -|-
 **false** | ``[basic.showIcon(IconNames.TShirt)]``
 **true** | ``[basic.showIcon(IconNames.SmallDiamond)]``
 
-## Two input loop
+## 2つの にゅうりょくの るーぷ
 
-For the rest of the operator tests, we need to have another input variable. This variable comes from a second ``||loops:for element||`` loop. With one input variable there was just two possible input values. Adding a second input variable increases the number of possible input combinations by two times. Now there will be 4 different input possibilities. This will result in the truth tables having 4 rows for the operator tests.
+のこりのえんざんしてすとでは、もう1つのにゅうりょくへんすうがひつようです。このへんすうは、2ばんめの ``||loops:for element||`` るーぷからきます。にゅうりょくへんすうが1つのときは、かのうなにゅうりょくちは2つだけでした。2ばんめのにゅうりょくへんすうをくわえると、にゅうりょくのくみあわせのかずは2ばいにふえます。こんどは4つのことなるにゅうりょくのかのうせいができます。そのけっか、えんざんしてすとのしんりあたいひょうは4おこになります。
 
-Go get another ``||loops:for element||`` loop and put it in so that it surrounds all the inside the first loop. Rename the ``||variables:index||`` variable to ``||variables:B||`` and switch the ``||variables:list||`` variable to ``||variables:inputs||``.
+もう1つの ``||loops:for element||`` るーぷをてにいれて、さいしょのるーぷのなかみすべてをかこむようにいれよう。``||variables:index||`` へんすうのなまえを ``||variables:B||`` にかえて、``||variables:list||`` へんすうを ``||variables:inputs||`` にきりかえよう。
 
 ```blocks
 let inputs = [false, true]
@@ -100,18 +100,18 @@ for (let A of inputs) {
 }
 ```
 
-## OR test
+## OR てすと
 
-Now, grab an ``||logic:or||`` operator and replace the ``||logic:not||`` in the ``||variables:Q||`` equation with it. Pull the ``||variables:A||`` variable down from the outside ``||loops:for element||`` loop and drop it in on the left side the ``||logic:or||`` operator. Drag down the ``||variables:B||`` variable down from the inside ``||loops:for element||`` loop and drop it in on the right side the ``||logic:or||`` operator.
+こんどは、``||logic:or||`` えんざんしをてにいれて、``||variables:Q||`` のしきのなかの ``||logic:not||`` とおきかえよう。そとがわの ``||loops:for element||`` るーぷから ``||variables:A||`` へんすうをひいてきて、``||logic:or||`` えんざんしのひだりがわにおとそう。うちがわの ``||loops:for element||`` るーぷから ``||variables:B||`` へんすうをひきくだろして、``||logic:or||`` えんざんしのみぎがわにおとそう。
 
 ```block
 let A = false
 let B = false
 let Q = A || B
 ```
-### OR truth table
+### OR しんりひょう
 
-For the OR test, these output values will show for the inputs:
+OR てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:
 
 A | B | A + B
 -|-|-
@@ -120,9 +120,9 @@ A | B | A + B
 **true** | **false** |  ``[basic.showIcon(IconNames.TShirt)]``
 **true** | **true** |  ``[basic.showIcon(IconNames.TShirt)]``
 
-## AND test
+## AND てすと
 
-Now, switch the ``||logic:or||`` operator type in the ``||variables:Q||`` equation to the ``||logic:and||`` operator type:
+こんどは、``||variables:Q||`` のしきのなかの ``||logic:or||`` えんざんしのしゅるいを ``||logic:and||`` えんざんしのしゅるいにきりかえよう:
 
 ```block
 let A = false
@@ -130,9 +130,9 @@ let B = false
 let Q = A && B
 ```
 
-### AND truth table
+### AND しんりひょう
 
-For the AND test, these output values will show for the inputs:
+AND てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:
 
 A | B | A · B
 -|-|-
@@ -141,18 +141,18 @@ A | B | A · B
 **true** | **false** |  ``[basic.showIcon(IconNames.SmallDiamond)]``
 **true** | **true** |  ``[basic.showIcon(IconNames.TShirt)]``
 
-## XOR test
+## XOR てすと
 
-To test XOR, we'll use the XOR expression from [Boolean elements](/courses/logic-lab/elements#xor). Drag and place the ``||logic:LOGIC||`` blocks in to make the ``||variables:Q||`` equation to look like this:
+XOR をてすとするために、[ぶーるようそ](/courses/logic-lab/elements#xor) の XOR しきをつかいます。``||logic:LOGIC||`` ぶろっくをどらっぐしてはいちし、``||variables:Q||`` のしきがつぎのようにみえるようにしよう:
 
 ```block
 let A = false
 let B = false
 let Q = (A || B) && !(A && B)
 ```
-### XOR truth table
+### XOR しんりひょう
 
-For the XOR test, these output values will show for the inputs:
+XOR てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:
 
 A | B | A ⊕ B
 -|-|-
@@ -164,6 +164,6 @@ A | B | A ⊕ B
 
 ## ~button /courses/logic-lab/logic-gates
 
-NEXT: Logic Gates
+つぎ: ろんりげーと
 
 ## ~

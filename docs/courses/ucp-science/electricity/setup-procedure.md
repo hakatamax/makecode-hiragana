@@ -1,22 +1,22 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-**1.** Plan and design the experiments.<br/>
-**2.** Connect the wires to the micro:bit with connections at pin **0** and the ground pin. The pin **0** will connect to the positive ( + ) end of the battery. The **GND** will connect to the negative ( - ) end of the battery.<br/>
-**3.** Sample data from batteries with a voltmeter. This gives a way to “calibrate” the micro:bit’s program.
+**1.** じっけんをけいかくし、せっけいする。<br/>
+**2.** ぴん **0** とせっちぴんのせつぞくで、わいやーを micro:bit につなぐ。ぴん **0** はでんちのぷらす ( + ) はじにつながる。**GND** はでんちのまいなす ( - ) はじにつながる。<br/>
+**3.** でんあつけいででんちからでーたをさんぷるする。これにより、micro:bit のぷろぐらむを「こうせい」するほうほうがえられる。
 
-![Connect a the test battery to the micro:bit](/static/courses/ucp-science/electricity/battery-tester-connect.jpg)
+![てすと でんちを micro:bitに つなぐ](/static/courses/ucp-science/electricity/battery-tester-connect.jpg)
 
 ### ~hint
 
-When the voltage is read using the 3V pin and the ground readings are around 1020. The analog voltage reading is converted to digital reading with 3 volts approaching the 1023 upper limit. A 1.5 volt reading should return a reading around 512 on the micro:bit when it is converted from analog to digital. If no wires are connected it can give a reading of about 250.
+3V ぴんをつかってでんあつがよまれると、せっちのよみとりはやく1020である。あなろぐでんあつのよみとりは、3ぼるとが1023のじょうげんにちかづくでじたるよみとりにへんかんされる。1.5ぼるとのよみとりは、あなろぐからでじたるにへんかんされるとき、micro:bit でやく512のよみとりをかえすはずである。わいやーがつながっていなければ、やく250のよみとりをあたえることがある。
 
 ### ~
 
-You can tabulate your readings like this:
+よみとりをこのようにおもてにすることができる:
 
->| voltage (voltmeter) | | micro:bit reading (0-1023) |
+| でんあつ (でんあつけい) | | micro:bit のよみ (0-1023) |
 |-|-|-|
 | 0 | | 276 |
 | 0 | | 286 |
@@ -25,34 +25,34 @@ You can tabulate your readings like this:
 | 1.00 | | 391 |
 | 1.45 | | 506 |
 
-**4.** Plan and design data collection documents.<br/>
-**5.** Program the micro:bit.<br/>
-**6.** When the battery is connected to the micro:bit, button **A** will give a reading. Button **B** will give a reading in millivolts converted from the digital reading on pin **0**.<br/>
-**7.** Experiment with different batteries. Use good batteries and some older batteries.<br/>
-**8.** Report on the findings and observations in the experiments.
+**4.** でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。<br/>
+**5.** micro:bit をぷろぐらむする。<br/>
+**6.** でんちが micro:bit につながると、ぼたん **A** がよみとりをあたえる。ぼたん **B** は、ぴん **0** のでじたるよみとりからへんかんされたみりぼるとでよみとりをあたえる。<br/>
+**7.** ことなるでんちでじっけんする。よいでんちと、ふるいでんちもつかおう。<br/>
+**8.** じっけんのはっけんとかんさつをほうこくする。
 
-## Code
+## こーど
 
-This project will use a micro:bit to read the voltage of an old battery to see if it is a good battery or needs to be thrown away.
+このぷろじぇくとは、ふるいでんちのでんあつをよんで、それがよいでんちか、すてるひつようがあるかをみるために、micro:bit をつかう。
 
-### MakeCode Programming Environment
+### MakeCode ぷろぐらみんぐ かんきょう
 
-1. Open the MakeCode micro:bit editor in a browser at: @homeurl@.
-2. Or download and use the [Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) app.
+1. ぶらうざーで MakeCode micro:bit えでぃたーをひらこう: @homeurl@。
+2. または、[Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) あぷりをだうんろーどしてつかおう。
 
-### on Start event
+### さいしょだけ いべんと
 
-1. Name the project, “Battery Tester”.
-2. The ``||basic:on start||`` event will display the title and purpose of the micro:bit in all caps, `"BATTERY TESTER"`. The text is put in the ``||basic:show string||`` block (The title is put in the ``||basic:on start||`` event so when the micro:bit is started up it will show what it is programmed to do. It is done in all CAPS because it is easier to read as it is displayed in the LED display).
+1. ぷろじぇくとに “Battery Tester” となまえをつけよう。
+2. ``||basic:on start||`` いべんとは、micro:bit のたいとるともくてきをすべておおもじでひょうじします。`"BATTERY TESTER"`。てきすとは ``||basic:show string||`` ぶろっくにいれられます (たいとるは ``||basic:on start||`` いべんとにいれられるので、micro:bit がきどうしたときに、それがなにをするようぷろぐらむされているかがひょうじされます。LED ひょうじでひょうじされるときによみやすいため、すべておおもじでかかれています)。
 
 ```blocks
 basic.showString("BATTERY TESTER");
 ```
 
-### on Button “A” Pressed event
+### ぼたん A が おされたとき いべんと
 
-1. The “on button “A” pressed event will be used to read the voltage between the GND and pin0 and display it on micro:bit LED display.
-2. The micro:bit will then pause for 2 seconds.
+1. “on button “A” pressed いべんとは、GND とぴん0のまのでんあつをよんで、micro:bit の LED ひょうじにひょうじするのにつかわれる。
+2. micro:bit はそののち、2びょうかんいちじていしする。
 
 ```blocks
 input.onButtonPressed(Button.A, () => {
@@ -61,11 +61,11 @@ input.onButtonPressed(Button.A, () => {
 })
 ```
 
-### on Button “B” Pressed event
+### ぼたん B が おされたとき いべんと
 
-1. The code for on button **B** pressed is designed to return a converted value for the battery’s voltage in millivolts (1.5 volt = 1500 millivolts).
-2. The beginning of the first statement a variable ``reading`` is created and given a value of the reading from the analog reading of pin **0**. The ``reading`` variable is then multiplied by 1000 and divided by 340 and stored in ``voltage``.
-3. If 3 volts gives a reading of about 1023 then 1 volt should read around 340 (340 = 1024 / 3). Using this ratio and multiplying the number by 1000 should convert the number to millivolts (micro:bits only do integer math so the voltage is multiplied by 1000 before doing the division by 340).
+1. ぼたん **B** がおされたときのこーどは、でんちのでんあつのへんかんされたあたいをみりぼるとでかえすようせっけいされている (1.5ぼると = 1500みりぼると)。
+2. さいしょのぶんのはじまりで、へんすう ``reading`` がつくられ、ぴん **0** のあなろぐよみとりからのよみとりのあたいがあたえられる。``reading`` へんすうはそののち、1000ばいされて340でわられ、``voltage`` にほぞんされる。
+3. 3ぼるとがやく1023のよみとりをあたえるなら、1ぼるとはやく340をよむはずである (340 = 1024 / 3)。このひりつをつかい、かずに1000をかけると、かずをみりぼるとにへんかんできるはずである (micro:bit はせいすうのけいさんしかしないので、でんあつは340でわるまえに1000ばいされる)。
 
 ```block
 input.onButtonPressed(Button.B, () => {
@@ -75,10 +75,10 @@ input.onButtonPressed(Button.B, () => {
 })
 ```
 
-#### Go to the JavaScript
+#### JavaScriptに いく
 
-4. Switching to JavaScript instead of working in the block environment makes it easier to do the math. Once the math is done in JavaScript it can be switched back to blocks. 
-5. The last line displays the value converted millivolts on the LED display.
+4. ぶろっくかんきょうでさぎょうするかわりに JavaScript にきりかえると、けいさんがしやすくなります。JavaScript でけいさんができたら、ぶろっくにもどすことができます。 
+5. さいごのぎょう、へんかんされたみりぼるとのあたいを LED ひょうじにひょうじします。
 
 ```typescript
 // Convert analog reading to millivolts
@@ -89,11 +89,11 @@ input.onButtonPressed(Button.B, () => {
 })
 ```
 
-## Extensions
+## はってん
 
-### Add battery status
+### でんちの じょうたいを たす
 
-Set up the experiment to use an ``A+B`` button press to check some conditions to display the status of the battery. The algorithm is shown below:
+``A+B`` ぼたんをおして、いくつかのじょうけんをかくにんし、でんちのじょうたいをひょうじするじっけんをじゅんびしよう。あるごりずむはしたにしめされている:
 
 ```
 if (condition 1)
@@ -104,16 +104,16 @@ else
     action “poor”
 ```
 
-### Moving a magnet through copper wires
+### どうせんの なかを じしゃくを うごかす
 
-Set up an experiment using a loop of copper wires and see if the micro:bit can detect electricity being generated by moving the magnet in the loop.
+どうせんのるーぷをつかってじっけんをじゅんびし、るーぷのなかでじしゃくをうごかしてでんきがせいせいされるのを micro:bit がけんしゅつできるかみよう。
 
-## Data Collection
+## でーた しゅうしゅう
 
-Log each battery tested to make decision on which of the batteries are good and which ones need to be disposed of.
+てすとしたかくでんちをきろくして、どのでんちがよくて、どのでんちをしょぶんするひつようがあるかをきめよう。
 
 ## ~button /courses/ucp-science/electricity/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 <br/>

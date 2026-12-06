@@ -1,21 +1,21 @@
-# Activity: Animation and patterns
+# 活動: アニメーションとパターン
 
-Each of these short exercises demonstrates how to use coordinates to control the LEDs. These programs can later be modified and used in your more complex projects.
+これらのみじかいえんしゅうのそれぞれは、ざひょうをつかって LED をせいぎょするほうほうをしめします。これらのぷろぐらむは、あとでよりふくざつなぷろじぇくとでへんこうしてつかえます。
  
-* Smile animation - A short exercise in plotting and toggling LEDs to create a simple animation.
-* Random Patterns generator - A short exercise using a loop to generate random LED patterns and then checking the status of a specific LED.
-* Brightness - A short exercise in using the brightness settings for the micro:bit LEDs.
+* えがおあにめーしょん - かんたんなあにめーしょんをさくせいするために LED をぷろっとしきりかえるみじかいえんしゅう。
+* らんだむぱたーんじぇねれーたー - るーぷをつかってらんだむな LED ぱたーんをせいせいし、とくていの LED のじょうたいをちぇっくするみじかいえんしゅう。
+* あかるさ - micro:bit の LED のあかるさせっていをつかうみじかいえんしゅう。
 
-## Coding activity 1: Smile animation
+## コーディング活動1: 笑顔のアニメーション
 
-A short exercise in plotting and toggling LEDs to create a simple animation. Although you can use the 'show leds' block for images and animation, there is another way to tell the micro:bit what LEDs to turn on and off using coordinates.
+LED をぷろっとしきりかえてかんたんなあにめーしょんをさくせいするみじかいえんしゅう。がぞうやあにめーしょんには『LEDひょうじ』ぶろっくをつかえますが、ざひょうをつかって micro:bit にどの LED をおん/おふするかをつたえるべつのほうほうがあります。
 
-### Create a smiling and non-smiling face with 'show leds' blocks
+### 『LED表示』ブロックで笑顔と笑顔でない顔を作ろう
 
-We can still use the 'show leds' block to plan which LED coordinates to turn on.
+『LEDひょうじ』ぶろっくをつかって、おんにする LED ざひょうをけいかくすることはできます。
 
-* In Microsoft MakeCode, start a new project and name it something like **'smile animation'.**
-* From the Basic Toolbox drawer, drag out a couple of 'show leds' blocks from the Basic Toolbox drawer to the coding Workspace. Since we'll be using them as a guide, **don't** connect them to the 'on start' block. Remember, the blocks will be grayed out, but you can still create a smiling face in one and non-smiling face in the other by selecting the squares you want.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、**『えがおあにめーしょん』** のようななまえをつけよう。
+* きほんつーるぼっくすのひきだしから、『LEDひょうじ』ぶろっくをいくつかこーでぃんぐわーくすぺーすにどらっぐしよう。がいどとしてつかうので、『さいしょだけ』ぶろっくにせつぞく **しないで** ください。ぶろっくはぐれーひょうじされますが、ほしいしかくをせんたくすることで、1つにえがおを、もう1つにえがおでないかおをさくせいできます。
 
 ```block
 basic.showLeds(`
@@ -34,15 +34,15 @@ basic.showLeds(`
 `)
 ```
 
-### Plot coordinates for LEDs that are in both images
+### 両方の画像にあるLEDの座標を打とう
 
-* From the LED Toolbox drawer, drag out 6 **'plot x y'** blocks and connect them inside on the **'on start'** block.
+* LED つーるぼっくすのひきだしから、6つの **『x y をぷろっと』** ぶろっくをどらっぐし、**『さいしょだけ』** ぶろっくのなかにせつぞくしよう。
 
->* Tip: you can also right-click on a block and select Duplicate to copy blocks
+>* ひんと: ぶろっくをみぎくりっくして「ふくせい」をせんたくしてぶろっくをこぴーすることもできます
 
-* Compare the two face images and determine which LEDs are on in both images.
-* Plot these LEDs using the correct (x,y) coordinates.
-* When done, place these 'plot x y' blocks inside an 'on start' block.
+* 2つのかおのがぞうをひかくし、りょうほうのがぞうでおんになっている LED をとくていしよう。
+* ただしい (x,y) ざひょうをつかってこれらの LED をぷろっとしよう。
+* おわったら、これらの『x y をぷろっと』ぶろっくを『さいしょだけ』ぶろっくのなかにはいちしよう。
 
 ```blocks
 led.plot(1, 0)
@@ -52,20 +52,20 @@ led.plot(1, 3)
 led.plot(2, 3)
 led.plot(3, 3)
 ```
-### Code the toggle coordinates
+### 切り替え座標をコーディングしよう
 
-Now we can code for the 4 LEDs that change back and forth, on and off, as we switch from one face to the other and back again over and over.
+つぎに、いっぽうのかおからたほうへ、そしてまたもどるとくりかえしきりかわる、おんとおふがぜんごにへんかする4つの LED のこーどをかけます。
 
-* From the LED Toolbox drawer, drag out 4 **'toggle x y'** blocks and connect them to the **'forever'** block. The **'toggle x y'** block will change the status of an LED from on to off and off to on.
-* Determine the coordinates for the LEDs that will toggle.
-* First, update the default (0,0) coordinates with the correct (x,y) coordinates for the two LEDs to create the smile in the first two 'toggle x y' blocks. Then, update the other two 'toggle x y' blocks with the correct (x,y) coordinates for the two LEDs to create the non-smile.
-* Run the code in the Simulator to check it out. It toggles all four blocks at the same time! Let's fix it.
+* LED つーるぼっくすのひきだしから、4つの **『x y をきりかえ』** ぶろっくをどらっぐし、**『ずっと』** ぶろっくにせつぞくしよう。**『x y をきりかえ』** ぶろっくは、LED のじょうたいをおんからおふへ、おふからおんへへんこうします。
+* きりかわる LED のざひょうをとくていしよう。
+* まず、さいしょの2つの『x y をきりかえ』ぶろっくでえがおをつくるために、2つの LED のただしい (x,y) ざひょうででふぉるとの (0,0) ざひょうをこうしんしよう。つぎに、ほかの2つの『x y をきりかえ』ぶろっくを、えがおでないかおをつくるための2つの LED のただしい (x,y) ざひょうでこうしんしよう。
+* しみゅれーたーでこーどをじっこうしてかくにんしよう。4つのぶろっくすべてがどうじにきりかわります! なおそう。
 
-### Add a pause between the smile and non-smile
+### 笑顔と笑顔でないものの間にポーズを加える
 
-* You may notice that the toggling happens too quickly. Let's slow it down a bit by placing a 'pause' block between the two pairs of 'toggle x y' blocks.  Set the pause value to 250 milliseconds.
+* きりかえがはやすぎることにきづくかもしれません。2くの『x y をきりかえ』ぶろっくのまに『いちじていし』ぶろっくをはいちして、すこしおそくしよう。いちじていしのあたいを 250 みりびょうにせっていしよう。
 
-Here is the full program:
+かんぜんなぷろぐらむはこちらです:
 
 ```blocks
 basic.forever(() => {
@@ -82,118 +82,118 @@ led.plot(1, 3)
 led.plot(2, 3)
 led.plot(3, 3)
 ```
-Solution link: [Smile Animation](https://makecode.microbit.org/_AjmLfgc31EMk)
+かいけつりんく: [えがおあにめーしょん](https://makecode.microbit.org/_AjmLfgc31EMk)
 
 ### ~ hint
 
-#### Amazing LEDs
+#### すごいLED
 
-LEDs are amazing little devices. If you haven't seen this video about how they work, take a few minutes to learn more about them.
+LED はすばらしいちいさなでばいすです。どのようにきのうするかについてのこのびでおをみていないばあいは、すうふんとってくわしくまなぼう。
 
 https://www.youtube.com/watch?v=qqBmvHD5bCw
 
 ### ~
 
-## Mod this!
-* Add a third image to the animation, perhaps a frown face.
-* Make your own custom animation! What LEDs stay the same and which need to be toggled?
+## これを改造しよう!
+* あにめーしょんに3ばんめのがぞうをついかしよう。おそらくしかめっめん。
+* どくじのかすたむあにめーしょんをつくろう! どの LED がおなじままで、どれをきりかえるひつようがありますか?
 
-## Coding activity 2: Random patterns generator
-A short exercise using a loop to generate random LED patterns and then checking the status of a specific LED.
+## コーディング活動2: ランダムパターンジェネレーター
+るーぷをつかってらんだむな LED ぱたーんをせいせいし、とくていの LED のじょうたいをちぇっくするみじかいえんしゅう。
 
-Pseudocode:
+ぎじこーど:
 
-* On button A pressed we'll use a loop to turn on a random set of LED lights on our micro:bit.
-* Our display will have one LED lit for each column or x coordinate value from 0 through 4.
+* ぼたん A がおされたとき、るーぷをつかって micro:bit にらんだむな LED らいとのせっとをてんとうさせます。
+* がめんには、0 から 4 のかくれつ、つまり x ざひょうちごとに1つの LED がてんとうします。
 
-### Code button A
+### ボタンAをコーディング
 
-* Start a new MakeCode project and name it. We don't need the 'on start' or 'forever' blocks in this activity, so delete them from the coding Workspace or move them to the side.
-* From the Input Toolbox drawer, select the 'on button pressed' block.
-* From the Basic – More Toolbox drawer, drop a 'clear screen' block in the 'on button pressed' block.
-* From the Loops Toolbox drawer, drop in a 'for' block under the 'clear screen' block.
-* From the LED Toolbox drawer, drop a 'plot x y' block into the 'for' block.
-* From the Variable Toolbox drawer, drag an 'index' variable into the x value in the 'plot x y' block.
-* From the Math Toolbox drawer, drag a 'pick random' block into the y value and change the second parameter from 0 to 4.
+* あたらしい MakeCode ぷろじぇくとをかいしし、なまえをつけよう。このかつどうでは『さいしょだけ』や『ずっと』ぶろっくはひつようないので、こーでぃんぐわーくすぺーすからさくじょするか、よこにいどうさせよう。
+* にゅうりょくつーるぼっくすのひきだしから、『ぼたんがおされたとき』ぶろっくをせんたくしよう。
+* きほん – そのほかつーるぼっくすのひきだしから、『がめんをけす』ぶろっくを『ぼたんがおされたとき』ぶろっくのなかにおとそう。
+* るーぷつーるぼっくすのひきだしから、『がめんをけす』ぶろっくのしたに『for』ぶろっくをおとそう。
+* LED つーるぼっくすのひきだしから、『x y をぷろっと』ぶろっくを『for』ぶろっくのなかにおとそう。
+* へんすうつーるぼっくすのひきだしから、『index』へんすうを『x y をぷろっと』ぶろっくの x あたいにどらっぐしよう。
+* すうがくつーるぼっくすのひきだしから、『らんだむをせんたく』ぶろっくを y あたいにどらっぐし、2ばんめのぱらめーたーを 0 から 4 にへんこうしよう。
 
-### Code button B
+### ボタンBをコーディング
 
-Now, we'll code to check the on/off state of one of the LEDs with button B.
+つぎに、ぼたん B で LED の1つのおん/おふじょうたいをちぇっくするこーどをかきます。
 
-* From the Input Toolbox drawer, drag an 'on button pressed' block to the coding Workspace and use the dropdown menu to select B.
-* On button B pressed, we'll use an 'If then else' block from the Logic Toolbox drawer.
-* From the LED Toolbox drawer, drop a 'point x y' block into the 'if' condition to check the current on/off state of a specific LED. This means:
-	* If the LED located at (0,0) on the micro:bit is currently on, the 'point x y' block will return true.
-	* If the LED located at (0,0) is currently off, the 'point x y' block will return false.
-* For this exercise, we'll use the two built-in icons to display the LED's current status. From the Basic Toolbox drawer, drag two 'show icon' blocks into each of the 'then' and 'else' clauses
-* Use the dropdown menu to select the check mark for Yes, and the X icon for No.
+* にゅうりょくつーるぼっくすのひきだしから、『ぼたんがおされたとき』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、どろっぷだうんめにゅーをつかって B をせんたくしよう。
+* ぼたん B がおされたとき、ろんりつーるぼっくすのひきだしの『もし なら そうでなければ』ぶろっくをつかいます。
+* LED つーるぼっくすのひきだしから、『x y のてん』ぶろっくを『もし』じょうけんのなかにおとして、とくていの LED のげんざいのおん/おふじょうたいをちぇっくしよう。これはつぎのことをいみします:
+* micro:bit の (0,0) にある LED がげんざいおんのばあい、『x y のてん』ぶろっくは true をかえします。
+* (0,0) にある LED がげんざいおふのばあい、『x y のてん』ぶろっくは false をかえします。
+* このえんしゅうでは、2つのないぞうあいこんをつかって LED のげんざいのじょうたいをひょうじします。きほんつーるぼっくすのひきだしから、2つの『あいこんをひょうじ』ぶろっくを『なら』と『そうでなければ』ふしのそれぞれにどらっぐしよう
+* どろっぷだうんめにゅーをつかって、はいにはちぇっくまーくを、いいえには X あいこんをせんたくしよう。
 
-Solution link: [Random Pattern Generator](https://makecode.microbit.org/_hT458oiDR7AL)
+かいけつりんく: [らんだむぱたーんじぇねれーたー](https://makecode.microbit.org/_hT458oiDR7AL)
 
-### Try it out!
+### やってみよう!
 
-* Download the program to your micro:bit
-* Press button A to create a random pattern
-* Press button B to check and display the status of the specific LED
+* ぷろぐらむを micro:bit にだうんろーどしよう
+* ぼたん A をおしてらんだむなぱたーんをさくせいしよう
+* ぼたん B をおしてとくていの LED のじょうたいをちぇっくしてひょうじしよう
 
-### Mod this!
+### これを改造しよう!
 
-Add a loop to test for all coordinates on the micro:bit when button B is pressed instead of testing only for the (0, 0) LED.
+ぼたん B がおされたときに (0, 0) LED だけをてすとするのではなく、micro:bit のすべてのざひょうをてすとするるーぷをついかしよう。
 
-## Coding activity 3: Brightness
+## コーディング活動3: 明るさ
 
-A short exercise in using the brightness settings for the micro:bit LEDs. Our program will change the brightness of the LEDs and numerically display the brightness level.
+micro:bit の LED のあかるさせっていをつかうみじかいえんしゅう。ぷろぐらむは LED のあかるさをへんこうし、あかるされべるをすうじでひょうじします。
 
-### Pseudocode
+### 疑似コード
 
-* We'll set the brightness level for the LEDs to the highest level on start and then use on button A pressed to decrease the brightness level, and on button B pressed to increase the brightness level.
-* We'll use on button A+B pressed to check and display numerically the current brightness level.
+* かいしじに LED のあかるされべるをさいこうれべるにせっていし、ぼたん A がおされたときをつかってあかるされべるをさげ、ぼたん B がおされたときをつかってあかるされべるをあげます。
+* ぼたん A+B がおされたときをつかって、げんざいのあかるされべるをちぇっくしてすうじでひょうじします。
 
-### Code for the start
+### スタートのコード
 
-* Start a new project in MakeCode and name it.
-* Select the LED Toolbox drawer. You'll notice a **“…more”** Toolbox drawer appear; select that and drag a **'set brightness'** block onto the coding Workspace. Drop this into the **'on start'** block.
-* From the Basic Toolbox drawer, drag a **'show icon'** block and drop it after the **'set brightness'** block so we will have an image to look at.
+* MakeCode であたらしいぷろじぇくとをかいしし、なまえをつけよう。
+* LED つーるぼっくすのひきだしをせんたくしよう。**「…そのほか」** つーるぼっくすのひきだしがあらわれることにきづくでしょう。それをせんたくし、**『あかるさをせってい』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。これを **『さいしょだけ』** ぶろっくのなかにおとそう。
+* きほんつーるぼっくすのひきだしから、**『あいこんをひょうじ』** ぶろっくをどらっぐし、**『あかるさをせってい』** ぶろっくののちにおとして、みるがぞうをもとう。
 
-### Code for button A and button B
+### ボタンAとボタンBのコード
 
-* From the Input Toolbox drawer, drag out three **'on button pressed'** blocks onto your coding Workspace.
-* Leave one **'on button pressed'** block with the default setting of A and use the dropdown menu to change the other to B, and the third to A+B (this is when buttons A and B are pressed together)
-* From the LED …more Toolbox drawer, drag out two more **'set brightness'** blocks and drop one each into the **'on button A pressed'** and **'on button B pressed'** blocks.
-* From the Math Toolbox drawer, drag out an **addition** block and a **subtraction** block.
-* Drop the addition block within the **'set brightness' **block in the **'on button B pressed'** block, and the subtraction block within the **'set brightness'** block in the **'on button A pressed'** block, replacing the default value of '255'.
-* From the LED …more Toolbox drawer, drag out two **'brightness'** value blocks to the Workspace and drop one into the **first slot of the subtraction block,** and drop the second one into the **first slot of the addition block.**
-* Change the default value of 0 on the right side of each math expression to 25.
+* にゅうりょくつーるぼっくすのひきだしから、3つの **『ぼたんがおされたとき』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。
+* 1つの **『ぼたんがおされたとき』** ぶろっくはでふぉるとせっていの A のままにし、どろっぷだうんめにゅーをつかってたほうを B に、3ばんめを A+B にへんこうしよう (これはぼたん A と B がいっしょにおされたときです)
+* LED …そのほかつーるぼっくすのひきだしから、さらに2つの **『あかるさをせってい』** ぶろっくをどらっぐし、**『ぼたん A がおされたとき』** ぶろっくと **『ぼたん B がおされたとき』** ぶろっくのなかに1つずつおとそう。
+* すうがくつーるぼっくすのひきだしから、**たしざん** ぶろっくと **ひきざん** ぶろっくをどらっぐしよう。
+* **『ぼたん B がおされたとき』** ぶろっくの **『あかるさをせってい』** ぶろっくのなかにたしざんぶろっくをおとし、**『ぼたん A がおされたとき』** ぶろっくの **『あかるさをせってい』** ぶろっくのなかにひきざんぶろっくをおとして、でふぉるとあたい『255』をおきかえよう。
+* LED …そのほかつーるぼっくすのひきだしから、2つの **『あかるさ』** あたいぶろっくをわーくすぺーすにどらっぐし、1つを **ひきざんぶろっくのさいしょのすろっとに** おとし、2ばんめを **たしざんぶろっくのさいしょのすろっとに** おとそう。
+* かくすうがくしきのみぎがわのでふぉるとあたい 0 を 25 にへんこうしよう。
 
-### Code for button A + B together
+### ボタンA+B一緒のコード
 
-Since we can't see if our program is working in the simulator, let's add a check into our code.
+しみゅれーたーでぷろぐらむがきのうしているかみえないので、こーどにちぇっくをついかしよう。
 
-* From the Basic …more Toolbox drawer, drag a **'clear screen'** block onto the Workspace and drop it into the **'on button A+B pressed'** block.
-* From the Basic Toolbox drawer, drag a **'show number'** block onto the Workspace and drop it below the **'clear screen'** block.
-* From the LED …more Toolbox drawer, drag another **'brightness'** value block onto the Workspace and drop it into the **'show number'** block, replacing the default 0 value. This will clear the screen when buttons A and B are pressed and display the current brightness level as a number on the micro:bit screen.
-* Now, from the Basic Toolbox drawer, drag a **'show icon'** block to the coding Workspace and connect it below the **'show number'** block. This will re-display the image we used on start of the program
+* きほん …そのほかつーるぼっくすのひきだしから、**『がめんをけす』** ぶろっくをわーくすぺーすにどらっぐし、**『ぼたん A+B がおされたとき』** ぶろっくのなかにおとそう。
+* きほんつーるぼっくすのひきだしから、**『かずをひょうじ』** ぶろっくをわーくすぺーすにどらっぐし、**『がめんをけす』** ぶろっくのしたにおとそう。
+* LED …そのほかつーるぼっくすのひきだしから、べつの **『あかるさ』** あたいぶろっくをわーくすぺーすにどらっぐし、**『かずをひょうじ』** ぶろっくのなかにおとして、でふぉるとの 0 あたいをおきかえよう。これにより、ぼたん A と B がおされたときにがめんがしょうきょされ、げんざいのあかるされべるが micro:bit がめんにすうじとしてひょうじされます。
+* つぎに、きほんつーるぼっくすのひきだしから、**『あいこんをひょうじ』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、**『かずをひょうじ』** ぶろっくのしたにせつぞくしよう。これにより、ぷろぐらむのかいしじにつかったがぞうがさいひょうじされます
 
-Solution link: [Show Brightness](https://makecode.microbit.org/_JjwMLL6Da3jP)
+かいけつりんく: [あかるさをひょうじ](https://makecode.microbit.org/_JjwMLL6Da3jP)
 
-### Try it out!
+### やってみよう!
 
-Check it in the simulator first, then download the program to the micro:bit to run the program.
+まずしみゅれーたーでちぇっくし、つぎにぷろぐらむを micro:bit にだうんろーどしてぷろぐらむをじっこうしよう。
 
-### Mod this!
+### これを改造しよう!
 
-What happens if adding 25, or subtracting 25, from the current brightness level would result in a sum or difference outside of the 0 to 255 brightness range?
+げんざいのあかるされべるに 25 をくわえたり、25 をひいたりすると、0 から 255 のあかるさはんいがいのごうけいやさになると、なにがおこりますか?
 
-## Knowledge Check
+## 知識チェック
 
-**Questions:**
+**しつもん:**
 
-1. How many coordinate pairs are represented on the micro:bit LED screen?
-2. We've learned how to light LEDs on the micro:bit screen using blocks from three different Toolbox drawers. What are the three Toolbox drawers?
-3. What type of variable is the (x,y) coordinate?
+1. micro:bit の LED がめんにあらわされるざひょうぺあはいくつですか?
+2. 3つのことなるつーるぼっくすのひきだしのぶろっくをつかって micro:bit がめんの LED をてんとうさせるほうほうをまなびました。3つのつーるぼっくすのひきだしはなんですか?
+3. (x,y) ざひょうはどのようなたいぷのへんすうですか?
 
-**Answers:**
+**こたえ:**
 
 1. 25
-2. **Basic** (i.e., 'show leds' and 'show icon' blocks); **Led** (i.e., 'plot', 'unplot', 'toggle', and 'point'); and **Game** under Advanced (i.e., 'sprite move by', 'sprite turn')
-3. sprite
+2. **きほん** (つまり『LEDひょうじ』と『あいこんをひょうじ』ぶろっく); **LED** (つまり『ぷろっと』、『ぷろっとかいじょ』、『きりかえ』、『てん』); そしてしょうさいせっていのしたの **げーむ** (つまり『すぷらいとをいどう』、『すぷらいとをかいてん』)
+3. すぷらいと

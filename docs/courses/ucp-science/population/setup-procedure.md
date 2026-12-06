@@ -1,34 +1,34 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-1. The coding of this project will involve several steps. 
-2. The ``||basic:on start||`` block will display the title of the project. It will also declare the variables that will be used in the project. The **A** and **B** buttons are programmed to add 1 to the count for the trait associated with that button. 
-3. The **A** and **B** buttons are programmed to display the name of the first trait and the count. Then the name of the second trait and its count. Finally the total number counted on both buttons will be displayed. 
-4. The ``||input:on shake||`` event can be programmed to erase the data and start over.
+1. このぷろじぇくとのこーでぃんぐには、いくつかのてじゅんがふくまれる。 
+2. ``||basic:on start||`` ぶろっくは、ぷろじぇくとのたいとるをひょうじする。また、ぷろじぇくとでつかわれるへんすうをせんげんする。**A** と **B** のぼたんは、そのぼたんにかんれんするとくちょうのかずに1をくわえるようぷろぐらむされている。 
+3. **A** と **B** のぼたんは、さいしょのとくちょうのなまえとかずをひょうじするようぷろぐらむされている。それから2ばんめのとくちょうのなまえとそのかず。さいごに、りょうほうのぼたんでかぞえられたごうけいかずがひょうじされる。 
+4. ``||input:on shake||`` いべんとは、でーたをけしてやりなおすようぷろぐらむできる。
 
 ### ~ hint
 
-#### Population trait experiment example
+#### しゅうだんの とくちょう じっけんの れい
 
-Watch this video about how to perform a population trait experiment.
+しゅうだんのとくちょうじっけんのおこないほうについてのびでおをみよう。
 
 https://youtu.be/NNZEMiJHY2o
 
 ### ~
 
-## Code
+## こーど
 
-### MakeCode Programming Environment
+### MakeCode ぷろぐらみんぐ かんきょう
 
-1. Open the MakeCode micro:bit editor in a browser at: @homeurl@.
-2. Or download and use the [Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) app.
+1. ぶらうざーで MakeCode micro:bit えでぃたーをひらこう: @homeurl@。
+2. または、[Windows 10 MakeCode](https://www.microsoft.com/store/apps/9PJC7SV48LCX) あぷりをだうんろーどしてつかおう。
 
-### on Start event
+### さいしょだけ いべんと
 
-1. Name the project, “Population Trait Counter”.
-2. The ``||basic:on start||`` event will display the title and purpose of the microbit in all caps, “POPULATION TRAIT COUNTER”. The text is put in the ``||basic:show string||`` block (the title is put in the ``||basic:on start||`` event so when the microbit is started up it will show what it is programmed to do. It is done in all CAPS because it is easier to read as it is displayed in the LED display).
-3. From the ``||variables:Variables||`` toolbox create variables named ``trait1``, ``trait2``, and ``total``. These will be used as counters to keep track of the for each trait counted. Variables are named to describe what they will be storing. Variables are usually named by using lowercase letters and/or digits. If it is a 2 word name, it is usually named using camelCaps (no spaces but a capital where the second word starts. Examples: ``totalCount``, ``randNumber``, etc.)
+1. ぷろじぇくとに “Population Trait Counter” となまえをつけよう。
+2. ``||basic:on start||`` いべんとは、microbit のたいとるともくてきをすべておおもじでひょうじします。“POPULATION TRAIT COUNTER”。てきすとは ``||basic:show string||`` ぶろっくにいれられます (たいとるは ``||basic:on start||`` いべんとにいれられるので、microbit がきどうしたときに、それがなにをするようぷろぐらむされているかがひょうじされます。LED ひょうじでひょうじされるときによみやすいため、すべておおもじでかかれています)。
+3. ``||variables:Variables||`` つーるぼっくすから、``trait1``、``trait2``、``total`` というなまえのへんすうをつくろう。これらは、かぞえられたかくとくちょうをきろくするかうんたーとしてつかわれます。へんすうは、それらがなにをほぞんするかをしめすなまえがつけられます。へんすうはふつう、こもじやすうじをつかってなまえがつけられます。2ごのなまえのばあいは、ふつう、きゃめるけーすでなまえがつけられます (すぺーすはなく、2ばんめのたんごがはじまるところにおおもじがあります。れい: ``totalCount``、``randNumber`` など)
  
 ```blocks
 let trait1 = 0
@@ -37,13 +37,13 @@ let total = 0
 basic.showString("POPULATION TRAIT COUNTER")
 ```
 
-The variables are declared in the ``||basic:on start||`` event and they are assigned a starting value of `0`.
+へんすうは、``||basic:on start||`` いべんとでせんげんされ、かいしち `0` がわりあてられる。
 
-### on Button “A” Pressed event
+### ぼたん A が おされたとき いべんと
 
-1. The ``||input:on button A||`` pressed event will be used to count the first trait by adding `1` to ``trait1`` each time the button is pressed.
-2. The ``||variables:change trait1 by 1||`` is used to increment the number. In JavaScript this is done with the ``trait1 += 1`` statement. It's math statement to perform the same calculation could be ``trait1 = trait1 + 1``. This can be read as ``trait1`` gets it value from the current value of ``trait1 + 1``.
-3. The next line is used to display the current value of ``trait1``.
+1. ``||input:on button A||`` がおされたいべんとは、ぼたんがおされるたびに ``trait1`` に `1` をくわえて、さいしょのとくちょうをかぞえるのにつかわれる。
+2. ``||variables:change trait1 by 1||`` は、かずをふやすのにつかわれる。JavaScript では、これは ``trait1 += 1`` ぶんでおこなわれる。おなじけいさんをおこなうすうがくのぶんは ``trait1 = trait1 + 1`` かもしれない。これは、``trait1`` が ``trait1 + 1`` のげんざいのあたいからあたいをしゅとくするとよむことができる。
+3. つぎのぎょう、``trait1`` のげんざいのあたいをひょうじするのにつかわれる。
  
 ```blocks
 let trait1 = 0
@@ -55,9 +55,9 @@ input.onButtonPressed(Button.A, () => {
 })
 ```
 
-### on Button “B” Pressed event
+### ぼたん B が おされたとき いべんと
 
-1. The code for on button **B** pressed is the same as the on button **A** pressed except it is used for keep a count on ``trait2``.
+1. ぼたん **B** がおされたときのこーどは、ぼたん **A** がおされたときとおなじだが、``trait2`` のかずをたもつのにつかわれるてんがちがう。
  
 ```blocks
 let trait2 = 0
@@ -69,13 +69,13 @@ input.onButtonPressed(Button.B, () => {
 })
 ```
 
-### on Button “A+B” Pressed event
+### ぼたん A+B が おされたとき いべんと
 
-1. The ``A+B`` ``||input:on button pressed||`` event is used to display the name and count for each trait and the total observations made by displaying the information on the LED screen.
-2. To start out when the buttons are pressed, ``trait1`` and ``trait2`` are added to get a total count. The math for this would look like total = ``trait1`` + ``trait2`` (when calculations are make in computer programs the answer is always written on the left side of the “=” sign and the calculation is done on the right side of the sign. The “=” sign is general read as “gets its value from” rather than “equal”. The “==” is usually used as the equal comparison operator). 
-3. Following the calculation the name of the first trait is displayed followed by its value.
-4. The same thing is done for the second trait in the next 2 lines of code.
-5. The last 2 lines display the label `"TOTAL"` and its calculated value. 
+1. ``A+B`` ``||input:on button pressed||`` いべんとは、かくとくちょうのなまえとかずと、LED がめんにじょうほうをひょうじしていったかんさつのごうけいをひょうじするのにつかわれる。
+2. ぼたんがおされたとき、まず ``trait1`` と ``trait2`` がくわえられてごうけいかずがえられる。このけいさんは total = ``trait1`` + ``trait2`` のようにみえる (こんぴゅーたーぷろぐらむでけいさんがおこなわれるとき、こたえはつねに “=” きごうのひだりがわにかかれ、けいさんはきごうのみぎがわでおこなわれる。“=” きごうはいっぱんに「ひとしい」ではなく「そこからあたいをしゅとくする」とよまれる。“==” はふつう、ひとしいひかくえんざんしとしてつかわれる)。 
+3. けいさんののちに、さいしょのとくちょうのなまえがひょうじされ、つづいてそのあたいがひょうじされる。
+4. 2ばんめのとくちょうについても、つぎの2おこのこーどでおなじことがおこなわれる。
+5. さいごの2ぎょう、らべる `"TOTAL"` とそのけいさんされたあたいをひょうじする。 
  
 ```blocks
 let trait1 = 0
@@ -94,10 +94,10 @@ input.onButtonPressed(Button.AB, () => {
 })
 ```
 
-### on Shake event
+### ゆさぶったとき いべんと
 
-1. The ``||basic:on shake||`` event is used to clear the value of all the variables much like when an “Etch-a-Sketch” is turned upside down and shaken to erase the drawing (the accelerometer sensor can detect when the @boardname@ is shaken).
-2. This is done by setting the values of each of the variables back to `0`. 
+1. ``||basic:on shake||`` いべんとは、「えっち・あ・すけっち」をじょうげさかさまにしてふってえをけすときのように、すべてのへんすうのあたいをけすのにつかわれる (かそくどせんさーは、@boardname@ がふられたときをけんしゅつできる)。
+2. これは、かくへんすうのあたいを `0` にもどすことでおこなわれる。 
  
 ```blocks
 let trait1 = 0
@@ -113,18 +113,18 @@ input.onGesture(Gesture.Shake, () => {
 
 ### ~hint
 
-#### Warning
+#### けいこく
 
-This procedure could be problematic if the @boardname@ is shaken to much while it is used in counting.
+このてじゅんは、@boardname@ がかぞえるまにあまりにふられると、もんだいになるかもしれない。
 
 ### ~
 
-## Extensions
+## はってん
 
-This project could easily be modified to keep track of scores for 2 different teams. What other ideas can you think of that counters could be used for?
+このぷろじぇくとは、2つのことなるちーむのすこあをきろくするためにかんたんにしゅうせいできる。かうんたーがつかえるほかのかんがえには、どのようなものがおもいうかぶか?
 
 ## ~button /courses/ucp-science/population/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 <br/>

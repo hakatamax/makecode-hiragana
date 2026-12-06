@@ -1694,17 +1694,17 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ol>
-<li>Plan and design the experiments.</li>
-<li>Plan and design data collection documents.</li>
-<li>Program the micro:bits.</li>
-<li>Experiment with different data collection scenarios.</li>
-<li>Add enhancements to the program and project.</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ol>
+<li>じっけんをけいかくし、せっけいする。</li>
+<li>でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。</li>
+<li>micro:bit をぷろぐらむする。</li>
+<li>ことなるでーたしゅうしゅうのばめんでじっけんする。</li>
+<li>ぷろぐらむとぷろじぇくとにかいりょうをくわえる。</li>
 </ol>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Soil moisture experiment video</h4><p>Watch this video about to see how to conduct a soil moisture experiment for plants.</p>
+            <h4>つちの すいぶん じっけん びでお</h4><p>しょくぶつのためのつちのすいぶんじっけんのおこないほうをみるために、このびでおをみよう。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1716,23 +1716,23 @@
 
         </div>
     </div>
-<h2>Background</h2><p>This project will use 2 pins on the micro:bit to measure the voltage between the <strong>3V</strong> pin and the pin <strong>0</strong> as the current travels through the soil. Wires or alligator clips are used to connect to the micro:bit. In the soil nails or larger wires are used as probes in the soil. The nutrients along with the moisture in the soil will allow an electrical current to travel through the soil. The more moisture in the soil the greater the voltage that is measured. Wet soil should have a reading around <code>1000</code> on a scale of 0 - 1024. Dry soil will give a reading of around <code>250</code>. </p>
-<p><img class="ui image" src="/static/courses/ucp-science/soil-moisture/microbit-meter-connect.jpg" alt="Connect soil probe to micro:bit pins" loading="lazy" /></p>
-<p>The micro:bit has a analog to digital converter (ADC). This allows the microbit to read the analog voltage that is sent from the battery power supply (3 volts) through the soil. When the value is received it is converted to a digital value between 0-1024. This can allow the programmer to write the program to make decisions based on the reading returned to the display.</p>
-<h2>Code</h2><p>This project will use a micro:bit to collect data using the voltage that can be passed through a soil sample.</p>
-<h3>on Start event code</h3><ol>
-<li>Open <a target="_blank" href="https://hakatamax.github.io/makecode-hiragana/">MakeCode</a>.</li>
-<li>Change the name of the project from “Untitled” to "Soil Moisture Tester".</li>
-<li>Place the show string block in the on start block and put the title <code>"SOIL MOISTURE TESTER"</code> in the quotes. </li>
-<li>Check the display in the Simulator.</li>
+<h2>はいけい</h2><p>このぷろじぇくとは、micro:bit の2つのぴんをつかって、でんりゅうがつちをとおっていどうするときの、<strong>3V</strong> ぴんとぴん <strong>0</strong> のまのでんあつをはかる。わいやーやわにくちくりっぷは、micro:bit につなぐのにつかわれる。つちのなかでは、くぎやおおきいわいやーがぷろーぶとしてつかわれる。つちのなかのすいぶんといっしょにえいようぶんがあると、でんりゅうがつちをとおっていどうできる。つちのすいぶんがおおいほど、はかられるでんあつはおおきくなる。ぬれたつちは、0 - 1024 のしゃくどでやく <code>1000</code> のよみとりをもつはずである。かわいたつちは、やく <code>250</code> のよみとりをあたえる。 </p>
+<p><img class="ui image" src="/static/courses/ucp-science/soil-moisture/microbit-meter-connect.jpg" alt="つちの ぷろーぶを micro:bitの ぴんに つなぐ" loading="lazy" /></p>
+<p>micro:bit には、あなろぐ・でじたるへんかんき (ADC) がある。これにより、micro:bit は、つちをとうしてでんちでんげん (3ぼると) からおくられるあなろぐでんあつをよむことができる。あたいをうけとると、それは0-1024のまのでじたるあたいにへんかんされる。これにより、ぷろぐらまーは、ひょうじにもどされるよみとりにもとづいてけつだんをくだすぷろぐらむをかくことができる。</p>
+<h2>こーど</h2><p>このぷろじぇくとは、つちのさんぷるをとうすことができるでんあつをつかってでーたをあつめるために、micro:bit をつかう。</p>
+<h3>さいしょだけ いべんとの こーど</h3><ol>
+<li><a target="_blank" href="https://hakatamax.github.io/makecode-hiragana/">MakeCode</a> をひらこう。</li>
+<li>ぷろじぇくとのなまえを “Untitled” から "Soil Moisture Tester" にかえよう。</li>
+<li>ひょうじもじれつぶろっくをかいしぶろっくのなかにおいて、たいとる <code>"SOIL MOISTURE TESTER"</code> をいんようふのなかにいれよう。 </li>
+<li>しみゅれーたーのひょうじをかくにんしよう。</li>
 </ol>
-<h2>on Button "A" pressed code</h2><ol>
-<li>From the <code>||input:Input||</code> toolbox add an <code>||input:on button "A" pressed||</code> block to the code. </li>
-<li>From the <code>||basic:Basic||</code> toolbox add a <code>||basic:show number||</code> block.</li>
-<li>From the <code>||pins:Pins||</code> toolbox add an <code>||analog read pin P0||</code> block to the end of the the <code>||basic:show number||</code> block. </li>
-<li>This will allow the soil moisture to be tested when the <strong>A</strong> button is pressed.</li>
-<li>Check the display in the Simulator.</li>
-<li>Download the project and copy it to the <strong>MICROBIT</strong> drive.</li>
+<h2>ぼたん A がおされたときの こーど</h2><ol>
+<li><code>||input:Input||</code> つーるぼっくすから、<code>||input:on button "A" pressed||</code> ぶろっくをこーどにくわえよう。 </li>
+<li><code>||basic:Basic||</code> つーるぼっくすから、<code>||basic:show number||</code> ぶろっくをくわえよう。</li>
+<li><code>||pins:Pins||</code> つーるぼっくすから、<code>||analog read pin P0||</code> ぶろっくを <code>||basic:show number||</code> ぶろっくのおわりにくわえよう。 </li>
+<li>これにより、<strong>A</strong> ぼたんがおされたときにつちのすいぶんをてすとできます。</li>
+<li>しみゅれーたーのひょうじをかくにんしよう。</li>
+<li>ぷろじぇくとをだうんろーどして、<strong>MICROBIT</strong> どらいぶにこぴーしよう。</li>
 </ol>
 <pre><code class="lang-blocks">// Soil Moisture Tester
 basic.showString("SOIL MOISTURE TESTER")
@@ -1741,31 +1741,31 @@ basic.showString("SOIL MOISTURE TESTER")
 // from 0-1024.
 input.onButtonPressed(Button.A, () =&gt; {
    basic.showNumber(pins.analogReadPin(AnalogPin.P0))
-})</code></pre><h2>Project Testing</h2><ol>
-<li>Connect the alligator clips or wires to pin <strong>0</strong> and <strong>3V</strong>. Clip nails or heavy wires to the other ends of the clips to create the probes.</li>
-<li>Place the probes in the soil and press the <strong>A</strong> button and read the output on the LED screen.</li>
-<li>Test different soils and record the readings.</li>
-<li>Check to make sure it works on the micro:bit.</li>
-<li>Share the project by clicking the <strong>Share</strong> button at the top of the editor window.</li>
-<li>Report on the findings from the experiment.</li>
+})</code></pre><h2>ぷろじぇくとの てすと</h2><ol>
+<li>わにくちくりっぷやわいやーをぴん <strong>0</strong> と <strong>3V</strong> につなごう。ぷろーぶをつくるために、くりっぷのもういっぽうのはじにくぎやふといわいやーをはさもう。</li>
+<li>ぷろーぶをつちのなかにおいて、<strong>A</strong> ぼたんをおして、LED がめんのしゅつりょくをよもう。</li>
+<li>ことなるつちをてすとして、よみとりをきろくしよう。</li>
+<li>micro:bit でうごくことをかくにんしよう。</li>
+<li>えでぃたーうぃんどうのじょうぶにある <strong>きょうゆう</strong> ぼたんをくりっくして、ぷろじぇくとをきょうゆうしよう。</li>
+<li>じっけんのはっけんをほうこくしよう。</li>
 </ol>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Soil Moisture Project</h4><p>This experiment is modified from the <a target="_blank" href="https://makecode.microbit.org/projects/soil-moisture">Soil Moisture</a> project.</p>
+            <h4>つちの すいぶん ぷろじぇくと</h4><p>このじっけんは、<a target="_blank" href="https://makecode.microbit.org/projects/soil-moisture">つちのすいぶん</a> ぷろじぇくとからしゅうせいされたものである。</p>
 
         </div>
     </div>
-<h2>Data Collection</h2><p>Collect data from several different types of soil and moisture amounts and record it on the Data Collection sheet. Make modifications to the experiment and code as needed. Create a report to share your findings from the experiment.</p>
-<h2>Extensions</h2><h3>Conditional Responses</h3><p>A conditional statements that would return messages based on the reading received from the probes. </p>
+<h2>でーた しゅうしゅう</h2><p>いくつかのことなるしゅるいのつちとすいぶんりょうからでーたをあつめて、でーたしゅうしゅうしーとにきろくしよう。ひつようにおうじてじっけんとこーどにしゅうせいをくわえよう。じっけんのはっけんをきょうゆうするれぽーとをつくろう。</p>
+<h2>はってん</h2><h3>じょうけんつき はんのう</h3><p>ぷろーぶからうけとったよみとりにもとづいてめっせーじをかえすじょうけんぶん。 </p>
 <pre><code>if (condition) then
     display (“WET”)
 else if (second condition)
     display (“MOIST”)
     else
-Display (“DRY”)</code></pre><h3>Dry Soil Sound Warning</h3><p>Add code that would sound an alarm (play music) if the soil dries out below a certain point. The microbit could be left in a pot of soil with plants. It could be programmed to only sample the moisture every hour or so and then play the alarm when it is dry. This would help conserve the battery on the microbit.</p>
+Display (“DRY”)</code></pre><h3>かわいた つちの おと けいほう</h3><p>つちがあるちてんよりかわいたらけいほうをならす (おんがくをさいせいする) こーどをくわえよう。micro:bit は、しょくぶつのいっったつちのはちのなかにおいておくことができる。1じかんに1かいくらいだけすいぶんをさんぷるし、かわいたときにけいほうをさいせいするようぷろぐらむできる。これにより、micro:bit のでんちをせつやくするたすけになる。</p>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/soil-moisture/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/soil-moisture/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

@@ -1,84 +1,84 @@
-# Activity: Loops demos
+# 活動: ループのデモ
 
-For this lesson's coding activities, we'll use three different loop blocks in Microsoft MakeCode:
+このれっすんのこーでぃんぐかつどうでは、Microsoft MakeCode で3つのことなるるーぷぶろっくをつかいます:
 
-* 'repeat' block – This block repeats the code n number of times.
-* 'while' block – This block runs the code as long as the condition inside of it is true.
-* 'for' block – This block repeats the code n number of times but with a variable.
+* 『くりかえし』ぶろっく – このぶろっくはこーどを n かいくりかえします。
+* 『while』ぶろっく – このぶろっくは、なかのじょうけんがしんであるかぎりこーどをじっこうします。
+* 『for』ぶろっく – このぶろっくはこーどを n かいくりかえしますが、へんすうをつかいます。
 
-We'll do three coding activities to demonstrate how each type of loop block works.
+かくたいぷのるーぷぶろっくがどのようにきのうするかをしめすために、3つのこーでぃんぐかつどうをおこないます。
 
-## Coding activity 1: Code a sprite to walk a square with the 'repeat' loop
-In this example, you'll be coding Sprite to walk in a square.
+## コーディング活動1: 『繰り返し』ループでスプライトに四角を歩かせよう
+このれいでは、すぷらいとにしかくをあるくこーどをかきます。
 
-* In Microsoft MakeCode, start a new project and name it something like: **Sprite walking square**. You can leave the 'on start' block in the coding Workspace but can delete the 'forever' loop block.
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、つぎのようななまえをつけよう: **しかくをあるくすぷらいと**。『さいしょだけ』ぶろっくはこーでぃんぐわーくすぺーすにのこしておけますが、『ずっと』るーぷぶろっくはさくじょできます。
 	
-![Loops category](/static/courses/csintro/iteration/loops-category.png)
+![るーぷ かてごり](/static/courses/csintro/iteration/loops-category.png)
 
-* On start, we want the sprite to appear. To make this happen, go to the Variables Toolbox drawer, and select the “Make a Variable” button. Name the new variable *sprite* and select OK. Now, in the Variables Toolbox drawer, drag a 'set sprite to' block to the coding Workspace and drop it inside the 'on start' block.
+* かいしじに、すぷらいとをひょうじさせたいです。これをおこなうには、へんすうつーるぼっくすのひきだしにいどうし、「へんすうをさくせい」ぼたんをせんたくしよう。あたらしいへんすうに *sprite* となまえをつけ、OK をせんたくしよう。つぎに、へんすうつーるぼっくすのひきだしで、『sprite をせってい』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『さいしょだけ』ぶろっくのなかにおとそう。
 
-### Create a Sprite
+### スプライトを作ろう
 
-* Select the *Advanced* category at the bottom of the Toolbox. This will open up more of the Toolbox menu. Select the Game category and drag a 'create sprite' oval block to the coding Workspace. Drop it in the 'set sprite' block, replacing 0.
+* つーるぼっくすのかぶにある *しょうさい* かてごりをせんたくしよう。これにより、つーるぼっくすめにゅーがさらにひらきます。げーむかてごりをせんたくし、『すぷらいとをさくせい』だえんぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。それを『sprite をせってい』ぶろっくのなかにおとして、0 をおきかえよう。
 
-![Game category](/static/courses/csintro/iteration/game-category.png)
+![げーむ かてごり](/static/courses/csintro/iteration/game-category.png)
 
-You should now see the 'sprite', or a red LED light, appear in the middle of the micro:bit simulator.
+これで、『sprite』、つまりあかい LED らいとが、micro:bit しみゅれーたーのちゅうおうにあらわれるはずです。
 
-On the face of the micro:bit is a 5 x 5 grid of LED lights. The X coordinates are the horizontal light positions that go from 0-4, and the Y coordinates are the vertical light positions that go from 0-4 as well. We can see from the code blocks that we've created our sprite at X, Y position (2, 2). If we want to start our sprite in the top left of the screen, we'll have to change the starting coordinates to (0, 0).
+micro:bit のひょうめんには 5 x 5 の LED らいとのぐりっどがあります。X ざひょうは 0-4 のすいへいのひかりのいちで、Y ざひょうも 0-4 のすいちょくのひかりのいちです。さくせいしたこーどぶろっくから、すぷらいとを X、Y いち (2, 2) にさくせいしたことがわかります。すぷらいとをがめんのひだりうえからかいしさせたいばあいは、かいしざひょうを (0, 0) にへんこうするひつようがあります。
 
-### Moving the Sprite
+### スプライトを動かす
 
-Now let's make our sprite move around the face of the micro:bit. We'll activate this when we press a button.
+つぎに、すぷらいとを micro:bit のひょうめんのまわりにうごかそう。ぼたんをおしたときにこれをゆうこうかします。
 
-* From the Input Toolbox drawer, drag a 'on button pressed' block onto the workspace.<br/><br/>We'll need two more blocks from the Game menu. Referring to the pseudocode, see if the you can find the blocks you need for moving your sprite forward and turning your sprite.
-* From the Game Toolbox drawer, drag out a 'sprite move by' block and a 'sprite turn right by' block to the coding Workspace and drop into the 'on button pressed' block.
-* To make the sprite move from one side of the screen to the other (as though walking around a chair), we'll need to move the sprite 4 places. So, change the value in the 'sprite move by' block from 1 to 4.
-* To make the sprite turn to walk a square, change the 'turn right by' degrees from 45 to 90. For now, it's OK to leave the sprite turning right instead of left as we did in our pseudocode.
+* にゅうりょくつーるぼっくすのひきだしから、『ぼたんがおされたとき』ぶろっくをわーくすぺーすにどらっぐしよう。<br/><br/>げーむめにゅーからさらに2つのぶろっくがひつようです。ぎじこーどをさんしょうして、すぷらいとをぜんしんさせ、すぷらいとをかいてんさせるためにひつようなぶろっくをみつけられるかみてみよう。
+* げーむつーるぼっくすのひきだしから、『すぷらいとをいどう』ぶろっくと『すぷらいとをみぎにかいてん』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『ぼたんがおされたとき』ぶろっくのなかにおとそう。
+* すぷらいとをがめんのかたがわからはんたいがわへいどうさせるには (いすのまわりをあるくように)、すぷらいとを4ますいどうさせるひつようがあります。だから、『すぷらいとをいどう』ぶろっくのあたいを 1 から 4 にへんこうしよう。
+* すぷらいとがしかくをあるくようにかいてんさせるには、『みぎにかいてん』のどすうを 45 から 90 にへんこうしよう。いまのところ、ぎじこーどでいったようにひだりではなくみぎにかいてんするままでもんだいありません。
 
-### Using the 'Repeat' block
+### 『繰り返し』ブロックを使う
 
-Following our pseudocode, we could add three more Move and Turn blocks to make our sprite walk a square, but there is an easier, more efficient way to code this! By using a Repeat loop.
+ぎじこーどにしたがうと、すぷらいとにしかくをあるかせるためにさらに3くのいどうとかいてんぶろっくをついかできますが、これをこーでぃんぐするよりかんたんでこうりつてきなほうほうがあります! くりかえしるーぷをつかうことです。
 
-* Select the Loops category in the Toolbox. Drag the 'repeat' block to the coding Workspace and place it around the sprite 'move by' and 'turn' blocks.
+* つーるぼっくすのるーぷかてごりをせんたくしよう。『くりかえし』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、すぷらいとの『いどう』と『かいてん』ぶろっくのまわりにはいちしよう。
 
-Notice that the 'repeat' block contains a default value of 4. This means that it will repeat whatever blocks of code it contains four times.
+『くりかえし』ぶろっくにはでふぉるとあたい 4 がふくまれていることにちゅういしよう。これは、ふくまれるこーどぶろっくを4かいくりかえすことをいみします。
 
-Go ahead and run the program. Make the sprite move by pressing button A in the simulator.
+ぷろぐらむをじっこうしよう。しみゅれーたーでぼたん A をおしてすぷらいとをうごかそう。
 
-What happened? Did you see the sprite move? No? Why? Because it happens so quickly, you can't see the sprite appear.
+なにがおこりましたか? すぷらいとがうごくのがみえましたか? みえませんでしたか? なぜ? とてもはやくおこるので、すぷらいとがあらわれるのがみえないからです。
 
-### Use Debug Mode
+### デバッグモードを使おう
 
-A helpful feature of Microsoft MakeCode is **Debug Mode.** Select the bug icon under the micro:bit simulator. This will halt the execution (running) of the program and allow you to press the Step button to run your program line by line. It will also highlight parts of your code so you can see at each step which line of code is being processed.
+Microsoft MakeCode のやくたつきのうは **でばっぐもーど** です。micro:bit しみゅれーたーのしたにあるむしのあいこんをせんたくしよう。これにより、ぷろぐらむのじっこうがていしし、すてっぷぼたんをおしてぷろぐらむをぎょうごとにじっこうできます。また、こーどのいちぶをきょうちょうひょうじし、かくすてっぷでどのおこのこーどがしょりされているかをみられます。
 
-Now, run your program several more times. Do you see the different lines of your code highlighted as the program runs? Do you see the sprite move?
+つぎに、ぷろぐらむをさらにすうかいじっこうしよう。ぷろぐらむがじっこうされるにつれて、こーどのことなるぎょうがきょうちょうひょうじされるのがみえますか? すぷらいとがうごくのがみえますか?
 
-### Add a pause
+### ポーズを加える
 
-So, the code is running and the sprite is moving! Sometimes we forget just how fast computers are. So that we can see the sprite move even in “regular” mode, let's add a pause to our program right after each time the sprite moves. This will give our human eyes a chance to see it move.
+そう、こーどはじっこうされ、すぷらいとはうごいています! こんぴゅーたーがどれだけはやいかをわすれることがあります。「つうじょう」もーどでもすぷらいとがうごくのをみられるように、すぷらいとがうごくたびにぷろぐらむにいちじていしをついかしよう。これにより、にんげんのめでうごくのをみるきかいがえられます。
 
-Select the bug icon again to turn off Debug Mode.
+むしのあいこんをもういちどせんたくしてでばっぐもーどをおふにしよう。
 
-* From the Basic Toolbox category, drag a 'pause' block to the coding window and add it to our 'repeat' block right after the 'turn right by' block.
+* きほんつーるぼっくすかてごりから、『いちじていし』ぶろっくをこーでぃんぐうぃんどうにどらっぐし、『みぎにかいてん』ぶろっくのちょくごに『くりかえし』ぶろっくについかしよう。
 
-Solution link: [Sprite Walking a Square](https://makecode.microbit.org/_D3k3ydYj28VY)
+かいけつりんく: [しかくをあるくすぷらいと](https://makecode.microbit.org/_D3k3ydYj28VY)
 
-Download and run your program on the micro:bit. Now we can see the sprite move. It still moves pretty quickly, but at least we can see it move.
+ぷろぐらむを micro:bit にだうんろーどしてじっこうしよう。これですぷらいとがうごくのがみえます。まだかなりはやくうごきますが、すくなくともうごくのがみえます。
 
-> Optional Mod
+> にんいのかいぞう
 > 
-> Try experimenting with changing the Pause value, the number of times to Repeat, or the number of spaces to move the Sprite to see how these changes affect your program.
+> いちじていしのあたい、くりかえすかいすう、すぷらいとをいどうさせるますのかずをへんこうしてじっけんし、これらのへんこうがぷろぐらむにどのようにえいきょうするかをみてみよう。
 
-## Coding activity 2: Code a traveling light with 'for' loops
+## コーディング活動2: 『for』ループで動く光をコーディングしよう
 
-Now we'll move on to code with the 'for' loop block. The 'for' block is useful when you have a variable in your loop that you want to change by a fixed amount within a specific range each time through a loop. What does this mean? Let's look at an example.
+つぎに、『for』るーぷぶろっくでのこーでぃんぐにうつります。『for』ぶろっくは、るーぷないに、とくていのはんいないでるーぷのたびにこていりょうだけへんこうしたいへんすうがあるばあいにやくたちます。これはどういういみですか? れいをみよう。
 
-Let's make an LED light move across the entire micro:bit display from left to right, top row to bottom row.
+LED らいとを micro:bit のがめんぜんたいに、ひだりからみぎへ、いちばんうえのいからいちばんしたのおこなへいどうさせよう。
 
-### Pseudocode
+### 疑似コード
 
-Our pseudocode for the first row might look like:
+さいしょのおこのぎじこーどはつぎのようになるかもしれません:
 
 ```
 Turn led (x:0, y:0) on
@@ -102,128 +102,128 @@ Pause
 Turn led (x:4, y:0) off
 ```
 
-That's a lot of code, and most of it repeats. It's perfect for a loop!
+それはたくさんのこーどで、そのほとんどがくりかえされます。るーぷにさいてきです!
 
-* What is the only variable that is changing in this pseudocode? _The value of the x coordinate_.
-* How much is the value of the x coordinate changing each time? _The value of the x coordinate is changing by 1 each time_.
-* What is the range of values for the x coordinate? _The range of values for the x coordinate is 0 through 4_.
+* このぎじこーどでへんかしているゆいいつのへんすうはなんですか? _x ざひょうのあたい_。
+* x ざひょうのあたいはまいかいどれだけへんかしていますか? _x ざひょうのあたいはまいかい 1 ずつへんかしています_。
+* x ざひょうのあたいのはんいはなんですか? _x ざひょうのあたいのはんいは 0 から 4 です_。
 
-Now let's code!
+つぎに、こーでぃんぐしよう!
 
-### Create variables to hold the x and y position
+### xとyの位置を入れる変数を作ろう
 
-The first thing we'll want to do is create some Variables to hold the X and Y position values.
+さいしょにおこないたいことは、X と Y のいちのあたいをほじするへんすうをいくつかさくせいすることです。
 
-* Create a new project and name it something like: **Traveling light.** Then, select the Variables Toolbox drawer and select the **Make a Variable** button.
-* Name the new variable something like: **Xvalue**. Then, create another variable and name it something like: **Yvalue**.<br/><br/>
-Notice that these variable blocks now appear in the Variables Toolbox drawer. Now, we need to set the starting value for the x and y variables to be 0.
-* From the Variable Toolbox drawer, drag two 'set (variable)' blocks onto the Workspace and drop into the 'on start' block. Then, in one of the 'set (variable)' blocks, use the dropdown menu to select the 'Xvalue' variable.
+* あたらしいぷろじぇくとをさくせいし、つぎのようななまえをつけよう: **いどうするひかり**。つぎに、へんすうつーるぼっくすのひきだしをせんたくし、**へんすうをさくせい** ぼたんをせんたくしよう。
+* あたらしいへんすうにつぎのようななまえをつけよう: **Xvalue**。つぎに、べつのへんすうをさくせいし、つぎのようななまえをつけよう: **Yvalue**。<br/><br/>
+これらのへんすうぶろっくがへんすうつーるぼっくすのひきだしにあらわれることにちゅういしよう。つぎに、x と y のへんすうのかいしちを 0 にせっていするひつようがあります。
+* へんすうつーるぼっくすのひきだしから、2つの『(へんすう) をせってい』ぶろっくをわーくすぺーすにどらっぐし、『さいしょだけ』ぶろっくのなかにおとそう。つぎに、『(へんすう) をせってい』ぶろっくの1つで、どろっぷだうんめにゅーをつかって『Xvalue』へんすうをせんたくしよう。
 
-### Code the loop for the x values
+### xの値のループをコーディングしよう
 
-* From the Loops Toolbox drawer, drag a 'for' block to the coding Workspace and drop it into the 'forever' loop.
-* Instead of the default 'index' variable, we're going to use the 'Xvalue' variable that we created. From the Variables Toolbox drawer, drag the 'Xvalue' variable block out onto the Workspace and drop it into the 'for loop', replacing the 'index' block.<br/><br/>In this way, each time we iterate through the 'for' loop, our 'Xvalue' variable will increment its value—starting from 0 and going up to 4.
-* We'll plot and unplot the LED lights to turn them on and off. From the Led Toolbox drawer, drag a 'plot' block and an 'unplot' block to the coding Workspace. Drop both into the 'for' loop.
-* From the Basic Toolbox drawer, drag two 'pause' blocks to the coding Workspace. Drop them in the 'for' loop—one after the 'plot' block, and one after the 'unplot' block. This will slow things down a bit so we can see the lights turning on and off.
-* Change the value of the x coordinates in the 'plot' and 'unplot' blocks to the x coordinate value from the 'for' loop. From the Variables Toolbox drawer, drag two 'Xvalue' variable blocks onto the Workspace and drop one each into the x coordinate of the 'plot' block, and the x coordinate of the 'unplot' block.
+* るーぷつーるぼっくすのひきだしから、『for』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『ずっと』るーぷのなかにおとそう。
+* でふぉるとの『index』へんすうのかわりに、さくせいした『Xvalue』へんすうをつかいます。へんすうつーるぼっくすのひきだしから、『Xvalue』へんすうぶろっくをわーくすぺーすにどらっぐし、『index』ぶろっくをおきかえて『for るーぷ』のなかにおとそう。<br/><br/>このほうほうでは、『for』るーぷをくりかえすたびに、『Xvalue』へんすうはあたいをぞうかさせます — 0 からはじまって 4 まであがります。
+* LED らいとをぷろっとしたりぷろっとかいじょしたりして、おん/おふをきりかえます。LED つーるぼっくすのひきだしから、『ぷろっと』ぶろっくと『ぷろっとかいじょ』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。りょうほうを『for』るーぷのなかにおとそう。
+* きほんつーるぼっくすのひきだしから、2つの『いちじていし』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐしよう。それらを『for』るーぷのなかにおとそう — 1つは『ぷろっと』ぶろっくののち、もう1つは『ぷろっとかいじょ』ぶろっくのあとです。これにより、すこしおそくなり、らいとがおん/おふするのがみえます。
+* 『ぷろっと』と『ぷろっとかいじょ』ぶろっくの x ざひょうのあたいを、『for』るーぷの x ざひょうちにへんこうしよう。へんすうつーるぼっくすのひきだしから、2つの『Xvalue』へんすうぶろっくをわーくすぺーすにどらっぐし、『ぷろっと』ぶろっくの x ざひょうと、『ぷろっとかいじょ』ぶろっくの x ざひょうに1つずつおとそう。
 
-Now, you should see a light moving from left to right along the top row of the micro:bit simulator!
+これで、micro:bit しみゅれーたーのいちばんうえのおこにそってひだりからみぎへいどうするひかりがみえるはずです!
 
-### Code the loop for the y values
+### yの値のループをコーディングしよう
 
-To make our pattern continue through all the LEDs, we can change the value of the Y coordinate as well. To do this efficiently using the fewest lines of code, we can put a loop inside a loop. Loops inside other loops are known as nested loops.
+ぱたーんをすべての LED をとうしてけいぞくさせるために、Y ざひょうのあたいもへんこうできます。これをもっともすくないこーどぎょうでこうりつてきにおこなうには、るーぷのなかにるーぷをいれられます。るーぷのなかのるーぷは、いれこるーぷとしてしられています。
 
-* Drag out another 'for' loop block from the Loops Toolbox drawer and place it around our original 'for' block, all within the 'forever' block.
-* From the Variables Toolbox drawer, drag out the 'Yvalue' variable block and drop into the outer 'for' loop, replacing the default 'index' variable.
-* Change the value of the y coordinates in the 'plot' and 'unplot' blocks to this same variable (just like we did for the x coordinate earlier).
+* るーぷつーるぼっくすのひきだしからべつの『for』るーぷぶろっくをどらっぐし、もとの『for』ぶろっくのまわりに、すべて『ずっと』ぶろっくのなかにはいちしよう。
+* へんすうつーるぼっくすのひきだしから、『Yvalue』へんすうぶろっくをどらっぐし、でふぉるとの『index』へんすうをおきかえてそとがわの『for』るーぷのなかにおとそう。
+* 『ぷろっと』と『ぷろっとかいじょ』ぶろっくの y ざひょうのあたいを、このおなじへんすうにへんこうしよう (まえに x ざひょうでいったように)。
 
-### Solution and discussion
+### 解決と話し合い
 
-Solution link: [For Loop](https://makecode.microbit.org/_Kf4hF0PHPaYz)
+かいけつりんく: [For るーぷ](https://makecode.microbit.org/_Kf4hF0PHPaYz)
 
-Be sure that you can explain the complete code in words:
+かんぜんなこーどをことばでせつめいできることをかくにんしよう:
 
-Here is what is happening to the values of the x and y coordinates as the program steps through each line and loop inside the 'forever' block:
+『ずっと』ぶろっくないのかくぎょうとるーぷをぷろぐらむがすてっぷするにつれて、x ざひょうと y ざひょうのあたいにおこっていることはこちらです:
 
-1. In the outer of the two for loops, the value of the y coordinate is set to 0.
-2. The nested inner loop then sets the value of the x coordinate to 0.
-3. The corresponding led at (x:0, y:0) is plotted and then unplotted.
-4. Then the value of the x coordinate is increased by 1, and step 3 runs again with the coordinates now at (x:1, y:0).
-5. Then the value of the x coordinate is increased by 1 again, and step 3 runs again with the coordinates now at (x:2, y:0).
-6. The inner loop keeps running like this until it has completed its loop with the value of the x coordinate now at 4.
-7. With the inner loop complete, the program now runs the second iteration of the outer loop, increasing the value of the y coordinate by 1, then back to the inner loop which runs 4 more times stepping through values for x from 0 through 4.
+1. 2つの for るーぷのそとがわでは、y ざひょうのあたいが 0 にせっていされます。
+2. いれこのうちがわのるーぷはつぎに、x ざひょうのあたいを 0 にせっていします。
+3. (x:0, y:0) のたいおうする LED がぷろっとされ、それからぷろっとかいじょされます。
+4. つぎに、x ざひょうのあたいが 1 ぞうかし、すてっぷ3がざひょう (x:1, y:0) でふたたびじっこうされます。
+5. つぎに、x ざひょうのあたいがふたたび 1 ぞうかし、すてっぷ3がざひょう (x:2, y:0) でふたたびじっこうされます。
+6. うちがわのるーぷは、x ざひょうのあたいが 4 になってるーぷをかんりょうするまでこのようにじっこうしつづけます。
+7. うちがわのるーぷがかんりょうすると、ぷろぐらむはそとがわのるーぷの2かいめのくりかえしをじっこうし、y ざひょうのあたいを 1 ぞうかさせ、それからうちがわのるーぷにもどり、x のあたい 0 から 4 をすてっぷしながらさらに4かいじっこうされます。
 
-## Knowledge Check
+## 知識チェック
 
-### Use Debug to count loops:
+### デバッグでループを数えよう:
 
-Use Debug Mode to watch the program step through the loops. Then, answer the following questions:
+でばっぐもーどをつかって、ぷろぐらむがるーぷをすてっぷするのをみよう。つぎに、つぎのしつもんにこたえよう:
 
-1. By the end of the program run, how many times has the inner loop executed?
-2. Other than knowing that there are 25 LEDs and each is lit up once, how else can you figure this out?
+1. ぷろぐらむのじっこうがおわるまでに、うちがわのるーぷはなんかいじっこうされましたか?
+2. LED が 25 こあり、それぞれが1かいてんとうすることをしるいがいに、これをどのようにかいめいできますか?
 
-**Answers:**
+**こたえ:**
 
 1. 25
-2. The outer loop loops 5 times altogether, once for every value of the y coordinate from 0 through 4.
-Each time the outer loop runs, the inner loop runs 5 times, once for every value of the x coordinate from 0 through 4. **5** runs of the outer loop **x 5** runs of the inner loop **= 25 times** the inner loop executes.
+2. そとがわのるーぷは、y ざひょうのあたい 0 から 4 のそれぞれについて1かいずつ、ごうけい5かいるーぷします。
+そとがわのるーぷがじっこうされるたびに、うちがわのるーぷは、x ざひょうのあたい 0 から 4 のそれぞれについて1かいずつ、5かいじっこうされます。そとがわのるーぷの **5** かいのじっこう **x** うちがわのるーぷの **5** かいのじっこう **= 25 かい** うちがわのるーぷがじっこうされます。
 
-> Mods:
+> かいぞう:
 > 
-> Experiment with changing the parameters to see how these changes affect your program:
+> ぱらめーたーをへんこうしてじっけんし、これらのへんこうがぷろぐらむにどのようにえいきょうするかをみよう:
 > 
-> * What happens if you switch the positions of the nested loops, so the outer loop loops through the xindex values and the inner loop loops through the yindex values?
-* What happens if you remove the 'unplot' block and the 'pause' block below it?
+> * いれこるーぷのいちをこうかんしたらなにがおこりますか? そとがわのるーぷが xindex あたいをるーぷし、うちがわのるーぷが yindex あたいをるーぷするようにしたら?
+* 『ぷろっとかいじょ』ぶろっくとそのしたの『いちじていし』ぶろっくをさくじょしたらなにがおこりますか?
 	
-## Coding activity 3: Code a micro:bit alarm with a 'while' loop
+## コーディング活動3: 『while』ループでmicro:bitアラームをコーディングしよう
 
-The 'while' block is useful when you want your program to loop until a certain event happens or a different condition is met. For example, maybe you want an alarm to sound if someone shakes your micro:bit. In order to turn the alarm off, you press the button A. Until you press the button, the alarm should continue to sound. You can use a 'while' block with a nested 'repeat' block.
+『while』ぶろっくは、とくていのいべんとがおこるか、ことなるじょうけんがみたされるまでぷろぐらむをるーぷさせたいばあいにやくたちます。たとえば、だれかが micro:bit をふったらあらーむをならしたいかもしれません。あらーむをやめるには、ぼたん A をおします。ぼたんをおすまで、あらーむはなりつづけるべきです。『while』ぶろっくといれこの『くりかえし』ぶろっくをつかえます。
 
-### The 'while' loop
+### 『while』ループ
 
-* Create a new project in MakeCode and name it: Alarm Clock. Delete the default 'on start' and 'forever' blocks from the coding Workspace. Then from the Input Toolbox drawer, drag an 'on shake' block onto the Workspace.
-* From the Loops Toolbox drawer, drag a 'while' block to the Workspace and drop it inside the 'on shake' block
+* MakeCode であたらしいぷろじぇくとをさくせいし、なまえをつけよう: めざましとけい。こーでぃんぐわーくすぺーすからでふぉるとの『さいしょだけ』と『ずっと』ぶろっくをさくじょしよう。つぎに、にゅうりょくつーるぼっくすのひきだしから、『ふられたとき』ぶろっくをわーくすぺーすにどらっぐしよう。
+* るーぷつーるぼっくすのひきだしから、『while』ぶろっくをわーくすぺーすにどらっぐし、『ふられたとき』ぶろっくのなかにおとそう
 
-Notice that there is a <true> condition attached to the 'while' loop. Recall from the previous lesson that a conditional expression may evaluate to true or false. In this case, the default <true> block always evaluates to true, so this 'while' loop will repeat forever!
+『while』るーぷに <true> じょうけんがついていることにちゅういしよう。まえのれっすんから、じょうけんしきはしんかぎにひょうかされることをおもいだそう。このばあい、でふぉるとの <true> ぶろっくはつねにしんにひょうかされるので、この『while』るーぷはえいきゅうにくりかえします!
 
-* *Have you come across another block that loops over and over forever?* **Answer:** the 'forever' block
+* *えいきゅうにくりかえすべつのぶろっくにであったことがありますか?* **こたえ:** 『ずっと』ぶろっく
 
-### Alarm 'on shake'
+### 『振られたとき』アラーム
 
-We'll come back to the while loop condition. For now, let's code our alarm sound.
+while るーぷのじょうけんにもどります。いまは、あらーむのおとをこーでぃんぐしよう。
 
-* From the Music Toolbox drawer, drag two 'play tone' blocks to the coding Workspace and drop them inside the 'while' loop.
-* In the 'play tone' blocks, use the dropdown menu to change the beat value to '½' a beat. In the second 'play tone' block, change the tone from 'Middle C', to 'High C'.
+* おんがくつーるぼっくすのひきだしから、2つの『おとをならす』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『while』るーぷのなかにおとそう。
+* 『おとをならす』ぶろっくで、どろっぷだうんめにゅーをつかってはくのあたいを『½』はくにへんこうしよう。2ばんめの『おとをならす』ぶろっくで、おとを『しんんなかのど』から『たかいど』にへんこうしよう。
 
-Try your code in the Simulator. What happens when you shake the micro:bit? **Warning:** You may want to turn down the volume on your computer!
+しみゅれーたーでこーどをためしてみよう。micro:bit をふるとなにがおこりますか? **けいこく:** こんぴゅーたーのおんりょうをさげたいかもしれません!
 
-Our alarm goes off, and because the 'while' loop repeats continuously, there's no way to turn off our alarm! 
+あらーむがなり、『while』るーぷがけいぞくてきにくりかえされるので、あらーむをやめるほうほうがありません! 
 
-### Turn off alarm when press button
+### ボタンを押したらアラームを止める
 
-Let's add a condition to our 'while' loop that will turn off the alarm when the user presses a button.
+ゆーざーがぼたんをおしたときにあらーむをやめるじょうけんを『while』るーぷについかしよう。
 
-* From the Logic Toolbox drawer, scroll down to the Boolean section. Drag a 'not' hexagon block to the workspace. Drop it in the 'while' loop, replacing <true>.
-* From the Input Toolbox drawer, drag the 'button A is pressed' hexagon-shaped block onto the Workspace and drop it into the 'not' block in the 'while' loop.
+* ろんりつーるぼっくすのひきだしから、ぶーるせくしょんまですくろーるだうんしよう。『not』ろっかっけいぶろっくをわーくすぺーすにどらっぐしよう。それを『while』るーぷのなかにおとして、<true> をおきかえよう。
+* にゅうりょくつーるぼっくすのひきだしから、『ぼたん A がおされている』ろっかっけいのぶろっくをわーくすぺーすにどらっぐし、『while』るーぷの『not』ぶろっくのなかにおとそう。
 
-**Hint:** Make sure you hover the 'button A is pressed' hexagon over the 'not' hexagon until only the empty hexagon shows the yellow outline so you don't replace the entire 'not' hexagon.
+**ひんと:** 『not』ろっかっけいぜんたいをおきかえないように、そらのろっかっけいだけがきいろいりんかくをしめすまで、『ぼたん A がおされている』ろっかっけいを『not』ろっかっけいのうえにほばーさせよう。
 
-Now, our 'while' loop will only repeat as long as button A has not been pressed.
+これで、『while』るーぷは、ぼたん A がおされていないかぎりだけくりかえします。
 
-### Complete Code
+### 完成したコード
 
-Solution link: [Alarm Clock](https://makecode.microbit.org/_2cxF9yfCc1Ax)
+かいけつりんく: [めざましとけい](https://makecode.microbit.org/_2cxF9yfCc1Ax)
 
-Test the code in the simulator.
+しみゅれーたーでこーどをてすとしよう。
 
-## Knowledge Check
+## 知識チェック
 
-**Questions:**
+**しつもん:**
 
-1. Match the following types of loops with their definitions:<br>
-**Loops:**<br>for, while, repeat<br>
-**Definitions:**<br>Runs a command n times<br>Runs a command n times with a variable to increment each time<br>Runs a command as long as a certain condition is met.
-2. How could you rewrite this pseudocode with loops?
+1. つぎのたいぷのるーぷをそのていぎといっちさせよう:<br>
+**るーぷ:**<br>for、while、くりかえし<br>
+**ていぎ:**<br>こまんどを n かいじっこうする<br>まいかいぞうかするへんすうをつかってこまんどを n かいじっこうする<br>とくていのじょうけんがみたされるかぎりこまんどをじっこうする。
+2. このぎじこーどをるーぷをつかってどのようにかきかえられますか?
 
 ```
 Step forward
@@ -236,7 +236,7 @@ Step forward
 Turn left
 ```
 
-**Answers:**
+**こたえ:**
 
-1. **Repeat loop:** Runs a command n times; **For loop:** Runs a command n times with a variable to increment each time; **While loop:** Runs a command as long as a certain condition is met
-2. Repeat 4 times: Step forward, Turn left
+1. **くりかえしるーぷ:** こまんどを n かいじっこうする; **For るーぷ:** まいかいぞうかするへんすうをつかってこまんどを n かいじっこうする; **While るーぷ:** とくていのじょうけんがみたされるかぎりこまんどをじっこうする
+2. 4かいくりかえす: まえにすすむ、ひだりをむく

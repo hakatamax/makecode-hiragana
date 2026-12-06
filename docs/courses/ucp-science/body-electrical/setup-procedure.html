@@ -1694,27 +1694,27 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ol>
-<li>Plan and design the experiments.</li>
-<li>Connect the wires to the micro:bit with connections at pin <strong>0</strong> and the ground pin (<strong>GND</strong>). Pin <strong>0</strong> will detect any electrical current flowing between it and the ground. The human body is always sending out electrical current from the nervous system to the muscles.</li>
-<li>Coil the stripped ends of the copper wires and tape them to the skin in different areas of the body with the painters tape.</li>
-<li>Plan and design data collection documents.</li>
-<li>Program the micro:bits.</li>
-<li>Experiment with different data collections scenarios (this experiment could try several different areas of the body. It could also monitor the body sitting or during movements or exercise to observe any differences).</li>
-<li>Report on the findings and observations in the experiments.</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ol>
+<li>じっけんをけいかくし、せっけいする。</li>
+<li>ぴん <strong>0</strong> とせっちぴん (<strong>GND</strong>) のせつぞくで、わいやーを micro:bit につなぐ。ぴん <strong>0</strong> は、それとせっちのかんをながれるでんりゅうをけんしゅつする。じんたいは、しんけいけいからきんにくへつねにでんりゅうをおくりだしている。</li>
+<li>どうせんのむいたはじをまいて、がかようてーぷでからだのことなるばしょのひふにはる。</li>
+<li>でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。</li>
+<li>micro:bit をぷろぐらむする。</li>
+<li>ことなるでーたしゅうしゅうのばめんでじっけんする (このじっけんでは、からだのいくつかのことなるばしょをためすことができる。また、すわっているときや、うごきやうんどうのさいちゅうにからだをかんさつして、ちがいがあるかみることもできる)。</li>
+<li>じっけんのはっけんとかんさつをほうこくする。</li>
 </ol>
-<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/body-wires-connect.jpg" alt="Micro:bit connected to body wires" loading="lazy" /></p>
-<h2>Code and data collection</h2><p>This project will use to microbits to collect and record data using MakeCode as described in the <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">Data Collection</a> lesson.</p>
-<h2>Option 2 — MakeCode and a USB connection</h2><p>MakeCode allows data to be directly read from the micro:bit when it is attached using USB cable. Data can be sent from the micro:bit to the browser using serial data connection over WebUSB. The data collected over the serial connection can be graphed and the data can be downloaded. A limit of only about the last 20 seconds of data can be downloaded as a <code>"data.csv"</code> file. This allows the collection of data in real time. This file can be opened in a spreadsheet for further analysis. Many different kinds of experiments can be performed using this data logging technique. </p>
-<h3>on Start event</h3><ol>
-<li>Code the first micro:bit using MakeCode for micro:bit.</li>
-<li>Name the project, "Body Electricity Sender".</li>
-<li>The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, <code>"BODY ELECTRICAL"</code>.</li>
-<li>Set up a variable <code>ekg</code> or <code>bodyElectricity</code> and initialize its starting value to <code>0</code>.</li>
+<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/body-wires-connect.jpg" alt="からだの わいやーに つながった micro:bit" loading="lazy" /></p>
+<h2>こーどと でーた しゅうしゅう</h2><p>このぷろじぇくとは、<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">でーたしゅうしゅう</a> れっすんでせつめいされたように、MakeCode をつかってでーたをあつめてきろくするために、2つの micro:bit をつかう。</p>
+<h2>せんたくし 2 — MakeCodeと USB せつぞく</h2><p>MakeCode をつかうと、USB けーぶるでつながっているとき、micro:bit からでーたをちょくせつよむことができる。でーたは、WebUSB をこえたしりあるでーたせつぞくをつかって、micro:bit からぶらうざーにおくることができる。しりあるせつぞくであつめたでーたはぐらふかでき、でーたをだうんろーどできる。さいごのやく20びょうのでーただけが <code>"data.csv"</code> ふぁいるとしてだうんろーどできる。これにより、りあるたいむででーたをあつめることができる。このふぁいるは、さらなるぶんせきのためにひょうけいさんそふとでひらくことができる。このでーたきろくぎじゅつをつかって、おおくのことなるしゅるいのじっけんをおこなうことができる。 </p>
+<h3>さいしょだけ いべんと</h3><ol>
+<li>MakeCode for micro:bit をつかって、さいしょの micro:bit をこーどしよう。</li>
+<li>ぷろじぇくとに "Body Electricity Sender" となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。<code>"BODY ELECTRICAL"</code>。</li>
+<li>へんすう <code>ekg</code> または <code>bodyElectricity</code> をせっていして、そのかいしちを <code>0</code> にしょきかしよう。</li>
 </ol>
-<h3>forever event</h3><ol>
-<li>Set the <code>ekg</code> or <code>bodyElectricity</code> variable to get its value from the “analog read pin (0)”. This detects and electrical current that is sent through the body between the 2 taped wires connected to the body and the micro:bit. This is an analog reading that gets converted to a digital number between 0 - 1024.</li>
-<li>The next line uses a <code>||basic:serial write value||</code> (<code>"EKG"</code> and the value stored in the <code>ekg</code> variable) to send the value back to MakeCode through the USB connection to the computer and micro:bit.</li>
+<h3>ずっと いべんと</h3><ol>
+<li><code>ekg</code> または <code>bodyElectricity</code> へんすうを、「analog read pin (0)」からあたいをしゅとくするようせっていする。これは、からだにはられた2ほんのわいやーと micro:bit のかんをからだをとうしておくられるでんりゅうをけんしゅつする。これは、0 - 1024 のまのでじたるかずにへんかんされるあなろぐよみとりである。</li>
+<li>つぎのぎょう、<code>||basic:serial write value||</code> (<code>"EKG"</code> と <code>ekg</code> へんすうにほぞんされたあたい) をつかって、USB せつぞくをこえてこんぴゅーたーと micro:bit へあたいを MakeCode におくりかえす。</li>
 </ol>
 <pre><code class="lang-blocks">// Body Electricity
 let ekg = 0
@@ -1724,20 +1724,20 @@ basic.showString("EKG")
 basic.forever(() =&gt; {
     ekg = pins.analogReadPin(AnalogPin.P0)
     serial.writeValue("EKG", ekg)
-})</code></pre><h3>Analyze</h3><p>Here's a sample of some of the graphed data:</p>
-<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/sample-graph.jpg" alt="Sample of data graphed in the data view" loading="lazy" /></p>
-<p>Download the data collected and observed using the purple <strong>Download</strong> button.
-The same data from the <code>"data.csv"</code> file might look like this in a spreadsheet:</p>
-<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/spreadsheet-view.jpg" alt="View of EKG data in spreadsheet" loading="lazy" /></p>
-<p>Do some more measurements:</p>
+})</code></pre><h3>ぶんせきする</h3><p>ぐらふかされたでーたのいちぶさんぷるがこれです:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/sample-graph.jpg" alt="でーた びゅーに ぐらふされた でーたの さむぷる" loading="lazy" /></p>
+<p>むらさきの <strong>だうんろーど</strong> ぼたんをつかって、あつめてかんさつしたでーたをだうんろーどしよう。
+<code>"data.csv"</code> ふぁいるのおなじでーたは、ひょうけいさんそふとではこのようにみえるかもしれない:</p>
+<p><img class="ui image" src="/static/courses/ucp-science/body-electrical/spreadsheet-view.jpg" alt="すぷれっどしーとの EKG でーたの すがた" loading="lazy" /></p>
+<p>もうすこしそくていをしよう:</p>
 <ol>
-<li>Try graphic the data in different ways in the spreadsheet.</li>
-<li>Try collecting data for another area on the body.</li>
+<li>ひょうけいさんそふとで、ことなるほうほうででーたをぐらふにしてみよう。</li>
+<li>からだのべつのばしょのでーたをあつめてみよう。</li>
 </ol>
-<h2>Option 3 — Remote radio collecting to receiving radio displaying</h2><p>Two micro:bits can be used to collect and record data using the radio commands. One micro:bit can be setup remotely and the other micro:bit can be used to observe the data. The first micro:bit can send the data it observes to the second micro:bit for the observer to record. To set up 2 micro:bits so they can communicate over the radio they need to be on the same radio group. For additional information look at the <a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">Data Collection</a> lesson.</p>
-<p>By using 2 micro:bit to collect the data on one and send it to the second micro:bit which is connected to MakeCode using a USB cable, the experiment can collect and record data remotely. This would allow the collection of body electrical data while a person is exercising or moving.</p>
-<h3>micro:bit radio sending code</h3><p>This sender micro:bit uses the <code>||basic:on start||</code> event to set up the title on the micro:bit when started, the radio group, and the <code>bodyElectricity</code> variable so it can collect and store the data received from the pin <strong>0</strong>.</p>
-<p>The <code>||basic:forever||</code> event read the electricity on pin <strong>0</strong> and stores it in the variable <code>bodyElectricity</code>. It's then sent over the radio to the receiver micro:bit. </p>
+<h2>せんたくし 3 — むせんで あつめて、うけとる むせんに ひょうじ</h2><p>むせんこまんどをつかって、でーたをあつめてきろくするために、2つの micro:bit をつかうことができる。1つの micro:bit はえんかくでじゅんびでき、もう1つの micro:bit はでーたをかんさつするのにつかえる。さいしょの micro:bit は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの micro:bit におくることができる。むせんでつうしんできるよう2つの micro:bit をじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。ついかじょうほうは、<a href="/makecode-hiragana/docs/courses/ucp-science/data-collection/setup-procedure.html">でーたしゅうしゅう</a> れっすんをみよう。</p>
+<p>2つの micro:bit をつかって、1つででーたをあつめて、USB けーぶるで MakeCode につながった2ばんめの micro:bit におくることで、じっけんはえんかくででーたをあつめてきろくできる。これにより、にんがうんどうしたりうごいたりしているまに、からだのでんきでーたをあつめることができる。</p>
+<h3>micro:bit むせん そうしん こーど</h3><p>このそうしん micro:bit は、<code>||basic:on start||</code> いべんとをつかって、きどうしたときの micro:bit のたいとる、むせんぐるーぷ、そしてぴん <strong>0</strong> からうけとったでーたをあつめてほぞんできる <code>bodyElectricity</code> へんすうをせっていする。</p>
+<p><code>||basic:forever||</code> いべんとは、ぴん <strong>0</strong> のでんきをよみとり、へんすう <code>bodyElectricity</code> にほぞんする。それはそののち、むせんをこえてじゅしん micro:bit におくられる。 </p>
 <pre><code class="lang-blocks">// Body Electricity Project
 basic.showString("EKG")
 let bodyElectricity = 0
@@ -1747,8 +1747,8 @@ radio.setGroup(99)
 basic.forever(() =&gt; {
     bodyElectricity = pins.analogReadPin(AnalogPin.P0)
     radio.sendNumber(bodyElectricity)
-})</code></pre><h3>micro:bit radio receiving code</h3><p>This receiver micro:bit uses the “on start” event to set up the title on the micro:bit when started, the radio group, and the <code>bodyElectricity</code> variable to collect and store the data received.</p>
-<p>The <code>||radio:on received number||</code> event reads the number value sent from the sending micro:bit. The number is then stored in the <code>bodyElectricity</code> variable. the electricity on pin <strong>0</strong> and stores it in the variable <code>bodyElectricity</code>. The last line uses the serial write command to send the text <code>"Body Electricity"</code> label and the value of <code>bodyElectricity</code> variable back to MakeCode. The data is sampled and send from 10 to 20 times per second.</p>
+})</code></pre><h3>micro:bit むせん うけとり こーど</h3><p>このじゅしん micro:bit は、「on start」いべんとをつかって、きどうしたときの micro:bit のたいとる、むせんぐるーぷ、そしてうけとったでーたをあつめてほぞんする <code>bodyElectricity</code> へんすうをせっていする。</p>
+<p><code>||radio:on received number||</code> いべんとは、おくる micro:bit からおくられたかずのあたいをよみとる。そのかずは、そののち <code>bodyElectricity</code> へんすうにほぞんされる。ぴん <strong>0</strong> のでんきをよみとり、へんすう <code>bodyElectricity</code> にほぞんする。さいごのぎょう、しりあるかきだしこまんどをつかって、てきすと <code>"Body Electricity"</code> らべると <code>bodyElectricity</code> へんすうのあたいを MakeCode におくりかえす。でーたは、1びょうに10から20かいさんぷるされておくられる。</p>
 <pre><code class="lang-blocks">// Body Electricity Receiver
 basic.showString("BODY ELEC")
 let bodyElectricity = 0
@@ -1758,17 +1758,17 @@ radio.setGroup(99)
 radio.onReceivedNumber(function (receivedNumber) {
     bodyElectricity = receivedNumber
     serial.writeValue("Body Electricity", bodyElectricity)
-})</code></pre><h2>Questions</h2><ol>
-<li>Can you observe relationships with a heart rate? With breathing? </li>
-<li>Is there a difference when connected to muscle and skin with limited muscles underneath?</li>
-<li>When is the strength of the signal stronger?</li>
-<li>What is the relationship between the analog reading and the digital output?</li>
-<li>In a spreadsheet, does graphing few seconds compared to several seconds give a different picture of what is happening?</li>
+})</code></pre><h2>しつもん</h2><ol>
+<li>しんぱくすうとのかんけいをかんさつできるか? こきゅうとは? </li>
+<li>したにかぎられたきんにくしかないきんにくとひふにつないだときとちがいはあるか?</li>
+<li>しんごうのつよさがよりつよくなるのはいつか?</li>
+<li>あなろぐよみとりとでじたるしゅつりょくのかんけいはなにか?</li>
+<li>ひょうけいさんそふとで、すうびょうとすうびょうかんをぐらふにすると、おこっていることのことなるえがえられるか?</li>
 </ol>
-<h2>Extensions</h2><h3>Monitoring Exercise</h3><p>Set up the experiment to collect data while someone is exercising. </p>
-<h3>Develop other hypotheses and experiments</h3><p>Research what about EKG and other body electrical signals.</p>
+<h2>はってん</h2><h3>うんどうの かんし</h3><p>だれかがうんどうしているまにでーたをあつめるじっけんをじゅんびしよう。 </p>
+<h3>ほかの かせつと じっけんを かんがえる</h3><p>EKG やほかのからだのでんきしんごうについてしらべよう。</p>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/body-electrical/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/body-electrical/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

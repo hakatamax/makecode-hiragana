@@ -1,39 +1,39 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-1. Plan and design the experiments.
-2. Use the radio and MakeCode for the data collection method. 
-3. Plan and design data collection documents.
-4. Program the @boardname@s.
-5. Experiment with different data collection scenarios.
-6. Report on the findings and observations in the experiments.
+1. じっけんをけいかくし、せっけいする。
+2. でーたしゅうしゅうのほうほうに、むせんと MakeCode をつかう。 
+3. でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。
+4. @boardname@ をぷろぐらむする。
+5. ことなるでーたしゅうしゅうのばめんでじっけんする。
+6. じっけんのはっけんとかんさつをほうこくする。
 
-## Code and Data Collection
+## こーどと でーた しゅうしゅう
 
-This project will explore 2 different methods of data collection. The first uses a single @boardname@ with MakeCode to record the data over a serial connection. The second uses the radio on the @boardname@ in the nose cone to transmit the acceleration values back to another @boardname@ connected to the computer to collect and record data using MakeCode.
+このぷろじぇくとは、2つのことなるでーたしゅうしゅうのほうほうをさぐる。さいしょのほうほうは、しりあるせつぞくででーたをきろくするために、MakeCode と1つの @boardname@ をつかう。2ばんめのほうほうは、のーずこーんのなかの @boardname@ のむせんをつかって、かそくどのあたいを、でーたをあつめてきろくするためにこんぴゅーたーにつながったべつの @boardname@ におくりかえす。
 
-### Option 1: MakeCode and a USB connection
+### せんたくし 1: MakeCodeと USB せつぞく
 
-MakeCode allows data to be directly read from the @boardname@ when it is attached using USB cable. Data can be sent from the @boardname@ to the browser using a serial data connection. The data collected over the serial connection can be graphed and the data can be downloaded. The data can be downloaded as a _data.csv_ file. This allows the collection of data in real time. This file can be opened in a spreadsheet for further analysis. Many different kinds of experiments can be performed using this data logging technique.
+MakeCode をつかうと、USB けーぶるでつながっているとき、@boardname@ からでーたをちょくせつよむことができる。でーたは、しりあるでーたせつぞくをつかって @boardname@ からぶらうざーにおくることができる。しりあるせつぞくであつめたでーたはぐらふかでき、でーたをだうんろーどできる。でーたは _data.csv_ ふぁいるとしてだうんろーどできる。これにより、りあるたいむででーたをあつめることができる。このふぁいるは、さらなるぶんせきのためにひょうけいさんそふとでひらくことができる。このでーたきろくぎじゅつをつかって、おおくのことなるしゅるいのじっけんをおこなうことができる。
 
-### Option 2: Remote collecting unit sending to receiving unit over radio
+### せんたくし 2: むせんで うけとりがわに おくる えんかく しゅうしゅう そうち
 
-Two @boardname@s can be used to collect and record data using the radio commands. One @boardname@ can be setup remotely and the other @boardname@ can be used to observe the data. The first @boardname@ can send the data it observes to the second @boardname@ for the observer to record. Setup 2 @boardname@s so they can communicate over the radio they need to be on the same radio group. For additional information see the [Data Collection](/courses/ucp-science/data-collection) lesson.
+むせんこまんどをつかって、でーたをあつめてきろくするために、2つの @boardname@ をつかうことができる。1つの @boardname@ はえんかくでじゅんびでき、もう1つの @boardname@ はでーたをかんさつするのにつかえる。さいしょの @boardname@ は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの @boardname@ におくることができる。むせんでつうしんできるよう2つの @boardname@ をじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。ついかじょうほうは、[でーたしゅうしゅう](/courses/ucp-science/data-collection) れっすんをみよう。
 
-Use 2 @boardname@s to collect the data on one and send it to another that is connect to MakeCode using a USB cable the experiment to collect and record data remotely. This allows the collection of acceleration data at a distance.
+2つの @boardname@ をつかって、1つででーたをあつめて、USB けーぶるで MakeCode につながったもう1つにおくり、じっけんがえんかくででーたをあつめてきろくできるようにしよう。これにより、はなれたばしょでかそくどでーたをあつめることができる。
 
-## Coding the Radios Method
+## むせんを つかう ほうほうの こーでぃんぐ
 
-### Sender @boardname@ Code
+### おくりがわ @boardname@ こーど
 
-The sender @boardname@ uses the ``||basic:on start||`` event to set up the title on the  @boardname@ when started and the radio group.
+そうしん @boardname@ は、``||basic:on start||`` いべんとをつかって、きどうしたときの @boardname@ のたいとるとむせんぐるーぷをせっていする。
 
-1. Code the first @boardname@ using MakeCode.
-2. Name the project, “Rocket Launch Sender”.
-3. The ``||basic:on start||`` event will display the title and function of the @boardname@ in all caps, “ACCEL Z”.
-4. Add comments to the ``||basic:on start||`` event: name of the project, creator, and date created.
-5. Set up a radio group by giving it a number, or channel, to work on (group `10` is used in this example).
+1. MakeCode をつかって、さいしょの @boardname@ をこーどしよう。
+2. ぷろじぇくとに “Rocket Launch Sender” となまえをつけよう。
+3. ``||basic:on start||`` いべんとは、@boardname@ のたいとるときのうをすべておおもじでひょうじします。“ACCEL Z”。
+4. ``||basic:on start||`` いべんとにこめんとをくわえよう: ぷろじぇくとのなまえ、さくしゃ、さくせいび。
+5. さぎょうするばんごう、またはちゃんねるをあたえてむせんぐるーぷをせっていしよう (このれいではぐるーぷ `10` をつかいます)。
 
 ```blocks
 // Rocket Acceleration z sender
@@ -43,9 +43,9 @@ basic.showString("Z ACCEL SENDER")
 radio.setGroup(10)
 ```
 
-Inside the ``||basic:forever||`` loop, the acceleration of ``z`` is recorded and sent as a number over the radio to the receiver @boardname@.
+``||basic:forever||`` るーぷのなかでは、``z`` のかそくどがきろくされ、かずとしてむせんをこえてじゅしん @boardname@ におくられる。
 
-The ``||radio:radio send number||`` block is used to send the acceleration sensed in the ``z`` direction. When the  @boardname@ is face up the ``z`` direction is up and down. The ``x`` direction is right and left. The ``y`` direction is forward and backward. The number is sent to all @boardname@s on the same channel or group.
+``||radio:radio send number||`` ぶろっくは、``z`` ほうこうにかんじられたかそくどをおくるのにつかわれる。@boardname@ がうえをむいているとき、``z`` ほうこうはじょうげである。``x`` ほうこうはみぎとひだりである。``y`` ほうこうはまえとうしろである。そのかずは、おなじちゃんねるやぐるーぷのすべての @boardname@ におくられる。
 
 ```blocks
 // forever loop to read z acceleration
@@ -54,16 +54,16 @@ basic.forever(() => {
 })
 ```
 
-### Receiver @boardname@ Code
+### うけとりがわ @boardname@ こーど
 
-This receiver @boardname@ uses the ``||basic:on start||`` event to set up the title on the  @boardname@ when started, the radio group.
+このじゅしん @boardname@ は、``||basic:on start||`` いべんとをつかって、きどうしたときの @boardname@ のたいとるとむせんぐるーぷをせっていする。
 
-1. Code the first @boardname@ using MakeCode for @boardname@s.
-2. Name the project, "Rocket Launch Receiver".
-3. The ``||basic:on start||`` event will display the title and function of the  @boardname@ in all caps, "ACCEL Z RECEIVER".
-4. Add comments to the ``||basic:on start||`` event: Name the project, creator, and date created.
-5. Set up a radio group by giving it a number or channel to work on. (Group 10 is used in this example.)
-6. A ``||serial:serial write line||`` is used to send the text ``"Acceleration"``. This opens up the serial port in MakeCode so the purple **Show Data Device** button shows up below the simulator in MakeCode. Clicking this button allows the observation and downloading of the collected data.
+1. MakeCode for @boardname@ をつかって、さいしょの @boardname@ をこーどしよう。
+2. ぷろじぇくとに "Rocket Launch Receiver" となまえをつけよう。
+3. ``||basic:on start||`` いべんとは、@boardname@ のたいとるときのうをすべておおもじでひょうじします。"ACCEL Z RECEIVER"。
+4. ``||basic:on start||`` いべんとにこめんとをくわえよう: ぷろじぇくとのなまえ、さくしゃ、さくせいび。
+5. さぎょうするばんごうやちゃんねるをあたえて、むせんぐるーぷをせっていしよう。(このれいではぐるーぷ10をつかいます。)
+6. ``||serial:serial write line||`` は、てきすと ``"Acceleration"`` をおくるのにつかわれます。これにより MakeCode のしりあるぽーとがひらき、MakeCode のしみゅれーたーのしたにむらさきの **でーたをでばいすにひょうじ** ぼたんがあらわれます。このぼたんをくりっくすると、あつめたでーたのかんさつとだうんろーどができます。
 
 ```blocks
 basic.showString("ACCEL Z RECEIVER")
@@ -71,7 +71,7 @@ radio.setGroup(10)
 serial.writeLine("Acceleration")
 ```
 
-The ``||radio:on received number||`` event reads the number value from the sending @boardname@. The number is then stored in the variable ``receivedNumber``. The last line uses the serial write command to send the text ``"z"`` label and the value of ``receivedNumber`` variable back to MakeCode. The data is sampled and send from 10 to 20 times per second.
+``||radio:on received number||`` いべんとは、おくる @boardname@ からかずのあたいをよみとる。そのかずは、そののちへんすう ``receivedNumber`` にほぞんされる。さいごのぎょう、しりあるかきだしこまんどをつかって、てきすと ``"z"`` らべると ``receivedNumber`` へんすうのあたいを MakeCode におくりかえす。でーたは、1びょうに10から20かいさんぷるされておくられる。
 
 ```blocks
 // onRadio receive & write z value to serial
@@ -80,43 +80,43 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## Data Analysis
+## でーた ぶんせき
 
-Sample Graphed data in MakeCode:
+MakeCode のぐらふかされたさんぷるでーた:
 
-![Graphed data in data viewer](/static/courses/ucp-science/rocket-acceleration/graphed-data.jpg)
+![でーた びゅーあに ぐらふされた でーた](/static/courses/ucp-science/rocket-acceleration/graphed-data.jpg)
 
-Download the data collected and observed using the purple download button.
-Sample data from the downloaded _data.csv_ file:
+むらさきのだうんろーどぼたんをつかって、あつめてかんさつしたでーたをだうんろーどしよう。
+だうんろーどした _data.csv_ ふぁいるのさんぷるでーた:
 
-![Spreadsheet view](/static/courses/ucp-science/rocket-acceleration/spreadsheet-view.jpg)
+![すぷれっどしーとの すがた](/static/courses/ucp-science/rocket-acceleration/spreadsheet-view.jpg)
 
-Try graphing the data in different ways in the spreadsheet.
+ひょうけいさんそふとで、ことなるほうほうででーたをぐらふにしてみよう。
 
-## Rocket Launch Video
+## ろけっと はっしゃ びでお
 
-Watch the demonstration [rocket launch](https://drive.google.com/open?id=10h-uL7ajoS4_M7vZWW5LqdqSgt7PCj7Q) video.
+でもんすとれーしょんの [ろけっとはっしゃ](https://drive.google.com/open?id=10h-uL7ajoS4_M7vZWW5LqdqSgt7PCj7Q) びでおをみよう。
 
-## Questions
+## しつもん
 
-1. Can you observe relationships between the different forces of acceleration?
-2. Is there a difference between the ``x``, ``y``, and ``z`` acceleration forces measured by a  @boardname@?
-3. When is the strength of the signal stronger?
-4. What is micro gravity unit of measurement.
-5. In a spreadsheet, does graphing few seconds compared to several seconds give a different picture of what is happening?
+1. ことなるかそくどのちからのまのかんけいをかんさつできるか?
+2. @boardname@ ではかった ``x``、``y``、``z`` のかそくどのちからのまにちがいはあるか?
+3. しんごうのつよさがよりつよくなるのはいつか?
+4. びしょうじゅうりょくのそくていたんいはなにか。
+5. ひょうけいさんそふとで、すうびょうとすうびょうかんをぐらふにすると、おこっていることのことなるえがえられるか?
 
-## Extensions
+## はってん
 
-### Monitoring Freefall
+### じゆう らっかの かんし
 
-Set up the experiment to collect data when a @boardname@ is drown several feet or meters. 
+@boardname@ がかずふぃーと、またはかずめーとるおとされたときにでーたをあつめるじっけんをじゅんびしよう。 
 
-### Develop Other Hypotheses and Experiments
+### ほかの かせつと じっけんを かんがえる
 
-Research what acceleration on a skateboard at a skate park or other types of movement as in a car. What about a ride at an amusement park?
+すけーとぼーどでのすけーとぱーくでのかそくどや、くるまのなかのようなほかのしゅるいのうごきについてしらべよう。ゆうえんちののりものはどうか?
 
 ## ~button /courses/ucp-science/rocket-acceleration/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 <br/>

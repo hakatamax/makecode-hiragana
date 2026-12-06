@@ -1,20 +1,20 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-* Review Newton’s Laws of Motion and make some predictions about what will happen if you drop objects with different mass and acceleration.
-* Create hypotheses around what types of designs might minimize force of collision.
-* Group students to begin work on egg carriers.
-* Code the micro:bit and perform a series of tests dropping the micro:bit in the carriers from a height.
-* Once the test results are successful, insert the egg into the carriers and drop from a height.
-* Debrief on the results - which carriers were the most successful? Why?
+* にゅーとんのうんどうのほうそくをみなおして、ことなるしつりょうとかそくどのぶったいをおとしたらなにがおこるかよそくしよう。
+* どのようなせっけいがしょうとつのちからをいちばんちーさくできるかについて、かせつをたてよう。
+* せいとをぐるーぷにわけて、たまごきゃりあのさぎょうをはじめよう。
+* micro:bit をこーどして、きゃりあのなかの micro:bit をたかさからおとすてすとをいちれんおこなおう。
+* てすとけっかがせいこうしたら、たまごをきゃりあにいれて、たかさからおとそう。
+* けっかについてふりかえろう - どのきゃりあがいちばんせいこうしたか? なぜか?
 
-## Code
+## こーど
 
-This project will use the micro:bit to test the force of collision.
+このぷろじぇくとは、しょうとつのちからをてすとするために micro:bit をつかう。
 
-* From the ``||input:Input||`` Toolbox drawer, drag an ``||input:on shake||`` block to the workspace
-* Use the drop-down menu to select 8g. This block will detect when a force 8g or greater is exerted on the micro:bit.
+* ``||input:Input||`` つーるぼっくすのひきだしから、``||input:on shake||`` ぶろっくをわーくすぺーすにどらっぐしよう
+* どろっぷだうんめにゅーをつかって 8g をえらぼう。このぶろっくは、micro:bit に 8g いじょうのちからがくわわったときをけんしゅつします。
 
 ```blocks
 input.onGesture(Gesture.EightG, function () {
@@ -24,13 +24,13 @@ input.onGesture(Gesture.EightG, function () {
 
 ### ~ hint
 
-#### Gravitational Force
+#### じゅうりょく
 
-The g-force or gravitational force is a measure of gravitational force where an object at rest on the Earth's surface is subject to 1 g of force. So, 8g = 8 times the normal gravitational force exerted on an object.
+g のちから、つまりじゅうりょくは、ちきゅうのひょうめんでせいししているぶったいが 1 g のちからをうけるじゅうりょくのしゃくどである。つまり、8g = つうじょうの、ぶったいにおよぼされるじゅうりょくの8ばいである。
 ### ~
 
-* From the ``||basic:Basic||`` Toolbox drawer, drag a ``||basic:show leds||`` block and drop it into the ``||input:on 8g||`` block.
-* Draw an X or other symbol to indicate that the micro:bit has experienced 8g of force.
+* ``||basic:Basic||`` つーるぼっくすのひきだしから、``||basic:show leds||`` ぶろっくをどらっぐして、``||input:on 8g||`` ぶろっくのなかにおとそう。
+* micro:bit が 8g のちからをけいけんしたことをしめすために、X やほかのきごうをえがこう。
 
 ```blocks
 input.onGesture(Gesture.EightG, function () {
@@ -44,9 +44,9 @@ basic.showLeds(`
 })
 ```
 
-Now let’s add some code to reset our experiment.
+こんどは、じっけんをりせっとするこーどをくわえよう。
 
-* From the ``||input:Input||`` Toolbox drawer, drag an ``||input:on button pressed||`` block to the workspace.
+* ``||input:Input||`` つーるぼっくすのひきだしから、``||input:on button pressed||`` ぶろっくをわーくすぺーすにどらっぐしよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -54,7 +54,7 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-* From the ``||basic:Basic||`` Toolbox drawer, drag a ``||basic:clear screen||`` block and drop it into the ``||input:on button pressed||`` block.
+* ``||basic:Basic||`` つーるぼっくすのひきだしから、``||basic:clear screen||`` ぶろっくをどらっぐして、``||input:on button pressed||`` ぶろっくのなかにおとそう。
 
 ```blocks
 input.onGesture(Gesture.EightG, function () {
@@ -71,24 +71,24 @@ basic.clearScreen()
 })
 ```
 
-Sample code file: https://makecode.microbit.org/_L96ELqWtrV65
+さんぷるこーどふぁいる: https://makecode.microbit.org/_L96ELqWtrV65
 
-Download the code onto the micro:bit, and then connect the micro:bit to a battery pack.
+こーどを micro:bit にだうんろーどして、それから micro:bit をでんちぱっくにつなごう。
 
-## Conducting the Experiment
+## じっけんを おこなう
 
-After coding the micro:bit and constructing the egg drop carriers, take turns testing dropping the micro:bit in the carriers from a height. Do the micro:bit lights turn on? If so, that means the force exerted on the micro:bit was at least 8g – a good indication that the egg most likely will break on impact. Continue refining the egg drop carriers until no micro:bit lights turn on when dropped. Then test with an egg!
+micro:bit をこーどしてたまごおとしきゃりあをくみたてたのち、こうたいできゃりあのなかの micro:bit をたかさからおとすてすとをしよう。micro:bit のらいとはつくか? もしつくなら、それは micro:bit にかかったちからがすくなくとも 8g だったといういみで、たまごがしょうげきでわれるかのうせいがたかいというよいしひょうだ。おとしても micro:bit のらいとがつかなくなるまで、たまごおとしきゃりあをかいりょうしつづけよう。それからたまごでてすとしよう!
 
-## Debrief
+## ふりかえり
 
-Discuss the results of the experiment:
+じっけんのけっかについてはなしあおう:
 
-* Which egg carriers were successful? Which were not?
-* Are there patterns you can identify between the carrier designs?
-* Were the micro:bit test results a good indication of whether the egg would break or not?
-* How might you find out exactly how much g-force would need to be exerted to break the egg?
-* Thinking about Newton’s Laws of Motion, what principles can you deduce about how to minimize the force of impact?
+* どのたまごきゃりあがせいこうしたか? どれがせいこうしなかったか?
+* きゃりあのせっけいのまにみつけられるぱたーんはあるか?
+* micro:bit のてすとけっかは、たまごがわれるかどうかのよいしひょうだったか?
+* たまごをわるのにどれだけの g のちからがひつようかを、せいかくにしるにはどうすればよいか?
+* にゅーとんのうんどうのほうそくについてかんがえると、しょうげきのちからをいちばんちーさくするほうほうについて、どのようなげんりをみちびきだせるか?
 
 ## ~button /courses/ucp-science/egg-drop/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~

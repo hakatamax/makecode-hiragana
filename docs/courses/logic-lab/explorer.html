@@ -1694,17 +1694,17 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Logic explorer</h1><p>As a way to see how the basic logical operators work, we'll make a program to test them with all their possible input values.</p>
-<h2>Inputs and output</h2><p>Make an <code>||arrays:array||</code> called <code>||variables:inputs||</code> with two values, <code>false</code> and <code>true</code>, as logical inputs. Add another variable <code>||variables:Q||</code> to receive the resulting value of a logical expression as output.</p>
+        <h1>ろんり えくすぷろーらー</h1><p>きほんのろんりえんざんこがどのようにはたらくかをみるほうほうとして、すべてのかのうなにゅうりょくちでえんざんしをてすとするぷろぐらむをつくります。</p>
+<h2>にゅうりょくと しゅつりょく</h2><p>ろんりにゅうりょくとして <code>false</code> と <code>true</code> の2つのあたいをもつ、<code>||variables:inputs||</code> というなまえの <code>||arrays:array||</code> をつくろう。ろんりしきのけっかのあたいをうけとるしゅつりょくとして、もう1つのへんすう <code>||variables:Q||</code> をくわえよう。</p>
 <pre><code class="lang-blocks">let inputs = [false, true]
-let Q = false</code></pre><h2>Single input loop</h2><p>To start with, we'll make a single input test for the variable <code>||variables:A||</code>. The output, in variable <code>||variables:Q||</code>, for the logical operator test will display an icon on the LEDs. A <code>true</code> value shows a <code>t-shirt</code> and <code>false</code> will show a <code>small diamond</code>.</p>
+let Q = false</code></pre><h2>1つの にゅうりょくの るーぷ</h2><p>まず、へんすう <code>||variables:A||</code> のたんいつにゅうりょくてすとをつくります。ろんりえんざんこてすとのしゅつりょくは、へんすう <code>||variables:Q||</code> のなかにあり、LED にあいこんをひょうじします。<code>true</code> のあたいは <code>t-shirt</code> をひょうじし、<code>false</code> は <code>small diamond</code> をひょうじします。</p>
 <ol>
-<li>Get a <code>||loops:for element||</code> loop and put it in the <code>||loops:on start||</code>. Rename the <code>||variables:index||</code> variable to <code>||variables:A||</code> and switch the <code>||variables:list||</code> variable to <code>||variables:inputs||</code>.</li>
-<li>Pull a <code>||variables:set Q to||</code> block into the <code>||loops:for element||</code> loop and set the value to <code>||logic:false||</code>.</li>
-<li>Go find the <code>||logic:if then else||</code> and put in below the <code>||variables:set Q to||</code>. Pick up a <code>||variables:Q||</code> from the <code>||variables:VARIABLES||</code> Toolbox drawer and drop it onto the <code>||logic:false||</code> to replace it.</li>
-<li>Move a <code>||basic:show icon||</code> inside the <code>||logic:if then||</code> section and change the image to a <code>t-shirt</code>. This is our image for a <code>true</code> output.</li>
-<li>Move a <code>||basic:show icon||</code> inside the <code>||logic:else||</code> section and change the image to a <code>small diamond</code>. This is our image for a <code>false</code> output.</li>
-<li>Just below the <code>||logic:if then else||</code>, put in a <code>||loops:pause||</code>, a <code>||basic:clear screen||</code>, and another <code>||basic:pause||</code> block. Set the time for each <code>||basic:pause||</code> to <code>500</code>.</li>
+<li><code>||loops:for element||</code> るーぷをてにいれて <code>||loops:on start||</code> のなかにいれよう。<code>||variables:index||</code> へんすうのなまえを <code>||variables:A||</code> にかえて、<code>||variables:list||</code> へんすうを <code>||variables:inputs||</code> にきりかえよう。</li>
+<li><code>||variables:set Q to||</code> ぶろっくを <code>||loops:for element||</code> るーぷのなかにひきいれて、あたいを <code>||logic:false||</code> にせっていしよう。</li>
+<li><code>||logic:if then else||</code> をみつけて、<code>||variables:set Q to||</code> のしたにいれよう。<code>||variables:VARIABLES||</code> つーるぼっくすのひきだしから <code>||variables:Q||</code> をひろって、<code>||logic:false||</code> のうえにおとしておきかえよう。</li>
+<li><code>||basic:show icon||</code> を <code>||logic:if then||</code> のぶぶんのなかにうごかして、がぞうを <code>t-shirt</code> にかえよう。これが <code>true</code> しゅつりょくのためのがぞうだ。</li>
+<li><code>||basic:show icon||</code> を <code>||logic:else||</code> のぶぶんのなかにうごかして、がぞうを <code>small diamond</code> にかえよう。これが <code>false</code> しゅつりょくのためのがぞうだ。</li>
+<li><code>||logic:if then else||</code> のすぐしたに、<code>||loops:pause||</code> と <code>||basic:clear screen||</code> と、もう1つの <code>||basic:pause||</code> ぶろっくをいれよう。かく <code>||basic:pause||</code> のじかんを <code>500</code> にせっていしよう。</li>
 </ol>
 <pre><code class="lang-blocks">let inputs = [false, true]
 let Q = false
@@ -1718,9 +1718,9 @@ for (let A of inputs) {
     basic.pause(500)
     basic.clearScreen()
     basic.pause(500)
-}</code></pre><h2>Identity test</h2><p>The identity test is simple. It just makes the output have the same logical value as the input. Set the <code>||variables:Q||</code> output variable to the <code>||variables:A||</code> variable.</p>
+}</code></pre><h2>こうとう てすと</h2><p>こうとうてすとはかんたんです。しゅつりょくがにゅうりょくとおなじろんりちをもつようにするだけです。<code>||variables:Q||</code> しゅつりょくへんすうを <code>||variables:A||</code> へんすうにせっていしよう。</p>
 <pre><code class="lang-block">let A = false
-let Q = A</code></pre><h3>Identity truth table</h3><p>For the Identity test, these output values will show for the inputs:</p>
+let Q = A</code></pre><h3>こうとう しんりひょう</h3><p>こうとうてすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:</p>
 <table>
 <thead>
 <tr>
@@ -1737,10 +1737,10 @@ let Q = A</code></pre><h3>Identity truth table</h3><p>For the Identity test, the
 <td><code>[basic.showIcon(IconNames.TShirt)]</code></td>
 </tr>
 </tbody></table>
-<h2>NOT test</h2><p>Negation, or inversion, makes the output have the opposite value of the input. So, the output value is NOT the same as the input. Since there are only two possible values, the output is the other value that is NOT the input.</p>
-<p>Replace the <code>||logic:false||</code> in the <code>||variables:Q||</code> equation with a <code>||logic:not||</code> operator. Pull the <code>||variables:A||</code> variable down from the <code>||loops:for element||</code> loop and drop it inside the <code>||logic:not||</code> operator.</p>
+<h2>NOT てすと</h2><p>ひてい、つまりはんてんは、しゅつりょくがにゅうりょくとはんたいのあたいをもつようにします。つまり、しゅつりょくちはにゅうりょくとおなじでは NOT ありません。かのうなあたいは2つしかないので、しゅつりょくはにゅうりょくでは NOT もういっぽうのあたいです。</p>
+<p><code>||variables:Q||</code> のしきのなかの <code>||logic:false||</code> を <code>||logic:not||</code> えんざんしでおきかえよう。<code>||loops:for element||</code> るーぷから <code>||variables:A||</code> へんすうをひいてきて、<code>||logic:not||</code> えんざんしのなかにおとそう。</p>
 <pre><code class="lang-block">let A = false
-let Q = !A</code></pre><h3>NOT truth table</h3><p>For the NOT test, these output values will show for the inputs:</p>
+let Q = !A</code></pre><h3>NOT しんりひょう</h3><p>NOT てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:</p>
 <table>
 <thead>
 <tr>
@@ -1757,8 +1757,8 @@ let Q = !A</code></pre><h3>NOT truth table</h3><p>For the NOT test, these output
 <td><code>[basic.showIcon(IconNames.SmallDiamond)]</code></td>
 </tr>
 </tbody></table>
-<h2>Two input loop</h2><p>For the rest of the operator tests, we need to have another input variable. This variable comes from a second <code>||loops:for element||</code> loop. With one input variable there was just two possible input values. Adding a second input variable increases the number of possible input combinations by two times. Now there will be 4 different input possibilities. This will result in the truth tables having 4 rows for the operator tests.</p>
-<p>Go get another <code>||loops:for element||</code> loop and put it in so that it surrounds all the inside the first loop. Rename the <code>||variables:index||</code> variable to <code>||variables:B||</code> and switch the <code>||variables:list||</code> variable to <code>||variables:inputs||</code>.</p>
+<h2>2つの にゅうりょくの るーぷ</h2><p>のこりのえんざんしてすとでは、もう1つのにゅうりょくへんすうがひつようです。このへんすうは、2ばんめの <code>||loops:for element||</code> るーぷからきます。にゅうりょくへんすうが1つのときは、かのうなにゅうりょくちは2つだけでした。2ばんめのにゅうりょくへんすうをくわえると、にゅうりょくのくみあわせのかずは2ばいにふえます。こんどは4つのことなるにゅうりょくのかのうせいができます。そのけっか、えんざんしてすとのしんりあたいひょうは4おこになります。</p>
+<p>もう1つの <code>||loops:for element||</code> るーぷをてにいれて、さいしょのるーぷのなかみすべてをかこむようにいれよう。<code>||variables:index||</code> へんすうのなまえを <code>||variables:B||</code> にかえて、<code>||variables:list||</code> へんすうを <code>||variables:inputs||</code> にきりかえよう。</p>
 <pre><code class="lang-blocks">let inputs = [false, true]
 let Q = false
 for (let A of inputs) {
@@ -1773,10 +1773,10 @@ for (let A of inputs) {
         basic.clearScreen()
         basic.pause(500)
     }
-}</code></pre><h2>OR test</h2><p>Now, grab an <code>||logic:or||</code> operator and replace the <code>||logic:not||</code> in the <code>||variables:Q||</code> equation with it. Pull the <code>||variables:A||</code> variable down from the outside <code>||loops:for element||</code> loop and drop it in on the left side the <code>||logic:or||</code> operator. Drag down the <code>||variables:B||</code> variable down from the inside <code>||loops:for element||</code> loop and drop it in on the right side the <code>||logic:or||</code> operator.</p>
+}</code></pre><h2>OR てすと</h2><p>こんどは、<code>||logic:or||</code> えんざんしをてにいれて、<code>||variables:Q||</code> のしきのなかの <code>||logic:not||</code> とおきかえよう。そとがわの <code>||loops:for element||</code> るーぷから <code>||variables:A||</code> へんすうをひいてきて、<code>||logic:or||</code> えんざんしのひだりがわにおとそう。うちがわの <code>||loops:for element||</code> るーぷから <code>||variables:B||</code> へんすうをひきくだろして、<code>||logic:or||</code> えんざんしのみぎがわにおとそう。</p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = A || B</code></pre><h3>OR truth table</h3><p>For the OR test, these output values will show for the inputs:</p>
+let Q = A || B</code></pre><h3>OR しんりひょう</h3><p>OR てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:</p>
 <table>
 <thead>
 <tr>
@@ -1806,10 +1806,10 @@ let Q = A || B</code></pre><h3>OR truth table</h3><p>For the OR test, these outp
 <td><code>[basic.showIcon(IconNames.TShirt)]</code></td>
 </tr>
 </tbody></table>
-<h2>AND test</h2><p>Now, switch the <code>||logic:or||</code> operator type in the <code>||variables:Q||</code> equation to the <code>||logic:and||</code> operator type:</p>
+<h2>AND てすと</h2><p>こんどは、<code>||variables:Q||</code> のしきのなかの <code>||logic:or||</code> えんざんしのしゅるいを <code>||logic:and||</code> えんざんしのしゅるいにきりかえよう:</p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = A &amp;&amp; B</code></pre><h3>AND truth table</h3><p>For the AND test, these output values will show for the inputs:</p>
+let Q = A &amp;&amp; B</code></pre><h3>AND しんりひょう</h3><p>AND てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:</p>
 <table>
 <thead>
 <tr>
@@ -1839,10 +1839,10 @@ let Q = A &amp;&amp; B</code></pre><h3>AND truth table</h3><p>For the AND test, 
 <td><code>[basic.showIcon(IconNames.TShirt)]</code></td>
 </tr>
 </tbody></table>
-<h2>XOR test</h2><p>To test XOR, we'll use the XOR expression from <a href="/makecode-hiragana/docs/courses/logic-lab/elements#xor.html">Boolean elements</a>. Drag and place the <code>||logic:LOGIC||</code> blocks in to make the <code>||variables:Q||</code> equation to look like this:</p>
+<h2>XOR てすと</h2><p>XOR をてすとするために、<a href="/makecode-hiragana/docs/courses/logic-lab/elements#xor.html">ぶーるようそ</a> の XOR しきをつかいます。<code>||logic:LOGIC||</code> ぶろっくをどらっぐしてはいちし、<code>||variables:Q||</code> のしきがつぎのようにみえるようにしよう:</p>
 <pre><code class="lang-block">let A = false
 let B = false
-let Q = (A || B) &amp;&amp; !(A &amp;&amp; B)</code></pre><h3>XOR truth table</h3><p>For the XOR test, these output values will show for the inputs:</p>
+let Q = (A || B) &amp;&amp; !(A &amp;&amp; B)</code></pre><h3>XOR しんりひょう</h3><p>XOR てすとでは、にゅうりょくにたいしてこれらのしゅつりょくちがひょうじされます:</p>
 <table>
 <thead>
 <tr>
@@ -1876,7 +1876,7 @@ let Q = (A || B) &amp;&amp; !(A &amp;&amp; B)</code></pre><h3>XOR truth table</h
 
 
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/logic-lab/logic-gates.html"><p>NEXT: Logic Gates</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/logic-lab/logic-gates.html"><p>つぎ: ろんりげーと</p>
 </a>
 
     </div>

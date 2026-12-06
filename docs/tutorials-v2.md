@@ -1,8 +1,8 @@
-# Projects
+# ぷろじぇくと
 
-Here are some cool tutorials to get you started with your new @boardname@ (V2)!
+あたらしい @boardname@ (V2) をはじめるための、かっこいいちゅーとりあるがここにあります!
 
-## Basic
+## きほん
 
 ```codecard
 [{

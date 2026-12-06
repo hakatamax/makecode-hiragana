@@ -1,51 +1,51 @@
-# Activity: Binary transmogrifier
+# 活動: 2進数変換器
 
-In this activity, you'll build a binary transmogrifier (converter) that converts between binary (base-2) and decimal (base-10) numbers.
+このかつどうでは、2しんすう (きすう2) と10しんすう (きすう10) のかずをへんかんする2しんすうへんかんき (こんばーたー) をこうちくします。
 
-![Transmogrifier cartoon](/static/courses/csintro/binary/transmogrifier.png)
+![へんしんきの まんが](/static/courses/csintro/binary/transmogrifier.png)
 Calvin & Hobbes
 
-The user will be able to use the buttons to enter binary 0s and 1s and will be able to press A+B at any time to display the decimal equivalent of the number that has been entered. 
+ゆーざーはぼたんをつかって2しんすうの 0 と 1 をにゅうりょくでき、いつでも A+B をおして、にゅうりょくされたかずの10しんすうのとうかあたいをひょうじできます。 
 
-## Create the Variables
+## 変数を作ろう
 
-First, you'll need to create a number variable to hold the running decimal total.
-Then, you should create a string variable to hold the current binary number.
+まず、じっこうちゅうの10しんすうのごうけいをほじするかずへんすうをさくせいするひつようがあります。
+つぎに、げんざいの2しんすうをほじするもじれつへんすうをさくせいすべきです。
 
-* In Microsoft MakeCode, start a new project and name it something like **binary calculator** or **binary converter.** Either delete the **'forever'** block in the coding Workspace or move it to the side as it's not used in the activity. Then from the **Variables** menu, select the **Make a Variable** button to make two variables. Name one: **decimal** and the other: **binary**
+* Microsoft MakeCode で、あたらしいぷろじぇくとをかいしし、**2しんすうけいさんき** や **2しんすうへんかんき** のようななまえをつけよう。こーでぃんぐわーくすぺーすの **『ずっと』** ぶろっくをさくじょするか、このかつどうではつかわないのでよこにいどうさせよう。つぎに、**へんすう** めにゅーから、**へんすうをさくせい** ぼたんをせんたくして2つのへんすうをつくろう。1つに **decimal** となまえをつけ、もう1つに **binary** となまえをつけよう
 
->![Make a variable](/static/courses/csintro/binary/make-a-variable.png)
+>![へんすうを つくる](/static/courses/csintro/binary/make-a-variable.png)
 
->![Name a variable](/static/courses/csintro/binary/name-a-variable.png)
+>![へんすうに なまえを つける](/static/courses/csintro/binary/name-a-variable.png)
 
-## Initialize the Variables
+## 変数を初期化しよう
 
-When the program starts up, you should initialize your variables to starting values.
+ぷろぐらむがきどうしたら、へんすうをかいしちにしょきかすべきです。
 
-* From the Variable Toolbox drawer, drag two 'set' blocks to the coding Workspace and drop them inside the 'on start' block. Depending on which variable you made first, the 'set' block will default to one of the new variables. Use the dropdown menu to set one block to binary and the other to decimal.
+* へんすうつーるぼっくすのひきだしから、2つの『せってい』ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『さいしょだけ』ぶろっくのなかにおとそう。どちらのへんすうをさきにつくったかにおうじて、『せってい』ぶろっくはあたらしいへんすうの1つをでふぉるとにします。どろっぷだうんめにゅーをつかって、1つのぶろっくを binary に、もう1つを decimal にせっていしよう。
 
-Now, we can give these variables some starting values: For the decimal variable, keep the default parameter of 0. For the binary variable, we want an empty string to hold the binary text value.
+つぎに、これらのへんすうにかいしちをあたえられます: 10しんすうへんすうについては、でふぉるとぱらめーたー 0 のままにしよう。2しんすうへんすうについては、2しんすうのてきすとあたいをほじするそらのもじれつがほしいです。
 
-* Select the Advanced tab in the Toolbox to open up more Toolbox categories. Then select the Text Toolbox drawer to find the empty string oval block. Drag one onto the Workspace and drop it into the **'set binary to'** block replacing the 0.
+* つーるぼっくすのしょうさいたぶをせんたくして、つーるぼっくすかてごりをさらにひらこう。つぎに、てきすとつーるぼっくすのひきだしをせんたくして、そらのもじれつのだえんぶろっくをみつけよう。1つをわーくすぺーすにどらっぐし、**『binary をせってい』** ぶろっくのなかにおとして 0 をおきかえよう。
 
-![Select text on block menu](/static/courses/csintro/binary/select-text-blocks.png)
+![ぶろっく めにゅーで てきすとを えらぶ](/static/courses/csintro/binary/select-text-blocks.png)
 
 ```blocks
 let binary = ""
 let decimal = 0
 ```
 
-By setting the binary variable to an initial value of " " you tell the micro:bit that it is a string variable: a literal string of characters. This is important because you will be adding to this string character by character.
+2しんすうへんすうをしょきち " " にせっていすることで、micro:bit にそれがもじれつへんすう、つまりもじのりてらるもじれつであることをつたえます。これは、このもじれつにもじごとにくわえていくのでじゅうようです。
 
-## Ready, set, calculate!
+## 用意、計算しよう!
 
-We are ready to start entering numbers. Remember that binary numbers are calculated based on the number of place values ("bits"), and as you enter 1s and 0s, the value changes. One way to calculate the decimal value is to wait until the user presses A+B, and then calculate the entire number based on the value of the string.
+かずをにゅうりょくしはじめるじゅんびができました。2しんすうはけたのかず (「びっと」) にもとづいてけいさんされ、1 と 0 をにゅうりょくするにつれてあたいがへんかすることをおぼえよう。10しんすうのあたいをけいさんする1つのほうほうは、ゆーざーが A+B をおすまでまち、それからもじれつのあたいにもとづいてかずぜんたいをけいさんすることです。
 
-However, a much simpler method is to calculate the decimal number "on the fly", which is to say, every time the user presses a 1 or a 0, calculate the current decimal value of that string so you only have to deal with one 0 or 1 at a time.
+しかし、はるかにかんたんなほうほうは、10しんすうを「そのばで」けいさんすることです。つまり、ゆーざーが 1 や 0 をおすたびに、そのもじれつのげんざいの10しんすうあたいをけいさんし、いちどに1つの 0 や 1 だけをあつかえばよいということです。
 
-## What's the pattern?
+## パターンは何?
 
-This is a table of the first fifteen binary numbers and their decimal equivalents. Your goal is to use this table to figure out how to calculate a new correct decimal value based on whether a user enters a 0, or a 1, as the next number in the string
+これは、さいしょの15この2しんすうとその10しんすうのとうかあたいのおもてです。あなたのもくひょうは、このあらをつかって、ゆーざーがもじれつのつぎのかずとして 0 をにゅうりょくするか、1 をにゅうりょくするかにもとづいて、あたらしいただしい10しんすうあたいをけいさんするほうほうをかいめいすることです
 
 ```
 Binary  Decimal Binary  Decimal
@@ -58,53 +58,53 @@ Binary  Decimal Binary  Decimal
   110      6     1101     13
   111      7     1110     14
 ```
-For example, imagine you are the micro:bit. If the first number the human enters is a 1, you automatically know the new decimal value is a 1. If the second number that is entered is a 0, then your decimal value goes from 1 to 2. However, if the second number is also a 1, then your new decimal value goes from 1 to 3.
+たとえば、あなたが micro:bit だとそうぞうしよう。にんげんがにゅうりょくするさいしょのかずが 1 のばあい、あたらしい10しんすうあたいが 1 であることをじどうてきにしります。にゅうりょくされる2ばんめのかずが 0 のばあい、10しんすうあたいは 1 から 2 になります。しかし、2ばんめのかずも 1 のばあい、あたらしい10しんすうあたいは 1 から 3 になります。
 
-At that point, you either have a 10 or an 11 in your binary string. Let's take 10 as an example. The decimal value of binary 10 is 2. If the third number entered is a 0, then your new decimal value goes from 2 to 4. If the third number entered is a 1, then your new decimal value goes from 2 to 5.
+そのじてんで、2しんすうもじれつに 10 か 11 があります。10 をれいにとろう。2しんすう 10 の10しんすうあたいは 2 です。にゅうりょくされる3ばんめのかずが 0 のばあい、あたらしい10しんすうあたいは 2 から 4 になります。3ばんめのかずが 1 のばあい、あたらしい10しんすうあたいは 2 から 5 になります。
 
-If, on the other hand, you have 11 in your binary string, then your decimal value is 3. If the third number entered is a 0, then your new decimal value goes from 3 to 6. If the third number entered is a 1, then your new decimal value goes from 3 to 7.
+いっぽう、2しんすうもじれつに 11 があるばあい、10しんすうあたいは 3 です。にゅうりょくされる3ばんめのかずが 0 のばあい、あたらしい10しんすうあたいは 3 から 6 になります。3ばんめのかずが 1 のばあい、あたらしい10しんすうあたいは 3 から 7 になります。
 
-See if you can spot a pattern that will help you figure out, for any given decimal value, what the new decimal value should be if the user enters a 0, or if the user enters a 1.
+にんいのあたえられた10しんすうあたいについて、ゆーざーが 0 をにゅうりょくしたばあい、または 1 をにゅうりょくしたばあいに、あたらしい10しんすうあたいがなんであるべきかをかいめいするのにやくたつぱたーんをみつけられるかみてみよう。
 
-![Binary number patterns](/static/courses/csintro/binary/binary-patterns.png)
+![2しんすうの ぱたーん](/static/courses/csintro/binary/binary-patterns.png)
 
-## Pseudocode
+## 疑似コード
 
-The input for this program will be the buttons. Try to write out what should happen when each of the buttons is pressed. Here is one possible solution. Your own pseudocode might be different and that's okay. Remember: there can always be different approaches in coding.
+このぷろぐらむのにゅうりょくはぼたんです。かくぼたんがおされたときになにがおこるべきかをかいてみよう。かのうなかいけつさくの1つはこちらです。じぶんのぎじこーどはことなっていてももんだいありません。おぼえよう: こーでぃんぐにはつねにことなるあぷろーちがありえます。
 
-When Button A is pressed:
+ぼたん A がおされたとき:
 
-* Add a "1" to the end of the binary string.
-* Show the current value of the binary string.
-* Update the decimal value with the total.
+* 2しんすうもじれつのおわりに「1」をくわえる。
+* 2しんすうもじれつのげんざいのあたいをひょうじする。
+* ごうけいで10しんすうあたいをこうしんする。
 
-When Button B is pressed:
+ぼたん B がおされたとき:
 
-* Add a "0" to the end of the binary string.
-* Show the current value of the binary string.
-* Update the decimal value with the total.
+* 2しんすうもじれつのおわりに「0」をくわえる。
+* 2しんすうもじれつのげんざいのあたいをひょうじする。
+* ごうけいで10しんすうあたいをこうしんする。
 
-When Buttons A+B are pressed:
+ぼたん A+B がおされたとき:
 
-* Show the current value of the decimal string.
+* 10しんすうもじれつのげんざいのあたいをひょうじする。
 
-## Code button A
+## ボタンAをコーディング
 
-* From the Input Toolbox drawer, drag three of the **'on button A pressed'** event handlers to your coding Workspace. Leave one block with button 'A'. Use the dropdown menus in the other two blocks to choose button 'B', and button 'A+B'.
+* にゅうりょくつーるぼっくすのひきだしから、3つの **『ぼたん A がおされたとき』** いべんとはんどらーをこーでぃんぐわーくすぺーすにどらっぐしよう。1つのぶろっくはぼたん『A』のままにしよう。ほかの2つのぶろっくのどろっぷだうんめにゅーをつかって、ぼたん『B』とぼたん『A+B』をせんたくしよう。
 
-Let's work on what to do when button A is pressed. Button A represents a binary "1". Our first task is to join a "1" to the existing string variable called **binary**.
+ぼたん A がおされたときになにをするかにとりくもう。ぼたん A は2しんすうの「1」をあらわします。さいしょのたすくは、「1」を **binary** とよばれるきぞんのもじれつへんすうにけつごうすることです。
 
-* From the Variables Toolbox drawer, drag a **'set (variable)'** block onto the Workspace, and drop it into the 'on button A pressed' block. Then use the dropdown menu to select the 'binary' variable.
-* From the Text Toolbox drawer (under the Advanced menu), drag the **'join'** block to your coding Workspace and drop it into the **'set binary to'** block replacing the default 0 value.
-* From the Variables Toolbox drawer, drag a **'binary'** variable value block onto the Workspace and drop it into the first slot of the **'join'** block, replacing the default "Hello"
-* In the second slot of the **'join'** block, replace the default value of "World" to **1**. This will append a "1" to whatever value is currently being held in the binary variable.
+* へんすうつーるぼっくすのひきだしから、**『(へんすう) をせってい』** ぶろっくをわーくすぺーすにどらっぐし、『ぼたん A がおされたとき』ぶろっくのなかにおとそう。つぎに、どろっぷだうんめにゅーをつかって『binary』へんすうをせんたくしよう。
+* てきすとつーるぼっくすのひきだし (しょうさいめにゅーのした) から、**『けつごう』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、でふぉるとの 0 あたいをおきかえて **『binary をせってい』** ぶろっくのなかにおとそう。
+* へんすうつーるぼっくすのひきだしから、**『binary』** へんすうあたいぶろっくをわーくすぺーすにどらっぐし、**『けつごう』** ぶろっくのさいしょのすろっとにおとして、でふぉるとの「Hello」をおきかえよう
+* **『けつごう』** ぶろっくの2ばんめのすろっとで、でふぉるとあたい「World」を **1** におきかえよう。これにより、binary へんすうにげんざいほじされているあたいに「1」がついかされます。
 
-## Code button A display
+## ボタンAの表示をコーディング
 
-Now, let's display this value on the micro:bit.
+つぎに、このあたいを micro:bit にひょうじしよう。
 
-* From the Basic Toolbox drawer, drag a 'show string' block onto the Workspace, and drop it after the 'set binary' block in the 'on button A pressed' block.
-* From the Variables Toolbox drawer, drag a 'binary' variable value block onto the Workspace and drop it into the 'show string' block replacing the default value of "Hello!"
+* きほんつーるぼっくすのひきだしから、『もじれつをひょうじ』ぶろっくをわーくすぺーすにどらっぐし、『ぼたん A がおされたとき』ぶろっくの『binary をせってい』ぶろっくののちにおとそう。
+* へんすうつーるぼっくすのひきだしから、『binary』へんすうあたいぶろっくをわーくすぺーすにどらっぐし、『もじれつをひょうじ』ぶろっくのなかにおとして、でふぉるとあたい「Hello!」をおきかえよう
 
 ```block
 let binary = ""
@@ -114,21 +114,21 @@ input.onButtonPressed(Button.A, () => {
 })
 ```
 
-Finally, you will need to update the current decimal value with the value of the entire binary string. The pattern pseudocode is as follows:
+さいごに、2しんすうもじれつぜんたいのあたいでげんざいの10しんすうあたいをこうしんするひつようがあります。ぱたーんのぎじこーどはつぎのとうりです:
 
-* Whenever someone enters a 0, the new decimal value is twice the previous value.
-* If someone enters a 1, the new decimal value is twice the previous value, plus 1.
+* だれかが 0 をにゅうりょくするたびに、あたらしい10しんすうあたいはまえのあたいの2ばいです。
+* だれかが 1 をにゅうりょくすると、あたらしい10しんすうあたいはまえのあたいの2ばいに 1 をくわえたものです。
 
-For button A (when a user enters a 1), you will need to use the **'multiplication'** Math block and your binary variable block to create the proper formula. You will need to put that formula inside another Math 'addition' block in order to add one to the result.
+ぼたん A (ゆーざーが 1 をにゅうりょくするとき) については、**『かけざん』** すうがくぶろっくと binary へんすうぶろっくをつかっててきせつなしきをさくせいするひつようがあります。そのしきをべつのすうがく『たしざん』ぶろっくのなかにいれて、けっかに 1 をくわえるひつようがあります。
 
-* From the Variables Toolbox drawer, drag a **'set (variable)'** block onto the coding Workspace, and drop it into your **'on button A pressed'** block after the **'show string'** block. Then, use the dropdown menu to select the **'decimal'** variable.
-* From the Math Toolbox drawer, drag out two blocks to the Workspace: the **multiplication** block and the **addition** block. Don't place these yet; just keep them on the Workspace (they should be greyed out). We'll be nesting the two math expressions.
+* へんすうつーるぼっくすのひきだしから、**『(へんすう) をせってい』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、『もじれつをひょうじ』ぶろっくののちに **『ぼたん A がおされたとき』** ぶろっくのなかにおとそう。つぎに、どろっぷだうんめにゅーをつかって **『decimal』** へんすうをせんたくしよう。
+* すうがくつーるぼっくすのひきだしから、2つのぶろっくをわーくすぺーすにどらっぐしよう: **かけざん** ぶろっくと **たしざん** ぶろっく。これらはまだはいちしないでください。わーくすぺーすにおいておこう (ぐれーひょうじされるはずです)。2つのすうがくしきをいれこにします。
 
-**Note:** When working the nested expressions—Math or Logic blocks placed inside each other—it's easier to do the block manipulation on the coding Workspace separately first before attaching to other blocks in your program.
+**めも:** いれこのしき — たがいのなかにはいちされたすうがくやろんりぶろっく — をあつかうときは、ぷろぐらむのほかのぶろっくにせつぞくするまえに、まずこーでぃんぐわーくすぺーすでべつべつにぶろっくそうさをおこなうほうがかんたんです。
 
-* From the Variables Toolbox drawer, drag a **'decimal'** variable value block onto the Workspace and drop it into the first slot of the multiplication math block replacing the default value of 0. Type a **2** into the second slot of the multiplication math block. Now, drag the multiplication math block into the first slot of the addition math block, replacing the default value of 0.
-* Type a **1** into the second slot of the addition math block. Now, drag the whole Math expression into the **'set (decimal) to 0'** block to replace the 0 default value.
-* Test this code in the Simulator to confirm it's working as intended.
+* へんすうつーるぼっくすのひきだしから、**『decimal』** へんすうあたいぶろっくをわーくすぺーすにどらっぐし、かけざんすうがくぶろっくのさいしょのすろっとにおとして、でふぉるとあたい 0 をおきかえよう。かけざんすうがくぶろっくの2ばんめのすろっとに **2** とにゅうりょくしよう。つぎに、かけざんすうがくぶろっくをたしざんすうがくぶろっくのさいしょのすろっとにどらっぐし、でふぉるとあたい 0 をおきかえよう。
+* たしざんすうがくぶろっくの2ばんめのすろっとに **1** とにゅうりょくしよう。つぎに、すうがくしきぜんたいを **『decimal を 0 にせってい』** ぶろっくのなかにどらっぐして、0 のでふぉるとあたいをおきかえよう。
+* しみゅれーたーでこのこーどをてすとして、いとしたとうりにきのうすることをかくにんしよう。
 
 ```block
 let binary = ""
@@ -140,20 +140,20 @@ input.onButtonPressed(Button.A, () => {
 })
 ```
 
-## Code button B
+## ボタンBをコーディング
 
-Your button B algorithm is similar, although you will be joining a "0" to the binary variable, and you are just multiplying the decimal variable by 2.
+ぼたん B のあるごりずむはにていますが、binary へんすうに「0」をけつごうし、10しんすうへんすうに 2 をかけるだけです。
 
-* An alternative to coding the blocks from the Toolbox drawers is to duplicate the entire **'on button A pressed'** set of blocks, then:
->* In the **'join binary 1'** block, change the 1 to **0**.
->* In the **'set decimal to'** block, select the 'decimal x 2' oval and pull it out of the blocks to "un-nest" it (it will be grayed out). Delete the '0 + 1' oval in the 'set decimal to' block and replace the resulting 0 value with the grayed out **'decimal x 2'** oval block.
-* Again, test this new code in the Simulator to make sure it's working as intended.
+* つーるぼっくすのひきだしからぶろっくをこーでぃんぐするかわりに、**『ぼたん A がおされたとき』** ぶろっくのせっとぜんたいをふくせいし、それから:
+>* **『binary 1 をけつごう』** ぶろっくで、1 を **0** にへんこうする。
+>* **『decimal をせってい』** ぶろっくで、『decimal x 2』だえんをせんたくし、ぶろっくからひきだして「いれこをかいじょ」する (ぐれーひょうじされます)。『decimal をせってい』ぶろっくの『0 + 1』だえんをさくじょし、けっかの 0 あたいをぐれーひょうじされた **『decimal x 2』** だえんぶろっくでおきかえる。
+* ふたたび、しみゅれーたーでこのあたらしいこーどをてすとして、いとしたとうりにきのうすることをかくにんしよう。
 
-## Code button A+B
+## ボタンA+Bをコーディング
 
-Your button A+B algorithm just uses a **'show'** block to show the current value of the decimal variable.
+ぼたん A+B のあるごりずむは、**『ひょうじ』** ぶろっくをつかって10しんすうへんすうのげんざいのあたいをひょうじするだけです。
 
-* From the Input Toolbox drawer, drag an **'on button A pressed'** block to the coding Workspace and use the dropdown menu to select **'A+B'**. Then, from the Basic Toolbox drawer, drag a **'show number'** block and drop it into the **'on button A+B pressed'** block. Then, duplicate a **'decimal'** variable value from one of the other blocks and replace the 0 of the **'show number'** block.
+* にゅうりょくつーるぼっくすのひきだしから、**『ぼたん A がおされたとき』** ぶろっくをこーでぃんぐわーくすぺーすにどらっぐし、どろっぷだうんめにゅーをつかって **『A+B』** をせんたくしよう。つぎに、きほんつーるぼっくすのひきだしから、**『かずをひょうじ』** ぶろっくをどらっぐし、**『ぼたん A+B がおされたとき』** ぶろっくのなかにおとそう。つぎに、ほかのぶろっくの1つから **『decimal』** へんすうあたいをふくせいし、**『かずをひょうじ』** ぶろっくの 0 をおきかえよう。
 
 ```blocks
 let binary = ""
@@ -175,41 +175,41 @@ decimal = 0
 binary = ""
 ```
 
-Solution link: [Binary Transmogrifier](https://makecode.microbit.org/_2CmVy1CcJLay)
+かいけつりんく: [2しんすうへんかんき](https://makecode.microbit.org/_2CmVy1CcJLay)
 
-### Try it out!
+### やってみよう!
 
-Once you've tested all the code in the Simulator, download it to the micro:bit. Have someone else try your program out. Then, think about how the program might be improved.
+しみゅれーたーですべてのこーどをてすとしたら、micro:bit にだうんろーどしよう。ほかのにんにぷろぐらむをためしてもらおう。つぎに、ぷろぐらむがどのようにかいりょうできるかかんがえよう。
 
-### Mod this!
+### これを改造しよう!
 
-Here are some additional modifications you might try:
+ためしてみるついかのかいぞうはこちらです:
 
-* Add a way to clear the binary and decimal values so you can start over.
-* Add a way to erase the previous value.
-* Create a decimal-binary converter that allows you enter a decimal value and see the binary equivalent when you press A+B.
-* Create a physical housing or case for your binary calculator!
+* 2しんすうと10しんすうのあたいをくりあしてさいしょからやりなおせるほうほうをついかする。
+* まえのあたいをしょうきょするほうほうをついかする。
+* 10しんすうあたいをにゅうりょくし、A+B をおしたときに2しんすうのとうかあたいをみられる10しんすう-2しんすうへんかんきをさくせいする。
+* 2しんすうけいさんきようのぶつりてきなきょうたいやけーすをさくせいする!
 
-### All about buttons
+### ボタンのすべて
 
-Buttons are on all kinds of electronic devices that we use. Have you ever wondered how they actually work to signal an input event?
+ぼたんはわたしたちがつかうあらゆるしゅるいのでんしでばいすにあります。それらがにゅうりょくいべんとをしらせるためにじっさいにどのようにきのうするのかぎもんにおもったことはありますか?
 
 https://www.youtube.com/watch?v=iCHAIeoSpI4
 
-## Knowledge Check
+## 知識チェック
 
-**Questions:**
+**しつもん:**
 
-1. What is the definition of a bit?
-2. What is the definition of byte?
-3. What is 37 in binary?
-4. What is 110110 in decimal?
-5. Put the following in order from smallest to largest measurement: Megabyte, Kilobyte, Terabyte, Gigabyte
+1. びっとのていぎはなんですか?
+2. ばいとのていぎはなんですか?
+3. 37 は2しんすうではなんですか?
+4. 110110 は10しんすうではなんですか?
+5. つぎをちーさいものからおおきいもののじゅんにならべよう: めがばいと、きろばいと、てらばいと、ぎがばいと
 
-**Answers:**
+**こたえ:**
 
-1. A bit is a binary digit with two possible values: 0 or 1.
-2. A byte is a sequence of binary digits made up of eight bits. It has 256 possible values from 00000000 through 11111111.
+1. びっとは、0 か 1 の2つのかのうなあたいをもつ2しんすうのけたです。
+2. ばいとは、8びっとでこうせいされる2しんすうのけたのしーけんすです。00000000 から 11111111 までの256のかのうなあたいをもちます。
 3. 100101
 4. 54
-5. Kilobyte, Megabyte, Gigabyte, Terabyte
+5. きろばいと、めがばいと、ぎがばいと、てらばいと

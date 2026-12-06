@@ -1,20 +1,20 @@
-# Population Trait Data Counter
+# しゅうだんの とくちょう でーた かうんたー
 
-Patterns occur everywhere in nature. Certain characteristics in a populations are called traits. Surveys are used to record and help to understand these traits. In this lesson, the @boardname@ is used as a survey tool to count traits. The @boardname@ saves the counts and reports them on the display when asked.
+ぱたーんはしぜんのあらゆるばしょにあらわれる。しゅうだんのなかのとくていのとくちょうは、とくちょうとよばれる。ちょうさは、これらのとくちょうをきろくし、りかいをたすけるためにつかわれる。このれっすんでは、@boardname@ はとくちょうをかぞえるちょうさつーるとしてつかわれる。@boardname@ はかずをほぞんし、きかれたときにひょうじにほうこくする。
 
-## Lesson concept
+## れっすんの かんがえ
 
-### Population trait experiment example
+### しゅうだんの とくちょう じっけんの れい
 
-Watch this video about how to perform a population trait experiment.
+しゅうだんのとくちょうじっけんのおこないほうについてのびでおをみよう。
 
 https://youtu.be/NNZEMiJHY2o
 
-## Contents
+## なかみ
 
-* [Overview](/courses/ucp-science/population/overview)
-* [Setup and procedure](/courses/ucp-science/population/setup-procedure)
-* [Resources](/courses/ucp-science/population/resources)
+* [がいよう](/courses/ucp-science/population/overview)
+* [じゅんびとてじゅん](/courses/ucp-science/population/setup-procedure)
+* [しりょう](/courses/ucp-science/population/resources)
 
 <br/>
 Adapted from "[Population Trait Data Counter](https://drive.google.com/open?id=1CC5uhIoZK4Q67vU5Ldwna6GEeZYXNDYzgO8BUUjPuwI)" by [C Lyman](http://utahcoding.org) [![CC BY-NC-SA](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)

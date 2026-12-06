@@ -1,10 +1,10 @@
-# Courses
+# こーす
 
-A collection of courses and tutorials built for the @boardname@.
+@boardname@ のためにつくられた、こーすとちゅーとりあるのあつまりです。
 
-## Intro to Computer Science
+## こんぴゅーたさいえんす にゅうもん
 
-MakeCode's course for learning Computer Science with the micro:bit. This is a 14 week computer science course for middle school grades 6-8.
+micro:bit でこんぴゅーたーさいえんすをまなぶための MakeCode のこーすです。これはちゅうがっこう6-8ねんせいのための14しゅうかんのこんぴゅーたーさいえんすこーすです。
 
 ```codecard
 [{
@@ -20,9 +20,9 @@ MakeCode's course for learning Computer Science with the micro:bit. This is a 14
 }]
 ```
 
-## Classroom
+## きょうしつ
 
-Courses contributed by educators to teach computing, science, and technology in the classroom.
+きょうしつでこんぴゅーてぃんぐ、かがく、ぎじゅつをおしえるために、せんせいたちがよせたこーすです。
 
 ```codecard
 [{
@@ -48,9 +48,9 @@ Courses contributed by educators to teach computing, science, and technology in 
 }]
 ```
 
-## Mr. Morrison Lessons
+## Mr. Morrisonの れっすん
 
-Lessons aimed at P4-7 (Yr 3-6, aged 7-12) but could be adapted for use with older or younger learners. Regardless of age, if your learners have not used micro:bits before the best place to start is the 'Starter Lessons' followed by the 'Beyond Basics' Lessons.
+P4-7 (3-6ねんせい、7-12とし) むけのれっすんですが、もっととしうえやとししたのがくしゅうしゃにあわせることもできます。ねんれいにかんけいなく、がくしゅうしゃがまだ micro:bit をつかったことがないなら、はじめるのにいちばんよいばしょは「すたーたーれっすん」で、そのつが「きそをこえよう」れっすんです。
 
 ```codecard
 [{
@@ -71,9 +71,9 @@ Lessons aimed at P4-7 (Yr 3-6, aged 7-12) but could be adapted for use with olde
 }]
 ```
 
-## Computers and programming
+## こんぴゅーたと ぷろぐらみんぐ
 
-Tutorials, lessons, and mini-courses about programming and computing.
+ぷろぐらみんぐとこんぴゅーてぃんぐについての、ちゅーとりある、れっすん、みにこーすです。
 
 ```codecard
 [{
@@ -110,9 +110,9 @@ Tutorials, lessons, and mini-courses about programming and computing.
 }]
 ```
 
-## Experimenting
+## じっけん
 
-Fun project courses - make and experiment while learning about science and programming.
+たのしいぷろじぇくとこーす - かがくとぷろぐらみんぐについてまなびながら、つくってじっけんしよう。
 
 ```codecard
 [{
@@ -148,6 +148,6 @@ Fun project courses - make and experiment while learning about science and progr
 }]
 ```
 
-## See Also
+## さんしょう
 
-[Intro to CS](/courses/csintro)
+[こんぴゅーたさいえんすにゅうもん](/courses/csintro)

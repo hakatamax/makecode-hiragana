@@ -1694,58 +1694,58 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Activity: Installing a program</h1><p><strong>micro:bit activity:</strong> Installing a Microsoft MakeCode Program on the micro:bit</p>
-<p><strong>Objective:</strong> Learn how to download programs from the MakeCode tool.</p>
-<p><strong>Overview:</strong> You will create a simple program in Microsoft MakeCode and download it to your micro:bit using a USB cable.</p>
-<p>For this activity, You will need a micro:bit, a micro-USB cable, a computer, and a battery pack.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/microbit-kit.jpg" alt="micro:bit kit" loading="lazy" /></p>
-<p>Open a browser window to <a target="_blank" href="https://makecode.com">makecode.com</a>, and select the micro:bit code editor</p>
-<p><img class="ui image" src="/static/courses/csintro/making/microbit-card-icon.png" alt="micro:bit card icon" loading="lazy" /></p>
-<p>Create this program by dragging out blocks from the <code>||basic:Basic||</code> Toolbox category. Put the <code>||basic:show icon||</code> and <code>||basic:pause||</code> blocks in the <code>||basic:forever||</code> loop. Type in <code>5000</code> for the time in each <code>||basic:pause||</code>. Set one icon to a <code>Happy</code> face and the other to a <code>Sad</code> face. It shows a repeating series of faces:</p>
+        <h1>活動: プログラムをインストールする</h1><p><strong>micro:bit かつどう:</strong> micro:bit に Microsoft MakeCode ぷろぐらむをいんすとーるする</p>
+<p><strong>もくひょう:</strong> MakeCode つーるからぷろぐらむをだうんろーどするほうほうをまなぶこと。</p>
+<p><strong>がいよう:</strong> Microsoft MakeCode でかんたんなぷろぐらむをさくせいし、USB けーぶるをつかって micro:bit にだうんろーどします。</p>
+<p>このかつどうには、micro:bit、micro-USB けーぶる、こんぴゅーたー、ばってりーぱっくがひつようです。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/microbit-kit.jpg" alt="micro:bit きっと" loading="lazy" /></p>
+<p>ぶらうざうぃんどうで <a target="_blank" href="https://makecode.com">makecode.com</a> をひらき、micro:bit こーどえでぃたーをせんたくしよう</p>
+<p><img class="ui image" src="/static/courses/csintro/making/microbit-card-icon.png" alt="micro:bit かーど あいこん" loading="lazy" /></p>
+<p><code>||basic:Basic||</code> つーるぼっくすかてごりからぶろっくをどらっぐして、このぷろぐらむをつくろう。<code>||basic:show icon||</code> ぶろっくと <code>||basic:pause||</code> ぶろっくを <code>||basic:forever||</code> るーぷにいれよう。かく <code>||basic:pause||</code> のじかんに <code>5000</code> とにゅうりょくしよう。1つのあいこんを <code>Happy</code> のかおに、もう1つを <code>Sad</code> のかおにせっていしよう。かおのくりかえししりーずがひょうじされます:</p>
 <pre><code class="lang-blocks">basic.forever(() =&gt; {
    basic.showIcon(IconNames.Happy)
    basic.pause(5000)
    basic.showIcon(IconNames.Sad)
    basic.pause(5000)
-})</code></pre><p>At the bottom of of the editor, name the project "Happy Sad Face" and click on the disk icon to save the project.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/happy-sad-file.jpg" alt="Save file" loading="lazy" /></p>
-<p>Now, click on <strong>Home</strong> to go back to the home screen.</p>
-<p>At the right of <strong>My Projects</strong> on the home screen, click on the <strong>Import</strong> button and then click on <strong>Import File</strong> in the import dialog. Select the file that you just saved to your computer in the previous step.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/import-button.png" alt="Import button" loading="lazy" /></p>
-<p><img class="ui image" src="/static/courses/csintro/making/import-file.png" alt="Import file" loading="lazy" /></p>
-<p>The program should again look like the following in MakeCode:</p>
+})</code></pre><p>えでぃたーのかぶで、ぷろじぇくとに「Happy Sad Face」となまえをつけ、でぃすくあいこんをくりっくしてぷろじぇくとをほぞんしよう。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/happy-sad-file.jpg" alt="ふぁいるを ほぞん" loading="lazy" /></p>
+<p>つぎに、<strong>ほーむ</strong> をくりっくしてほーむがめんにもどろう。</p>
+<p>ほーむがめんの <strong>まい ぷろじぇくと</strong> のみぎがわで、<strong>いんぽーと</strong> ぼたんをくりっくし、つぎにいんぽーとだいあろぐで <strong>ふぁいるをいんぽーと</strong> をくりっくしよう。まえのすてっぷでこんぴゅーたーにほぞんしたふぁいるをせんたくしよう。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/import-button.png" alt="いんぽーと ぼたん" loading="lazy" /></p>
+<p><img class="ui image" src="/static/courses/csintro/making/import-file.png" alt="ふぁいるを いんぽーと" loading="lazy" /></p>
+<p>ぷろぐらむは MakeCode でふたたびつぎのようにみえるはずです:</p>
 <pre><code class="lang-blocks">basic.forever(() =&gt; {
    basic.showIcon(IconNames.Happy)
    basic.pause(5000)
    basic.showIcon(IconNames.Sad)
    basic.pause(5000)
-})</code></pre><h2>Tour of Microsoft MakeCode</h2><ul>
-<li><strong>Simulator</strong>	 - on the left side of the screen, you will see a virtual micro:bit that will show what your program will look like running on a micro:bit. This is helpful for debugging, and instant feedback on program execution.</li>
-<li><strong>Toolbox</strong> - in the middle of the screen, there are a number of different categories, each containing a number of blocks that can be dragged into the programming workspace on the right. </li>
-<li><strong>Workspace</strong> - on the right side of the screen is the Programming Workspace where you will create your program.  Programs are constructed by snapping blocks together in this area.</li>
+})</code></pre><h2>Microsoft MakeCodeツアー</h2><ul>
+<li><strong>しみゅれーたー</strong>** - がめんのひだりがわに、micro:bit でじっこうされるぷろぐらむがどのようにみえるかをしめすかそう micro:bit がひょうじされます。これはでばっぐや、ぷろぐらむじっこうへのそくじのふぃーどばっくにやくたちます。</li>
+<li><strong>つーるぼっくす</strong> - がめんのちゅうおうには、さまざまなかてごりがあり、それぞれにみぎがわのぷろぐらみんぐわーくすぺーすにどらっぐできるぶろっくがたすうふくまれています。 </li>
+<li><strong>わーくすぺーす</strong> - がめんのみぎがわは、ぷろぐらむをさくせいするぷろぐらみんぐわーくすぺーすです。ぷろぐらむはこのりょういきでぶろっくをくみあわせてこうちくされます。</li>
 </ul>
-<p><img class="ui image" src="/static/courses/csintro/making/ide-tour.png" alt="IDE tour" loading="lazy" /></p>
-<p>The features highlighted here are:</p>
+<p><img class="ui image" src="/static/courses/csintro/making/ide-tour.png" alt="IDE つあー" loading="lazy" /></p>
+<p>ここできょうちょうされているきのうは:</p>
 <ol>
-<li>Go to the <strong>Home Screen</strong> to start a new project or open an existing project</li>
-<li><strong>Simulator</strong> shows what your program will look like when running on a micro:bit</li>
-<li><strong>Hide</strong> or <strong>Show</strong> the simulator pane</li>
-<li>Program in either <strong>Blocks</strong> or <strong>JavaScript</strong></li>
-<li>Programming <strong>Workspace</strong> where you will build you program</li>
-<li>Blocks <strong>Toolbox</strong></li>
-<li><strong>Download</strong> your program to the micro:bit</li>
-<li>Name your project and <strong>Save</strong> it on your computer</li>
+<li><strong>ほーむがめん</strong> にいどうしてあたらしいぷろじぇくとをかいしするか、きぞんのぷろじぇくとをひらく</li>
+<li><strong>しみゅれーたー</strong> は、micro:bit でじっこうしたときのぷろぐらむのみためをしめす</li>
+<li>しみゅれーたーぺいんを <strong>かくす</strong> または <strong>ひょうじする</strong></li>
+<li><strong>ぶろっく</strong> または <strong>JavaScript</strong> のどちらかでぷろぐらむする</li>
+<li>ぷろぐらむをこうちくするぷろぐらみんぐ <strong>わーくすぺーす</strong></li>
+<li>ぶろっく <strong>つーるぼっくす</strong></li>
+<li>ぷろぐらむを micro:bit に <strong>だうんろーど</strong> する</li>
+<li>ぷろじぇくとになまえをつけてこんぴゅーたーに <strong>ほぞん</strong> する</li>
 </ol>
-<p>The color of the blocks identifies their category. All of the blocks that make up the program above come from the <strong>Basic</strong> Toolbox category, which is light blue.</p>
-<h2>Downloading a MakeCode program to the micro:bit</h2><p>To download the file to your micro:bit, you must connect it to your computer’s USB port using a micro-USB cable. The micro:bit will draw power from your computer through the USB connection, or you can connect an optional battery pack so it can function even after it is unplugged from the computer. Once plugged in, the micro:bit shows up on your computer like a USB flash drive.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/microbit-usb.jpg" alt="USB connection" loading="lazy" /></p>
-<p>Click the purple Download button in the lower left of the MakeCode screen. This will download the file to your computer, to the location where your browser is set to save downloads.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/download-button.png" alt="Download button" loading="lazy" /></p>
-<p>To move the program to your micro:bit, drag the downloaded "microbit-xxxx.hex" file to the MICROBIT drive, as if you were copying a file to a flash drive. The program will copy over, and it will begin running on the micro:bit immediately.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/microbit-drive.jpg" alt="micro:bit drive" loading="lazy" /></p>
-<p>The micro:bit will hold one program at a time. It is not necessary to delete files off the micro:bit before you copy another onto the micro:bit; a new file will just replace the old one.</p>
-<p>For the next project, attach the battery pack (it takes 2 AAA batteries) to the micro:bit using the white connector. That way you can build it into your design without having to connect it to the computer.</p>
-<p><img class="ui image" src="/static/courses/csintro/making/battery-pack.jpg" alt="Battery pack" loading="lazy" /></p>
+<p>ぶろっくのいろはそのかてごりをしきべつします。じょうきのぷろぐらむをこうせいするぶろっくはすべて、<strong>きほん</strong> つーるぼっくすかてごりのもので、みずいろです。</p>
+<h2>MakeCodeプログラムをmicro:bitにダウンロードする</h2><p>ふぁいるを micro:bit にだうんろーどするには、micro-USB けーぶるをつかってこんぴゅーたーの USB ぽーとにせつぞくするひつようがあります。micro:bit は USB せつぞくをつうじてこんぴゅーたーからでんりょくをうけとります。または、にんいのばってりーぱっくをせつぞくすれば、こんぴゅーたーからぬいたあとでもきのうできます。せつぞくすると、micro:bit は USB ふらっしゅどらいぶのようにこんぴゅーたーにひょうじされます。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/microbit-usb.jpg" alt="USB せつぞく" loading="lazy" /></p>
+<p>MakeCode がめんのひだりしたにあるむらさきいろのだうんろーどぼたんをくりっくしよう。これにより、ぶらうざがだうんろーどをほぞんするようにせっていされているばしょに、ふぁいるがこんぴゅーたーにだうんろーどされます。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/download-button.png" alt="だうんろーど ぼたん" loading="lazy" /></p>
+<p>ぷろぐらむを micro:bit にいどうするには、だうんろーどした「microbit-xxxx.hex」ふぁいるを、ふらっしゅどらいぶにふぁいるをこぴーするように MICROBIT どらいぶにどらっぐしよう。ぷろぐらむがこぴーされ、micro:bit ですぐにじっこうがはじまります。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/microbit-drive.jpg" alt="micro:bit どらいぶ" loading="lazy" /></p>
+<p>micro:bit はいちどに1つのぷろぐらむをほじします。べつのぷろぐらむをこぴーするまえに micro:bit からふぁいるをさくじょするひつようはありません。あたらしいふぁいるがふるいものとおきかわります。</p>
+<p>つぎのぷろじぇくとでは、ばってりーぱっく (たん4でんち2ほんをしよう) をしろいこねくたーをつかって micro:bit にとりつけよう。そうすれば、こんぴゅーたーにせつぞくしなくてもせっけいにくみこめます。</p>
+<p><img class="ui image" src="/static/courses/csintro/making/battery-pack.jpg" alt="でんちぱっく" loading="lazy" /></p>
 
     </div>
 

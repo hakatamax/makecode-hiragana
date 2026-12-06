@@ -1694,11 +1694,11 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>micro:bit setup and coding concepts</h2><p>This document describes different methods using micro:bits to collect and record data for science experiments. There are several ways to collect data from an experiment. The simplest is having the data display on the LED screen and manually record the data on a paper. Data can also be collected using MakeCode. The third way is using 2 micro:bits with one observing the data and then radioing the results to a second micro:bit so it can allow the remote collection of data.</p>
+        <h1>じゅんびと てじゅん</h1><h2>micro:bitの じゅんびと こーでぃんぐの かんがえ</h2><p>このぶんしょは、かがくじっけんのためにでーたをあつめてきろくするのに micro:bit をつかうことなるほうほうをせつめいする。じっけんからでーたをあつめるほうほうはいくつかある。いちばんかんたんなのは、でーたを LED がめんにひょうじさせて、でーたをかみにてできろくすることである。でーたは MakeCode をつかってあつめることもできる。3ばんめのほうほうは、2つの micro:bit をつかって、1つがでーたをかんさつし、それからけっかを2ばんめにむせんでおくることで、えんかくででーたをあつめることができる。</p>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Data collection overview video</h4><p>See how data is collected from the micro:bit, viewed, and analyzed in this video.</p>
+            <h4>でーた しゅうしゅう がいよう びでお</h4><p>micro:bit からでーたがどのようにあつめられ、みられ、ぶんせきされるかを、このびでおでみよう。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1710,24 +1710,24 @@
 
         </div>
     </div>
-<h2>Data collection options</h2><h3>Option 1 - LED display</h3><p>Data collection can be setup to display data collected from different micro:bit sensors on the LEDs by using a <code>|||basic:show number||</code> block from the <code>||basic:Basic||</code> toolbox:</p>
-<pre><code class="lang-blocks">basic.showNumber(input.temperature())</code></pre><p>As data is displayed it can then be recorded on a paper for further analysis.</p>
-<p>Data can also be displayed graphically on the micro:bit using the <code>||led:plot bar graph||</code> block from the <code>||led:LED||</code> toolbox. </p>
+<h2>でーた しゅうしゅうの せんたくし</h2><h3>せんたくし 1 - LED ひょうじ</h3><p>でーたしゅうしゅうは、<code>||basic:Basic||</code> つーるぼっくすの <code>|||basic:show number||</code> ぶろっくをつかって、ことなる micro:bit せんさーからあつめたでーたを LED にひょうじするようじゅんびできる:</p>
+<pre><code class="lang-blocks">basic.showNumber(input.temperature())</code></pre><p>でーたがひょうじされると、それをさらなるぶんせきのためにかみにきろくできる。</p>
+<p>でーたは、<code>||led:LED||</code> つーるぼっくすの <code>||led:plot bar graph||</code> ぶろっくをつかって、micro:bit にぐらふでひょうじすることもできる。 </p>
 <pre><code class="lang-blocks">led.plotBarGraph(
     input.temperature(), 0
-    )</code></pre><h3>Option 2 - MakeCode and a USB connection</h3><p>MakeCode allows data to be directly read from the micro:bit when it is attached using USB cable. Data can be sent from the micro:bit to the browser using serial data connection over WebUSB. The data collected over the serial connection can be graphed and the data can be downloaded. This file can be opened in a spreadsheet for further analysis. Many different kinds of experiments can be performed using this data logging technique.</p>
-<p>With the program downloaded from MakeCode to the micro:bit and the USB cable left connected, the
-<code>||led:plot bar graph||</code> will automatically upload the data to MakeCode.</p>
+    )</code></pre><h3>せんたくし 2 - MakeCodeと USB せつぞく</h3><p>MakeCode をつかうと、USB けーぶるでつながっているとき、micro:bit からでーたをちょくせつよむことができる。でーたは、WebUSB をこえたしりあるでーたせつぞくをつかって、micro:bit からぶらうざーにおくることができる。しりあるせつぞくであつめたでーたはぐらふかでき、でーたをだうんろーどできる。このふぁいるは、さらなるぶんせきのためにひょうけいさんそふとでひらくことができる。このでーたきろくぎじゅつをつかって、おおくのことなるしゅるいのじっけんをおこなうことができる。</p>
+<p>MakeCode から micro:bit にだうんろーどされたぷろぐらむと、つながったままの USB けーぶるで、
+<code>||led:plot bar graph||</code> はじどうてきにでーたを MakeCode にあっぷろーどする。</p>
 <pre><code class="lang-blocks">led.plotBarGraph(
     input.temperature(), 0
-    )</code></pre><p>Alternatively, you can the <code>||serial:serial write value||</code> block from the <code>||serial:serial||</code> toolbox in the <strong>Advanced</strong> tool section. This can be useful if you need to send different values, like temperature and light.</p>
-<pre><code class="lang-blocks">serial.writeValue("Celsius", input.temperature())</code></pre><p>When the program is running, a purple <strong>Show data Device</strong> button shows up under the Simulator. By clicking on the button the data being observed can be monitored and graphed in the <strong>Show data Device</strong> window.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/data-collection/show-data-device.jpg" alt="Show data device button" loading="lazy" /></p>
-<p>The graph is highlighted with the blue box. The <strong>Download</strong> button in the red highlighted box allows the downloading of the recorded data as a CSV file which can be opened in a spreadsheet and analyzed.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/data-collection/temperature-graph.jpg" alt="Graph of recorded temperature values" loading="lazy" /></p>
-<h3>Option 3 - Remote radio collecting to receiving radio displaying</h3><p>Two micro:bits can be used to collect and record data using the radio commands. One micro:bit can be setup remotely and the other micro:bit can be used to observe the data. The first micro:bit can send the data it observes to the second micro:bit for the observer to record. To set up 2 micro:bits so they can communicate over the radio they need to be on the same radio group.</p>
-<h4>micro:bit radio sending code</h4><p>In the starting of the code the title is displayed, radio group 99 is setup, and the initial <code>temperature</code> variable is set to <code>0</code>.</p>
-<p>In the forever loop the temperature is collected from the micro:bit sensor and stored in the <code>temperature</code> variable. The temperature is displayed on the LED display. A radio signal is sent to all micro:bit radios in group <code>99</code>. The program pauses for 1000 milliseconds and then loops again.</p>
+    )</code></pre><p>かわりに、<strong>こうど</strong> つーるふしにある <code>||serial:serial||</code> つーるぼっくすの <code>||serial:serial write value||</code> ぶろっくをつかうこともできる。これは、おんどとひかりのようなことなるあたいをおくるひつようがあるばあいにやくたつ。</p>
+<pre><code class="lang-blocks">serial.writeValue("Celsius", input.temperature())</code></pre><p>ぷろぐらむがうごいているとき、むらさきの <strong>でーたをでばいすにひょうじ</strong> ぼたんがしみゅれーたーのしたにあらわれる。ぼたんをくりっくすると、かんさつされているでーたを、<strong>でーたをでばいすにひょうじ</strong> うぃんどうでかんさつし、ぐらふかできる。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/data-collection/show-data-device.jpg" alt="でーたを みせる でばいす ぼたん" loading="lazy" /></p>
+<p>ぐらふはあおいはこできょうちょうされている。あかくきょうちょうされたはこのなかの <strong>だうんろーど</strong> ぼたんは、きろくされたでーたを CSV ふぁいるとしてだうんろーどでき、それはひょうけいさんそふとでひらいてぶんせきできる。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/data-collection/temperature-graph.jpg" alt="きろくされた おんどの あたいの ぐらふ" loading="lazy" /></p>
+<h3>せんたくし 3 - むせんで あつめて、うけとる むせんに ひょうじ</h3><p>むせんこまんどをつかって、でーたをあつめてきろくするために、2つの micro:bit をつかうことができる。1つの micro:bit はえんかくでじゅんびでき、もう1つの micro:bit はでーたをかんさつするのにつかえる。さいしょの micro:bit は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの micro:bit におくることができる。2つの micro:bit がむせんでつうしんできるようじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。</p>
+<h4>micro:bit むせん そうしん こーど</h4><p>こーどのはじまりでは、たいとるがひょうじされ、むせんぐるーぷ 99 がじゅんびされ、さいしょの <code>temperature</code> へんすうが <code>0</code> にせっていされる。</p>
+<p>forever るーぷでは、おんどは micro:bit せんさーからあつめられ、<code>temperature</code> へんすうにほぞんされる。おんどは LED ひょうじにひょうじされる。ぐるーぷ <code>99</code> のすべての micro:bit むせんにむせんしんごうがおくられる。ぷろぐらむは1000みりびょういちじていしし、それからふたたびるーぷする。</p>
 <pre><code class="lang-blocks">let temperature = 0
 basic.showString("TEMPERATURE REMOTE")
 radio.setGroup(99)
@@ -1736,57 +1736,57 @@ basic.forever(() =&gt; {
     basic.showNumber(temperature)
     radio.sendNumber(temperature)
     basic.pause(1000)
-})</code></pre><h4>Radio receiver code</h4><p>In the starting of the code the title is displayed, radio group 99 is setup, and the initial <code>temperature</code> variable is set to <code>0</code>.</p>
-<p>In the radio received event, the temperature is received from sending the micro:bit radio. The received temperature is then displayed on the LED display. This is repeated whenever a radio signal is received.</p>
+})</code></pre><h4>むせん うけとり こーど</h4><p>こーどのはじまりでは、たいとるがひょうじされ、むせんぐるーぷ 99 がじゅんびされ、さいしょの <code>temperature</code> へんすうが <code>0</code> にせっていされる。</p>
+<p>むせんじゅしんいべんとでは、おんどはおくる micro:bit のむせんからうけとられる。うけとったおんどは、そののち LED ひょうじにひょうじされる。これは、むせんしんごうがうけとられるたびにくりかえされる。</p>
 <pre><code class="lang-blocks">let temperature = 0
 radio.setGroup(99)
 basic.showString("TEMPERATURE RECEIVER")
 radio.onReceivedNumber(function (receivedNumber) {
     basic.showNumber(receivedNumber)
-})</code></pre><h3>Radio receiver code with serial write</h3><p>This code is the same as above but one additional line of code is added to write to the word <code>"Celsius"</code> and the temperature to MakeCode to the USB serial connection. This is the same as described perviously in <a href="#option-2-makecode-and-a-usb-connection">Option 2</a>.</p>
+})</code></pre><h3>しりある しゅつりょくつき むせん うけとり こーど</h3><p>このこーどはあがとおなじだが、たんご <code>"Celsius"</code> とおんどを、USB しりあるせつぞくで MakeCode にかきこむついかのこーどぎょうが1ぎょうくわえられている。これは、<a href="#option-2-makecode-and-a-usb-connection">せんたくし 2</a> でまえにせつめいされたとうりである。</p>
 <pre><code class="lang-blocks">let temperature = 0
 basic.showString("TEMPERATURE RECEIVER SERIAL")
 radio.setGroup(99)
 radio.onReceivedNumber(function (receivedNumber) {
     basic.showNumber(receivedNumber)
     serial.writeValue("Celsius", receivedNumber)
-})</code></pre><h2>Sample Project to Collect Accelerator Data</h2><p>This sample project demonstrates the coding of the 2 micro:bits to collect data from the micro:bit accelerator sensor. It will also show the data collection and downloaded data to be further analyzed in a spreadsheet.</p>
-<h3>"Sender" micro:bit code</h3><p>Code the first micro:bit using MakeCode for micro:bit. Name the project, "Gravity Sender".
-The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, <code>"GRAVITY SENDER"</code>.</p>
-<p>Set up a radio group using the <code>||radio:radio set group||</code>. Both micro:bits need the same radio group.</p>
+})</code></pre><h2>かそくど でーたを あつめる さむぷる ぷろじぇくと</h2><p>このさんぷるぷろじぇくとは、micro:bit のかそくどせんさーからでーたをあつめるための2つの micro:bit のこーでぃんぐをしめす。また、でーたしゅうしゅうと、さらなるぶんせきのためにひょうけいさんそふとでだうんろーどされたでーたもしめす。</p>
+<h3>「おくりがわ」 micro:bit こーど</h3><p>MakeCode for micro:bit をつかって、さいしょの micro:bit をこーどしよう。ぷろじぇくとに "Gravity Sender" となまえをつけよう。
+<code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。<code>"GRAVITY SENDER"</code>。</p>
+<p><code>||radio:radio set group||</code> をつかってむせんぐるーぷをせっていしよう。りょうほうの micro:bit におなじむせんぐるーぷがひつようです。</p>
 <pre><code class="lang-blocks">basic.showString("GRAVITY SENDER")
-radio.setGroup(99)</code></pre><p>The <code>||basic:forever||</code> event will constantly monitor the <em>strength</em> of the acceleration and send the value to any other micro:bits that might be receiving radio signals in the same radio group.
-Open the pull down menu in the <code>||input:acceleration||</code> block and and change the <code>x</code> value to the <code>strength</code> value. This maximizes the x, y, and z dimensions of the acceleration into one value.</p>
+radio.setGroup(99)</code></pre><p><code>||basic:forever||</code> いべんとは、かそくどの <em>つよさ</em> をつねにかんさつし、おなじむせんぐるーぷでむせんしんごうをうけとっているかもしれないほかの micro:bit にあたいをおくります。
+<code>||input:acceleration||</code> ぶろっくのぷるだうんめにゅーをひらいて、<code>x</code> のあたいを <code>strength</code> のあたいにかえよう。これにより、かそくどの x、y、z のじげんが1つのあたいにさいだいかされます。</p>
 <pre><code class="lang-blocks">basic.showString("GRAVITY SENDER")
 radio.setGroup(99)
 basic.forever(() =&gt; {
     radio.sendNumber(input.acceleration(Dimension.Strength))
-})</code></pre><h3>"Receiver" micro:bit code</h3><p>Using the MakeCode, setup and code the second micro:bit. This micro:bit will remain connected to the computer through the USB cable to MakeCode and monitor the data being received.</p>
-<p>Name the project, "Gravity Receiver". The <code>||basic:on start||</code> event will display the title and function of the micro:bit in all caps, <code>"GRAVITY RECEIVER"</code>. Add comments to the <code>||basic:on start||</code> event like before: Name the project, creator, and date created. Set up a radio group using the <code>||radio:radio set group||</code> block. Both micro:bits need the same radio group.</p>
+})</code></pre><h3>「うけとりがわ」 micro:bit こーど</h3><p>MakeCode をつかって、2ばんめの micro:bit をじゅんびしてこーどしよう。この micro:bit は、USB けーぶるで MakeCode をとうしてこんぴゅーたーにつながったままになり、うけとっているでーたをかんさつします。</p>
+<p>ぷろじぇくとに "Gravity Receiver" となまえをつけよう。<code>||basic:on start||</code> いべんとは、micro:bit のたいとるときのうをすべておおもじでひょうじします。<code>"GRAVITY RECEIVER"</code>。まえとおなじように、<code>||basic:on start||</code> いべんとにこめんとをくわえよう: ぷろじぇくとのなまえ、さくしゃ、さくせいび。<code>||radio:radio set group||</code> ぶろっくをつかってむせんぐるーぷをせっていしよう。りょうほうの micro:bit におなじむせんぐるーぷがひつようです。</p>
 <pre><code class="lang-blocks">basic.showString("GRAVITY RECEIVER")
-radio.setGroup(99)</code></pre><p>The <code>||radio:on received number||</code> event will constantly monitor radio signals from the radio group.
-When a value is received from the group it is stored in the <code>gravity</code> variable.
-The <code>||serial:serial write value||</code> sends 2 pieces of data back to MakeCode through the USB cable. First it sends a label <code>"gravity"</code> and then the value received as gravity from the <code>||input:acceleration||</code> method from the first micro:bit.</p>
+radio.setGroup(99)</code></pre><p><code>||radio:on received number||</code> いべんとは、むせんぐるーぷからのむせんしんごうをつねにかんさつします。
+ぐるーぷからあたいをうけとると、それは <code>gravity</code> へんすうにほぞんされます。
+<code>||serial:serial write value||</code> は、USB けーぶるをこえて MakeCode に2つのでーたをおくりかえします。さいしょにらべる <code>"gravity"</code> をおくり、それからさいしょの micro:bit の <code>||input:acceleration||</code> ほうほうからじゅうりょくとしてうけとったあたいをおくります。</p>
 <pre><code class="lang-blocks">basic.showString("GRAVITY RECEIVER")
 radio.setGroup(99)
 radio.onReceivedNumber(function (receivedNumber) {
     serial.writeValue("gravity", receivedNumber)
-})</code></pre><h3>Monitoring, downloading, and analyzing the data</h3><p>With the micro:bit code downloaded from MakeCode to the micro:bit and the USB cable connected it will start receiving data from the first micro:bit. Under the simulator in the MakeCode a purple outlined button shows up <strong>Show data Device</strong>.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/data-collection/show-data-device.jpg" alt="Show data device button" loading="lazy" /></p>
-<p>By clicking on the <strong>Show data Device</strong> button a window opens up to the right showing values and graph of the gravity data being received (The dips in the graph are 3 tosses of the micro:bit in the air).</p>
-<p><img class="ui image" src="/static/courses/ucp-science/data-collection/acceleration-graph.jpg" alt="Graph of acceleration values" loading="lazy" /></p>
-<p>The <strong>Download</strong> button in the red highlighted box allows the downloading of about the last 20 seconds of recorded data as a CSV file.</p>
-<p><img class="ui image" src="/static/courses/ucp-science/data-collection/temperature-graph.jpg" alt="Graph with download button" loading="lazy" /></p>
-<p>When the data recorded is downloaded as a CSV spreadsheet file, it is named <code>"data.csv"</code>.</p>
+})</code></pre><h3>でーたの かんし、だうんろーど、ぶんせき</h3><p>MakeCode から micro:bit にだうんろーどされた micro:bit のこーどと、つながった USB けーぶるで、さいしょの micro:bit からでーたをうけとりはじめる。MakeCode のしみゅれーたーのしたに、むらさきのりんかくのぼたん <strong>でーたをでばいすにひょうじ</strong> があらわれる。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/data-collection/show-data-device.jpg" alt="でーたを みせる でばいす ぼたん" loading="lazy" /></p>
+<p><strong>でーたをでばいすにひょうじ</strong> ぼたんをくりっくすると、みぎにうぃんどうがひらき、うけとっているじゅうりょくでーたのあたいとぐらふがひょうじされます (ぐらふのおちこみは、micro:bit をくうちゅうに3かいなげたものです)。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/data-collection/acceleration-graph.jpg" alt="かそくどの あたいの ぐらふ" loading="lazy" /></p>
+<p><strong>だうんろーど</strong> ぼたんは、きろくされたでーたのさいごのやく20びょうを CSV ふぁいるとしてだうんろーどできます。</p>
+<p><img class="ui image" src="/static/courses/ucp-science/data-collection/temperature-graph.jpg" alt="だうんろーど ぼたんつきの ぐらふ" loading="lazy" /></p>
+<p>きろくされたでーたが CSV ひょうけいさんふぁいるとしてだうんろーどされると、それは <code>"data.csv"</code> となづけられる。</p>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Where's the CSV?</h4><p>The CSV file usually opens in directly into a spreadsheet but sometimes it doesn’t which makes it hard to find. A search of the <code>C:\</code> drive might be necessary to find it.</p>
+            <h4>CSVは どこ?</h4><p>CSV ふぁいるはふつう、ちょくせつひょうけいさんそふとでひらくが、ときどきひらかず、みつけるのがむずかしくなる。<code>C:\</code> どらいぶのけんさくがひつようかもしれない。</p>
 
         </div>
     </div>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/data-collection/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/data-collection/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

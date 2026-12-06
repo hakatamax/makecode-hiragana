@@ -1,70 +1,70 @@
-# Project: Make a binary cash register
+# プロジェクト: 2進数レジを作ろう
 
-For this project, you'll be making a binary cash register out of paper, cardboard, and of course the micro:bit. This will involve programming your cash register to display the decimal value of various binary numbers.
+このぷろじぇくとでは、かみ、だんぼーる、そしてもちろん micro:bit から2しんすうれじをつくります。これには、さまざまな2しんすうの10しんすうあたいをひょうじするようにれじをぷろぐらみんぐすることがふくまれます。
 
-Materials
-* Cardboard or heavy paper
-* Copper tape - sources:
+ざいりょう
+* だんぼーるまたはあつがみ
+* どうてーぷ - そーす:
 >https://www.adafruit.com/product/1128<br/>https://www.sparkfun.com/products/10561
-* 3 quarters or other heavy coins
-* Scissors
-* Duct tape
+* 25せんとこうか3まい、またはほかのおもいこいん
+* はさみ
+* がむてーぷ
 
-![micro:bit cash register](/static/courses/csintro/binary/microbit-cash-register.png)
+![micro:bit れじ](/static/courses/csintro/binary/microbit-cash-register.png)
 _Binary micro:bit Cash Register_
 
-## Project Example
+## プロジェクトの例
 
-![Binary cash register project](/static/courses/csintro/binary/binary-cash-register.jpg)
+![2しんすう れじ ぷろじぇくと](/static/courses/csintro/binary/binary-cash-register.jpg)
 _An implementation of the Binary Cash Register_
 
-This is one possible design for a binary cash register. It uses coins and copper tape on a piece of cardboard. Normally, to indicate “off” or 0, the coins are flipped up. And to indicate “on” or 1, the coin is flipped so it lays flat across both pieces of copper tape, completing the circuit so the micro:bit can detect that that pin has been activated, and calculates and displays the decimal value of the binary number that is indicated by the coins.
+これは2しんすうれじのかのうなせっけいの1つです。だんぼーるにこいんとどうてーぷをつかいます。つうじょう、「おふ」または 0 をしめすために、こいんはうえにめくられています。そして「おん」または 1 をしめすために、こいんはりょうほうのどうてーぷにたいらにおかれるようにめくられ、かいろをかんせいさせて micro:bit がそのぴんがゆうこうかされたことをけんしゅつし、こいんでしめされる2しんすうの10しんすうあたいをけいさんしてひょうじします。
 
-Copper tape is a thin, flexible strip of copper with an adhesive back. Usually, copper tape can conduct electricity even through the sticky side, but if you are sticking one piece of copper tape to another, be sure to go over the connection with your fingernail, pressing it down firmly.
+どうてーぷは、ねんちゃくせいのうらめんをもつどうのうすくじゅうなんなすとりっぷです。つうじょう、どうてーぷはねんちゃくめんをつうじてもでんきをでんどうできますが、1つのどうてーぷをべつのものにはるばあいは、つめでせつぞくぶふんをなぞり、しっかりとおしさげよう。
 
-Because the micro:bit only has three pins/rings, this binary register is limited to three place values. You might use variables to represent each of the three place values, or you can simply keep a running total by adding the appropriate amount when each of the three pins is pressed.
+micro:bit には3つのぴん/りんぐしかないので、この2しんすうれじは3つのけたのあたいにせいげんされます。3つのけたのあたいのそれぞれをあらわすためにへんすうをつかうか、3つのぴんのそれぞれがおされたときにてきせつなりょうをくわえることで、たんにじっこうちゅうのごうけいをほじできます。
 
-You will need to connect the ground (GND) pin using copper tape to the other side of the circuit – using the coin to connect them.
+こいんをつかってせつぞくするために、どうてーぷをつかってぐらんど (GND) ぴんをかいろのはんたいがわにせつぞくするひつようがあります。
 
-You can stick the micro:bit into place using some sticky tape, or you can create an actual holder. The copper tape connections are delicate though, so be careful when plugging and unplugging the power cable from the board.
+ねんちゃくてーぷをつかって micro:bit をしょていのいちにはることも、じっさいのほるだーをさくせいすることもできます。しかし、どうてーぷのせつぞくはせんさいなので、ぼーどからでんげんけーぶるをぬきさしするときはちゅういしよう。
 
-Project mod options
+ぷろじぇくとかいぞうおぷしょん
 
-## Mods for the binary cash register
+## 2進数レジの改造
 
-* Write some code that will display the number in binary when you press the A button.
-* Think of a way to create more place values, perhaps by using a second micro:bit and a Radio connection.
+* A ぼたんをおしたときにかずを2しんすうでひょうじするこーどをかこう。
+* むせんせつぞくで2ばんめの micro:bit をつかうなど、よりおおくのけたのあたいをさくせいするほうほうをかんがえよう。
 
-## Optional additional project: Build a binary wristwatch
+## オプションの追加プロジェクト: 2進数腕時計を作ろう
 
-Here's another idea for a project that deals with binary:
+2しんすうをあつかうぷろじぇくとのもう1つのあいであはこちらです:
 
-* Write a program that will display the correct time (once set) on the micro:bit.
-* The three to four numbers displayed will be in binary (not decimal).
+* micro:bit にただしいじこく (いちどせっていしたら) をひょうじするぷろぐらむをかこう。
+* ひょうじされる3〜4つのかずは2しんすう (10しんすうではない) になります。
 
-![Binary wrist watch project](/static/courses/csintro/binary/binary-wrist-watch.jpg)
+![2しんすう うでどけい ぷろじぇくと](/static/courses/csintro/binary/binary-wrist-watch.jpg)
 
-* To make the strap of the wristwatch, put two pieces of duct tape back-to-back, and use Velcro tabs as the fasteners.
+* うでどけいのすとらっぷをつくるには、2つのがむてーぷをせなかあわせにおき、べるくろたぶをとめぐとしてつかおう。
 
-![Holder](/static/courses/csintro/binary/microbit-holder.jpg)
+![ほるだー](/static/courses/csintro/binary/microbit-holder.jpg)
 
-This is a holder that allows the micro:bit to be worn on the wrist.
+これは、micro:bit をてくびにちゃくようできるほるだーです。
 
-![Wooden structure to hold the micro:bit on the wrist](/static/courses/csintro/conditionals/microbit-holder.jpg)
+![micro:bit を てくびに つける もくせい こうぞう](/static/courses/csintro/conditionals/microbit-holder.jpg)
 
-This design supports the micro:bit in a rigid cradle and allows more delicate connections to the pins.
+このせっけいは、micro:bit をかたいくれーどるでささえ、ぴんへのよりせんさいなせつぞくをかのうにします。
 
-## Reflection
-Write a short reflection of about 150–300 words, addressing the following points:
+## 振り返り
+やく150〜300ごのみじかいふりかえりをかき、つぎのてんにこたえよう:
 
-* Describe what the physical component of yur micro:bit project was (e.g., an armband, a cardboard mount, a holder, etc.)
-* How well did your prototype work? What were you happy with? What would you change? 
-* What was something that was surprising to you about the process of creating this project?
-* Describe one way in which your project differed from the example that was given. How would you recognize it as your own?
-* Publish your MakeCode program and include the link.
+* micro:bit ぷろじぇくとのぶつりてきなようそがなんだったかせつめいしよう (れい: あーむばんど、だんぼーるのまうんと、ほるだーなど)。
+* しさくひんはどのくらいうまくきのうしましたか? なににまんぞくしましたか? なにをかえますか? 
+* このぷろじぇくとをつくるかていでおどろいたことはなんでしたか?
+* ぷろじぇくとがあたえられたれいとことなっていたほうほうを1つせつめいしよう。じぶんのものとしてどのようににんしきしますか?
+* MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。
 	
-## Resources
+## 資料
 
-[Math is fun: Binary number system](https://www.mathsisfun.com/binary-number-system.html)
+[Math is fun: 2しんすうしすてむ](https://www.mathsisfun.com/binary-number-system.html)
 
 

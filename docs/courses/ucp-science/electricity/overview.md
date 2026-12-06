@@ -1,41 +1,41 @@
-# Overview
+# がいよう
 
-## Science Concept
+## かがくの かんがえ
 
-### Electrical Force
+### でんきの ちから
 
-The force of attraction or repulsion between charged particles is called electric force. The
-strength of the electric force depends on several factors. It depends on how many electrons or protons there are. It also depends on the distance between the charged particles. How do you think the force will change if you increase or decrease the distance? ([ck12.org - Electric Charge and Electric Force](https://www.ck12.org/book/CK-12-Physical-Science-Concepts-For-Middle-School/section/5.61/)). One of the applied projects will be to create a way to test different batteries to see if they are still any good using a micro:bit.
+たいでんしたりゅうしのまのいんりょくやせきりょくは、でんきちからとよばれる。
+でんきちからのつよさは、いくつかのよういんにいぞんする。それは、でんしやようこがどれだけあるかにいぞんする。また、たいでんしたりゅうしのまのきょりにもいぞんする。きょりをふやしたりへらしたりすると、ちからがどのようにかわるとおもうか? ([ck12.org - でんかとでんきちから](https://www.ck12.org/book/CK-12-Physical-Science-Concepts-For-Middle-School/section/5.61/))。応用プロジェクトの1つは、micro:bit をつかって、ことなるでんちがまだつかえるかどうかをてすとするほうほうをつくることである。
 
-![micro:bit battery tester](/static/courses/ucp-science/electricity/battery-tester.jpg)
+![micro:bitの でんち てすたー](/static/courses/ucp-science/electricity/battery-tester.jpg)
 
-## Project Goal
+## ぷろじぇくとの もくひょう
 
-Give students real world experience with coding, collecting data, analyzing data, and reporting results using [MakeCode’s](https://makecode.com) block programming and a [micro:bit](http://microbit.org) with its sensors.
+せいとに、[MakeCode の](https://makecode.com) ぶろっくぷろぐらみんぐと、そのせんさーつきの [micro:bit](http://microbit.org) をつかって、こーでぃんぐ、でーたしゅうしゅう、でーたぶんせき、けっかのほうこくのじっせかいのけいけんをあたえよう。
 
-## Prior Knowledge
+## まえもっての ちしき
 
-Students need to have a basic knowledge of how to code using block style programming and download a program to a @boardname@.
+せいとは、ぶろっくしきぷろぐらみんぐをつかってこーどするほうほうと、@boardname@ にぷろぐらむをだうんろーどするほうほうのきほんちしきをもっているひつようがあります。
 
-## Student Outcomes
+## せいとの せいか
 
-Students will:
+せいとはつぎをおこないます:
 
-* Create experiments to collect data using micro:bits and the pins to measure electrical voltage. 
-* Setup different experiments to observe the electricity, voltage, and other electrical effects.
-* Code the micro:bits to collect data.
-* Analyze the data collected.
+* micro:bit とぴんをつかってでんきのでんあつをはかるじっけんをつくる。 
+* でんき、でんあつ、そのほかのでんきのこうかをかんさつすることなるじっけんをじゅんびする。
+* でーたをあつめるよう micro:bit をこーどする。
+* あつめたでーたをぶんせきする。
 
-## Materials Needed
+## ひつような ざいりょう
 
-* 1 micro:bit with the battery pack connected
-* A longer USB micro:bit cable
-* Copper wire or alligator clips
-* Spreadsheet for data analysis
-* Old batteries for testing
+* でんちぱっくがつながった micro:bit 1つ
+* ながめの USB micro:bit けーぶる
+* どうせんまたはわにくちくりっぷ
+* でーたぶんせきのためのひょうけいさんそふと
+* てすとようのふるいでんち
 
 ## ~button /courses/ucp-science/electricity/setup-procedure
-NEXT: Setup an Procedure
+つぎ: じゅんびとてじゅん
 ## ~
 
 <br/>

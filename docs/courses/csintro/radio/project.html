@@ -1694,20 +1694,20 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Project: Radio project</h1><p>For this project, you'll be coding two micro:bits and making use of the Radio blocks to send and receive data between them. Some projects may even have two separate programs: One that receives data, and one that sends data.</p>
-<h2>Project Ideas</h2><h3>Stop, thief!</h3><p>Design an alarm system for your bedroom that alerts you with a screen animation when someone opens your door. You can mount one micro:bit on your door and use the accelerometer to send a signal over the radio when it is being moved.</p>
-<h3>Interactive art</h3><p>Create a piece of interactive artwork that receives something as input over the radio from another micro:bit, and displays something based on that as output. </p>
-<h3>3-Note keyboard</h3><p>This is a simple three-note keyboard that uses wooden paint stirrers and copper tape to make a connection to each of the three pins on the micro:bit.</p>
-<p><img class="ui image" src="/static/courses/csintro/radio/keyboard-copper-tape.png" alt="Keyboard with copper tape" loading="lazy" />
+        <h1>プロジェクト: 無線プロジェクト</h1><p>このぷろじぇくとでは、2つの micro:bit をこーでぃんぐし、むせんぶろっくをつかってそのかんででーたをそうじゅしんします。いちぶのぷろじぇくとでは、2つのべつべつのぷろぐらむがあるばあいもあります: 1つはでーたをうけとり、もう1つはでーたをそうしんします。</p>
+<h2>プロジェクトのアイデア</h2><h3>止まれ、泥棒!</h3><p>だれかがどあをひらけたときにがめんあにめーしょんでしらせる、しんしつようのけいほうしすてむをせっけいしよう。1つの micro:bit をどあにとりつけ、かそくどせんさーをつかって、うごかされているときにむせんでしんごうをそうしんできます。</p>
+<h3>インタラクティブアート</h3><p>べつの micro:bit からむせんでにゅうりょくとしてなにかをうけとり、それにもとづいてなにかをひょうじするいんたらくてぃぶなげいじゅつさくひんをさくせいしよう。 </p>
+<h3>3音キーボード</h3><p>これは、もくせいのかいがかきまぜぼうとどうてーぷをつかって micro:bit の3つのぴんのそれぞれにせつぞくする、かんたんな3おときーぼーどです。</p>
+<p><img class="ui image" src="/static/courses/csintro/radio/keyboard-copper-tape.png" alt="どうてーぷつき きーぼーど" loading="lazy" />
 <em>Keyboard with copper tape connections</em>
  
-When a key is pressed, it sends a number over the radio to a second micro:bit that plays the appropriate tone. This allows you to use each of the three pins on the first micro:bit to play a different tone.</p>
-<p><img class="ui image" src="/static/courses/csintro/radio/microbit-number-two.png" alt="Second micro:bit that plays notes" loading="lazy" />
+きーがおされると、むせんでかずを2ばんめの micro:bit にそうしんし、てきせつなおとをならします。これにより、さいしょの micro:bit の3つのぴんのそれぞれをつかってことなるおとをならせます。</p>
+<p><img class="ui image" src="/static/courses/csintro/radio/microbit-number-two.png" alt="おんぷを ならす 2つめの micro:bit" loading="lazy" />
 <em>Second micro:bit that plays the notes</em></p>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Bonus</h4><p>This project uses touch pin inputs. See how the micro:bit detects a press at a pin or on something connected to a pin in this video:</p>
+            <h4>ボーナス</h4><p>このぷろじぇくとはたっちぴんにゅうりょくをつかいます。micro:bit がぴんやぴんにせつぞくされたものへのおうかをどのようにけんしゅつするかを、このびでおでみよう:</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1719,7 +1719,7 @@ When a key is pressed, it sends a number over the radio to a second micro:bit th
 
         </div>
     </div>
-<h4>3-Note keyboard program</h4><pre><code class="lang-blocks">let sound = 0
+<h4>3音キーボードプログラム</h4><pre><code class="lang-blocks">let sound = 0
 radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         sound = 349
@@ -1778,20 +1778,20 @@ basic.showLeds(`
     . . . . .
     . . . . .
     `)
-basic.clearScreen()</code></pre><p>Solution link: <a target="_blank">makecode.microbit.org/_iXKbWu8f2H60</a></p>
-<h3>Radio tennis</h3><p>In this project, the tennis racquets alternate displaying a ball on the micro:bit LED screen.  When you swing the racquet, the ball disappears from one micro:bit display and shows up on the other micro:bit's display.</p>
-<p><img class="ui image" src="/static/courses/csintro/radio/radio-tennis-racquets.jpg" alt="Radio tennis racquets" loading="lazy" />
+basic.clearScreen()</code></pre><p>かいけつりんく: <a target="_blank">makecode.microbit.org/_iXKbWu8f2H60</a></p>
+<h3>無線テニス</h3><p>このぷろじぇくとでは、てにすらけっとが micro:bit の LED がめんにぼーるをこうごにひょうじします。らけっとをふると、ぼーるが1つの micro:bit のがめんからきえ、もう1つの micro:bit のがめんにあらわれます。</p>
+<p><img class="ui image" src="/static/courses/csintro/radio/radio-tennis-racquets.jpg" alt="むせん てにすの らけっと" loading="lazy" />
 <em>Radio Tennis racquets (made from cardboard)</em></p>
-<h2>Reflection</h2><p>Write a short reflection of about 150–300 words, addressing the following points:</p>
+<h2>振り返り</h2><p>やく150〜300ごのみじかいふりかえりをかき、つぎのてんにこたえよう:</p>
 <ul>
-<li>What kind of project did you do? How did you decide what to pick?</li>
-<li>How does your project use radio communication?</li>
-<li>Are there separate programs for the Sender and the Receiver micro:bits? Or one program for both?</li>
-<li>Describe something in your project that you are proud of.</li>
-<li>Describe a difficult point in the process of designing this program and explain how you resolved it.</li>
-<li>What feedback did your testers give you? How did that help you improve your design?</li>
-<li>How would you improve your project, given more time?</li>
-<li>Publish your MakeCode program and include the link.</li>
+<li>どのようなぷろじぇくとをおこないましたか? なにをえらぶかをどのようにきめましたか?</li>
+<li>ぷろじぇくとはむせんつうしんをどのようにつかっていますか?</li>
+<li>そうしんがわとじゅしんがわの micro:bit ようのべつべつのぷろぐらむがありますか? それともりょうほうに1つのぷろぐらむですか?</li>
+<li>ぷろじぇくとでほこりにおもうことをせつめいしよう。</li>
+<li>このぷろぐらむのせっけいかていでこんなんだったてんをせつめいし、どのようにかいけつしたかをせつめいしよう。</li>
+<li>てすたーはどんなふぃーどばっくをあたえてくれましたか? それはせっけいのかいぜんにどのようにやくたちましたか?</li>
+<li>もっとじかんがあったら、ぷろじぇくとをどのようにかいぜんしますか?</li>
+<li>MakeCode ぷろぐらむをこうかいし、りんくをふくめよう。</li>
 </ul>
 
     </div>

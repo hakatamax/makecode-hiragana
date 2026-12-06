@@ -1,36 +1,36 @@
-# Setup and procedure
+# じゅんびと てじゅん
 
-## Setup
+## じゅんび
 
-1. Plan and design the experiments.
-2. Connect the wires to the micro:bit with connections at pin **0** and the ground pin (**GND**). Pin **0** will detect any electrical current flowing between it and the ground. The human body is always sending out electrical current from the nervous system to the muscles.
-3. Coil the stripped ends of the copper wires and tape them to the skin in different areas of the body with the painters tape.
-4. Plan and design data collection documents.
-5. Program the @boardname@s.
-6. Experiment with different data collections scenarios (this experiment could try several different areas of the body. It could also monitor the body sitting or during movements or exercise to observe any differences).
-7. Report on the findings and observations in the experiments.
+1. じっけんをけいかくし、せっけいする。
+2. ぴん **0** とせっちぴん (**GND**) のせつぞくで、わいやーを micro:bit につなぐ。ぴん **0** は、それとせっちのかんをながれるでんりゅうをけんしゅつする。じんたいは、しんけいけいからきんにくへつねにでんりゅうをおくりだしている。
+3. どうせんのむいたはじをまいて、がかようてーぷでからだのことなるばしょのひふにはる。
+4. でーたしゅうしゅうのぶんしょをけいかくし、せっけいする。
+5. @boardname@ をぷろぐらむする。
+6. ことなるでーたしゅうしゅうのばめんでじっけんする (このじっけんでは、からだのいくつかのことなるばしょをためすことができる。また、すわっているときや、うごきやうんどうのさいちゅうにからだをかんさつして、ちがいがあるかみることもできる)。
+7. じっけんのはっけんとかんさつをほうこくする。
 
-![Micro:bit connected to body wires](/static/courses/ucp-science/body-electrical/body-wires-connect.jpg)
+![からだの わいやーに つながった micro:bit](/static/courses/ucp-science/body-electrical/body-wires-connect.jpg)
 
-## Code and data collection
+## こーどと でーた しゅうしゅう
 
-This project will use to microbits to collect and record data using MakeCode as described in the [Data Collection](/courses/ucp-science/data-collection/setup-procedure) lesson.
+このぷろじぇくとは、[でーたしゅうしゅう](/courses/ucp-science/data-collection/setup-procedure) れっすんでせつめいされたように、MakeCode をつかってでーたをあつめてきろくするために、2つの micro:bit をつかう。
 
-## Option 2 — MakeCode and a USB connection
+## せんたくし 2 — MakeCodeと USB せつぞく
 
-MakeCode allows data to be directly read from the micro:bit when it is attached using USB cable. Data can be sent from the micro:bit to the browser using serial data connection over WebUSB. The data collected over the serial connection can be graphed and the data can be downloaded. A limit of only about the last 20 seconds of data can be downloaded as a ``"data.csv"`` file. This allows the collection of data in real time. This file can be opened in a spreadsheet for further analysis. Many different kinds of experiments can be performed using this data logging technique. 
+MakeCode をつかうと、USB けーぶるでつながっているとき、micro:bit からでーたをちょくせつよむことができる。でーたは、WebUSB をこえたしりあるでーたせつぞくをつかって、micro:bit からぶらうざーにおくることができる。しりあるせつぞくであつめたでーたはぐらふかでき、でーたをだうんろーどできる。さいごのやく20びょうのでーただけが ``"data.csv"`` ふぁいるとしてだうんろーどできる。これにより、りあるたいむででーたをあつめることができる。このふぁいるは、さらなるぶんせきのためにひょうけいさんそふとでひらくことができる。このでーたきろくぎじゅつをつかって、おおくのことなるしゅるいのじっけんをおこなうことができる。 
 
-### on Start event
+### さいしょだけ いべんと
 
-1. Code the first @boardname@ using MakeCode for @boardname@.
-2. Name the project, "Body Electricity Sender".
-3. The ``||basic:on start||`` event will display the title and function of the @boardname@ in all caps, ``"BODY ELECTRICAL"``.
-4. Set up a variable ``ekg`` or ``bodyElectricity`` and initialize its starting value to `0`.
+1. MakeCode for @boardname@ をつかって、さいしょの @boardname@ をこーどしよう。
+2. ぷろじぇくとに "Body Electricity Sender" となまえをつけよう。
+3. ``||basic:on start||`` いべんとは、@boardname@ のたいとるときのうをすべておおもじでひょうじします。``"BODY ELECTRICAL"``。
+4. へんすう ``ekg`` または ``bodyElectricity`` をせっていして、そのかいしちを `0` にしょきかしよう。
 
-### forever event
+### ずっと いべんと
 
-1. Set the ``ekg`` or ``bodyElectricity`` variable to get its value from the “analog read pin (0)”. This detects and electrical current that is sent through the body between the 2 taped wires connected to the body and the micro:bit. This is an analog reading that gets converted to a digital number between 0 - 1024.
-2. The next line uses a ``||basic:serial write value||`` (``"EKG"`` and the value stored in the ``ekg`` variable) to send the value back to MakeCode through the USB connection to the computer and @boardname@.
+1. ``ekg`` または ``bodyElectricity`` へんすうを、「analog read pin (0)」からあたいをしゅとくするようせっていする。これは、からだにはられた2ほんのわいやーと micro:bit のかんをからだをとうしておくられるでんりゅうをけんしゅつする。これは、0 - 1024 のまのでじたるかずにへんかんされるあなろぐよみとりである。
+2. つぎのぎょう、``||basic:serial write value||`` (``"EKG"`` と ``ekg`` へんすうにほぞんされたあたい) をつかって、USB せつぞくをこえてこんぴゅーたーと @boardname@ へあたいを MakeCode におくりかえす。
 
 ```blocks 
 // Body Electricity
@@ -44,33 +44,33 @@ basic.forever(() => {
 })
 ```
 
-### Analyze
+### ぶんせきする
 
-Here's a sample of some of the graphed data:
+ぐらふかされたでーたのいちぶさんぷるがこれです:
 
-![Sample of data graphed in the data view](/static/courses/ucp-science/body-electrical/sample-graph.jpg)
+![でーた びゅーに ぐらふされた でーたの さむぷる](/static/courses/ucp-science/body-electrical/sample-graph.jpg)
 
-Download the data collected and observed using the purple **Download** button.
-The same data from the ``"data.csv"`` file might look like this in a spreadsheet:
+むらさきの **だうんろーど** ぼたんをつかって、あつめてかんさつしたでーたをだうんろーどしよう。
+``"data.csv"`` ふぁいるのおなじでーたは、ひょうけいさんそふとではこのようにみえるかもしれない:
 
-![View of EKG data in spreadsheet](/static/courses/ucp-science/body-electrical/spreadsheet-view.jpg)
+![すぷれっどしーとの EKG でーたの すがた](/static/courses/ucp-science/body-electrical/spreadsheet-view.jpg)
 
-Do some more measurements:
+もうすこしそくていをしよう:
 
-1. Try graphic the data in different ways in the spreadsheet.
-2. Try collecting data for another area on the body.
+1. ひょうけいさんそふとで、ことなるほうほうででーたをぐらふにしてみよう。
+2. からだのべつのばしょのでーたをあつめてみよう。
 
-## Option 3 — Remote radio collecting to receiving radio displaying
+## せんたくし 3 — むせんで あつめて、うけとる むせんに ひょうじ
 
-Two @boardname@s can be used to collect and record data using the radio commands. One @boardname@ can be setup remotely and the other @boardname@ can be used to observe the data. The first @boardname@ can send the data it observes to the second @boardname@ for the observer to record. To set up 2 @boardname@s so they can communicate over the radio they need to be on the same radio group. For additional information look at the [Data Collection](/courses/ucp-science/data-collection/setup-procedure) lesson.
+むせんこまんどをつかって、でーたをあつめてきろくするために、2つの @boardname@ をつかうことができる。1つの @boardname@ はえんかくでじゅんびでき、もう1つの @boardname@ はでーたをかんさつするのにつかえる。さいしょの @boardname@ は、かんさつしたでーたを、かんさつしゃがきろくするために2ばんめの @boardname@ におくることができる。むせんでつうしんできるよう2つの @boardname@ をじゅんびするには、それらはおなじむせんぐるーぷにいるひつようがある。ついかじょうほうは、[でーたしゅうしゅう](/courses/ucp-science/data-collection/setup-procedure) れっすんをみよう。
 
-By using 2 @boardname@ to collect the data on one and send it to the second @boardname@ which is connected to MakeCode using a USB cable, the experiment can collect and record data remotely. This would allow the collection of body electrical data while a person is exercising or moving.
+2つの @boardname@ をつかって、1つででーたをあつめて、USB けーぶるで MakeCode につながった2ばんめの @boardname@ におくることで、じっけんはえんかくででーたをあつめてきろくできる。これにより、にんがうんどうしたりうごいたりしているまに、からだのでんきでーたをあつめることができる。
 
-### micro:bit radio sending code
+### micro:bit むせん そうしん こーど
 
-This sender @boardname@ uses the ``||basic:on start||`` event to set up the title on the @boardname@ when started, the radio group, and the ``bodyElectricity`` variable so it can collect and store the data received from the pin **0**.
+このそうしん @boardname@ は、``||basic:on start||`` いべんとをつかって、きどうしたときの @boardname@ のたいとる、むせんぐるーぷ、そしてぴん **0** からうけとったでーたをあつめてほぞんできる ``bodyElectricity`` へんすうをせっていする。
 
-The ``||basic:forever||`` event read the electricity on pin **0** and stores it in the variable ``bodyElectricity``. It's then sent over the radio to the receiver @boardname@. 
+``||basic:forever||`` いべんとは、ぴん **0** のでんきをよみとり、へんすう ``bodyElectricity`` にほぞんする。それはそののち、むせんをこえてじゅしん @boardname@ におくられる。 
  
 ```blocks
 // Body Electricity Project
@@ -85,11 +85,11 @@ basic.forever(() => {
 })
 ```
 
-### micro:bit radio receiving code
+### micro:bit むせん うけとり こーど
 
-This receiver @boardname@ uses the “on start” event to set up the title on the @boardname@ when started, the radio group, and the ``bodyElectricity`` variable to collect and store the data received.
+このじゅしん @boardname@ は、「on start」いべんとをつかって、きどうしたときの @boardname@ のたいとる、むせんぐるーぷ、そしてうけとったでーたをあつめてほぞんする ``bodyElectricity`` へんすうをせっていする。
 
-The ``||radio:on received number||`` event reads the number value sent from the sending @boardname@. The number is then stored in the ``bodyElectricity`` variable. the electricity on pin **0** and stores it in the variable ``bodyElectricity``. The last line uses the serial write command to send the text `"Body Electricity"` label and the value of ``bodyElectricity`` variable back to MakeCode. The data is sampled and send from 10 to 20 times per second.
+``||radio:on received number||`` いべんとは、おくる @boardname@ からおくられたかずのあたいをよみとる。そのかずは、そののち ``bodyElectricity`` へんすうにほぞんされる。ぴん **0** のでんきをよみとり、へんすう ``bodyElectricity`` にほぞんする。さいごのぎょう、しりあるかきだしこまんどをつかって、てきすと `"Body Electricity"` らべると ``bodyElectricity`` へんすうのあたいを MakeCode におくりかえす。でーたは、1びょうに10から20かいさんぷるされておくられる。
  
 ```blocks
 // Body Electricity Receiver
@@ -104,26 +104,26 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## Questions
+## しつもん
 
-1. Can you observe relationships with a heart rate? With breathing? 
-2. Is there a difference when connected to muscle and skin with limited muscles underneath?
-3. When is the strength of the signal stronger?
-4. What is the relationship between the analog reading and the digital output?
-5. In a spreadsheet, does graphing few seconds compared to several seconds give a different picture of what is happening?
+1. しんぱくすうとのかんけいをかんさつできるか? こきゅうとは? 
+2. したにかぎられたきんにくしかないきんにくとひふにつないだときとちがいはあるか?
+3. しんごうのつよさがよりつよくなるのはいつか?
+4. あなろぐよみとりとでじたるしゅつりょくのかんけいはなにか?
+5. ひょうけいさんそふとで、すうびょうとすうびょうかんをぐらふにすると、おこっていることのことなるえがえられるか?
 
-## Extensions
+## はってん
 
-### Monitoring Exercise
+### うんどうの かんし
 
-Set up the experiment to collect data while someone is exercising. 
+だれかがうんどうしているまにでーたをあつめるじっけんをじゅんびしよう。 
 
-### Develop other hypotheses and experiments
+### ほかの かせつと じっけんを かんがえる
 
-Research what about EKG and other body electrical signals.
+EKG やほかのからだのでんきしんごうについてしらべよう。
 
 # ~button /courses/ucp-science/body-electrical/resources
-NEXT: Resources
+つぎ: しりょう
 ## ~
 
 <br/>

@@ -1694,16 +1694,16 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Setup and procedure</h1><h2>Setup</h2><ol>
-<li>The coding of this project will involve several steps. </li>
-<li>The <code>||basic:on start||</code> block will display the title of the project. It will also declare the variables that will be used in the project. The <strong>A</strong> and <strong>B</strong> buttons are programmed to add 1 to the count for the trait associated with that button. </li>
-<li>The <strong>A</strong> and <strong>B</strong> buttons are programmed to display the name of the first trait and the count. Then the name of the second trait and its count. Finally the total number counted on both buttons will be displayed. </li>
-<li>The <code>||input:on shake||</code> event can be programmed to erase the data and start over.</li>
+        <h1>じゅんびと てじゅん</h1><h2>じゅんび</h2><ol>
+<li>このぷろじぇくとのこーでぃんぐには、いくつかのてじゅんがふくまれる。 </li>
+<li><code>||basic:on start||</code> ぶろっくは、ぷろじぇくとのたいとるをひょうじする。また、ぷろじぇくとでつかわれるへんすうをせんげんする。<strong>A</strong> と <strong>B</strong> のぼたんは、そのぼたんにかんれんするとくちょうのかずに1をくわえるようぷろぐらむされている。 </li>
+<li><strong>A</strong> と <strong>B</strong> のぼたんは、さいしょのとくちょうのなまえとかずをひょうじするようぷろぐらむされている。それから2ばんめのとくちょうのなまえとそのかず。さいごに、りょうほうのぼたんでかぞえられたごうけいかずがひょうじされる。 </li>
+<li><code>||input:on shake||</code> いべんとは、でーたをけしてやりなおすようぷろぐらむできる。</li>
 </ol>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Population trait experiment example</h4><p>Watch this video about how to perform a population trait experiment.</p>
+            <h4>しゅうだんの とくちょう じっけんの れい</h4><p>しゅうだんのとくちょうじっけんのおこないほうについてのびでおをみよう。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1715,23 +1715,23 @@
 
         </div>
     </div>
-<h2>Code</h2><h3>MakeCode Programming Environment</h3><ol>
-<li>Open the MakeCode micro:bit editor in a browser at: <a target="_blank" href="https://hakatamax.github.io/makecode-hiragana/">https://hakatamax.github.io/makecode-hiragana/</a>.</li>
-<li>Or download and use the <a target="_blank" href="https://www.microsoft.com/store/apps/9PJC7SV48LCX">Windows 10 MakeCode</a> app.</li>
+<h2>こーど</h2><h3>MakeCode ぷろぐらみんぐ かんきょう</h3><ol>
+<li>ぶらうざーで MakeCode micro:bit えでぃたーをひらこう: <a target="_blank" href="https://hakatamax.github.io/makecode-hiragana/%E3%80%82">https://hakatamax.github.io/makecode-hiragana/。</a></li>
+<li>または、<a target="_blank" href="https://www.microsoft.com/store/apps/9PJC7SV48LCX">Windows 10 MakeCode</a> あぷりをだうんろーどしてつかおう。</li>
 </ol>
-<h3>on Start event</h3><ol>
-<li>Name the project, “Population Trait Counter”.</li>
-<li>The <code>||basic:on start||</code> event will display the title and purpose of the microbit in all caps, “POPULATION TRAIT COUNTER”. The text is put in the <code>||basic:show string||</code> block (the title is put in the <code>||basic:on start||</code> event so when the microbit is started up it will show what it is programmed to do. It is done in all CAPS because it is easier to read as it is displayed in the LED display).</li>
-<li>From the <code>||variables:Variables||</code> toolbox create variables named <code>trait1</code>, <code>trait2</code>, and <code>total</code>. These will be used as counters to keep track of the for each trait counted. Variables are named to describe what they will be storing. Variables are usually named by using lowercase letters and/or digits. If it is a 2 word name, it is usually named using camelCaps (no spaces but a capital where the second word starts. Examples: <code>totalCount</code>, <code>randNumber</code>, etc.)</li>
+<h3>さいしょだけ いべんと</h3><ol>
+<li>ぷろじぇくとに “Population Trait Counter” となまえをつけよう。</li>
+<li><code>||basic:on start||</code> いべんとは、microbit のたいとるともくてきをすべておおもじでひょうじします。“POPULATION TRAIT COUNTER”。てきすとは <code>||basic:show string||</code> ぶろっくにいれられます (たいとるは <code>||basic:on start||</code> いべんとにいれられるので、microbit がきどうしたときに、それがなにをするようぷろぐらむされているかがひょうじされます。LED ひょうじでひょうじされるときによみやすいため、すべておおもじでかかれています)。</li>
+<li><code>||variables:Variables||</code> つーるぼっくすから、<code>trait1</code>、<code>trait2</code>、<code>total</code> というなまえのへんすうをつくろう。これらは、かぞえられたかくとくちょうをきろくするかうんたーとしてつかわれます。へんすうは、それらがなにをほぞんするかをしめすなまえがつけられます。へんすうはふつう、こもじやすうじをつかってなまえがつけられます。2ごのなまえのばあいは、ふつう、きゃめるけーすでなまえがつけられます (すぺーすはなく、2ばんめのたんごがはじまるところにおおもじがあります。れい: <code>totalCount</code>、<code>randNumber</code> など)</li>
 </ol>
 <pre><code class="lang-blocks">let trait1 = 0
 let trait2 = 0
 let total = 0
-basic.showString("POPULATION TRAIT COUNTER")</code></pre><p>The variables are declared in the <code>||basic:on start||</code> event and they are assigned a starting value of <code>0</code>.</p>
-<h3>on Button “A” Pressed event</h3><ol>
-<li>The <code>||input:on button A||</code> pressed event will be used to count the first trait by adding <code>1</code> to <code>trait1</code> each time the button is pressed.</li>
-<li>The <code>||variables:change trait1 by 1||</code> is used to increment the number. In JavaScript this is done with the <code>trait1 += 1</code> statement. It's math statement to perform the same calculation could be <code>trait1 = trait1 + 1</code>. This can be read as <code>trait1</code> gets it value from the current value of <code>trait1 + 1</code>.</li>
-<li>The next line is used to display the current value of <code>trait1</code>.</li>
+basic.showString("POPULATION TRAIT COUNTER")</code></pre><p>へんすうは、<code>||basic:on start||</code> いべんとでせんげんされ、かいしち <code>0</code> がわりあてられる。</p>
+<h3>ぼたん A が おされたとき いべんと</h3><ol>
+<li><code>||input:on button A||</code> がおされたいべんとは、ぼたんがおされるたびに <code>trait1</code> に <code>1</code> をくわえて、さいしょのとくちょうをかぞえるのにつかわれる。</li>
+<li><code>||variables:change trait1 by 1||</code> は、かずをふやすのにつかわれる。JavaScript では、これは <code>trait1 += 1</code> ぶんでおこなわれる。おなじけいさんをおこなうすうがくのぶんは <code>trait1 = trait1 + 1</code> かもしれない。これは、<code>trait1</code> が <code>trait1 + 1</code> のげんざいのあたいからあたいをしゅとくするとよむことができる。</li>
+<li>つぎのぎょう、<code>trait1</code> のげんざいのあたいをひょうじするのにつかわれる。</li>
 </ol>
 <pre><code class="lang-blocks">let trait1 = 0
 
@@ -1739,8 +1739,8 @@ basic.showString("POPULATION TRAIT COUNTER")</code></pre><p>The variables are de
 input.onButtonPressed(Button.A, () =&gt; {
     trait1 += 1
     basic.showNumber(trait1)
-})</code></pre><h3>on Button “B” Pressed event</h3><ol>
-<li>The code for on button <strong>B</strong> pressed is the same as the on button <strong>A</strong> pressed except it is used for keep a count on <code>trait2</code>.</li>
+})</code></pre><h3>ぼたん B が おされたとき いべんと</h3><ol>
+<li>ぼたん <strong>B</strong> がおされたときのこーどは、ぼたん <strong>A</strong> がおされたときとおなじだが、<code>trait2</code> のかずをたもつのにつかわれるてんがちがう。</li>
 </ol>
 <pre><code class="lang-blocks">let trait2 = 0
 
@@ -1748,12 +1748,12 @@ input.onButtonPressed(Button.A, () =&gt; {
 input.onButtonPressed(Button.B, () =&gt; {
     trait2 += 1
     basic.showNumber(trait2)
-})</code></pre><h3>on Button “A+B” Pressed event</h3><ol>
-<li>The <code>A+B</code> <code>||input:on button pressed||</code> event is used to display the name and count for each trait and the total observations made by displaying the information on the LED screen.</li>
-<li>To start out when the buttons are pressed, <code>trait1</code> and <code>trait2</code> are added to get a total count. The math for this would look like total = <code>trait1</code> + <code>trait2</code> (when calculations are make in computer programs the answer is always written on the left side of the “=” sign and the calculation is done on the right side of the sign. The “=” sign is general read as “gets its value from” rather than “equal”. The “==” is usually used as the equal comparison operator). </li>
-<li>Following the calculation the name of the first trait is displayed followed by its value.</li>
-<li>The same thing is done for the second trait in the next 2 lines of code.</li>
-<li>The last 2 lines display the label <code>"TOTAL"</code> and its calculated value.</li>
+})</code></pre><h3>ぼたん A+B が おされたとき いべんと</h3><ol>
+<li><code>A+B</code> <code>||input:on button pressed||</code> いべんとは、かくとくちょうのなまえとかずと、LED がめんにじょうほうをひょうじしていったかんさつのごうけいをひょうじするのにつかわれる。</li>
+<li>ぼたんがおされたとき、まず <code>trait1</code> と <code>trait2</code> がくわえられてごうけいかずがえられる。このけいさんは total = <code>trait1</code> + <code>trait2</code> のようにみえる (こんぴゅーたーぷろぐらむでけいさんがおこなわれるとき、こたえはつねに “=” きごうのひだりがわにかかれ、けいさんはきごうのみぎがわでおこなわれる。“=” きごうはいっぱんに「ひとしい」ではなく「そこからあたいをしゅとくする」とよまれる。“==” はふつう、ひとしいひかくえんざんしとしてつかわれる)。 </li>
+<li>けいさんののちに、さいしょのとくちょうのなまえがひょうじされ、つづいてそのあたいがひょうじされる。</li>
+<li>2ばんめのとくちょうについても、つぎの2おこのこーどでおなじことがおこなわれる。</li>
+<li>さいごの2ぎょう、らべる <code>"TOTAL"</code> とそのけいさんされたあたいをひょうじする。</li>
 </ol>
 <pre><code class="lang-blocks">let trait1 = 0
 let trait2 = 0
@@ -1768,9 +1768,9 @@ input.onButtonPressed(Button.AB, () =&gt; {
     basic.showNumber(trait2)
     basic.showString(" TOTAL")
     basic.showNumber(total)
-})</code></pre><h3>on Shake event</h3><ol>
-<li>The <code>||basic:on shake||</code> event is used to clear the value of all the variables much like when an “Etch-a-Sketch” is turned upside down and shaken to erase the drawing (the accelerometer sensor can detect when the micro:bit is shaken).</li>
-<li>This is done by setting the values of each of the variables back to <code>0</code>.</li>
+})</code></pre><h3>ゆさぶったとき いべんと</h3><ol>
+<li><code>||basic:on shake||</code> いべんとは、「えっち・あ・すけっち」をじょうげさかさまにしてふってえをけすときのように、すべてのへんすうのあたいをけすのにつかわれる (かそくどせんさーは、micro:bit がふられたときをけんしゅつできる)。</li>
+<li>これは、かくへんすうのあたいを <code>0</code> にもどすことでおこなわれる。</li>
 </ol>
 <pre><code class="lang-blocks">let trait1 = 0
 let trait2 = 0
@@ -1783,13 +1783,13 @@ input.onGesture(Gesture.Shake, () =&gt; {
 })</code></pre>
     <div class="ui info message">
         <div class="content">
-            <h4>Warning</h4><p>This procedure could be problematic if the micro:bit is shaken to much while it is used in counting.</p>
+            <h4>けいこく</h4><p>このてじゅんは、micro:bit がかぞえるまにあまりにふられると、もんだいになるかもしれない。</p>
 
         </div>
     </div>
-<h2>Extensions</h2><p>This project could easily be modified to keep track of scores for 2 different teams. What other ideas can you think of that counters could be used for?</p>
+<h2>はってん</h2><p>このぷろじぇくとは、2つのことなるちーむのすこあをきろくするためにかんたんにしゅうせいできる。かうんたーがつかえるほかのかんがえには、どのようなものがおもいうかぶか?</p>
 
-    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/population/resources.html"><p>NEXT: Resources</p>
+    <a class="ui primary button docbutton" href="/makecode-hiragana/docs/courses/ucp-science/population/resources.html"><p>つぎ: しりょう</p>
 </a>
 <p><br /></p>
 

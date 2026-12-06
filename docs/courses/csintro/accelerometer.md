@@ -1,32 +1,32 @@
-# Accelerometer
+# 加速度センサー
 
-![Acceleration Example](/static/courses/csintro/accelerometer/highvelocitylowaccel.png)
+![かそくどの れい](/static/courses/csintro/accelerometer/highvelocitylowaccel.png)
 
-This unit introduces the accelerometer functionality of the micro:bit. Even if one is unfamiliar with the word “accelerometer,” most people are aware of the function. The micro:bit accelerometer measures how the micro:bit is positioned and moving through space. The unplugged activity has the students sense their own body’s way of knowing its position and movement through space. The birdhouse activity leads the students to use the micro:bit’s accelerometer capabilities to create a program that reminds them to stand up every so often. This unit’s project is to create a “multi-tool” that uses a combination of different sensors using the accelerometer to solve a problem or serve a purpose.
+このゆにっとでは、micro:bit のかそくどせんさーきのうをしょうかいします。「かそくどせんさー」ということばになじみがなくても、ほとんどのにんはそのきのうをしっています。micro:bit のかそくどせんさーは、micro:bit がくうかんでどのようにいちし、どのようにうごいているかをそくていします。あんぷらぐどかつどうでは、せいとがじぶんのからだがくうかんでのいちとうごきをしるほうほうをかんじます。すばこかつどうでは、せいとが micro:bit のかそくどせんさーきのうをつかって、ときどきたちあがるようしらせるぷろぐらむをさくせいします。このゆにっとのぷろじぇくとは、かそくどせんさーをつかってことなるせんさーのくみあわせをつかう「まるちつーる」をさくせいし、もんだいをかいけつしたりもくてきにやくたてたりすることです。
 
 
-## Lesson objectives
+## レッスンの目標
 
-You will...
+あなたはつぎのことをします...
 
-* Understand how to use the Accelerometer blocks to sense the micro:bit’s position and movement in three-dimensional space
-* Understand the x, y, z axes and measurement of gravitational force
-* Apply the above knowledge and skills to design a unique program using the accelerometer
+* micro:bit の3じげんくうかんでのいちとうごきをかんちするためにかそくどせんさーぶろっくをつかうほうほうをりかいする
+* x、y、z じくとじゅうりょくのそくていをりかいする
+* じょうきのちしきとすきるをおうようして、かそくどせんさーをつかったゆにーくなぷろぐらむをせっけいする
 
-## Lesson structure
+## レッスンの構成
 
-* Introduction: Understanding the Accelerometer
-* micro:bit Activity: Marco Polo & Morse Code
-* Project: Radio
-* Assessment: Rubric 
-* Standards: Listed
+* しょうかい: かそくどせんさーをりかいする
+* micro:bit かつどう: まるこぽーろともーるすしんごう
+* ぷろじぇくと: むせん
+* ひょうか: るーぶりっく 
+* きじゅん: いちらんあり
 
-## Lesson plan
+## レッスンプラン
 
-1. [**Overview**: Understanding the Accelerometer](/courses/csintro/accelerometer/overview)
-2. [**Activity**: Stand for Health](/courses/csintro/accelerometer/activity)
-3. [**Project**: Accelerometer project](/courses/csintro/accelerometer/project)
+1. [**がいよう**: かそくどせんさーをりかいする](/courses/csintro/accelerometer/overview)
+2. [**かつどう**: けんこうのためにたとう](/courses/csintro/accelerometer/activity)
+3. [**ぷろじぇくと**: かそくどせんさーぷろじぇくと](/courses/csintro/accelerometer/project)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/accelerometer/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/accelerometer/standards)

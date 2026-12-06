@@ -1,17 +1,17 @@
-# Final project
+# 最終プロジェクト
 
-![micro:bit holder square](/static/courses/csintro/conditionals/microbit-holder.jpg)
+![micro:bit ほるだー しかく](/static/courses/csintro/conditionals/microbit-holder.jpg)
 
-In this unit, we will be reviewing the concepts we covered in the previous weeks, and providing some ideas for an independent final project that you can focus on in the next several weeks. We will also provide a rubric for keeping yourself on task and tracking your learning as you work on your project. This is an expanded version of the process you followed in the [Mini-Project](/courses/csintro/miniproject), in Lesson 6. 
+このゆにっとでは、ぜんしゅうにあつかったがいねんをふくしゅうし、つぎのすうしゅうかんでしゅうちゅうできるどくりつしたさいしゅうぷろじぇくとのあいであをいくつかていきょうします。また、ぷろじぇくとにとりくむかん、かだいにしゅうちゅうし、がくしゅうをついせきするためのるーぶりっくもていきょうします。これは、れっすん6の [みにぷろじぇくと](/courses/csintro/miniproject) でしたがったぷろせすのかくちょうばんです。 
 
-You now have the opportunity to create an independent project that demonstrates the use of something you have already learned, something you went out and researched for yourself, something you borrowed from somewhere else (with citations) and something completely original. You'll also keep a journal about what you are learning over the next couple of weeks. The final project is a great way to 
+いま、あなたには、すでにまなんだことのしようをしめすどくりつしたぷろじぇくとをさくせいするきかいがあります。じぶんでしらべたこと、どこかからかりたこと (いんようつき)、そしてかんぜんにおりじなるなことです。また、つぎのすうしゅうかんでまなんでいることについてじゃーなるをつけます。さいしゅうぷろじぇくとはすばらしいほうほうです 
 
-## Lesson plan
+## レッスンプラン
 
-1. [**Review**: Review of lessons 7 - 11](/courses/csintro/finalproject/review)
-3. [**Final project**: Project goals and guidelines](/courses/csintro/finalproject/project)
-4. [**Examples**: Final project examples](/courses/csintro/finalproject/examples)
+1. [**ふくしゅう**: れっすん7〜11のふくしゅう](/courses/csintro/finalproject/review)
+3. [**さいしゅうぷろじぇくと**: ぷろじぇくとのもくひょうとがいどらいん](/courses/csintro/finalproject/project)
+4. [**れい**: さいしゅうぷろじぇくとのれい](/courses/csintro/finalproject/examples)
 
-## Related standards
+## 関連基準
 
-[Targeted CSTA standards](/courses/csintro/finalproject/standards)
+[たいしょうの CSTA きじゅん](/courses/csintro/finalproject/standards)
