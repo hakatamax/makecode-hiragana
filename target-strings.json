@@ -38,7 +38,6 @@
     "Make it: code it Examples": "Make it: code it Examples",
     "MicroCode for the new micro:bit (V2)": "MicroCode for the new micro:bit (V2)",
     "Music": "Music",
-    "New? Start here!": "New? Start here!",
     "No Pairing Required: Anyone can connect via Bluetooth.": "No Pairing Required: Anyone can connect via Bluetooth.",
     "Oops, there was a problem downloading your code": "Oops, there was a problem downloading your code",
     "Passkey pairing: Pairing requires 6 digit key to pair.": "Passkey pairing: Pairing requires 6 digit key to pair.",
@@ -76,5 +75,6 @@
     "{id:var}image": "image",
     "{id:var}sprite": "sprite",
     "このサイトについて": "このサイトについて",
+    "はじめて？ここからはじめよう！": "はじめて？ここからはじめよう！",
     "マイクロビット ひらがなエディタ": "マイクロビット ひらがなエディタ"
 }

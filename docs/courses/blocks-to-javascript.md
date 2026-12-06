@@ -11,50 +11,50 @@ Are you ready to try JavaScript to write your code?
 ```codecard
 [
     {
-        "name": "Hello JavaScript",
-        "description": "Learn how to convert your code from blocks to JavaScript",
+        "name": "はろー JavaScript",
+        "description": "こーどをぶろっくからJavaScriptへかえるほうほうをまなぼう",
         "url": "/courses/blocks-to-javascript/hello-javascript",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/hello-javascript.png"
     },
     {
-        "name": "Starter Blocks",
-        "description": "Begin with blocks and then jump into JavaScript",
+        "name": "はじめのぶろっく",
+        "description": "ぶろっくからはじめて、JavaScriptへとびこもう",
         "url": "/courses/blocks-to-javascript/starter-blocks",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/starter-blocks.png"
     },
     {
-        "name": "Writing Code",
-        "description": "Writing JavaScript on your own",
+        "name": "こーどをかこう",
+        "description": "じぶんでJavaScriptをかこう",
         "url": "/courses/blocks-to-javascript/writing-code",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/writing-code.png"
     },
     {
-        "name": "Complex Conditionals",
-        "description": "Use more complex conditionals in JavaScript",
+        "name": "ふくざつなじょうけんぶんき",
+        "description": "JavaScriptでもっとふくざつなじょうけんぶんきをつかおう",
         "url": "/courses/blocks-to-javascript/complex-conditionals",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/conditionals.png"
     },
     {
-        "name": "Conditional Loops",
-        "description": "Work with your conditional loop blocks in JavaScript",
+        "name": "じょうけんるーぷ",
+        "description": "JavaScriptでじょうけんるーぷぶろっくをつかおう",
         "url": "/courses/blocks-to-javascript/conditional-loops",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/conditional-loops.png"
     },
     {
-        "name": "Command Responder",
-        "description": "Code a network command responder and learn how to use the switch statement in JavaScript",
+        "name": "こまんどれすぽんだー",
+        "description": "ねっとわーくこまんどおうとうをつくって、JavaScriptのswitchぶんのつかいかたをまなぼう",
         "url": "/courses/blocks-to-javascript/command-responder",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/command-responder.png"
     },
     {
-        "name": "Writing Functions",
-        "description": "Writing reusable functions in JavaScript",
+        "name": "かんすうをかこう",
+        "description": "JavaScriptでさいりようできるかんすうをかこう",
         "url": "/courses/blocks-to-javascript/writing-functions",
         "cardType": "side",
         "imageUrl": "/docs/static/courses/blocks-to-javascript/writing-code.png"

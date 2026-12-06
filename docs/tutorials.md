@@ -6,13 +6,13 @@ Here are some cool tutorials to get you started with your @boardname@!
 
 ```codecard
 [{
-  "name": "Flashing Heart",
+  "name": "てんめつはーと",
   "url":"/projects/flashing-heart",
-  "description": "Make an animated flashing heart.",
+  "description": "うごくてんめつはーとをつくろう。",
   "imageUrl": "/docs/static/mb/projects/a1-display.png",
   "largeImageUrl": "/docs/static/mb/projects/flashing-heart/sim.gif",
   "cardType": "tutorial",
-  "label": "New? Start Here!",
+  "label": "はじめて？ここからはじめよう！",
   "labelClass": "purple ribbon large",
   "youTubeId": "hiERNxxfxJQ",
   "otherActions": [{
@@ -25,8 +25,8 @@ Here are some cool tutorials to get you started with your @boardname@!
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Name Tag",
-  "description": "Scroll your name on the screen",
+  "name": "なふだ",
+  "description": "がめんにじぶんのなまえをながそう",
   "imageUrl": "/docs/static/mb/projects/name-tag.png",
   "url": "/projects/name-tag",
   "cardType": "tutorial",
@@ -41,9 +41,9 @@ Here are some cool tutorials to get you started with your @boardname@!
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Smiley Buttons",
+  "name": "にこにこぼたん",
   "url":"/projects/smiley-buttons",
-  "description": "Show different smiley images by pressing the buttons.",
+  "description": "ぼたんをおして、いろいろなにこにこかおをだそう。",
   "imageUrl": "/docs/static/mb/projects/a2-buttons.png",
   "largeImageUrl": "/docs/static/mb/projects/smiley-buttons/sim.gif",
   "cardType": "tutorial",
@@ -58,9 +58,9 @@ Here are some cool tutorials to get you started with your @boardname@!
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Dice",
+  "name": "さいころ",
   "url":"/projects/dice",
-  "description": "Shake the dice and see what number comes up!",
+  "description": "さいころをふって、どのめがでるかみよう！",
   "imageUrl": "/docs/static/mb/projects/dice.png",
   "cardType": "tutorial",
   "youTubeId": "8lrlMwWDPo8",
@@ -74,9 +74,9 @@ Here are some cool tutorials to get you started with your @boardname@!
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Love Meter",
+  "name": "らぶめーたー",
   "url":"/projects/love-meter",
-  "description": "Is the micro:bit is feeling the love, see how much!",
+  "description": "micro:bitがどれくらいあいをかんじているかみよう！",
   "imageUrl":"/docs/static/mb/projects/a3-pins.png",
   "cardType": "tutorial",
   "youTubeId": "sEIRwv2Aa2Q",
@@ -90,9 +90,9 @@ Here are some cool tutorials to get you started with your @boardname@!
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Micro Chat",
+  "name": "まいくろちゃっと",
   "url":"/projects/micro-chat",
-  "description": "Build your own social network made of micro:bits.",
+  "description": "micro:bitでじぶんだけのそーしゃるねっとわーくをつくろう。",
   "imageUrl": "/docs/static/mb/projects/a9-radio.png",
   "cardType": "tutorial",
   "youTubeId": "egTeIghYXak",

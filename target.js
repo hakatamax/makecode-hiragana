@@ -407,9 +407,9 @@ var pxtTargetBundle = {
         "organizationWideLogo": "docs/static/logo-hiragana.org-wide.white.svg",
         "homeScreenHero": {
             "imageUrl": "docs/static/herogallery/hero-banner.png",
-            "name": "Flashing Heart",
+            "name": "てんめつはーと",
             "url": "/projects/flashing-heart",
-            "description": "New? Start here!",
+            "description": "はじめて？ここからはじめよう！",
             "cardType": "tutorial"
         },
         "homeScreenHeroGallery": "/hero-banner",

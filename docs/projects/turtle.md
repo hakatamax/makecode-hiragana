@@ -6,20 +6,20 @@ Turtle graphics on your @boardname@ screen!
 
 ```codecard
 [{
-  "name": "Square",
-  "description": "Move the turtle in a square pattern.",
+  "name": "しかく",
+  "description": "たーとるをしかくのかたちにうごかそう。",
   "url": "/projects/turtle-square",
   "imageUrl":"/docs/static/mb/projects/turtle-square.png",
   "cardType": "tutorial"
 }, {
-  "name": "Spiral",
-  "description": "Move the turtle in a spiral.",
+  "name": "らせん",
+  "description": "たーとるをらせんのかたちにうごかそう。",
   "url": "/projects/turtle-spiral",
   "imageUrl":"/docs/static/mb/projects/turtle-spiral.png",
   "cardType": "side"
 }, {
-  "name": "Scanner",
-  "description": "Let the turtle scan across and down the screen.",
+  "name": "すきゃなー",
+  "description": "たーとるにがめんをよことしたへすきゃんさせよう。",
   "url": "/projects/turtle-scanner",
   "imageUrl":"/docs/static/mb/projects/turtle-scanner.png",
   "cardType": "side"

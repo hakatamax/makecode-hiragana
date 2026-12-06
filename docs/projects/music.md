@@ -6,29 +6,29 @@ Get your headphone and let's do music!
 
 ```codecard
 [{
-  "name": "Hack Your Headphones",
+  "name": "へっどほんかいぞう",
   "url":"/projects/hack-your-headphones",
-  "description": "Hook up your headphones to the micro:bit, does that sound good to you?",
+  "description": "へっどほんをmicro:bitにつなごう。よいおとがするかな？",
   "imageUrl":"/docs/static/mb/projects/a6-music.png"
 }, {
-  "name": "Banana Keyboard",
+  "name": "ばななきーぼーど",
   "url":"/projects/banana-keyboard",
-  "description": "Use a banana to play music like a keyboard",
+  "description": "ばななをきーぼーどみたいにつかっておんがくをえんそうしよう",
   "imageUrl":"/docs/static/mb/projects/a7-conductive.png"
 }, {
-  "name": "Guitar",
+  "name": "ぎたー",
   "url":"/projects/guitar",
-  "description": "An awesome cardboard guitar project, get ready to riff!",
+  "description": "すごいだんぼーるぎたーのぷろじぇくと。ひくじゅんびをしよう！",
   "imageUrl":"/docs/static/mb/projects/guitar.png"
 }, {
-  "name": "Jonny's Bird",
+  "name": "じょにーのとり",
   "url":"/projects/jonnys-bird",
-  "description": "Shake and tilt to make incredible bird sounds!",
+  "description": "ふったりかたむけたりして、すごいとりのなきごえをだそう！",
   "imageUrl":"/docs/static/mb/projects/jonnys-bird.png"
 }, {
-  "name": "Electric Guitar",
+  "name": "えれきぎたー",
   "url":"/projects/electric-guitar",
-  "description": "Make an electric guitar that you can play real chords with using the micro:bit!",
+  "description": "micro:bitでほんもののこーどがひけるえれきぎたーをつくろう！",
   "imageUrl":"/docs/static/mb/projects/electric-guitar.png"
 }]
 ```

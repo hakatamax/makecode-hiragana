@@ -4,9 +4,9 @@
 
 ```codecard
 [{
-  "name": "Timing Gates",
+  "name": "たいみんぐげーと",
   "url":"/projects/timing-gates",
-  "description": "Setup timing gates to measure the speed of a moving object",
+  "description": "うごくもののはやさをはかるたいみんぐげーとをつくろう",
   "imageUrl":"/docs/static/mb/projects/timegate.jpg"
 }]
 ```
@@ -15,14 +15,14 @@
 
 ```codecard
 [{
-  "name": "Soil Moisture",
+  "name": "つちのすいぶん",
   "url":"/projects/soil-moisture",
-  "description": "Keep track of the moisture level of your plants",
+  "description": "しょくぶつのすいぶんりょうをきろくしつづけよう",
   "imageUrl":"/docs/static/mb/projects/soilmoisture.jpg"
 }, {
-  "name": "Plant Watering",
+  "name": "しょくぶつのみずやり",
   "url":"/projects/plant-watering",
-  "description": "Automatically water you plants!",
+  "description": "しょくぶつにじどうでみずをやろう！",
   "imageUrl":"/docs/static/mb/projects/plantwatering.jpg"
 }]
 ```
@@ -31,9 +31,9 @@
 
 ```codecard
 [{
-  "name": "States of Matter",
+  "name": "ぶっしつのじょうたい",
   "url":"/projects/states-of-matter",
-  "description": "A simulation of a substance changing state: solid, liquid, and gas",
+  "description": "ぶっしつがこたい・えきたい・きたいにすがたをかえるようすのしみゅれーしょん",
   "imageUrl":"/docs/static/mb/projects/som.jpg"
 }]
 ```

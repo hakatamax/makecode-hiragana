@@ -8,9 +8,9 @@ Fun games to build with your @boardname@.
 
 ```codecard
 [{
-  "name": "Rock Paper Scissors",
+  "name": "じゃんけん",
   "url":"/projects/rock-paper-scissors",
-  "description": "Make the Rock-Paper-Scissors game on your micro:bit and challenge your friends.",
+  "description": "micro:bitでじゃんけんげーむをつくって、ともだちとしょうぶしよう。",
   "imageUrl":"/docs/static/mb/projects/a4-motion.png",
   "cardType": "tutorial",
   "youTubeId": "94lLBB3b1kU",
@@ -24,15 +24,15 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Rock Paper Scissors V2",
+  "name": "じゃんけん V2",
   "url":"/projects/rock-paper-scissors-v2",
-  "description": "Rock Paper Scissors with Sounds for micro:bit V2!",
+  "description": "micro:bit V2ようの、おとがでるじゃんけん！",
   "imageUrl":"/docs/static/mb/projects/a4-motion-v2.png",
   "cardType": "tutorial"
 },{
-  "name": "Coin Flipper",
+  "name": "こいんとす",
   "url":"/projects/coin-flipper",
-  "description": "Guess the coin toss and see if you're lucky.",
+  "description": "こいんなげをあてて、じぶんのうんをためそう。",
   "imageUrl": "/docs/static/mb/projects/coin-flipper.png",
   "cardType": "tutorial",
   "youTubeId": "678ATmGGlvk",
@@ -46,9 +46,9 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "7 seconds",
+  "name": "7びょう",
   "url":"/projects/7-seconds",
-  "description": "Press a button after exactly 7 seconds.",
+  "description": "ちょうど7びょうたったらぼたんをおそう。",
   "imageUrl": "/docs/static/mb/projects/7-seconds.png",
   "cardType": "tutorial",
   "youTubeId": "LINr5wa4okg",
@@ -62,9 +62,9 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Hot Potato",
+  "name": "ほっとぽてと",
   "url":"/projects/hot-potato",
-  "description": "Toss the potato around before time is up and you're caught holding it.",
+  "description": "じかんぎれになってもったままつかまるまえに、ぽてとをなげわたそう。",
   "imageUrl": "/docs/static/mb/projects/hot-potato.png",
   "cardType": "tutorial",
   "youTubeId": "xLEy1B_gWKY",
@@ -78,9 +78,9 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Heads Guess!",
+  "name": "ことばあて！",
   "url":"/projects/heads-guess",
-  "description": "Try to guess words with your friends!",
+  "description": "ともだちとことばあてをしよう！",
   "imageUrl": "/docs/static/mb/projects/heads-guess.png",
   "cardType": "tutorial",
   "youTubeId": "WgMj1AT2G38",
@@ -94,14 +94,14 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Reaction Time",
+  "name": "はんのうじかん",
   "url":"/projects/reaction-time",
-  "description": "Make a reaction time experiment that responds to your body's conductivity!",
+  "description": "からだのでんきのとうしやすさにはんのうする、はんのうじかんのじっけんをつくろう！",
   "imageUrl":"/docs/static/mb/projects/reaction.jpg"
 }, {
-  "name": "Tug-Of-LED",
+  "name": "LEDつなひき",
   "url":"/projects/tug-of-led",
-  "description": "Button smashing rope pulling games using LEDs",
+  "description": "LEDをつかった、ぼたんれんだとつなひきのげーむ",
   "imageUrl":"/docs/static/mb/projects/tug-of-led.png",
   "cardType": "tutorial",
   "youTubeId": "oZrvVB4cGWU",
@@ -115,14 +115,14 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Magic Button Trick",
+  "name": "まほうのぼたんのてじな",
   "url":"/projects/magic-button-trick",
-  "description": "Build a magic trick that uses the compass to detect a nearby magnet!",
+  "description": "こんぱすでちかくのじしゃくをみつけるてじなをつくろう！",
   "imageUrl":"/docs/static/mb/projects/magic-button-trick.png"
 }, {
-  "name": "Snap the dot",
+  "name": "どっときゃっち",
   "url": "/projects/snap-the-dot",
-  "description": "Use the game blocks to create a skill game",
+  "description": "げーむぶろっくをつかって、うでだめしげーむをつくろう",
   "imageUrl": "/docs/static/mb/projects/snap-the-dot.png",
   "cardType": "tutorial",
   "youTubeId": "ew15T97VrF4",
@@ -136,18 +136,18 @@ Fun games to build with your @boardname@.
     "cardType": "tutorial"
   }]
 }, {
-  "name": "Salute!",
+  "name": "けいれい！",
   "url":"/projects/salute",
-  "description": "Using simple math, try to guess the other player's micro:bit card.",
+  "description": "かんたんなけいさんをつかって、あいてのmicro:bitかーどをあてよう。",
   "imageUrl":"/docs/static/mb/projects/salute.png"
 }, {
-  "name": "Karel the LED",
-  "description": "Karel likes to draw, help Karel make LED art!",
+  "name": "LEDのかれる",
+  "description": "かれるはえをえがくのがだいすき。かれるのLEDあーとつくりをてつだおう！",
   "url": "/projects/karel",
   "imageUrl": "/docs/static/mb/projects/karel.png"
 }, {
-  "name": "Crashy bird",
-  "description": "Help the flying bird move through the obstacles on the LED screen",
+  "name": "くらっしーばーど",
+  "description": "くうひぶとりがLEDがめんのしょうがいぶつをとうりぬけるてつだいをしよう",
   "url":"/projects/crashy-bird",
   "imageUrl":"/docs/static/mb/projects/crashy-bird.png"
 }]

@@ -31,5 +31,19 @@
   "{id:type}Image": "がぞう",
   "{id:type}LedSprite": "LEDすぷらいと",
   "{id:var}image": "がぞう",
-  "{id:var}sprite": "すぷらいと"
+  "{id:var}sprite": "すぷらいと",
+  "Make it: code it Examples": "つくろう こーどしよう のれい",
+  "Radio Games": "むせんげーむ",
+  "Data Logging Examples": "でーたきろくのれい",
+  "Live Coding": "らいぶこーでぃんぐ",
+  "Turtle": "たーとる",
+  "First Lessons with MakeCode and the micro:bit": "MakeCodeとmicro:bitのさいしょのれっすん",
+  "CreateAI": "CreateAI",
+  "MicroCode for the new micro:bit (V2)": "あたらしいmicro:bit (V2)ようのMicroCode",
+  "Introductory micro:bit Feature Videos": "micro:bitのきのうしょうかいびでお",
+  "Science Experiments": "かがくじっけん",
+  "Educator Professional Development": "せんせいのためのけんしゅう",
+  "Coding for Teachers": "せんせいのためのこーでぃんぐ",
+  "Coding Cards": "こーでぃんぐかーど",
+  "Deep Dive": "ふかぼり"
 }

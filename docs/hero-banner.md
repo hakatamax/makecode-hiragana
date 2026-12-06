@@ -5,25 +5,25 @@ Here are some cool activities to get you started with your @boardname@!
 ## Intro Content
 
 ### ~ codecard
-* name: Intro to micro:bit
-* description: Introduction to the BBC micro:bit
+* name: micro:bitにゅうもん
+* description: BBC micro:bitのしょうかい
 * imageUrl: /static/herogallery/intro-to-microbit.png
 * url: https://microbit.org/get-started/first-steps/introduction/
 * cardType: link
 ---
-* name: Behind the MakeCode Hardware
-* description: Behind the MakeCode Hardware
+* name: MakeCodeはーどうぇあのうらがわ
+* description: MakeCodeはーどうぇあのうらがわ
 * imageUrl: /static/herogallery/behind-makecode-hardware.png
 * youTubePlaylistId: PLMMBk9hE-SeqDYtw9pGNPsQ10V_EGMyGe
 ---
-* name: Fun with Radio
-* description: Send messages with your micro:bit
+* name: むせんであそぼう
+* description: micro:bitでめっせーじをおくろう
 * imageUrl: /static/herogallery/send-messages-radio.png
 * url: /projects/micro-chat
 * cardType: tutorial
 ---
-* name: Soil Moisture Project
-* description: Track the soil moisture of your plants!
+* name: つちのすいぶんぷろじぇくと
+* description: しょくぶつのつちのすいぶんをおいかけよう！
 * imageUrl: /static/herogallery/soil-moisture.png
 * url: /projects/soil-moisture
 ---
