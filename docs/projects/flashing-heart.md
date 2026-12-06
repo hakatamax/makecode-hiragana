@@ -4,7 +4,7 @@
 
 micro:bitのらいとで、てんめつするはーとのあにめーしょんをつくろう！ 💖
 
-![Heart shape in the LEDs](/static/mb/projects/flashing-heart/sim.gif)
+![LEDの はーとの かたち](/static/mb/projects/flashing-heart/sim.gif)
 
 ## {すてっぷ 1 @fullscreen}
 
@@ -12,7 +12,7 @@ micro:bitのらいとで、てんめつするはーとのあにめーしょん�
 ``||basic:show leds||`` ぶろっくを ``||basic:forever||`` ぶろっくのなかにどらっぐしよう。 
 それから ``||basic:show leds||`` ぶろっくのしかくをくりっくして、はーとのかたちをえがこう。
 
-![An animation that shows how to drag a block and paint a heart](/static/mb/projects/flashing-heart/showleds.gif)
+![ぶろっくを どらっぐして はーとを かく あにめーしょん](/static/mb/projects/flashing-heart/showleds.gif)
 
 ## {すてっぷ 2}
 

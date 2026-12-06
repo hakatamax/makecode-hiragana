@@ -1694,24 +1694,24 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Hot Potato</h1><h2>Introduction</h2><p>In this game, you will start a timer with a random countdown of a number of seconds. When the timer is off, the game is over and whoever is holding the potato has lost!
-Watch the tutorial on the <a target="_blank" href="https://youtu.be/xLEy1B_gWKY">MakeCode YouTube channel</a>.</p>
-<h2>Step 1</h2><p>Add an event to run code when <code>||input:button A is pressed||</code>.</p>
+        <h1>ほっとぽてと</h1><h2>はじめに</h2><p>このげーむでは、らんだむなびょうすうのかうんとだうんでたいまーをはじめます。たいまーがきれるとげーむはおわり、ぽてとをもっているにんのまけです！
+ちゅーとりあるは <a target="_blank" href="https://youtu.be/xLEy1B_gWKY">MakeCode YouTubeちゃんねる</a> でみよう。</p>
+<h2>すてっぷ 1</h2><p><code>||input:button A is pressed||</code> のときにこーどをじっこうするいべんとをついかしよう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
-})</code></pre><h2>Step 2</h2><p>Make a <code>||variables:timer||</code> variable and <code>||variables:set||</code> it to
-a <code>||math:random value||</code> between <code>5</code> and <code>15</code>.</p>
-<p>The value of <code>||variables:timer||</code> represents the number of seconds left before someone is caught holding the potato.</p>
+})</code></pre><h2>すてっぷ 2</h2><p><code>||variables:timer||</code> へんすうをつくって、それを
+<code>5</code> と <code>15</code> のまの <code>||math:random value||</code> に <code>||variables:set||</code> しよう。</p>
+<p><code>||variables:timer||</code> のあたいは、だれかがぽてとをもったままつかまるまでののこりびょうすうをあらわします。</p>
 <pre><code class="lang-blocks">let timer = 0
 input.onButtonPressed(Button.A, function () {
     // @highlight
     timer = randint(5, 15)
-})</code></pre><h2>Step 3</h2><p>Add code to <code>||basic:show||</code> that the game started.</p>
+})</code></pre><h2>すてっぷ 3</h2><p>げーむがはじまったことを <code>||basic:show||</code> するこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let timer = 0
 input.onButtonPressed(Button.A, function () {
     timer = randint(5, 15)
     // @highlight
     basic.showIcon(IconNames.Chessboard)
-})</code></pre><h2>Step 4</h2><p>Put in a loop to repeat code <code>||loops:while||</code>  <code>||variables:timer||</code> <code>||logic:is positive||</code>. When <code>timer</code> is negative, the game is over.</p>
+})</code></pre><h2>すてっぷ 4</h2><p>こーどをくりかえするーぷ <code>||loops:while||</code>  <code>||variables:timer||</code> <code>||logic:is positive||</code> をいれよう。<code>timer</code> がまいなすになると、げーむはおわります。</p>
 <pre><code class="lang-blocks">let timer = 0
 input.onButtonPressed(Button.A, function () {
     timer = randint(5, 15)
@@ -1719,7 +1719,7 @@ input.onButtonPressed(Button.A, function () {
     // @highlight
     while (timer &gt; 0) {
     }
-})</code></pre><h2>Step 5</h2><p>Inside the <code>||loops:while||</code> loop, add code to <code>||variables:decrease||</code> the timer for every <code>||basic:pause||</code> of one second.</p>
+})</code></pre><h2>すてっぷ 5</h2><p><code>||loops:while||</code> るーぷのなかで、1びょうの <code>||basic:pause||</code> ごとにたいまーを <code>||variables:decrease||</code> するこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let timer = 0
 input.onButtonPressed(Button.A, function () {
     timer = randint(5, 15)
@@ -1730,7 +1730,7 @@ input.onButtonPressed(Button.A, function () {
         // @highlight
         basic.pause(1000)
     }
-})</code></pre><h2>Step 6</h2><p><strong>After</strong> the <code>||loops:while||</code> loop is done, add code to <code>||basic:show||</code> that the game is over.</p>
+})</code></pre><h2>すてっぷ 6</h2><p><code>||loops:while||</code> るーぷが <strong>おわったのち</strong> に、げーむがおわったことを <code>||basic:show||</code> するこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let timer = 0
 input.onButtonPressed(Button.A, function () {
     timer = randint(5, 15)
@@ -1741,7 +1741,7 @@ input.onButtonPressed(Button.A, function () {
     }
     // @highlight
     basic.showIcon(IconNames.Skull)
-})</code></pre><h2>Step 7</h2><p><code>|Download|</code> your code to your micro:bit, tape it to a potato and play the game with your friends!</p>
+})</code></pre><h2>すてっぷ 7</h2><p><code>|Download|</code> でこーどを micro:bit におくって、ぽてとにはりつけて、ともだちとげーむをあそぼう！</p>
 <pre><code class="lang-template">//</code></pre>
     </div>
 

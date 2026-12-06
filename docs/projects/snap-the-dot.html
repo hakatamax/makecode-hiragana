@@ -1694,23 +1694,23 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Snap the Dot</h1><h2>Introduction</h2><p>Snap the dot is a game of skill where the player has to press <strong>A</strong> exactly when the dot reaches the center of the screen.</p>
-<p>This tutorial shows how to use the game engine.</p>
-<h2>Make a sprite variable</h2><p>Create a new variable called <code>sprite</code>. Drag a <code>||variables:set sprite to||</code> into the <code>||basic:on start||</code> on the workspace. </p>
-<pre><code class="lang-blocks">let sprite = 0</code></pre><h2>Create a sprite</h2><p>Pull out a <code>||game:create sprite||</code> block and put it in <code>||variables:set sprite to||</code> replacing the <code>0</code>. A sprite is a single pixel that can move on the screen. It has an <code>x</code> and <code>y</code> position along with a direction of motion.</p>
-<pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)</code></pre><h2>Move the dot</h2><p>The sprite starts in the center facing right. Put a <code>||game:move||</code> block into the <code>||basic:forever||</code> to make it move. Notice how it moves to the right but does not bounce back.</p>
+        <h1>どっときゃっち</h1><h2>はじめに</h2><p>どっときゃっちはぎのうのげーむで、ぷれいやーはどっとががめんのちゅうおうについたちょうどそのときに <strong>A</strong> をおさなければなりません。</p>
+<p>このちゅーとりあるでは、げーむえんじんのつかいかたをしめします。</p>
+<h2>すぷらいと へんすうを つくる</h2><p>あたらしいへんすう <code>sprite</code> をつくろう。<code>||variables:set sprite to||</code> をわーくすぺーすの <code>||basic:on start||</code> のなかにどらっぐしよう。 </p>
+<pre><code class="lang-blocks">let sprite = 0</code></pre><h2>すぷらいとを つくる</h2><p><code>||game:create sprite||</code> ぶろっくをひきだして、<code>0</code> のかわりに <code>||variables:set sprite to||</code> のなかにいれよう。すぷらいとはがめんのうえをうごける1つのぴくせるです。うごきのほうこうといっしょに <code>x</code> と <code>y</code> のいちをもっています。</p>
+<pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)</code></pre><h2>どっとを うごかす</h2><p>すぷらいとはちゅうおうからはじめてみぎをむいています。<code>||basic:forever||</code> のなかに <code>||game:move||</code> ぶろっくをいれてうごかそう。みぎにうごくけれどはねかえらないことにきづくよね。</p>
 <pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)
 basic.forever(function () {
     sprite.move(1)
-})</code></pre><h2>Bounce</h2><p>Grab a <code>||game:if on edge, bounce||</code> block to make the sprite bounce on the side of the screen. Also, add a <code>||basic:pause||</code> block to slow down the sprite.</p>
+})</code></pre><h2>はねかえる</h2><p><code>||game:if on edge, bounce||</code> ぶろっくをとって、すぷらいとががめんのはじではねかえるようにしよう。また、<code>||basic:pause||</code> ぶろっくをついかして、すぷらいとをおそくしよう。</p>
 <pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)
 basic.forever(function () {
     sprite.move(1)
     sprite.ifOnEdgeBounce()
     basic.pause(100)
-})</code></pre><h2>Test and download</h2><p>Use the simulator to find the best speed. If you have a micro:bit, press <code>|Download|</code> to try it out on the device.</p>
-<h2>Button handling</h2><p>When <strong>A</strong> is pressed, we test if the sprite is in the center or not.</p>
-<p>Use a <code>||input:on button pressed||</code> block to handle the <strong>A</strong> button. Put in a <code>||logic:if||</code> block and test if <code>||game:x||</code> is equal to <code>2</code>.</p>
+})</code></pre><h2>てすとして だうんろーど</h2><p>しみゅれーたをつかっていちばんよいはやさをみつけよう。micro:bit をもっていたら、<code>|Download|</code> をおしてきかいでためそう。</p>
+<h2>ぼたんの あつかい</h2><p><strong>A</strong> がおされたとき、すぷらいとがちゅうおうにあるかどうかをてすとします。</p>
+<p><code>||input:on button pressed||</code> ぶろっくをつかって <strong>A</strong> ぼたんをあつかおう。<code>||logic:if||</code> ぶろっくをいれて、<code>||game:x||</code> が <code>2</code> とひとしいかてすとしよう。</p>
 <pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)
 input.onButtonPressed(Button.A, function () {
     if (sprite.get(LedSpriteProperty.X) == 2) {
@@ -1721,7 +1721,7 @@ basic.forever(function () {
     sprite.move(1)
     sprite.ifOnEdgeBounce()
     basic.pause(100)
-})</code></pre><h2>Score and game over</h2><p>Finally, pull out an <code>||game:add score||</code> and a <code>||game:game over||</code> block to handle both success (sprite in the center) and failure (sprite not in the center).</p>
+})</code></pre><h2>てんすうと げーむおーばー</h2><p>さいごに、<code>||game:add score||</code> と <code>||game:game over||</code> ぶろっくをひきだして、せいこう（すぷらいとがちゅうおうにある）としっぱい（すぷらいとがちゅうおうにない）のりょうほうにたいおうしよう。</p>
 <pre><code class="lang-blocks">let sprite = game.createSprite(2, 2)
 input.onButtonPressed(Button.A, function () {
     if (sprite.get(LedSpriteProperty.X) == 2) {
@@ -1734,7 +1734,7 @@ basic.forever(function () {
     sprite.move(1)
     sprite.ifOnEdgeBounce()
     basic.pause(100)
-})</code></pre><h2>Test and download</h2><p>Your game is ready! If you have a micro:bit, press <code>|Download|</code> to try it out on the device.</p>
+})</code></pre><h2>てすとして だうんろーど</h2><p>げーむのかんせいだよ！ micro:bit をもっていたら、<code>|Download|</code> をおしてきかいでためそう。</p>
 
     </div>
 

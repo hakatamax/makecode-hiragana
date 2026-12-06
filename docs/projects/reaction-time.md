@@ -1,34 +1,34 @@
-# Reaction Time
+# はんのうじかん
 
-## @description A reaction time experiment made of cardboard
+## @description だんぼーるでつくる はんのうじかんの じっけん
 
 ## ~avatar avatar
 
-Make a reaction time experiment that responds to your body's conductivity!
+からだのでんきのとうしやすさにはんのうするはんのうじかんのじっけんをつくろう！
 
 ## ~
 
 https://youtu.be/doHwknM7HbQ
 
-## Duration
+## かかるじかん
 
-2 Activities, approx 30-45 min each based on familiarity with the coding concepts
+2つのかつどう、それぞれやく30-45ふん。こーどのかんがえかたにどれくらいなれているかによります
 
-## Materials
+## ざいりょう
 
-* cardboard 
-* aluminum Foil
-* permanent markers
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 4 crocodile clips
+* だんぼーる 
+* あるみほいる
+* ゆせいまーかー
+* @boardname@ 1つ、でんちほるだーと AAAでんち 2ほん
+* わにくちくりっぷ4つ
 
-## Activities
+## かつどう
 
-* [Make](/projects/reaction-time/make)  
-* [Code](/projects/reaction-time/code)
+* [つくる](/projects/reaction-time/make)  
+* [こーどする](/projects/reaction-time/code)
 
 ## ~button /projects/reaction-time/make
 
-Let's get started!
+はじめよう！
 
 ## ~

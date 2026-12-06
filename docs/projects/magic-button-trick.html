@@ -1694,36 +1694,36 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Magic Button Trick</h1>
+        <h1>まほうのぼたんのてじな</h1>
     <div class='avatar avatar'>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Build a magic trick that uses the micro:bit's magnetometer to detect a nearby magnet!</p>
+            <p>micro:bit のじりょくけいをつかってちかくのじしゃくをみつける、てじなをつくろう！</p>
 
         </div>
     </div>
-<p>This is a simple magic trick you can perform to amaze your friends! When you move the sticky labels on your micro:bit's <strong>A</strong> and <strong>B</strong> button, you appear to make the buttons really switch over. To see the trick performed watch the video below.</p>
-<h2>How the trick works</h2><p>The <strong>magic</strong> here is really in the code. This trick uses a magnet, hidden in your hand, to tell the micro:bit to swap over the buttons. When the magnet is near the micro:bit, the <strong>A</strong> button starts working like the <strong>B</strong> button and the <strong>B</strong> button starts working like the <strong>A</strong> button. Tricky!</p>
-<h2>What you need</h2><p>The only things you need for this trick are your micro:bit and any magnet that is small enough to fit in your hand, even a fridge magnet will work.</p>
-<p><img class="ui image" src="/static/mb/projects/magic-button-trick/magnets.jpg" alt="" title="Magnets" loading="lazy" /></p>
-<h2>Step 1: Getting the buttons to display <strong>A</strong> and <strong>B</strong></h2><p>Before we code the trick itself, we need to get the buttons working as you would expect them to such that pressing button <strong>A</strong> displays 'A' and pressing button <strong>B</strong> displays 'B':</p>
+<p>これは、ともだちをおどろかせることができるかんたんなてじなです！ micro:bit の <strong>A</strong> ぼたんと <strong>B</strong> ぼたんのねんちゃくらべるをうごかすと、ぼたんがほんとうにいれかわったようにみえます。てじながえんじられるようすは、したのどうがでみよう。</p>
+<h2>てじなの しくみ</h2><p>ここでの <strong>まほう</strong> はほんとうにこーどのなかにあります。このてじなは、てのなかにかくしたじしゃくをつかって、micro:bit にぼたんをいれかえるようつたえます。じしゃくが micro:bit のちかくにあると、<strong>A</strong> ぼたんは <strong>B</strong> ぼたんのようにうごきはじめ、<strong>B</strong> ぼたんは <strong>A</strong> ぼたんのようにうごきはじめます。こうみょうだね！</p>
+<h2>ひつような もの</h2><p>このてじなにひつようなものは、micro:bit と、てのなかにいるくらいちーさいじしゃくだけです。れいぞうこのじしゃくでもだいじょうぶだよ。</p>
+<p><img class="ui image" src="/static/mb/projects/magic-button-trick/magnets.jpg" alt="" title="じしゃく" loading="lazy" /></p>
+<h2>すてっぷ 1: ぼたんが <strong>A</strong> と <strong>B</strong> を ひょうじするようにする</h2><p>てじなじたいをこーどするまえに、ぼたん <strong>A</strong> をおすと 'A' が、ぼたん <strong>B</strong> をおすと 'B' がひょうじされるという、きたいどおりのぼたんのうごきをまずじつげんするひつようがあります：</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
     basic.showString("A")
 })
 input.onButtonPressed(Button.B, function () {
     basic.showString("B")
-})</code></pre><h2>Step 2: Measuring magnetic force</h2><p>We will use the micro:bit's magnetometer to detect the magnet. We will use it to check if our magnet is next to the micro:bit by using the <code>||input:magnetic force||</code> block found in the <strong>Input</strong> menu's <strong>... More</strong> section. Since we only want to measure the strength we change the drop down to select <code>strength</code>:</p>
-<pre><code class="lang-block">let force = input.magneticForce(Dimension.Strength)</code></pre><h2>Step 3: Checking if the magnetic is nearby</h2><p>Now we can measure the magnetic force near the micro:bit. We can check if the value we measure is so big that it means there must be a strong magnet nearby. </p>
-<p>If you've ever played with magnets you know they have two ends, often called a North and South 'pole'. Depending on which end of the magnet is pointing at the micro:bit, the magnetic force measurement will either be a negative number (like, -100) or a positive number (like, 100). We just want to know if the strength is at least 100. We don't care if its negative or positive so we also use the <code>||math:absolute of||</code> block from the <strong>Math</strong> menu to tell our code to ignore the negative sign and just treat <code>-100</code> as if its <code>100</code>.</p>
-<p>So, in the code below, we will check if the absolute value of our magnetic field strength reading is more than <code>100</code> and save the result of that check in a new variable called <code>isSwitched</code>:</p>
+})</code></pre><h2>すてっぷ 2: じりょくを はかる</h2><p>micro:bit のじりょくけいをつかってじしゃくをみつけます。<strong>にゅうりょく</strong> めにゅーの <strong>... もっと</strong> のぶぶんにある <code>||input:magnetic force||</code> ぶろっくをつかって、じしゃくが micro:bit のとなりにあるかどうかをちぇっくします。つよさだけをはかりたいので、どろっぷだうんをかえて <code>strength</code> をえらびます：</p>
+<pre><code class="lang-block">let force = input.magneticForce(Dimension.Strength)</code></pre><h2>すてっぷ 3: じしゃくが ちかくに あるか しらべる</h2><p>これで、micro:bit のちかくのじりょくをそくていできます。そくていしたあたいがとてもおおきいかどうかをちぇっくできます。それはつよいじしゃくがちかくになければならないといういみです。 </p>
+<p>じしゃくであそんだことがあれば、じしゃくにはきたとみなみの「きょく」とよくよばれる2つのはじがあることをしっているよね。じしゃくのどちらのはじが micro:bit をむいているかによって、じりょくのそくていちはまいなすのすうじ（たとえば -100）かぷらすのすうじ（たとえば 100）のどちらかになります。しりたいのは、つよさがすくなくとも100かどうかだけです。まいなすかぷらすかはきにしないので、<strong>けいさん</strong> めにゅーの <code>||math:absolute of||</code> ぶろっくもつかって、こーどにまいなすのふごうをむしさせて、<code>-100</code> を <code>100</code> のようにあつかわせます。</p>
+<p>だから、したのこーどでは、じばのつよさのよみとりあたいのぜったいちが <code>100</code> よりおおきいかをちぇっくして、そのちぇっくのけっかを <code>isSwitched</code> というあたらしいへんすうにほぞんします：</p>
 <pre><code class="lang-blocks">let force = Math.abs(input.magneticForce(Dimension.Strength))
-let isSwitched = force &gt; 100</code></pre><h2>Step 4: Running our 'magnet nearby' check all the time</h2><p>At the moment, our code to detect a magnet being nearby will only run once. We need to put it into a <code>||basic:forever||</code> loop so that it keeps running again and again, checking for the magnet to come near to the micro:bit. We should also make sure <code>isSwitched</code> is set to <code>false</code> when our program starts.</p>
+let isSwitched = force &gt; 100</code></pre><h2>すてっぷ 4: 「じしゃくが ちかく」ちぇっくを いつも うごかす</h2><p>いまのところ、じしゃくがちかくにあることをみつけるこーどは1かいだけうごきます。<code>||basic:forever||</code> るーぷのなかにいれて、じしゃくが micro:bit にちかづくのをなんどもなんどもちぇっくしつづけるようにするひつようがあります。また、ぷろぐらむがはじまるときに <code>isSwitched</code> が <code>false</code> にせっていされていることもたしかめよう。</p>
 <pre><code class="lang-blocks">let force = 0
 let isSwitched = false
 basic.forever(function () {
     force = Math.abs(input.magneticForce(Dimension.Strength))
     isSwitched = force &gt; 100
-})</code></pre><h2>Step 5: Swapping the buttons when we know the magnet is nearby</h2><p>Now we can check the value of our variable <code>isSwitched</code> whenever we want and we will know that the magnet is nearby if it's value is <code>true</code>. Let's use that to change how the buttons work and complete the code for our trick. We will add an <code>||logic:if then else||</code> block to each button's code and check if we should swap over what's displayed for each button if <code>isSwitched</code> is equal to <code>true</code>:</p>
+})</code></pre><h2>すてっぷ 5: じしゃくが ちかくに あるとき ぼたんを いれかえる</h2><p>これで、いつでも <code>isSwitched</code> へんすうのあたいをちぇっくできて、そのあたいが <code>true</code> ならじしゃくがちかくにあることがわかります。それをつかってぼたんのうごきをかえて、てじなのこーどをかんせいさせよう。かくぼたんのこーどに <code>||logic:if then else||</code> ぶろっくをついかして、<code>isSwitched</code> が <code>true</code> とひとしいときに、かくぼたんにひょうじされるものをいれかえるべきかちぇっくします：</p>
 <pre><code class="lang-blocks">let force = 0
 let isSwitched = false
 basic.forever(function () {
@@ -1744,8 +1744,8 @@ input.onButtonPressed(Button.B, function () {
     } else {
         basic.showString("B")
     }
-})</code></pre><h2>Step 6: Practice your technique</h2><p>Now you just need to program your own micro:bit and practice the trick a few times before performing for your friends. Try asking your friends to click the buttons after you have switched the labels and the trick won't work for them because they don't have a hidden magnet in their hand!</p>
-<h2>About the authors</h2><p>This project was contributed by Brian and Jasmine Norman, aka <a target="_blank" href="https://twitter.com/MicroMonstersUK">@MicroMonstersUK</a>. You can checkout their <a target="_blank" href="https://www.youtube.com/channel/UCK2DviDexh_Er2QYZerZyZQ">MicroMonsters</a> tutorials channel on YouTube for more projects.</p>
+})</code></pre><h2>すてっぷ 6: わざを れんしゅうする</h2><p>あとは、じぶんの micro:bit をぷろぐらむして、ともだちにみせるまえにてじなをなんかいかれんしゅうするだけです。らべるをいれかえたのちにともだちにぼたんをくりっくしてもらおう。てのなかにかくしたじしゃくをもっていないので、てじなはともだちにはききません！</p>
+<h2>つくったひとについて</h2><p>このぷろじぇくとは、べつめい <a target="_blank" href="https://twitter.com/MicroMonstersUK">@MicroMonstersUK</a> の Brian と Jasmine Norman がきぞうしました。もっとおおくのぷろじぇくとは、YouTubeの <a target="_blank" href="https://www.youtube.com/channel/UCK2DviDexh_Er2QYZerZyZQ">MicroMonsters</a> ちゅーとりあるちゃんねるでみられます。</p>
 
     </div>
 

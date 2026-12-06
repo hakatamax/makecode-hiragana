@@ -4,7 +4,7 @@
 
 ねこのらいちはたいようがだいすきで、いえによいひなたぼっこのばしょがあるかしりたがっているよ。ちょうせんしてみる？
 
-![Cat Tanning banner message, an image of a cat](/static/mb/projects/cat-napping/1_lychee.png)
+![ねこのおひるねの ばなーめっせーじ、ねこの え](/static/mb/projects/cat-napping/1_lychee.png)
 
 ## {はじめに logging を false に せっていする}
 
@@ -183,11 +183,11 @@ loops.everyInterval(60000, function () {
 
 でーたをきろくしたら、@boardname@ をのーとぱそこんやですくとっぷこんぴゅーたにつなごう。@boardname@ はMICROBITというなまえのUSBどらいぶのようにあらわれるよ。なかをみると、MY_DATAというふぁいるがあるよ：
 
-![MY_DATA file highlighted in file folder](/static/mb/projects/cat-napping/11_mydata.png)
+![ふぁいるふぉるだの なかで MY_DATA ふぁいるが えらばれている ところ](/static/mb/projects/cat-napping/11_mydata.png)
 
 MY_DATAをだぶるくりっくしてうぇぶぶらうざでひらくと、でーたのおもてがみられるよ：
 
-![Image of sample data file](/static/mb/projects/cat-napping/11_datafile.png)
+![さむぷる でーたふぁいるの え](/static/mb/projects/cat-napping/11_datafile.png)
 
 ## {らいちの おきにいり @unplugged}
 

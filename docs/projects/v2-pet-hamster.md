@@ -2,7 +2,7 @@
 
 ## {はじめに @unplugged}
 
-![Pet hamster banner message](/static/mb/projects/pet-hamster.png)
+![ぺっとはむすたーの ばなーめっせーじ](/static/mb/projects/pet-hamster.png)
 
 ## {さいらすの ねがお}
 

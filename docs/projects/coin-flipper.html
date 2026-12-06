@@ -1694,25 +1694,25 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Coin Flipper</h1><h2>Introduction</h2><p>Let's create a coin flipping program to simulate a real coin toss. We'll use icon images to represent a <code>heads</code> or <code>tails</code> result.</p>
-<p><img class="ui image" src="/static/mb/projects/coin-flipper/coin-flipper.gif" alt="Simulating coin toss" loading="lazy" /></p>
-<h2>Step 1</h2><p>Let's start with the <code>||input:on button A pressed||</code> block on the Workspace. We'll put our coin flipping code in here.</p>
+        <h1>こいんとす</h1><h2>はじめに</h2><p>ほんもののこいんなげをまねる、こいんなげぷろぐらむをつくろう。あいこんのえをつかって <code>heads</code> か <code>tails</code> のけっかをあらわします。</p>
+<p><img class="ui image" src="/static/mb/projects/coin-flipper/coin-flipper.gif" alt="こいんなげの まね" loading="lazy" /></p>
+<h2>すてっぷ 1</h2><p>わーくすぺーすの <code>||input:on button A pressed||</code> ぶろっくからはじめよう。ここにこいんなげのこーどをいれます。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
-})</code></pre><h2>Step 2</h2><p>Grab an <code>||logic:if else||</code> block and set it inside <code>||input:on button A pressed||</code>. Put a <code>||Math:pick random true or false||</code> into the <code>||logic:if||</code> as its condition.</p>
-<p>The <code>||Math:pick random true or false||</code> returns a random <code>true</code> or <code>false</code> value which we use to determine a <code>heads</code> or <code>tails</code> result for a coin toss.</p>
+})</code></pre><h2>すてっぷ 2</h2><p><code>||logic:if else||</code> ぶろっくをとって、<code>||input:on button A pressed||</code> のなかにいれよう。<code>||Math:pick random true or false||</code> を、そのじょうけんとして <code>||logic:if||</code> のなかにいれよう。</p>
+<p><code>||Math:pick random true or false||</code> はらんだむな <code>true</code> か <code>false</code> のあたいをかえし、それをつかってこいんなげの <code>heads</code> か <code>tails</code> のけっかをきめます。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     if (Math.randomBoolean()) {
     } else {
     }
-})</code></pre><h2>Step 3</h2><p>Now, put a <code>||basic:show icon||</code> block inside both the <code>||logic:if||</code> and the <code>||logic:else||</code>. Pick images to mean <code>heads</code> and <code>tails</code>.</p>
+})</code></pre><h2>すてっぷ 3</h2><p>こんどは、<code>||logic:if||</code> と <code>||logic:else||</code> のりょうほうのなかに <code>||basic:show icon||</code> ぶろっくをいれよう。<code>heads</code> と <code>tails</code> をいみするえをえらぼう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     if (Math.randomBoolean()) {
         basic.showIcon(IconNames.Skull)
     } else {
         basic.showIcon(IconNames.Square)
     }
-})</code></pre><h2>Step 4</h2><p>Press button <strong>A</strong> in the simulator to try the coin toss code.</p>
-<h2>Step 5</h2><p>You can animate the coin toss to add the feeling of suspense. Place different <code>||basic:show icon||</code> blocks before the <code>||logic:if||</code> to show that the coin is flipping.</p>
+})</code></pre><h2>すてっぷ 4</h2><p>しみゅれーたのぼたん <strong>A</strong> をおして、こいんなげのこーどをためそう。</p>
+<h2>すてっぷ 5</h2><p>こいんなげをあにめーしょんにして、どきどきかんをくわえることができます。こいんがひっくりかえっていることをしめすために、<code>||logic:if||</code> のまえにちがう <code>||basic:show icon||</code> ぶろっくをおこう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     basic.showIcon(IconNames.Diamond)
     basic.showIcon(IconNames.SmallDiamond)
@@ -1723,8 +1723,8 @@
     } else {
         basic.showIcon(IconNames.Square)
     }
-})</code></pre><h2>Step 6</h2><p>If you have a micro:bit, connect it to USB and click <code>|Download|</code> to transfer your code.</p>
-<h2>Step 7</h2><p>Press button <strong>A</strong> for a flip. Test your luck and guess <code>heads</code> or <code>tails</code> before the toss is over!</p>
+})</code></pre><h2>すてっぷ 6</h2><p>micro:bit をもっていたら、USBにつないで <code>|Download|</code> をくりっくしてこーどをおくろう。</p>
+<h2>すてっぷ 7</h2><p>ぼたん <strong>A</strong> をおしてなげよう。なげがおわるまえに、うんをためして <code>heads</code> か <code>tails</code> かあててみよう！</p>
 <pre><code class="lang-template">input.onButtonPressed(Button.A, function() {})</code></pre>
     </div>
 

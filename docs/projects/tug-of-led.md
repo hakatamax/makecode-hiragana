@@ -1,25 +1,25 @@
-# Tug-Of-LED
+# LEDつなひき
 
-## Introduction @unplugged
+## はじめに @unplugged
 
-The ``tug-of-LED`` is a virtual variation of the popular **tug of war** rope game.
-Instead of a rope, we'll use the LED screen by pulling the LED light through the center row.
+``tug-of-LED`` は、にんきの **つなひきき** ろーぷげーむのかそうはんです。
+ろーぷのかわりに、ちゅうおうのれつをとうしてLEDのひかりをひくことで、LEDがめんをつかいます。
 
-![A micro:bit holding a rope](/static/mb/projects/tug-of-led.png)
+![ろーぷを もった micro:bit](/static/mb/projects/tug-of-led.png)
 
-## {Step 1}
+## {すてっぷ 1}
 
-Create a new variable ``||variables:rope||`` and put it in the ``||basic:on start||``. This will
-track the progress of the game. The ``||variables:rope||`` variable will be used as the **x**
-coordinate of the LED to lit so we set it to ``2`` to start.
+あたらしいへんすう ``||variables:rope||`` をつくって、``||basic:on start||`` のなかにいれよう。これは
+げーむのすすみぐあいをきろくします。``||variables:rope||`` へんすうは、つけるLEDの **x**
+ざひょうとしてつかうので、さいしょは ``2`` にせっていします。
 
 ```blocks
 let rope = 2
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-In the ``||basic:forever||`` loop, put in a ``||basic:clear screen||`` and plot an LED at the ``||variables:rope||`` position.
+``||basic:forever||`` るーぷのなかで、``||basic:clear screen||`` をいれて、``||variables:rope||`` のいちにLEDをつけよう。
 
 ```blocks
 let rope = 2
@@ -29,9 +29,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Add an event on ``||input:button A pressed||`` to change the ``||variables:rope||`` value by **-0.1**.
+``||input:button A pressed||`` のいべんとをついかして、``||variables:rope||`` のあたいを **-0.1** かえよう。
 
 ```blocks
 let rope = 2
@@ -40,9 +40,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Add an event on ``||input:button B pressed||`` to change the ``||variables:rope||`` value by **0.1**.
+``||input:button B pressed||`` のいべんとをついかして、``||variables:rope||`` のあたいを **0.1** かえよう。
 
 ```blocks
 let rope = 2
@@ -50,9 +50,9 @@ input.onButtonPressed(Button.B, function () {
     rope += 0.1
 })
 ```
-## {Step 5}
+## {すてっぷ 5}
 
-Because a button press pulls the rope by **0.1** in either direction, plot the ``||math:round||`` value of ``||variables:rope||`` to the nearest LED.
+ぼたんをおすとろーぷがどちらのほうこうにも **0.1** ひかれるので、``||variables:rope||`` の ``||math:round||`` のあたいをいちばんちかいLEDにつけよう。
 
 ```blocks
 let rope = 2
@@ -62,10 +62,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-Back in the ``||basic:forever||``, add code to test ``||logic:if||`` the ``||variables:rope||`` is negative
-then ``||basic:show||`` **A WINS** on the screen.
+``||basic:forever||`` にもどって、``||variables:rope||`` がまいなすかどうかを ``||logic:if||`` でてすとするこーどをついかし、
+そのときがめんに **A WINS** を ``||basic:show||`` しよう。
 
 ```blocks
 let rope = 2
@@ -79,10 +79,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-Add an ``||logic:else if||`` condition to test ``||logic:if||`` the ``||variables:rope||`` is greater than 4
-then ``||basic:show||`` **B WINS** on the screen.
+``||logic:else if||`` じょうけんをついかして、``||variables:rope||`` が4よりおおきいかどうかを ``||logic:if||`` でてすとし、
+そのときがめんに **B WINS** を ``||basic:show||`` しよう。
 
 ```blocks
 let rope = 2
@@ -98,6 +98,6 @@ basic.forever(function() {
 })
 ```
 
-## {Step 8}
+## {すてっぷ 8}
 
-Find a friend and start button smashing!
+ともだちをみつけて、ぼたんをれんだしはじめよう！

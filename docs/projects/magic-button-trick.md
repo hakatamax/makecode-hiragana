@@ -1,26 +1,26 @@
-# Magic Button Trick 
+# まほうのぼたんのてじな 
 
 ## ~avatar avatar
 
-Build a magic trick that uses the @boardname@'s magnetometer to detect a nearby magnet!
+@boardname@ のじりょくけいをつかってちかくのじしゃくをみつける、てじなをつくろう！
 
 ## ~
 
-This is a simple magic trick you can perform to amaze your friends! When you move the sticky labels on your @boardname@'s **A** and **B** button, you appear to make the buttons really switch over. To see the trick performed watch the video below.
+これは、ともだちをおどろかせることができるかんたんなてじなです！ @boardname@ の **A** ぼたんと **B** ぼたんのねんちゃくらべるをうごかすと、ぼたんがほんとうにいれかわったようにみえます。てじながえんじられるようすは、したのどうがでみよう。
 
-## How the trick works
+## てじなの しくみ
 
-The **magic** here is really in the code. This trick uses a magnet, hidden in your hand, to tell the @boardname@ to swap over the buttons. When the magnet is near the @boardname@, the **A** button starts working like the **B** button and the **B** button starts working like the **A** button. Tricky!
+ここでの **まほう** はほんとうにこーどのなかにあります。このてじなは、てのなかにかくしたじしゃくをつかって、@boardname@ にぼたんをいれかえるようつたえます。じしゃくが @boardname@ のちかくにあると、**A** ぼたんは **B** ぼたんのようにうごきはじめ、**B** ぼたんは **A** ぼたんのようにうごきはじめます。こうみょうだね！
 
-## What you need
+## ひつような もの
 
-The only things you need for this trick are your @boardname@ and any magnet that is small enough to fit in your hand, even a fridge magnet will work.
+このてじなにひつようなものは、@boardname@ と、てのなかにいるくらいちーさいじしゃくだけです。れいぞうこのじしゃくでもだいじょうぶだよ。
 
-![](/static/mb/projects/magic-button-trick/magnets.jpg "Magnets")
+![](/static/mb/projects/magic-button-trick/magnets.jpg "じしゃく")
 
-## Step 1: Getting the buttons to display **A** and **B**
+## すてっぷ 1: ぼたんが **A** と **B** を ひょうじするようにする
 
-Before we code the trick itself, we need to get the buttons working as you would expect them to such that pressing button **A** displays 'A' and pressing button **B** displays 'B':
+てじなじたいをこーどするまえに、ぼたん **A** をおすと 'A' が、ぼたん **B** をおすと 'B' がひょうじされるという、きたいどおりのぼたんのうごきをまずじつげんするひつようがあります：
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -31,29 +31,29 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## Step 2: Measuring magnetic force
+## すてっぷ 2: じりょくを はかる
 
-We will use the @boardname@'s magnetometer to detect the magnet. We will use it to check if our magnet is next to the @boardname@ by using the ``||input:magnetic force||`` block found in the **Input** menu's **... More** section. Since we only want to measure the strength we change the drop down to select `strength`:
+@boardname@ のじりょくけいをつかってじしゃくをみつけます。**にゅうりょく** めにゅーの **... もっと** のぶぶんにある ``||input:magnetic force||`` ぶろっくをつかって、じしゃくが @boardname@ のとなりにあるかどうかをちぇっくします。つよさだけをはかりたいので、どろっぷだうんをかえて `strength` をえらびます：
 
 ```block
 let force = input.magneticForce(Dimension.Strength)
 ```
 
-## Step 3: Checking if the magnetic is nearby
+## すてっぷ 3: じしゃくが ちかくに あるか しらべる
 
-Now we can measure the magnetic force near the @boardname@. We can check if the value we measure is so big that it means there must be a strong magnet nearby. 
+これで、@boardname@ のちかくのじりょくをそくていできます。そくていしたあたいがとてもおおきいかどうかをちぇっくできます。それはつよいじしゃくがちかくになければならないといういみです。 
 
-If you've ever played with magnets you know they have two ends, often called a North and South 'pole'. Depending on which end of the magnet is pointing at the @boardname@, the magnetic force measurement will either be a negative number (like, -100) or a positive number (like, 100). We just want to know if the strength is at least 100. We don't care if its negative or positive so we also use the ``||math:absolute of||`` block from the **Math** menu to tell our code to ignore the negative sign and just treat `-100` as if its `100`.
+じしゃくであそんだことがあれば、じしゃくにはきたとみなみの「きょく」とよくよばれる2つのはじがあることをしっているよね。じしゃくのどちらのはじが @boardname@ をむいているかによって、じりょくのそくていちはまいなすのすうじ（たとえば -100）かぷらすのすうじ（たとえば 100）のどちらかになります。しりたいのは、つよさがすくなくとも100かどうかだけです。まいなすかぷらすかはきにしないので、**けいさん** めにゅーの ``||math:absolute of||`` ぶろっくもつかって、こーどにまいなすのふごうをむしさせて、`-100` を `100` のようにあつかわせます。
 
-So, in the code below, we will check if the absolute value of our magnetic field strength reading is more than `100` and save the result of that check in a new variable called ``isSwitched``:
+だから、したのこーどでは、じばのつよさのよみとりあたいのぜったいちが `100` よりおおきいかをちぇっくして、そのちぇっくのけっかを ``isSwitched`` というあたらしいへんすうにほぞんします：
 
 ```blocks
 let force = Math.abs(input.magneticForce(Dimension.Strength))
 let isSwitched = force > 100
 ```
-## Step 4: Running our 'magnet nearby' check all the time
+## すてっぷ 4: 「じしゃくが ちかく」ちぇっくを いつも うごかす
 
-At the moment, our code to detect a magnet being nearby will only run once. We need to put it into a ``||basic:forever||`` loop so that it keeps running again and again, checking for the magnet to come near to the @boardname@. We should also make sure ``isSwitched`` is set to `false` when our program starts.
+いまのところ、じしゃくがちかくにあることをみつけるこーどは1かいだけうごきます。``||basic:forever||`` るーぷのなかにいれて、じしゃくが @boardname@ にちかづくのをなんどもなんどもちぇっくしつづけるようにするひつようがあります。また、ぷろぐらむがはじまるときに ``isSwitched`` が `false` にせっていされていることもたしかめよう。
 
 ```blocks
 let force = 0
@@ -64,9 +64,9 @@ basic.forever(function () {
 })
 ```
 
-## Step 5: Swapping the buttons when we know the magnet is nearby
+## すてっぷ 5: じしゃくが ちかくに あるとき ぼたんを いれかえる
 
-Now we can check the value of our variable ``isSwitched`` whenever we want and we will know that the magnet is nearby if it's value is `true`. Let's use that to change how the buttons work and complete the code for our trick. We will add an ``||logic:if then else||`` block to each button's code and check if we should swap over what's displayed for each button if ``isSwitched`` is equal to `true`:
+これで、いつでも ``isSwitched`` へんすうのあたいをちぇっくできて、そのあたいが `true` ならじしゃくがちかくにあることがわかります。それをつかってぼたんのうごきをかえて、てじなのこーどをかんせいさせよう。かくぼたんのこーどに ``||logic:if then else||`` ぶろっくをついかして、``isSwitched`` が `true` とひとしいときに、かくぼたんにひょうじされるものをいれかえるべきかちぇっくします：
 
 ```blocks
 let force = 0
@@ -92,10 +92,10 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## Step 6: Practice your technique
+## すてっぷ 6: わざを れんしゅうする
 
-Now you just need to program your own @boardname@ and practice the trick a few times before performing for your friends. Try asking your friends to click the buttons after you have switched the labels and the trick won't work for them because they don't have a hidden magnet in their hand!
+あとは、じぶんの @boardname@ をぷろぐらむして、ともだちにみせるまえにてじなをなんかいかれんしゅうするだけです。らべるをいれかえたのちにともだちにぼたんをくりっくしてもらおう。てのなかにかくしたじしゃくをもっていないので、てじなはともだちにはききません！
 
-## About the authors
+## つくったひとについて
 
-This project was contributed by Brian and Jasmine Norman, aka [@MicroMonstersUK](https://twitter.com/MicroMonstersUK). You can checkout their [MicroMonsters](https://www.youtube.com/channel/UCK2DviDexh_Er2QYZerZyZQ) tutorials channel on YouTube for more projects.
+このぷろじぇくとは、べつめい [@MicroMonstersUK](https://twitter.com/MicroMonstersUK) の Brian と Jasmine Norman がきぞうしました。もっとおおくのぷろじぇくとは、YouTubeの [MicroMonsters](https://www.youtube.com/channel/UCK2DviDexh_Er2QYZerZyZQ) ちゅーとりあるちゃんねるでみられます。

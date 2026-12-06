@@ -6,7 +6,7 @@
 
 てびょうし 👏 で @boardname@ のらいとをつけたりけしたりするほうほうをまなぼう！
 
-![Clap lights banner message](/static/mb/projects/clap-lights.png)
+![てびょうしらいとの ばなーめっせーじ](/static/mb/projects/clap-lights.png)
 
 ## {おとの にゅうりょくの じゅんび}
 

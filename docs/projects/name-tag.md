@@ -4,7 +4,7 @@
 
 じぶんのなまえを 💡 らいと 💡 でみてみよう！ micro:bitにぷろぐらむして、なまえをがめんにながそう。
 
-![Name scrolling on the LEDs](/static/mb/projects/name-tag/name-tag.gif)
+![LEDに ながれる なまえ](/static/mb/projects/name-tag/name-tag.gif)
 
 ## {すてっぷ 1}
 

@@ -1694,40 +1694,40 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Heads Guess!</h1><h2>Introduction</h2><p>This is a simple remake of the famous <strong>Heads Up!</strong> game. The player holds the micro:bit on the forehead and has 30 seconds to guess words displayed on the screen.
-If the guess is correct, the player tilts the micro:bit forward; to pass, the player tilts it backwards.</p>
-<h2>Step 1</h2><p>Put in code to <code>||game:start a countdown||</code> of 30 seconds.</p>
-<pre><code class="lang-blocks">game.startCountdown(30000)</code></pre><h2>Step 2</h2><p>Create a new array of words to guess and name it <code>||arrays:wordList||</code>. You will find <strong>Arrays</strong> under <strong>Advanced</strong>.</p>
+        <h1>ことばあて！</h1><h2>はじめに</h2><p>これはゆうめいな <strong>Heads Up!</strong> げーむのかんたんなりめいくです。ぷれいやーは micro:bit をおでこにあてて、がめんにひょうじされるたんごをあてるのに30びょうあります。
+あてがただしければ、ぷれいやーは micro:bit をまえにかたむけますますぱすするには、うしろにかたむけます。</p>
+<h2>すてっぷ 1</h2><p>30びょうの <code>||game:start a countdown||</code> をするこーどをいれよう。</p>
+<pre><code class="lang-blocks">game.startCountdown(30000)</code></pre><h2>すてっぷ 2</h2><p>あてるたんごのあたらしいはいれつをつくって、なまえを <code>||arrays:wordList||</code> にしよう。<strong>はいれつ</strong> は <strong>こうどなきのう</strong> のしたにあります。</p>
 <pre><code class="lang-blocks">let wordList: string[] = []
 wordList = ["PUPPY", "CLOCK", "NIGHT"]
-game.startCountdown(30000)</code></pre><h2>Step 3</h2><p>Add an event to run code when the micro:bit <code>||input:logo||</code> is pointing <code>||input:up||</code>.
-This is the gesture to get a new word.</p>
+game.startCountdown(30000)</code></pre><h2>すてっぷ 3</h2><p>micro:bit の <code>||input:logo||</code> が <code>||input:up||</code> をむいているときにこーどをじっこうするいべんとをついかしよう。
+これはあたらしいたんごをだすためのじぇすちゃーです。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.LogoUp, function () {
-})</code></pre><h2>Step 4</h2><p>The items in <code>||arrays:wordList||</code> are numbered <code>0</code> to <code>length - 1</code>.
-Add code to pick a <code>||math:random||</code> <code>||variables:index||</code>.</p>
+})</code></pre><h2>すてっぷ 4</h2><p><code>||arrays:wordList||</code> のこうもくには <code>0</code> から <code>length - 1</code> のばんごうがついています。
+<code>||math:random||</code> な <code>||variables:index||</code> をえらぶこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let wordList: string[] = []
 let index = 0
 input.onGesture(Gesture.LogoUp, function () {
     // @highlight
     index = randint(0, wordList.length - 1)
-})</code></pre><h2>Step 5</h2><p>Add code to <code>||basic:show||</code> the value of the item stored at <code>||variables:index||</code> in  <code>||arrays:wordList||</code>.</p>
+})</code></pre><h2>すてっぷ 5</h2><p><code>||arrays:wordList||</code> のなかの <code>||variables:index||</code> のばしょにはいっているこうもくのあたいを <code>||basic:show||</code> するこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let wordList: string[] = []
 let index = 0
 input.onGesture(Gesture.LogoUp, function () {
     index = randint(0, wordList.length - 1)
     // @highlight
     basic.showString(wordList[index])
-})</code></pre><h2>Step 6</h2><p>Use an event to run code when the micro:bit <code>||input:screen||</code> is pointing <code>||input:down||</code>.
-This is the gesture for a correct guess.</p>
+})</code></pre><h2>すてっぷ 6</h2><p>micro:bit の <code>||input:screen||</code> が <code>||input:down||</code> をむいているときにこーどをじっこうするいべんとをつかおう。
+これはただしいあてのためのじぇすちゃーです。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.ScreenDown, function () {
-})</code></pre><h2>Step 7</h2><p>Put in code to add points to the <code>||game:score||</code>.</p>
+})</code></pre><h2>すてっぷ 7</h2><p><code>||game:score||</code> にてんすうをくわえるこーどをいれよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.ScreenDown, function () {
     // @highlight
     game.addScore(1)
-})</code></pre><h2>Step 8</h2><p>Add another event to run code when the micro:bit <code>||input:screen||</code> is pointing <code>||input:up||</code>.
-This is the gesture for a pass.</p>
+})</code></pre><h2>すてっぷ 8</h2><p>micro:bit の <code>||input:screen||</code> が <code>||input:up||</code> をむいているときにこーどをじっこうする、もう1つのいべんとをついかしよう。
+これはぱすのためのじぇすちゃーです。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.ScreenUp, function () {
-})</code></pre><h2>Step 9</h2><p>For the pass gesture, add code to remove a <code>||game:life||</code> from the player.</p>
+})</code></pre><h2>すてっぷ 9</h2><p>ぱすのじぇすちゃーでは、ぷれいやーから <code>||game:life||</code> を1つとりのぞくこーどをついかしよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.ScreenUp, function () {
     // @highlight
     game.removeLife(1)

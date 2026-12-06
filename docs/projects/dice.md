@@ -4,7 +4,7 @@
 
 micro:bitででじたるの 🎲 さいころ 🎲 をつくろう！
 
-![A microbit dice](/static/mb/projects/dice.png)
+![micro:bitの さいころ](/static/mb/projects/dice.png)
 
 ## {すてっぷ 1}
 

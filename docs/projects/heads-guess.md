@@ -1,21 +1,21 @@
-# Heads Guess!
+# ことばあて！
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-This is a simple remake of the famous **Heads Up!** game. The player holds the @boardname@ on the forehead and has 30 seconds to guess words displayed on the screen.
-If the guess is correct, the player tilts the @boardname@ forward; to pass, the player tilts it backwards.
+これはゆうめいな **Heads Up!** げーむのかんたんなりめいくです。ぷれいやーは @boardname@ をおでこにあてて、がめんにひょうじされるたんごをあてるのに30びょうあります。
+あてがただしければ、ぷれいやーは @boardname@ をまえにかたむけますますぱすするには、うしろにかたむけます。
 
-## {Step 1}
+## {すてっぷ 1}
 
-Put in code to ``||game:start a countdown||`` of 30 seconds.
+30びょうの ``||game:start a countdown||`` をするこーどをいれよう。
 
 ```blocks
 game.startCountdown(30000)
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Create a new array of words to guess and name it ``||arrays:wordList||``. You will find **Arrays** under **Advanced**.
+あてるたんごのあたらしいはいれつをつくって、なまえを ``||arrays:wordList||`` にしよう。**はいれつ** は **こうどなきのう** のしたにあります。
 
 ```blocks
 let wordList: string[] = []
@@ -23,20 +23,20 @@ wordList = ["PUPPY", "CLOCK", "NIGHT"]
 game.startCountdown(30000)
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Add an event to run code when the @boardname@ ``||input:logo||`` is pointing ``||input:up||``.
-This is the gesture to get a new word.
+@boardname@ の ``||input:logo||`` が ``||input:up||`` をむいているときにこーどをじっこうするいべんとをついかしよう。
+これはあたらしいたんごをだすためのじぇすちゃーです。
 
 ```blocks
 input.onGesture(Gesture.LogoUp, function () {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-The items in ``||arrays:wordList||`` are numbered ``0`` to ``length - 1``.
-Add code to pick a ``||math:random||`` ``||variables:index||``.
+``||arrays:wordList||`` のこうもくには ``0`` から ``length - 1`` のばんごうがついています。
+``||math:random||`` な ``||variables:index||`` をえらぶこーどをついかしよう。
 
 ```blocks
 let wordList: string[] = []
@@ -47,9 +47,9 @@ input.onGesture(Gesture.LogoUp, function () {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Add code to ``||basic:show||`` the value of the item stored at ``||variables:index||`` in  ``||arrays:wordList||``.
+``||arrays:wordList||`` のなかの ``||variables:index||`` のばしょにはいっているこうもくのあたいを ``||basic:show||`` するこーどをついかしよう。
 
 ```blocks
 let wordList: string[] = []
@@ -61,19 +61,19 @@ input.onGesture(Gesture.LogoUp, function () {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-Use an event to run code when the @boardname@ ``||input:screen||`` is pointing ``||input:down||``.
-This is the gesture for a correct guess.
+@boardname@ の ``||input:screen||`` が ``||input:down||`` をむいているときにこーどをじっこうするいべんとをつかおう。
+これはただしいあてのためのじぇすちゃーです。
 
 ```blocks
 input.onGesture(Gesture.ScreenDown, function () {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-Put in code to add points to the ``||game:score||``.
+``||game:score||`` にてんすうをくわえるこーどをいれよう。
 
 ```blocks
 input.onGesture(Gesture.ScreenDown, function () {
@@ -82,19 +82,19 @@ input.onGesture(Gesture.ScreenDown, function () {
 })
 ```
 
-## {Step 8}
+## {すてっぷ 8}
 
-Add another event to run code when the @boardname@ ``||input:screen||`` is pointing ``||input:up||``.
-This is the gesture for a pass.
+@boardname@ の ``||input:screen||`` が ``||input:up||`` をむいているときにこーどをじっこうする、もう1つのいべんとをついかしよう。
+これはぱすのためのじぇすちゃーです。
 
 ```blocks
 input.onGesture(Gesture.ScreenUp, function () {
 })
 ```
 
-## {Step 9}
+## {すてっぷ 9}
 
-For the pass gesture, add code to remove a ``||game:life||`` from the player.
+ぱすのじぇすちゃーでは、ぷれいやーから ``||game:life||`` を1つとりのぞくこーどをついかしよう。
 
 ```blocks
 input.onGesture(Gesture.ScreenUp, function () {

@@ -4,7 +4,7 @@
 
 きょうはどれくらいあい 😍 をだしているかな？ micro:bitで 💓 らぶめーたー 💓 のきかいをつくろう！
 
-![Love meter banner message](/static/mb/projects/love-meter/love-meter.gif)
+![らぶめーたーの ばなーめっせーじ](/static/mb/projects/love-meter/love-meter.gif)
 
 ## {すてっぷ 1}
 

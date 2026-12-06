@@ -1,16 +1,16 @@
-# 7 seconds game
+# 7びょう
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-The goal of this game is press a button after **exactly** 7 seconds!
+**ちょうど** 7びょうたったらぼたんをおすのがこのげーむのもくひょうです！
 
-![A micro:bit looking at a 7 second stopwatch](/static/mb/projects/7-seconds.png)
+![7びょうの すとっぷうぉっちを みる micro:bit](/static/mb/projects/7-seconds.png)
 
-This game is inspired from the [flipping panckakes game](https://www.elecfreaks.com/blog/post/flipping-pancakes-microbit-game.html).
+このげーむは [ぱんけーきをひっくりかえすげーむ](https://www.elecfreaks.com/blog/post/flipping-pancakes-microbit-game.html) からはっそうをえています。
 
-## {Step 1}
+## {すてっぷ 1}
 
-The player starts the timer by pressing button **A**. We'll run the code run code when ``||input:button A is pressed||``.
+ぷれいやーはぼたん **A** をおしてたいまーをはじめます。``||input:button A is pressed||`` のときにこーどをじっこうします。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -18,10 +18,10 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-We need to remember the time when the button was pressed so that we can compute the elapsed time later on.
-Add code to store the ``||input:running time||`` in a ``||variables:start||`` variable.
+ぼたんがおされたじかんをおぼえておくひつようがあります。そうすればあとでけいかじかんをけいさんできます。
+``||input:running time||`` を ``||variables:start||`` へんすうにいれるこーどをついかしよう。
 
 ```blocks
 let start = 0
@@ -31,9 +31,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Show something on the screen so that the user knows that the timer has started...
+たいまーがはじまったことがわかるように、がめんになにかひょうじしよう...
 
 ```blocks
 let start = 0
@@ -44,9 +44,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-The player stops the timer by pressing button **B**. Add the code to run code when ``||input:button B is pressed||``.
+ぷれいやーはぼたん **B** をおしてたいまーをとめます。``||input:button B is pressed||`` のときにこーどをじっこうするこーどをついかしよう。
 
 ```blocks
 input.onButtonPressed(Button.B, function () {
@@ -54,9 +54,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Compute the elapsed time as ``||input:running time||`` ``||math:minus||`` ``||variables:start||`` and store it into a new variable ``||variables:elapsed||``.
+けいかじかんを ``||input:running time||`` ``||math:minus||`` ``||variables:start||`` としてけいさんして、あたらしいへんすう ``||variables:elapsed||`` にいれよう。
 
 ```blocks
 let start = 0
@@ -67,9 +67,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-Compute the ``||variables:score||`` of the game as the ``||math:absolute value||`` of the ``||math:difference||`` of ``||variables:elapsed||`` time from 7 seconds, which is 7000 milliseconds.
+げーむの ``||variables:score||`` を、7びょう（7000みりびょう）から ``||variables:elapsed||`` じかんの ``||math:difference||`` の ``||math:absolute value||`` としてけいさんしよう。
 
 ```blocks
 let start = 0
@@ -82,9 +82,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-Display the score on the screen and your game is ready!
+てんすうをがめんにひょうじしたら、げーむのかんせいだよ！
 
 ```blocks
 let start = 0

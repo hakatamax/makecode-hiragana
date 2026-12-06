@@ -2,7 +2,7 @@
 
 ## {はじめに @unplugged}
 
-![Two @boardname@ connected via radio](/static/mb/projects/a9-radio.png)
+![むせんで つながった 2つの @boardname@](/static/mb/projects/a9-radio.png)
 
 micro:bitの 📻 むせんをつかって、micro:bitどうしで 💬 めっせーじをおくったりうけとったりしよう！
 

@@ -1,29 +1,29 @@
-# Snap the Dot
+# どっときゃっち
 
-## Introduction @unplugged
+## はじめに @unplugged
 
-Snap the dot is a game of skill where the player has to press **A** exactly when the dot reaches the center of the screen.
+どっときゃっちはぎのうのげーむで、ぷれいやーはどっとががめんのちゅうおうについたちょうどそのときに **A** をおさなければなりません。
 
-This tutorial shows how to use the game engine.
+このちゅーとりあるでは、げーむえんじんのつかいかたをしめします。
 
-## Make a sprite variable
+## すぷらいと へんすうを つくる
 
-Create a new variable called `sprite`. Drag a ``||variables:set sprite to||`` into the ``||basic:on start||`` on the workspace. 
+あたらしいへんすう `sprite` をつくろう。``||variables:set sprite to||`` をわーくすぺーすの ``||basic:on start||`` のなかにどらっぐしよう。 
 
 ```blocks
 let sprite = 0
 ```
-## Create a sprite
+## すぷらいとを つくる
 
-Pull out a ``||game:create sprite||`` block and put it in ``||variables:set sprite to||`` replacing the `0`. A sprite is a single pixel that can move on the screen. It has an ``x`` and ``y`` position along with a direction of motion.
+``||game:create sprite||`` ぶろっくをひきだして、`0` のかわりに ``||variables:set sprite to||`` のなかにいれよう。すぷらいとはがめんのうえをうごける1つのぴくせるです。うごきのほうこうといっしょに ``x`` と ``y`` のいちをもっています。
 
 ```blocks
 let sprite = game.createSprite(2, 2)
 ```
 
-## Move the dot
+## どっとを うごかす
 
-The sprite starts in the center facing right. Put a ``||game:move||`` block into the ``||basic:forever||`` to make it move. Notice how it moves to the right but does not bounce back.
+すぷらいとはちゅうおうからはじめてみぎをむいています。``||basic:forever||`` のなかに ``||game:move||`` ぶろっくをいれてうごかそう。みぎにうごくけれどはねかえらないことにきづくよね。
 
 ```blocks
 let sprite = game.createSprite(2, 2)
@@ -32,9 +32,9 @@ basic.forever(function () {
 })
 ```
 
-## Bounce
+## はねかえる
 
-Grab a ``||game:if on edge, bounce||`` block to make the sprite bounce on the side of the screen. Also, add a ``||basic:pause||`` block to slow down the sprite.
+``||game:if on edge, bounce||`` ぶろっくをとって、すぷらいとががめんのはじではねかえるようにしよう。また、``||basic:pause||`` ぶろっくをついかして、すぷらいとをおそくしよう。
 
 ```blocks
 let sprite = game.createSprite(2, 2)
@@ -45,15 +45,15 @@ basic.forever(function () {
 })
 ```
 
-## Test and download
+## てすとして だうんろーど
 
-Use the simulator to find the best speed. If you have a @boardname@, press ``|Download|`` to try it out on the device.
+しみゅれーたをつかっていちばんよいはやさをみつけよう。@boardname@ をもっていたら、``|Download|`` をおしてきかいでためそう。
 
-## Button handling
+## ぼたんの あつかい
 
-When **A** is pressed, we test if the sprite is in the center or not.
+**A** がおされたとき、すぷらいとがちゅうおうにあるかどうかをてすとします。
 
-Use a ``||input:on button pressed||`` block to handle the **A** button. Put in a ``||logic:if||`` block and test if ``||game:x||`` is equal to `2`.
+``||input:on button pressed||`` ぶろっくをつかって **A** ぼたんをあつかおう。``||logic:if||`` ぶろっくをいれて、``||game:x||`` が `2` とひとしいかてすとしよう。
 
 ```blocks
 let sprite = game.createSprite(2, 2)
@@ -69,9 +69,9 @@ basic.forever(function () {
 })
 ```
 
-## Score and game over
+## てんすうと げーむおーばー
 
-Finally, pull out an ``||game:add score||`` and a ``||game:game over||`` block to handle both success (sprite in the center) and failure (sprite not in the center).
+さいごに、``||game:add score||`` と ``||game:game over||`` ぶろっくをひきだして、せいこう（すぷらいとがちゅうおうにある）としっぱい（すぷらいとがちゅうおうにない）のりょうほうにたいおうしよう。
 
 ```blocks
 let sprite = game.createSprite(2, 2)
@@ -89,6 +89,6 @@ basic.forever(function () {
 })
 ```
 
-## Test and download
+## てすとして だうんろーど
 
-Your game is ready! If you have a @boardname@, press ``|Download|`` to try it out on the device.
+げーむのかんせいだよ！ @boardname@ をもっていたら、``|Download|`` をおしてきかいでためそう。

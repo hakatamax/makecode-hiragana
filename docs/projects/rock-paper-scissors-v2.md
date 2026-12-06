@@ -1,14 +1,14 @@
-# Rock Paper Scissors V2
+# じゃんけん V2
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-![Cartoon of the Rock Paper Scissors game](/static/mb/projects/a4-motion-v2.png)
+![じゃんけんげーむの いらすと](/static/mb/projects/a4-motion-v2.png)
 
-Build a "Rock Paper Scissors" game with ADDED BONUS SOUNDS using the **micro:bit V2** buzzer!
+**micro:bit V2** のぶざーをつかって、おとのぼーなすがついかされた「Rock Paper Scissors」げーむをつくろう！
 
-## {Step 1 @fullscreen}
+## {すてっぷ 1 @fullscreen}
 
-Use the ``||input:on shake||`` block in the Workspace to run code when you shake the @boardname@.
+わーくすぺーすの ``||input:on shake||`` ぶろっくをつかって、@boardname@ をふったときにこーどをじっこうしよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {
@@ -16,15 +16,15 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 2 @fullscreen}
+## {すてっぷ 2 @fullscreen}
 
-Make a new variable called ``hand`` and place the ``||variables:set hand to||`` block in the shake event.
+``hand`` というあたらしいへんすうをつくって、``||variables:set hand to||`` ぶろっくをふるいべんとのなかにおこう。
 
-![A animation that shows how to create a variable](/static/mb/projects/rock-paper-scissors/newvar.gif)
+![へんすうの つくりかたを しめす あにめーしょん](/static/mb/projects/rock-paper-scissors/newvar.gif)
 
-## {Step 3 @fullscreen}
+## {すてっぷ 3 @fullscreen}
 
-Add a ``||math:pick random||`` block to pick a random number from `1` to `3` and store it in the variable named ``hand``.
+``||math:pick random||`` ぶろっくをついかして、`1` から `3` のらんだむなすうじをえらんで、``hand`` というなまえのへんすうにいれよう。
 
 ```blocks
 let hand = 0;
@@ -33,13 +33,13 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-In a later step, each of the possible numbers (`1`, `2`, or `3`) is matched to its own picture. The picture is shown on the LEDs when its matching number is picked.
+のちのすてっぷでは、かのうなすうじ（`1`、`2`、`3`）のそれぞれがどくじのえとたいおうします。たいおうするすうじがえらばれたときに、そのえがLEDにひょうじされます。
 
-## {Step 4 @fullscreen}
+## {すてっぷ 4 @fullscreen}
 
-Place an ``||logic:if||`` block under the ``||math:pick random||`` and check whether ``hand`` is equal to ``1``. Add a ``||basic:show leds||`` block that shows a picture of a piece of paper. The number `1` is the value for paper.
+``||math:pick random||`` のしたに ``||logic:if||`` ぶろっくをおいて、``hand`` が ``1`` とひとしいかちぇっくしよう。かみのえをひょうじする ``||basic:show leds||`` ぶろっくをついかしよう。すうじの `1` はかみのあたいです。
 
-![How to drag an if statement](/static/mb/projects/rock-paper-scissors/if.gif)
+![if ぶんの どらっぐの しかた](/static/mb/projects/rock-paper-scissors/if.gif)
 
 ```blocks
 let hand = 0;
@@ -57,9 +57,9 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 5 @fullscreen}
+## {すてっぷ 5 @fullscreen}
 
-Place a ``||music:play sound||`` block under ``||basic:show leds||`` and edit it to make it sound like paper.
+``||basic:show leds||`` ぶろっくのしたに ``||music:play sound||`` ぶろっくをおいて、かみのようなおとになるようへんしゅうしよう。
 
 ```blocks
 let hand = 0;
@@ -78,18 +78,18 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 6 @fullscreen}
+## {すてっぷ 6 @fullscreen}
 
-Click on the **SHAKE** button in the simulator. If you try enough times, you should see a picture of paper on the screen.
+しみゅれーたの **SHAKE** ぼたんをくりっくしよう。なんかいかためすと、がめんにかみのえがみえるはずだよ。
 
-![Shaking a @boardname@ simulator](/static/mb/projects/rock-paper-scissors/rpsshake.gif)
+![@boardname@ しみゅれーたを ゆらす ところ](/static/mb/projects/rock-paper-scissors/rpsshake.gif)
 
 
-## {Step 7 @fullscreen}
+## {すてっぷ 7 @fullscreen}
 
-Click the **(+)** button to add an ``||logic:else||`` section.
+**(+)** ぼたんをくりっくして ``||logic:else||`` ふしをついかしよう。
 
-![Adding an else clause](/static/mb/projects/rock-paper-scissors/ifelse.gif)
+![else くを たす ところ](/static/mb/projects/rock-paper-scissors/ifelse.gif)
 
 ```blocks
 let hand = 0;
@@ -110,9 +110,9 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 8 @fullscreen}
+## {すてっぷ 8 @fullscreen}
 
-Add both a ``||basic:show leds||`` block and a ``||music:play sound||`` block inside the ``||logic:else||``. Make a picture for **scissors** using LEDs and create a scissors sound.
+``||logic:else||`` のなかに、``||basic:show leds||`` ぶろっくと ``||music:play sound||`` ぶろっくのりょうほうをいれよう。LEDをつかって **はさみ** のえをつくり、はさみのおとをつくろう。
 
 ```blocks
 let hand = 0;
@@ -140,15 +140,15 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 9 @fullscreen}
+## {すてっぷ 9 @fullscreen}
 
-Click the **(+)** button again to add an ``||logic:else if||`` section. Now, add a conditional block for ``||logic:hand = 2||`` to the empty slot in the ``||logic:else if||``. Since ``hand`` can only be `1`, `2`, or `3`, your code is now covering all possible cases!
+**(＋)** ぼたんをもういちどくりっくして ``||logic:else if||`` ふしをついかしよう。こんどは、``||logic:else if||`` のあいたばしょに ``||logic:hand = 2||`` のじょうけんぶろっくをついかしよう。``hand`` は `1`、`2`、`3` のどれかだけなので、これですべてのばあいをかばーできたよ！
 
-![Adding an else if clause](/static/mb/projects/rock-paper-scissors/ifelseif.gif)
+![else if くを たす ところ](/static/mb/projects/rock-paper-scissors/ifelseif.gif)
 
-## {Step 10 @fullscreen}
+## {すてっぷ 10 @fullscreen}
 
-Get one more ``||basic:show leds||`` block and ``||music:play sound||`` block and put them inside the ``||logic:else if||``. Make a picture of a rock in the LEDs and create a rock-like sound.
+もう1つ ``||basic:show leds||`` ぶろっくと ``||music:play sound||`` ぶろっくをとって、``||logic:else if||`` のなかにいれよう。LEDでいわのえをつくり、いわのようなおとをつくろう。
 
 ```blocks
 let hand = 0
@@ -185,20 +185,20 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 11 @fullscreen}
+## {すてっぷ 11 @fullscreen}
 
-Click on the **SHAKE** button in the simulator and check to see that each image is showing up.
+しみゅれーたの **SHAKE** ぼたんをくりっくして、それぞれのえがひょうじされているかたしかめよう。
 
-![Shaking a @boardname@ simulator](/static/mb/projects/rock-paper-scissors/rpssim3.gif)
+![@boardname@ しみゅれーたを ゆらす ところ](/static/mb/projects/rock-paper-scissors/rpssim3.gif)
 
-## {Step 12 @fullscreen}
+## {すてっぷ 12 @fullscreen}
 
-If you have a @boardname@ V2, click on ``|Download|`` and follow the instructions to get the code
-onto your @boardname@. 
+@boardname@ V2をもっていたら、``|Download|`` をくりっくして、あんないにしたがってこーどを
+@boardname@ にいれよう。 
 
-Your game is ready! Gather your friends and play Rock Paper Scissors!
+げーむのかんせいだよ！ ともだちをあつめて Rock Paper Scissors をあそぼう！
 
-![A @boardname@ in a hand](/static/mb/projects/rock-paper-scissors/hand.jpg)
+![@boardname@を てに もっている ところ](/static/mb/projects/rock-paper-scissors/hand.jpg)
 
 ```template
 input.onGesture(Gesture.Shake, function() {})

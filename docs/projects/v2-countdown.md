@@ -7,7 +7,7 @@
 
 おとのでるあたらしい @boardname@ をつかって、おんがくのかうんとだうんをつくろう！
 
-![Countdown banner message](/static/mb/projects/countdown.png)
+![かうんとだうんの ばなーめっせーじ](/static/mb/projects/countdown.png)
 
 ## {るーぷの じゅんび}
 

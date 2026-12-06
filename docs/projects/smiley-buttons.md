@@ -4,7 +4,7 @@
 
 @boardname@ のぼたんをぷろぐらむして、うれしいかお 😀 とかなしいかお 🙁 をだそう
 
-![Pressing the A and B buttons](/static/mb/projects/smiley-buttons/sim.gif)
+![Aと Bの ぼたんを おす ところ](/static/mb/projects/smiley-buttons/sim.gif)
 
 ## {すてっぷ 1}
 

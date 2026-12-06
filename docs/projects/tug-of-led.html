@@ -1694,32 +1694,32 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Tug-Of-LED</h1><h2>Introduction</h2><p>The <code>tug-of-LED</code> is a virtual variation of the popular <strong>tug of war</strong> rope game.
-Instead of a rope, we'll use the LED screen by pulling the LED light through the center row.</p>
-<p><img class="ui image" src="/static/mb/projects/tug-of-led.png" alt="A micro:bit holding a rope" loading="lazy" /></p>
-<h2>Step 1</h2><p>Create a new variable <code>||variables:rope||</code> and put it in the <code>||basic:on start||</code>. This will
-track the progress of the game. The <code>||variables:rope||</code> variable will be used as the <strong>x</strong>
-coordinate of the LED to lit so we set it to <code>2</code> to start.</p>
-<pre><code class="lang-blocks">let rope = 2</code></pre><h2>Step 2</h2><p>In the <code>||basic:forever||</code> loop, put in a <code>||basic:clear screen||</code> and plot an LED at the <code>||variables:rope||</code> position.</p>
+        <h1>LEDつなひき</h1><h2>はじめに</h2><p><code>tug-of-LED</code> は、にんきの <strong>つなひきき</strong> ろーぷげーむのかそうはんです。
+ろーぷのかわりに、ちゅうおうのれつをとうしてLEDのひかりをひくことで、LEDがめんをつかいます。</p>
+<p><img class="ui image" src="/static/mb/projects/tug-of-led.png" alt="ろーぷを もった micro:bit" loading="lazy" /></p>
+<h2>すてっぷ 1</h2><p>あたらしいへんすう <code>||variables:rope||</code> をつくって、<code>||basic:on start||</code> のなかにいれよう。これは
+げーむのすすみぐあいをきろくします。<code>||variables:rope||</code> へんすうは、つけるLEDの <strong>x</strong>
+ざひょうとしてつかうので、さいしょは <code>2</code> にせっていします。</p>
+<pre><code class="lang-blocks">let rope = 2</code></pre><h2>すてっぷ 2</h2><p><code>||basic:forever||</code> るーぷのなかで、<code>||basic:clear screen||</code> をいれて、<code>||variables:rope||</code> のいちにLEDをつけよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 basic.forever(function() {
     basic.clearScreen();
     led.plot(rope, 2);
-})</code></pre><h2>Step 3</h2><p>Add an event on <code>||input:button A pressed||</code> to change the <code>||variables:rope||</code> value by <strong>-0.1</strong>.</p>
+})</code></pre><h2>すてっぷ 3</h2><p><code>||input:button A pressed||</code> のいべんとをついかして、<code>||variables:rope||</code> のあたいを <strong>-0.1</strong> かえよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 input.onButtonPressed(Button.A, function () {
     rope += -0.1
-})</code></pre><h2>Step 4</h2><p>Add an event on <code>||input:button B pressed||</code> to change the <code>||variables:rope||</code> value by <strong>0.1</strong>.</p>
+})</code></pre><h2>すてっぷ 4</h2><p><code>||input:button B pressed||</code> のいべんとをついかして、<code>||variables:rope||</code> のあたいを <strong>0.1</strong> かえよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 input.onButtonPressed(Button.B, function () {
     rope += 0.1
-})</code></pre><h2>Step 5</h2><p>Because a button press pulls the rope by <strong>0.1</strong> in either direction, plot the <code>||math:round||</code> value of <code>||variables:rope||</code> to the nearest LED.</p>
+})</code></pre><h2>すてっぷ 5</h2><p>ぼたんをおすとろーぷがどちらのほうこうにも <strong>0.1</strong> ひかれるので、<code>||variables:rope||</code> の <code>||math:round||</code> のあたいをいちばんちかいLEDにつけよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 basic.forever(function() {
     basic.clearScreen()
     led.plot(Math.round(rope), 2)
-})</code></pre><h2>Step 6</h2><p>Back in the <code>||basic:forever||</code>, add code to test <code>||logic:if||</code> the <code>||variables:rope||</code> is negative
-then <code>||basic:show||</code> <strong>A WINS</strong> on the screen.</p>
+})</code></pre><h2>すてっぷ 6</h2><p><code>||basic:forever||</code> にもどって、<code>||variables:rope||</code> がまいなすかどうかを <code>||logic:if||</code> でてすとするこーどをついかし、
+そのときがめんに <strong>A WINS</strong> を <code>||basic:show||</code> しよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 basic.forever(function() {
     basic.clearScreen();
@@ -1728,8 +1728,8 @@ basic.forever(function() {
     if (rope &lt; 0) {
         basic.showString("A WINS")
     }
-})</code></pre><h2>Step 7</h2><p>Add an <code>||logic:else if||</code> condition to test <code>||logic:if||</code> the <code>||variables:rope||</code> is greater than 4
-then <code>||basic:show||</code> <strong>B WINS</strong> on the screen.</p>
+})</code></pre><h2>すてっぷ 7</h2><p><code>||logic:else if||</code> じょうけんをついかして、<code>||variables:rope||</code> が4よりおおきいかどうかを <code>||logic:if||</code> でてすとし、
+そのときがめんに <strong>B WINS</strong> を <code>||basic:show||</code> しよう。</p>
 <pre><code class="lang-blocks">let rope = 2
 basic.forever(function() {
     basic.clearScreen();
@@ -1740,7 +1740,7 @@ basic.forever(function() {
         // @highlight
         basic.showString("B WINS")
     }
-})</code></pre><h2>Step 8</h2><p>Find a friend and start button smashing!</p>
+})</code></pre><h2>すてっぷ 8</h2><p>ともだちをみつけて、ぼたんをれんだしはじめよう！</p>
 
     </div>
 

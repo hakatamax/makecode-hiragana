@@ -1,25 +1,25 @@
-# Coin Flipper
+# こいんとす
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-Let's create a coin flipping program to simulate a real coin toss. We'll use icon images to represent a ``heads`` or ``tails`` result.
+ほんもののこいんなげをまねる、こいんなげぷろぐらむをつくろう。あいこんのえをつかって ``heads`` か ``tails`` のけっかをあらわします。
 
-![Simulating coin toss](/static/mb/projects/coin-flipper/coin-flipper.gif)
+![こいんなげの まね](/static/mb/projects/coin-flipper/coin-flipper.gif)
 
-## {Step 1}
+## {すてっぷ 1}
 
-Let's start with the ``||input:on button A pressed||`` block on the Workspace. We'll put our coin flipping code in here.
+わーくすぺーすの ``||input:on button A pressed||`` ぶろっくからはじめよう。ここにこいんなげのこーどをいれます。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Grab an ``||logic:if else||`` block and set it inside ``||input:on button A pressed||``. Put a ``||Math:pick random true or false||`` into the ``||logic:if||`` as its condition.
+``||logic:if else||`` ぶろっくをとって、``||input:on button A pressed||`` のなかにいれよう。``||Math:pick random true or false||`` を、そのじょうけんとして ``||logic:if||`` のなかにいれよう。
 
-The ``||Math:pick random true or false||`` returns a random ``true`` or ``false`` value which we use to determine a ``heads`` or ``tails`` result for a coin toss.
+``||Math:pick random true or false||`` はらんだむな ``true`` か ``false`` のあたいをかえし、それをつかってこいんなげの ``heads`` か ``tails`` のけっかをきめます。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
@@ -29,9 +29,9 @@ input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Now, put a ``||basic:show icon||`` block inside both the ``||logic:if||`` and the ``||logic:else||``. Pick images to mean ``heads`` and ``tails``.
+こんどは、``||logic:if||`` と ``||logic:else||`` のりょうほうのなかに ``||basic:show icon||`` ぶろっくをいれよう。``heads`` と ``tails`` をいみするえをえらぼう。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
@@ -43,13 +43,13 @@ input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Press button **A** in the simulator to try the coin toss code.
+しみゅれーたのぼたん **A** をおして、こいんなげのこーどをためそう。
 
-## {Step 5}
+## {すてっぷ 5}
 
-You can animate the coin toss to add the feeling of suspense. Place different ``||basic:show icon||`` blocks before the ``||logic:if||`` to show that the coin is flipping.
+こいんなげをあにめーしょんにして、どきどきかんをくわえることができます。こいんがひっくりかえっていることをしめすために、``||logic:if||`` のまえにちがう ``||basic:show icon||`` ぶろっくをおこう。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
@@ -65,13 +65,13 @@ input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-If you have a @boardname@, connect it to USB and click ``|Download|`` to transfer your code.
+@boardname@ をもっていたら、USBにつないで ``|Download|`` をくりっくしてこーどをおくろう。
 
-## {Step 7}
+## {すてっぷ 7}
 
-Press button **A** for a flip. Test your luck and guess ``heads`` or ``tails`` before the toss is over!
+ぼたん **A** をおしてなげよう。なげがおわるまえに、うんをためして ``heads`` か ``tails`` かあててみよう！
 
 ```template
 input.onButtonPressed(Button.A, function() {})

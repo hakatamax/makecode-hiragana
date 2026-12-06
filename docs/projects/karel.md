@@ -1,59 +1,59 @@
-# Karel the LED
+# LEDのかれる
 
 ## ~avatar avatar
 
-Help Karel make LED art!
+かれるがLEDあーとをつくるのをてつだおう！
 
 ## ~
 
-**Karel the LED** can't turn right, but he can make some great LED art!
+**Karel the LED** はみぎにまがれないけれど、すてきなLEDあーとをつくれるよ！
 
-![](/static/mb/projects/karel/hi.png "Hi")
+![](/static/mb/projects/karel/hi.png "こんにちは")
 
-The goal of this activity is to download the JavaScript code given below onto a @boardname@.
-Then use the program to introduce new students to the @boardname@.
-Students will not do the coding this time. They will be the users who get familiar with the board.
+このかつどうのもくひょうは、したにしめすJavaScriptこーどを @boardname@ にだうんろーどすることです。
+それから、そのぷろぐらむをつかって、あたらしいせいとに @boardname@ をしょうかいします。
+こんかいはせいとはこーどをかきません。ぼーどになれるゆーざーになります。
 
-## How to play
+## あそびかた
 
-* ``A button`` **Turn Left**  
->Does not draw anything just changes the direction Karel (the flashing led) is facing
-* ``B button`` **Move Forward**  
->Moves Karel forward one step and leaves the LED on behind him
-* ``shake`` **Jump**  
->Moves Karel forward one step without leaving the LED on behind him
-* ``A+B button`` **Hide Karel**  
->Shows or hides Karel (the flashing LED), to be used once your artwork is complete
-* ``Reset button`` **Clear the board and restart**  
->Restart the program and clear the board
+* ``A button`` **ひだりをむく**  
+>なにもえがかず、かれる（てんめつするLED）のむきをかえるだけです
+* ``B button`` **まえにすすむ**  
+>かれるを1ほまえにすすめて、うしろのLEDをつけたままにします
+* ``shake`` **じゃんぷ**  
+>うしろのLEDをつけずに、かれるを1ほまえにすすめます
+* ``A+B button`` **かれるをかくす**  
+>さくひんがかんせいしたときにつかうもので、かれる（てんめつするLED）をみせたりかくしたりします
+* ``Reset button`` **ぼーどをけしてさいしょから**  
+>ぷろぐらむをさいしょからやりなおして、ぼーどをけします
 
-**Note:** There is no way to erase, except by restarting.
+**ちゅうい：** さいしょからやりなおすいがいに、けすほうほうはありません。
 
-## Try drawing some patterns
+## もようを かいてみよう
 
-See if you can make each pattern below using **A**, **B**, and **shake**. Once you have completed a challenge press **A** and **B** at the same time to hide Karel.
-For patterns that you design, decide which LEDs you want to turn on and then make that design with Karel.
+**A**、**B**、**shake** をつかって、したのもようのそれぞれがつくれるかみてみよう。ちゃれんじがかんせいしたら、**A** と **B** をどうじにおしてかれるをかくそう。
+じぶんでかんがえるもようについては、どのLEDをつけたいかきめてから、そのでざいんをかれるでつくろう。
 
-### Spiral
-![](/static/mb/projects/karel/spiral.png "Spiral")
+### うずまき
+![](/static/mb/projects/karel/spiral.png "うずまき")
 
-### Right turn
-![](/static/mb/projects/karel/right-turn.png "Right turn")
+### みぎまがり
+![](/static/mb/projects/karel/right-turn.png "みぎまがり")
 
-### Eyes
-![](/static/mb/projects/karel/eyes.png "Eyes")
+### め
+![](/static/mb/projects/karel/eyes.png "め")
 
-### Smile
+### すまいる
 
-![](/static/mb/projects/karel/smile.png "Smile")
+![](/static/mb/projects/karel/smile.png "すまいる")
 
-### Check
+### ちぇっく
 
-![](/static/mb/projects/karel/check.png "Check")
+![](/static/mb/projects/karel/check.png "ちぇっく")
 
-### First letter of your name
+### なまえの さいしょの もじ
 
-Figure out how to make the first letter of your name with the LEDs.  
+LEDでじぶんのなまえのさいしょのもじをつくるほうほうをかんがえよう。  
 
 ```sim
 basic.forever(function () {
@@ -70,9 +70,9 @@ basic.forever(function () {
 })
 ```
 
-### Your design!
+### じぶんの でざいん！
 
-Make something fun!
+たのしいものをつくろう！
 
 ```sim
 basic.forever(function () {
@@ -89,13 +89,13 @@ basic.forever(function () {
 })
 ```
 
-Thanks for playing with Karel the LED!
+LEDのかれるとあそんでくれてありがとう！
 
-## Coding Karel the LED
+## LEDのかれるを こーどする
 
-Copy this code into the JavaScript editor and then download it to the board.
+このこーどをJavaScriptえでぃたにこぴーして、それからぼーどにだうんろーどしよう。
 
-**Note:** For this project you need to manually copy the code and insert it into the JavaScript view of the editor.
+**ちゅうい：** このぷろじぇくとでは、こーどをてでこぴーして、えでぃたのJavaScriptがめんにいれるひつようがあります。
 
 ```typescript
 class Board {
@@ -210,8 +210,8 @@ basic.forever(function () {
 })
 ```
 
-## About the authors
+## つくったひとについて
 
-This project\*\* was contributed by Dr. David Fisher a professor at [Rose-Hulman Institute of Technology](https://www.rose-hulman.edu/academics/faculty/fisher-david-fisherds.html). Dr. Fisher loves educational robotics and runs various outreach programming activities, including a summer camp, called [Connecting with Code](https://connectingwithcode.org), which gives a @boardname@ to each participant.
+このぷろじぇくと** は、[Rose-Hulman Institute of Technology](https://www.rose-hulman.edu/academics/faculty/fisher-david-fisherds.html) のきょうじゅである Dr. David Fisher がきぞうしました。Dr. Fisher はきょういくようろぼっとをいとし、[Connecting with Code](https://connectingwithcode.org) とよばれるなつのきゃんぷなど、さまざまなふきゅうぷろぐらむかつどうをいっており、さんかしゃぜんいんに @boardname@ をわたしています。
 
-\*\* Upgraded to **v1** by the MakeCode team.
+**v1** へのあっぷぐれーどは MakeCode ちーむによるものです。

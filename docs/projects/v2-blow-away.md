@@ -6,7 +6,7 @@
 
 このちゅーとりあるでは、へいぶんをふきとばすほうほうをまなぼう 🌬️
 
-![Blow away banner message](/static/mb/projects/blow-away.png)
+![ふきとばせの ばなーめっせーじ](/static/mb/projects/blow-away.png)
 
 ## {おばけの じゅんび}
 

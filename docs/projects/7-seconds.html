@@ -1694,34 +1694,34 @@
 					</button>
 					
     <div class="ui text">
-        <h1>7 seconds game</h1><h2>Introduction</h2><p>The goal of this game is press a button after <strong>exactly</strong> 7 seconds!</p>
-<p><img class="ui image" src="/static/mb/projects/7-seconds.png" alt="A micro:bit looking at a 7 second stopwatch" loading="lazy" /></p>
-<p>This game is inspired from the <a target="_blank" href="https://www.elecfreaks.com/blog/post/flipping-pancakes-microbit-game.html">flipping panckakes game</a>.</p>
-<h2>Step 1</h2><p>The player starts the timer by pressing button <strong>A</strong>. We'll run the code run code when <code>||input:button A is pressed||</code>.</p>
+        <h1>7びょう</h1><h2>はじめに</h2><p><strong>ちょうど</strong> 7びょうたったらぼたんをおすのがこのげーむのもくひょうです！</p>
+<p><img class="ui image" src="/static/mb/projects/7-seconds.png" alt="7びょうの すとっぷうぉっちを みる micro:bit" loading="lazy" /></p>
+<p>このげーむは <a target="_blank" href="https://www.elecfreaks.com/blog/post/flipping-pancakes-microbit-game.html">ぱんけーきをひっくりかえすげーむ</a> からはっそうをえています。</p>
+<h2>すてっぷ 1</h2><p>ぷれいやーはぼたん <strong>A</strong> をおしてたいまーをはじめます。<code>||input:button A is pressed||</code> のときにこーどをじっこうします。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
 	
-})</code></pre><h2>Step 2</h2><p>We need to remember the time when the button was pressed so that we can compute the elapsed time later on.
-Add code to store the <code>||input:running time||</code> in a <code>||variables:start||</code> variable.</p>
+})</code></pre><h2>すてっぷ 2</h2><p>ぼたんがおされたじかんをおぼえておくひつようがあります。そうすればあとでけいかじかんをけいさんできます。
+<code>||input:running time||</code> を <code>||variables:start||</code> へんすうにいれるこーどをついかしよう。</p>
 <pre><code class="lang-blocks">let start = 0
 input.onButtonPressed(Button.A, function () {
     // @highlight
     start = input.runningTime()
-})</code></pre><h2>Step 3</h2><p>Show something on the screen so that the user knows that the timer has started...</p>
+})</code></pre><h2>すてっぷ 3</h2><p>たいまーがはじまったことがわかるように、がめんになにかひょうじしよう...</p>
 <pre><code class="lang-blocks">let start = 0
 input.onButtonPressed(Button.A, function () {
     start = input.runningTime()
     // @highlight
     basic.showIcon(IconNames.Chessboard)
-})</code></pre><h2>Step 4</h2><p>The player stops the timer by pressing button <strong>B</strong>. Add the code to run code when <code>||input:button B is pressed||</code>.</p>
+})</code></pre><h2>すてっぷ 4</h2><p>ぷれいやーはぼたん <strong>B</strong> をおしてたいまーをとめます。<code>||input:button B is pressed||</code> のときにこーどをじっこうするこーどをついかしよう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.B, function () {
 	
-})</code></pre><h2>Step 5</h2><p>Compute the elapsed time as <code>||input:running time||</code> <code>||math:minus||</code> <code>||variables:start||</code> and store it into a new variable <code>||variables:elapsed||</code>.</p>
+})</code></pre><h2>すてっぷ 5</h2><p>けいかじかんを <code>||input:running time||</code> <code>||math:minus||</code> <code>||variables:start||</code> としてけいさんして、あたらしいへんすう <code>||variables:elapsed||</code> にいれよう。</p>
 <pre><code class="lang-blocks">let start = 0
 let elapsed = 0
 input.onButtonPressed(Button.B, function () {
     // @highlight
     elapsed = input.runningTime() - start
-})</code></pre><h2>Step 6</h2><p>Compute the <code>||variables:score||</code> of the game as the <code>||math:absolute value||</code> of the <code>||math:difference||</code> of <code>||variables:elapsed||</code> time from 7 seconds, which is 7000 milliseconds.</p>
+})</code></pre><h2>すてっぷ 6</h2><p>げーむの <code>||variables:score||</code> を、7びょう（7000みりびょう）から <code>||variables:elapsed||</code> じかんの <code>||math:difference||</code> の <code>||math:absolute value||</code> としてけいさんしよう。</p>
 <pre><code class="lang-blocks">let start = 0
 let elapsed = 0
 let score = 0
@@ -1729,7 +1729,7 @@ input.onButtonPressed(Button.B, function () {
     elapsed = input.runningTime() - start
     // @highlight
     score = Math.abs(elapsed - 7000)
-})</code></pre><h2>Step 7</h2><p>Display the score on the screen and your game is ready!</p>
+})</code></pre><h2>すてっぷ 7</h2><p>てんすうをがめんにひょうじしたら、げーむのかんせいだよ！</p>
 <pre><code class="lang-blocks">let start = 0
 let elapsed = 0
 let score = 0

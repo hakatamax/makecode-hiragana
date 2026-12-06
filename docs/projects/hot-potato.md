@@ -1,25 +1,25 @@
-# Hot Potato
+# ほっとぽてと
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-In this game, you will start a timer with a random countdown of a number of seconds. When the timer is off, the game is over and whoever is holding the potato has lost!
-Watch the tutorial on the [MakeCode YouTube channel](https://youtu.be/xLEy1B_gWKY).
+このげーむでは、らんだむなびょうすうのかうんとだうんでたいまーをはじめます。たいまーがきれるとげーむはおわり、ぽてとをもっているにんのまけです！
+ちゅーとりあるは [MakeCode YouTubeちゃんねる](https://youtu.be/xLEy1B_gWKY) でみよう。
 
-## {Step 1}
+## {すてっぷ 1}
 
-Add an event to run code when ``||input:button A is pressed||``.
+``||input:button A is pressed||`` のときにこーどをじっこうするいべんとをついかしよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Make a ``||variables:timer||`` variable and ``||variables:set||`` it to
-a ``||math:random value||`` between ``5`` and ``15``.
+``||variables:timer||`` へんすうをつくって、それを
+``5`` と ``15`` のまの ``||math:random value||`` に ``||variables:set||`` しよう。
 
-The value of ``||variables:timer||`` represents the number of seconds left before someone is caught holding the potato.
+``||variables:timer||`` のあたいは、だれかがぽてとをもったままつかまるまでののこりびょうすうをあらわします。
 
 ```blocks
 let timer = 0
@@ -29,9 +29,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Add code to ``||basic:show||`` that the game started.
+げーむがはじまったことを ``||basic:show||`` するこーどをついかしよう。
 
 ```blocks
 let timer = 0
@@ -42,9 +42,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Put in a loop to repeat code ``||loops:while||``  ``||variables:timer||`` ``||logic:is positive||``. When `timer` is negative, the game is over.
+こーどをくりかえするーぷ ``||loops:while||``  ``||variables:timer||`` ``||logic:is positive||`` をいれよう。`timer` がまいなすになると、げーむはおわります。
 
 
 ```blocks
@@ -58,9 +58,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Inside the ``||loops:while||`` loop, add code to ``||variables:decrease||`` the timer for every ``||basic:pause||`` of one second.
+``||loops:while||`` るーぷのなかで、1びょうの ``||basic:pause||`` ごとにたいまーを ``||variables:decrease||`` するこーどをついかしよう。
 
 ```blocks
 let timer = 0
@@ -76,9 +76,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-**After** the ``||loops:while||`` loop is done, add code to ``||basic:show||`` that the game is over.
+``||loops:while||`` るーぷが **おわったのち** に、げーむがおわったことを ``||basic:show||`` するこーどをついかしよう。
 
 ```blocks
 let timer = 0
@@ -94,9 +94,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-`|Download|` your code to your @boardname@, tape it to a potato and play the game with your friends!
+`|Download|` でこーどを @boardname@ におくって、ぽてとにはりつけて、ともだちとげーむをあそぼう！
 
 ```template
 //

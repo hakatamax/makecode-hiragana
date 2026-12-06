@@ -6,7 +6,7 @@
 
 でもだいじょうぶ、おとのでる @boardname@ をつかえばすかいとおはなしできるよ 👋
 
-![Morse chat banner message](/static/mb/projects/morse-chat.png)
+![もーるすちゃっとの ばなーめっせーじ](/static/mb/projects/morse-chat.png)
 
 ## {じゅんび}
 
