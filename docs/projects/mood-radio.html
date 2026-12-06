@@ -5,7 +5,7 @@
 <head>
 	<meta charset="UTF-8">
 	<title>マイクロビット ひらがなエディタ</title>
-	<meta name="Description" content="A mini mood messaging app using radio" />
+	<meta name="Description" content="むせんを つかった みに きぶんめっせーじ あぷり" />
 
 	<!-- ifdef incontexttranslations endif -->
 	
@@ -21,13 +21,13 @@
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:site" content="@msmakecode" />
 <meta name="twitter:title" content="マイクロビット ひらがなエディタ" />
-<meta name="twitter:description" content="A mini mood messaging app using radio" />
+<meta name="twitter:description" content="むせんを つかった みに きぶんめっせーじ あぷり" />
 <meta name="twitter:image" content="/static/mb/projects/mood-radio.png" />
 
 <meta property="og:title" content="マイクロビット ひらがなエディタ" />
 <meta property="og:site_name" content="Microsoft MakeCode" />
 <meta property="og:type" content="website" />
-<meta property="og:description" content="A mini mood messaging app using radio" />
+<meta property="og:description" content="むせんを つかった みに きぶんめっせーじ あぷり" />
 <meta property="fb:app_id" content="" />
 <meta property="og:image" content="/static/mb/projects/mood-radio.png" />
 
@@ -1694,28 +1694,28 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Mood Radio</h1><!-- desc --><p><img class="ui image" src="/static/mb/projects/mood-radio.png" alt="micro:bit sending moods around" loading="lazy" /></p>
-<p>This project uses the <a href="/makecode-hiragana/docs/reference/radio.html">radio</a> to share your mood with other micro:bits.
-When you press <code>A</code>, your friends will see a <strong>smiley</strong> face. When you press <code>B</code>, they will see a <strong>frowny</strong> face.</p>
-<h2>Sending a smiley</h2><p>The micro:bit can't understand mood but it is pretty good with numbers. In fact, it can send numbers
-between micro:bits using the radio antenna, just like a phone can send text messages.</p>
-<p>Let's add blocks that send a number when button <code>A</code> is pressed. We assume that <code>0</code> is the "mood code" to send for <strong>smiley</strong>.</p>
+        <h1>きぶんらじお</h1><!-- desc --><p><img class="ui image" src="/static/mb/projects/mood-radio.png" alt="micro:bitが きぶんを おくりあっている ところ" loading="lazy" /></p>
+<p>この ぷろじぇくとは、<a href="/makecode-hiragana/docs/reference/radio.html">むせん</a> を つかって、じぶんの きぶんを ほかの micro:bit と わかちあう。
+<code>A</code> を おすと、ともだちには <strong>えがお</strong> の かおが みえる。<code>B</code> を おすと、<strong>こまったかお</strong> の かおが みえる。</p>
+<h2>えがおを おくる</h2><p>micro:bit は きぶんは わからないが、すうじは とても とくいだ。じっさい、でんわが てきすと めっせーじを おくるように、
+むせん あんてなを つかって micro:bit の かんで すうじを おくることが できる。</p>
+<p>ぼたん <code>A</code> が おされた ときに すうじを おくる ぶろっくを ついかしよう。<code>0</code> は <strong>えがお</strong> を おくるための 「きぶんこーど」だと かていする。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 input.onButtonPressed(Button.A, function () {
     radio.sendNumber(0)
     basic.showIcon(IconNames.Happy)
-})</code></pre><h2>Receiving a smiley</h2><p>We add a <code>||radio:on received number||</code> block that will run code whenever a new "mood" message comes in.
-The <code>receivedNumber</code> variable contains the numeric value that was sent. Since we've decided that
-<code>0</code> is <strong>smiley</strong>, we add a conditional <code>||logic:if then||</code> statement to show this icon.</p>
+})</code></pre><h2>えがおを うけとる</h2><p>あたらしい 「きぶん」めっせーじが きた ときに いつでも こーどを じっこうする、<code>||radio:on received number||</code> ぶろっくを ついかする。
+<code>receivedNumber</code> へんすうには、おくられた すうちが はいっている。<code>0</code> は
+<strong>えがお</strong> だと きめたので、この あいこんを ひょうじするために じょうけんつきの <code>||logic:if then||</code> ぶんを ついかする。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         basic.showIcon(IconNames.Happy)
     }
-})</code></pre><h2>Sending a frowny</h2><p>Adding another mood to our messaging app done in a similar way. We decide that the "mood code" of <code>1</code> means <strong>frowny</strong>. We can add a <code>B</code> button event that sends that code.</p>
+})</code></pre><h2>こまったかおを おくる</h2><p>めっせーじんぐ あぷりに もう 1つ きぶんを ついかするのも、どうようの ほうほうで できる。「きぶんこーど」の <code>1</code> は <strong>こまったかお</strong> を いみすると きめよう。<code>B</code> ぼたんの いべんとを ついかして、その こーどを おくることが できる。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.B, function () {
     radio.sendNumber(1)
     basic.showIcon(IconNames.Sad)
-})</code></pre><p>If the <code>||radio:on received number||</code> event happens, we add in another conditional <code>||logic:if then||</code> statement to handle the <strong>frowny</strong> "mood code".</p>
+})</code></pre><p><code>||radio:on received number||</code> いべんとが はっせいしたら、<strong>こまったかお</strong> の 「きぶんこーど」を しょりするために、もう 1つ じょうけんつきの <code>||logic:if then||</code> ぶんを ついかする。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         basic.showIcon(IconNames.Happy)
@@ -1723,9 +1723,9 @@ The <code>receivedNumber</code> variable contains the numeric value that was sen
     if (receivedNumber == 1) {
         basic.showIcon(IconNames.Sad)
     }
-})</code></pre><p>That's it. Download your code to multiple micro:bits and try it out!</p>
-<h2>Challenges</h2><p>Try adding a new code and use the <code>||input:on shake||</code> event to send it.</p>
-<h2>Complete program</h2><pre><code class="lang-blocks">radio.setGroup(1)
+})</code></pre><p>いじょうだ。ふくすうの micro:bit に こーどを だうんろーどして、ためしてみよう！</p>
+<h2>ちょうせん</h2><p>あたらしい こーどを ついかして、<code>||input:on shake||</code> いべんとを つかって おくってみよう。</p>
+<h2>かんせいした ぷろぐらむ</h2><pre><code class="lang-blocks">radio.setGroup(1)
 input.onButtonPressed(Button.A, function () {
     radio.sendNumber(0)
     basic.showIcon(IconNames.Happy)

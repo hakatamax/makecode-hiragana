@@ -1694,11 +1694,11 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Fireflies</h1>
+        <h1>ほたる</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Turn your micro:bit into fireflies.</p>
+            <p>micro:bit を ほたるに かえよう。</p>
 
         </div>
     </div>
@@ -1710,13 +1710,13 @@
             </div>
         </div>
     </div>
-<h2>How do Fireflies synchronize?</h2><p>Go to <a target="_blank" href="http://ncase.me/fireflies/">http://ncase.me/fireflies/</a> and read about the fireflies synchronization phenomenon.</p>
-<h2>Code the firefly</h2><p>We want to create virtual fireflies using multiple micro:bits (each micro:bit acts as a firefly).
-Let's review some of the key points from the article:</p>
-<h3>"Each firefly has its own individual internal clock..."</h3><p>A clock in this case is like a counter, so we will start by adding a <code>clock</code> variable to our program.</p>
+<h2>ほたるは どうやって どうきするの？</h2><p><a target="_blank" href="http://ncase.me/fireflies/">http://ncase.me/fireflies/</a> に いって、ほたるの どうき げんしょうについて よんでみよう。</p>
+<h2>ほたるを こーどしよう</h2><p>ふくすうの micro:bit を つかって、かそうの ほたるを つくりたい (かく micro:bit が ほたるの やくわりを する)。
+きじの じゅうような ぽいんとを いくつか かくにんしよう:</p>
+<h3>「ほたるは それぞれ じぶんの なかに とけいを もっている…」</h3><p>この ばあいの とけいは かうんたーのような ものだ。だから、まず <code>clock</code> へんすうを ぷろぐらむに ついかすることから はじめよう。</p>
 <pre><code class="lang-block">// the clock ticker
-let clock = 1</code></pre><h3>"...and every time the clock 'strikes twelve', it flashes."</h3><p>We can use a <code>||basic:forever||</code> loop to repeat code that increments the clock.
-When the clock reaches "noon" (let's pick <code>8</code> as noon), we turn on the screen briefly (by using the game score animation)</p>
+let clock = 1</code></pre><h3>「…そして とけいが 『12じ』を うつたびに、ぴかっと ひかる。」</h3><p><code>||basic:forever||</code> るーぷを つかって、とけいを ふやす こーどを くりかえすことが できる。
+とけいが 「しょうご」に たっしたら (しょうごは <code>8</code> としよう)、がめんを みじかく てんとうさせる (げーむの すこあ あにめーしょんを つかって)</p>
 <pre><code class="lang-block">// the clock ticker
 let clock = 0
 basic.forever(function () {
@@ -1734,8 +1734,8 @@ basic.forever(function () {
         // increment the clock
         clock += 1
     }
-})</code></pre><h3>When you see a nearby firefly flash, nudge your clock a little bit forward</h3><p>The micro:bit can send radio messages to a neighbor micro:bit. We can use these messages to simulate the "flashes" of light. </p>
-<p>When a firefly flashes, it also sends a number over radio using <code>||radio:radio send number||</code>:</p>
+})</code></pre><h3>ちかくの ほたるが ひかったら、じぶんの とけいを すこし すすめる</h3><p>micro:bit は、となりの micro:bit に むせん めっせーじを おくることが できる。これらの めっせーじを つかって、ひかりの 「てんめつ」を さいげんできる。 </p>
+<p>ほたるが てんめつすると、<code>||radio:radio send number||</code> を つかって むせんで すうじも おくる:</p>
 <pre><code class="lang-block">// the clock ticker
 let clock = 0
 basic.forever(function () {
@@ -1755,9 +1755,9 @@ basic.forever(function () {
         // increment the clock
         clock += 1
     }
-})</code></pre><p>When a firefly receives a radio packet
-<strong>and</strong> it is not sending packet
-, it increments its clock by one:</p>
+})</code></pre><p>ほたるが むせん ぱけっとを うけとり、
+<strong>かつ</strong> ぱけっとを そうしんしていない とき、
+じぶんの とけいを 1つ すすめる:</p>
 <pre><code class="lang-block">// the clock ticker
 let clock = 0
 radio.onReceivedNumber(function (receivedNumber) {
@@ -1765,7 +1765,7 @@ radio.onReceivedNumber(function (receivedNumber) {
     if (clock &lt; 8) {
         clock += 1
     }
-})</code></pre><h2>Put it all together</h2>
+})</code></pre><h2>ぜんぶ くみあわせよう</h2>
     <div class="ui grid">
         <div class="ten wide column">
             <div class="ui embed mdvid" data-source="youtube" data-id="XzZeB4yYnEw"
@@ -1773,8 +1773,8 @@ radio.onReceivedNumber(function (receivedNumber) {
             </div>
         </div>
     </div>
-<p>Download this program on as many micro:bits as you can find and try it out in the dark!</p>
-<p><strong>Note:</strong> We've added a <code>||radio:radio set group||</code> block to specify which group the firefly will communicate on. </p>
+<p>この ぷろぐらむを、みつけられる だけ たくさんの micro:bit に だうんろーどして、くらい ところで ためしてみよう！</p>
+<p><strong>めも:</strong> ほたるが どの ぐるーぷで つうしんするか していできるよう、<code>||radio:radio set group||</code> ぶろっくを ついかしてある。 </p>
 <pre><code class="lang-blocks">// the clock ticker
 let clock = 0
 radio.onReceivedNumber(function (receivedNumber) {

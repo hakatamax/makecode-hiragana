@@ -1,45 +1,45 @@
-# micro:coin
+# まいくろこいん
 
 ## ~ avatar
 
-Have you heard about BitCoin and all those new Crypto currencies? Well micro:bit has **micro:coin** now!
+BitCoin や あたらしい あんごうつうかの はなしを きいたこと ある？そう、micro:bit には **micro:coin** が あるよ！
 
 ## ~
 
-![micro:coin at CoinBank](/static/mb/projects/micro-coin/coinbank.png)
+![CoinBankの micro:coin](/static/mb/projects/micro-coin/coinbank.png)
 
-## How does a @boardname@ make coins?
+## @boardname@は どうやって こいんを つくるの？
 
 
-Each @boardname@ contains a **blockchain**, a sequence of **blocks** (in this case, chunks of information not blocks of a program), that is public and can't be modified. Each block represents a **coin**. The process of making coins is called _mining_. To mine new coins, the user shakes 
-the @boardname@ and, if they are in luck, their coin is added to the chain as a new block! 
-Once the block is added, it is broadcasted to the other @boardname@ (the block chain is public and can't be modified so it's ok to share it). Other @boardname@s receive the block, validate the transaction and update their block chain as needed.
+かく @boardname@ には **ぶろっくちぇーん** が はいっている。これは **ぶろっく** (このばあいは、ぷろぐらむの ぶろっくではなく じょうほうの かたまり) の つらなりで、こうかいされていて へんこうできない。かく ぶろっくは **こいん** を あらわす。こいんを つくる かていは _まいにんぐ_ と よばれる。あたらしい こいんを まいにんぐするには、ゆーざーは 
+@boardname@ を ふって、うんが よければ、その こいんが あたらしい ぶろっくとして ちぇーんに ついかされる！ 
+ぶろっくが ついかされると、それは ほかの @boardname@ に ほうそうされる (ぶろっくちぇーんは こうかいされていて へんこうできないので、きょうゆうしても だいじょうぶだ)。ほかの @boardname@ は ぶろっくを うけとり、とりひきを かくにんして、ひつように おうじて じぶんの ぶろっくちぇーんを こうしんする。
 
-## Coins, blocks, chains
+## こいん、ぶろっく、ちぇーん
 
-A _blockchain_ is a list of _blocks_ that record transactions of a crypto-currency like BitCoin. A block might contain information like the time it was created (mined) and who mined it. The most important part of the block is it's _hash_. This is a special number made from the information in the last block of the block list combined with the hash number of previous block in the list. The new block contains information for the current transaction and this new hash number. The new block is added to the list of previous blocks. This list is then transmitted to the crypto currency network. It's really hard (like impossible) to tamper or forge a hash which allows the blockchain to be transmitted publicly.
+_ぶろっくちぇーん_ は、BitCoin のような あんごうつうかの とりひきを きろくする _ぶろっく_ の りすとだ。ぶろっくには、それが つくられた (まいにんぐされた) じこくや、だれが まいにんぐしたか などの じょうほうが ふくまれることが ある。ぶろっくの いちばん たいせつな ぶぶんは _はっしゅ_ だ。これは、ぶろっくりすとの さいごの ぶろっくの じょうほうと、その まえの ぶろっくの はっしゅばんごうを くみあわせて つくられる とくべつな すうじだ。あたらしい ぶろっくには、こんかいの とりひきの じょうほうと この あたらしい はっしゅばんごうが いる。あたらしい ぶろっくは まえの ぶろっくの りすとに ついかされる。そして この りすとは あんごうつうかの ねっとわーくに そうしんされる。はっしゅを かいざんしたり ぎぞうしたりするのは とても むずかしく (ほとんど ふかのうで)、その おかげで ぶろっくちぇーんを こうかいして おくることが できる。
 
-## Start mining
+## まいにんぐを はじめよう
 
-Pressing ``A`` shows the number of blocks you added to the chain, that's your score.
-Pressing ``B`` shows you the length of the chain.
+``A`` を おすと、ちぇーんに ついかした ぶろっくの かずが ひょうじされる。それが すこあだ。
+``B`` を おすと、ちぇーんの ながさが ひょうじされる。
 
-Happy mining!
+まいにんぐを たのしんで！
 
 ### ~ hint
 
-#### Secure your coins
+#### こいんを まもろう
 
-Keep your coins safe. Build yourself a [@boardname@ wallet](/projects/wallet) to hold your coins!
+こいんを あんぜんに たもとう。こいんを ほかんする [@boardname@ wallet](/projects/wallet) を じぶんで つくろう！
 
 ### ~
 
-## Code
+## こーど
 
-The code uses blocks from the [radio-blockchain](https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain) extension. Before you edit the code, add this extension:
+こーどは [radio-blockchain](https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain) かくちょうきのうの ぶろっくを つかっている。こーどを へんしゅうする まえに、この かくちょうきのうを ついかしよう:
 
-1. Click on **Advanced**, then **Extensions**
-2. Search for **blockchain** and add **radio-blockchain**
+1. **じょうきゅうしゃむけ** を くりっくし、つぎに **かくちょうきのう** を くりっくする
+2. **blockchain** を けんさくして、**radio-blockchain** を ついかする
 
 ```blocks
 // shaking is mining...
@@ -76,13 +76,13 @@ input.onButtonPressed(Button.B, function () {
 basic.showString("A=COINS B=CHAIN SHAKE=MINE")
 ```
 
-## How does the blockchain code work?
+## ぶろっくちぇーんの こーどは どう うごくの？
 
-The [radio-blockchain](https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain) package uses radio to transmit blocks between @boardname@s. You can see how this package works by reading the JavaScript sources at https://github.com/microsoft/pxt-radio-blockchain. To go right to the blockchain code, see this file:
+[radio-blockchain](https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain) ぱっけーじは、むせんを つかって @boardname@ の かんで ぶろっくを そうしんする。この ぱっけーじが どう うごくかは、https://github.com/microsoft/pxt-radio-blockchain. にある JavaScript そーすを よむと わかる。ぶろっくちぇーんの こーどに すぐ いくには、この ふぁいるを みよう:
 
-[main.ts](https://github.com/Microsoft/pxt-radio-blockchain/blob/master/main.ts) - contains the complete JavaScript source for the blockchain. Have a good read!
+[main.ts](https://github.com/Microsoft/pxt-radio-blockchain/blob/master/main.ts) - ぶろっくちぇーんの かんぜんな JavaScript そーすが ふくまれている。よく よんでみよう！
 
-## References
+## さんこう
 
 * ["A blockchain in 200 lines of code"](https://medium.com/@lhartikk/a-blockchain-in-200-lines-of-code-963cc1cc0e54). _medium.com_.
 * ["Let’s Build the Tiniest Blockchain"](https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b). _medium.com_.

@@ -1694,32 +1694,32 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Red Light Green Light</h1><p>This is the classic "Red Light, Green Light" game where one person is a virtual stoplight and gives commands to the other players to either stop or go.</p>
-<h2>Rules of play</h2><p>The player chosen as the current the stoplight says "Green Light!" and turns away from the other players. The other players move toward the stoplight player, from a distance set at the beginning of the game, and try to touch them. The stoplight player can at any time say "Red light!" and then turn around to face the other players. If the stop light player sees anyone still moving, they call them out and they are finished playing until a new game is started. The stoplight player repeats the red light, green light cycle. If one of the other players happens to touch the stop light player before they can turn around when saying "Red Light!", then the current stoplight player moves to the beginning of the course and the other player becomes the stoplight. The game continues until only the the stoplight player remains.</p>
-<p>In this remake of the game, we will use a micro:bit, its radio, and the accelerometer to enforce these rules!</p>
+        <h1>あかしんごう あおしんごう</h1><p>これは ていばんの 「あかしんごう、あおしんごう」げーむで、1にんが かそうの しんごうきに なり、ほかの ぷれいやーに とまるか すすむかの しじを だす。</p>
+<h2>あそびかたの るーる</h2><p>いまの しんごうきやくに えらばれた ぷれいやーは 「あおしんごう！」と いって、ほかの ぷれいやーから せを むける。ほかの ぷれいやーは、げーむの はじめに きめた きょりから しんごうきやくの ぷれいやーに ちかづき、ふろうとする。しんごうきやくの ぷれいやーは、いつでも 「あかしんごう！」と いって、ほかの ぷれいやーの ほうを ふりむくことが できる。しんごうきやくの ぷれいやーが、まだ うごいている にんを みつけたら、その にんを してきし、その にんは あたらしい げーむが はじまるまで あそべなくなる。しんごうきやくの ぷれいやーは、あかしんごう・あおしんごうの さいくるを くりかえす。ほかの ぷれいやーの だれかが、「あかしんごう！」と いって ふりむく まえに しんごうきやくの ぷれいやーに ふることが できたら、いまの しんごうきやくの ぷれいやーは こーすの はじめに いどうし、その ぷれいやーが しんごうきやくに なる。げーむは、しんごうきやくの ぷれいやーだけが のこるまで つづく。</p>
+<p>この げーむの りめいくでは、micro:bit と その むせん、そして かそくどせんさーをつかって、これらの るーるを まもらせる！</p>
 
     <div class="ui info message">
         <div class="content">
-            <h3>Multi editor</h3><p>This project uses radio to communicate status to other micro:bits. It's helpful to know how a second micro:bit will respond
-when it's sent a radio message. You can code and test two radio programs using the multi-editor feature. Open <strong><a target="_blank" href="https://makecode.com/multi">https://makecode.com/multi</a></strong> to launch 2 side-by-side micro:bit editors.</p>
+            <h3>まるちえでぃたー</h3><p>この ぷろじぇくとは、むせんを つかって ほかの micro:bit に じょうたいを つうしんする。2ばんめの micro:bit が むせん めっせーじを おくられた ときに どう はんのうするか しっていると やくたつ。
+まるちえでぃたー きのうを つかって、2つの むせん ぷろぐらむを こーでぃんぐして てすとできる。<strong><a target="_blank" href="https://makecode.com/multi">https://makecode.com/multi</a></strong> を ひらくと、micro:bit えでぃたーを 2つ なべて きどうできる。</p>
 
         </div>
     </div>
-<h2>Creating the stoplight</h2><p>Let's start with the code running on the stoplight's micro:bit. Don't use this code for the other players!</p>
-<h3>States</h3><p>We define two <em>states</em>, or game conditions, called <code>GREENLIGHT</code> and <code>REDLIGHT</code>. A variable named <code>state</code> will store the current game state. When the stoplight player presses <code>A</code>, the game goes into "green light" mode. When they press <code>B</code>, the state goes into "red light" mode.
-The radio group for all game players is set to <code>1</code>. We will set the same group in the player's code too.</p>
+<h2>しんごうきを つくる</h2><p>しんごうきの micro:bit で うごく こーどから はじめよう。この こーどは ほかの ぷれいやーには つかわないで！</p>
+<h3>じょうたい</h3><p><code>GREENLIGHT</code> と <code>REDLIGHT</code> と よばれる、2つの <em>じょうたい</em>、つまり げーむの じょうたいを ていぎする。<code>state</code> という へんすうが げんざいの げーむの じょうたいを ほぞんする。しんごうきやくの ぷれいやーが <code>A</code> を おすと、げーむは 「あおしんごう」もーどに なる。<code>B</code> を おすと、じょうたいは 「あかしんごう」もーどに なる。
+すべての げーむ ぷれいやーの むせん ぐるーぷは <code>1</code> に せっていされている。ぷれいやーの こーどでも おなじ ぐるーぷを せっていする。</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
 GREENLIGHT = 1
 REDLIGHT = 2
-radio.setGroup(1)</code></pre><h3>Communication</h3><p>A <code>||basic:forever||</code> loop will broadcast the game state so that players continuously receive it.</p>
+radio.setGroup(1)</code></pre><h3>つうしん</h3><p><code>||basic:forever||</code> るーぷが げーむの じょうたいを ほうそうして、ぷれいやーが ずっと うけとり つづけられるようにする。</p>
 <pre><code class="lang-blocks">let state = 0
 basic.forever(function () {
     radio.sendNumber(state)
-})</code></pre><h3>Red light, green light</h3><p>Use the <code>||input:on button pressed||</code> block to run code when button <code>A</code> and <code>B</code> are pressed.
-When <code>A</code> is pressed, the game goes into <code>GREENLIGHT</code> mode. When <code>B</code> is pressed, the game
-goes into <code>REDLIGHT</code> mode. We also use <code>||basic:show icon||</code> to display the current game state.</p>
+})</code></pre><h3>あかしんごう、あおしんごう</h3><p>ぼたん <code>A</code> と <code>B</code> が おされた ときに こーどを じっこうするには、<code>||input:on button pressed||</code> ぶろっくを つかう。
+<code>A</code> が おされると、げーむは <code>GREENLIGHT</code> もーどに なる。<code>B</code> が おされると、じょうたいは
+<code>REDLIGHT</code> もーどに なる。げんざいの げーむの じょうたいを ひょうじするために、<code>||basic:show icon||</code> も つかう。</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
@@ -1730,7 +1730,7 @@ input.onButtonPressed(Button.A, function () {
 input.onButtonPressed(Button.B, function () {
     state = REDLIGHT
     basic.showIcon(IconNames.No)
-})</code></pre><h3>Stoplight code</h3><p>All together the stoplight code looks like this:</p>
+})</code></pre><h3>しんごうきの こーど</h3><p>ぜんぶ あわせると、しんごうきの こーどは こうなる:</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
@@ -1751,28 +1751,28 @@ basic.forever(function () {
 })</code></pre>
     <div class="ui info message">
         <div class="content">
-            <p>Make sure to rename this program to <code>stoplight</code> or something similar so that you don't confuse it with the player program!</p>
+            <p>この ぷろぐらむには <code>stoplight</code> のような なまえを つけて、ぷれいやーの ぷろぐらむと こんどうしないように しよう！</p>
 
         </div>
     </div>
-<h3>Improve the game</h3><ul>
-<li>Use <code>||music:ring tone||</code> to play a sound while the game is in <code>GREENLIGHT</code> mode.</li>
-<li>Attach a servo and move the arm based on the game state.</li>
+<h3>げーむを かいりょうしよう</h3><ul>
+<li>げーむが <code>GREENLIGHT</code> もーどの かん、<code>||music:ring tone||</code> を つかって おとを ならす。</li>
+<li>さーぼを とりつけて、げーむの じょうたいに あわせて うでを うごかす。</li>
 </ul>
-<h2>The players</h2><p>The code for the other players needs to listen for the stoplight's state.</p>
-<h3>States</h3><p>First, we again define the state constants <code>GREENLIGHT</code>, <code>REDLIGHT</code>, and set the radio group to <code>1</code>. 
-We also add a <code>state</code> variable that will store the state of the game.</p>
+<h2>ぷれいやーたち</h2><p>ほかの ぷれいやーの こーどは、しんごうきの じょうたいを ききとる ひつようが ある。</p>
+<h3>じょうたい</h3><p>まず、じょうたいの ていすう <code>GREENLIGHT</code> と <code>REDLIGHT</code> を ふたたび ていぎし、むせん ぐるーぷを <code>1</code> に せっていする。 
+げーむの じょうたいを ほぞんする <code>state</code> へんすうも ついかする。</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
 GREENLIGHT = 1
 REDLIGHT = 2
-radio.setGroup(1)</code></pre><h3>Communication</h3><p>We use the <code>||radio:on received number||</code> block to store the stoplight state into the <code>state</code> variable.</p>
+radio.setGroup(1)</code></pre><h3>つうしん</h3><p><code>||radio:on received number||</code> ぶろっくを つかって、しんごうきの じょうたいを <code>state</code> へんすうに ほぞんする。</p>
 <pre><code class="lang-blocks">let state = 0
 radio.onReceivedNumber(function (receivedNumber) {
     state = receivedNumber
-})</code></pre><h3>Display</h3><p>In a <code>||basic:forever||</code> loop, we display different icons based on the game state. Use a <code>||logic:if||</code> and
-<code>||basic:show icon||</code> blocks to display the game state.</p>
+})</code></pre><h3>ひょうじ</h3><p><code>||basic:forever||</code> るーぷのなかで、げーむの じょうたいに おうじて ことなる あいこんを ひょうじする。<code>||logic:if||</code> と
+<code>||basic:show icon||</code> ぶろっくを つかって げーむの じょうたいを ひょうじしよう。</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
@@ -1782,12 +1782,12 @@ basic.forever(function () {
     } else if (state == REDLIGHT) {
         basic.showIcon(IconNames.No)
     }
-})</code></pre><h3>Movement check</h3><p>If the <code>state</code> is equal to <code>REDLIGHT</code>, we need to check that the player is not moving. 
-This is where the accelerometer comes into play. The accelerometer measures forces applied to the micro:bit.
-If the player moves, it's likely that the accelerometer will detect any small forces applied to the micro:bit.
-At all times, gravity is applied to the micro:bit, so the acceleration strength at rest is always near <code>1000</code> mg.
-If the acceleration strength is far from that value, say <code>1100</code> or <code>900</code>, we can assume that the player is moving. To compute this we use the formula:</p>
-<pre><code>movement = | acc strength - 1000 |</code></pre><p>Now that we know the math for it, we can turn this into code.</p>
+})</code></pre><h3>うごきの ちぇっく</h3><p><code>state</code> が <code>REDLIGHT</code> と ひとしい ばあい、ぷれいやーが うごいていないか かくにんする ひつようが ある。 
+ここで かそくどせんさーの でばんだ。かそくどせんさーは、micro:bit に くわわる ちからを はかる。
+ぷれいやーが うごくと、かそくどせんさーは micro:bit に くわわる ちいさな ちからを けんちする かのうせいが たかい。
+いつでも、じゅうりょくは micro:bit に くわわっているので、せいしときの かそくどの つよさは いつも <code>1000</code> mg の ちかくだ。
+かそくどの つよさが その あたいから おおきく はなれている ばあい、たとえば <code>1100</code> や <code>900</code> の ばあい、ぷれいやーが うごいていると かんがえられる。これを けいさんするには、つぎの しきを つかう:</p>
+<pre><code>movement = | acc strength - 1000 |</code></pre><p>その けいさんほうほうが わかったので、こーどに かえよう。</p>
 <pre><code class="lang-blocks">let REDLIGHT = 0
 let state = 0
 let GREENLIGHT = 0
@@ -1799,7 +1799,7 @@ basic.forever(function () {
             game.gameOver()
         }
     }
-})</code></pre><h3>Player code</h3><p>All together, the code for the players is:</p>
+})</code></pre><h3>ぷれいやーの こーど</h3><p>ぜんぶ あわせると、ぷれいやーの こーどは こうなる:</p>
 <pre><code class="lang-blocks">let movement = 0
 let REDLIGHT = 0
 let state = 0
@@ -1827,14 +1827,14 @@ basic.forever(function () {
 })</code></pre>
     <div class="ui info message">
         <div class="content">
-            <p>Make sure to rename this program to <code>player</code> or something like that so you don't confuse it with the stoplight program!</p>
+            <p>この ぷろぐらむには <code>player</code> のような なまえを つけて、しんごうきの ぷろぐらむと こんどうしないように しよう！</p>
 
         </div>
     </div>
-<h3>Tuning</h3><p>Does the movement check work? Try changing the <code>100</code> value to tune the detection sensitivity. Try <code>64</code> maybe.</p>
-<h3>Improve the game</h3><ul>
-<li>Use <code>||music:ring tone||</code> to play a tone while in green mode.</li>
-<li>Use the packet signal strength to detect that you've reached the stoplight.</li>
+<h3>ちょうせい</h3><p>うごきの ちぇっくは うまく うごく？けんちの かんどを ちょうせいするために、<code>100</code> の あたいを かえてみよう。<code>64</code> は どうかな。</p>
+<h3>げーむを かいりょうしよう</h3><ul>
+<li>あおしんごうの かん、<code>||music:ring tone||</code> を つかって おとを ならす。</li>
+<li>ぱけっとの しんごうの つよさを つかって、しんごうきに ついたことを けんちする。</li>
 </ul>
 <pre><code class="lang-package">radio</code></pre>
     </div>

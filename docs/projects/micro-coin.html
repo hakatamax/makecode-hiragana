@@ -1694,33 +1694,33 @@
 					</button>
 					
     <div class="ui text">
-        <h1>micro:coin</h1>
+        <h1>まいくろこいん</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Have you heard about BitCoin and all those new Crypto currencies? Well micro:bit has <strong>micro:coin</strong> now!</p>
+            <p>BitCoin や あたらしい あんごうつうかの はなしを きいたこと ある？そう、micro:bit には <strong>micro:coin</strong> が あるよ！</p>
 
         </div>
     </div>
-<p><img class="ui image" src="/static/mb/projects/micro-coin/coinbank.png" alt="micro:coin at CoinBank" loading="lazy" /></p>
-<h2>How does a micro:bit make coins?</h2><p>Each micro:bit contains a <strong>blockchain</strong>, a sequence of <strong>blocks</strong> (in this case, chunks of information not blocks of a program), that is public and can't be modified. Each block represents a <strong>coin</strong>. The process of making coins is called <em>mining</em>. To mine new coins, the user shakes 
-the micro:bit and, if they are in luck, their coin is added to the chain as a new block! 
-Once the block is added, it is broadcasted to the other micro:bit (the block chain is public and can't be modified so it's ok to share it). Other micro:bits receive the block, validate the transaction and update their block chain as needed.</p>
-<h2>Coins, blocks, chains</h2><p>A <em>blockchain</em> is a list of <em>blocks</em> that record transactions of a crypto-currency like BitCoin. A block might contain information like the time it was created (mined) and who mined it. The most important part of the block is it's <em>hash</em>. This is a special number made from the information in the last block of the block list combined with the hash number of previous block in the list. The new block contains information for the current transaction and this new hash number. The new block is added to the list of previous blocks. This list is then transmitted to the crypto currency network. It's really hard (like impossible) to tamper or forge a hash which allows the blockchain to be transmitted publicly.</p>
-<h2>Start mining</h2><p>Pressing <code>A</code> shows the number of blocks you added to the chain, that's your score.
-Pressing <code>B</code> shows you the length of the chain.</p>
-<p>Happy mining!</p>
+<p><img class="ui image" src="/static/mb/projects/micro-coin/coinbank.png" alt="CoinBankの micro:coin" loading="lazy" /></p>
+<h2>micro:bitは どうやって こいんを つくるの？</h2><p>かく micro:bit には <strong>ぶろっくちぇーん</strong> が はいっている。これは <strong>ぶろっく</strong> (このばあいは、ぷろぐらむの ぶろっくではなく じょうほうの かたまり) の つらなりで、こうかいされていて へんこうできない。かく ぶろっくは <strong>こいん</strong> を あらわす。こいんを つくる かていは <em>まいにんぐ</em> と よばれる。あたらしい こいんを まいにんぐするには、ゆーざーは 
+micro:bit を ふって、うんが よければ、その こいんが あたらしい ぶろっくとして ちぇーんに ついかされる！ 
+ぶろっくが ついかされると、それは ほかの micro:bit に ほうそうされる (ぶろっくちぇーんは こうかいされていて へんこうできないので、きょうゆうしても だいじょうぶだ)。ほかの micro:bit は ぶろっくを うけとり、とりひきを かくにんして、ひつように おうじて じぶんの ぶろっくちぇーんを こうしんする。</p>
+<h2>こいん、ぶろっく、ちぇーん</h2><p><em>ぶろっくちぇーん</em> は、BitCoin のような あんごうつうかの とりひきを きろくする <em>ぶろっく</em> の りすとだ。ぶろっくには、それが つくられた (まいにんぐされた) じこくや、だれが まいにんぐしたか などの じょうほうが ふくまれることが ある。ぶろっくの いちばん たいせつな ぶぶんは <em>はっしゅ</em> だ。これは、ぶろっくりすとの さいごの ぶろっくの じょうほうと、その まえの ぶろっくの はっしゅばんごうを くみあわせて つくられる とくべつな すうじだ。あたらしい ぶろっくには、こんかいの とりひきの じょうほうと この あたらしい はっしゅばんごうが いる。あたらしい ぶろっくは まえの ぶろっくの りすとに ついかされる。そして この りすとは あんごうつうかの ねっとわーくに そうしんされる。はっしゅを かいざんしたり ぎぞうしたりするのは とても むずかしく (ほとんど ふかのうで)、その おかげで ぶろっくちぇーんを こうかいして おくることが できる。</p>
+<h2>まいにんぐを はじめよう</h2><p><code>A</code> を おすと、ちぇーんに ついかした ぶろっくの かずが ひょうじされる。それが すこあだ。
+<code>B</code> を おすと、ちぇーんの ながさが ひょうじされる。</p>
+<p>まいにんぐを たのしんで！</p>
 
     <div class="ui info message">
         <div class="content">
-            <h4>Secure your coins</h4><p>Keep your coins safe. Build yourself a <a href="/makecode-hiragana/docs/projects/wallet.html">micro:bit wallet</a> to hold your coins!</p>
+            <h4>こいんを まもろう</h4><p>こいんを あんぜんに たもとう。こいんを ほかんする <a href="/makecode-hiragana/docs/projects/wallet.html">micro:bit wallet</a> を じぶんで つくろう！</p>
 
         </div>
     </div>
-<h2>Code</h2><p>The code uses blocks from the <a target="_blank" href="https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain">radio-blockchain</a> extension. Before you edit the code, add this extension:</p>
+<h2>こーど</h2><p>こーどは <a target="_blank" href="https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain">radio-blockchain</a> かくちょうきのうの ぶろっくを つかっている。こーどを へんしゅうする まえに、この かくちょうきのうを ついかしよう:</p>
 <ol>
-<li>Click on <strong>Advanced</strong>, then <strong>Extensions</strong></li>
-<li>Search for <strong>blockchain</strong> and add <strong>radio-blockchain</strong></li>
+<li><strong>じょうきゅうしゃむけ</strong> を くりっくし、つぎに <strong>かくちょうきのう</strong> を くりっくする</li>
+<li><strong>blockchain</strong> を けんさくして、<strong>radio-blockchain</strong> を ついかする</li>
 </ol>
 <pre><code class="lang-blocks">// shaking is mining...
 input.onGesture(Gesture.Shake, function () {
@@ -1753,9 +1753,9 @@ input.onButtonPressed(Button.B, function () {
 })
 
 // instructions on how to play
-basic.showString("A=COINS B=CHAIN SHAKE=MINE")</code></pre><h2>How does the blockchain code work?</h2><p>The <a target="_blank" href="https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain">radio-blockchain</a> package uses radio to transmit blocks between micro:bits. You can see how this package works by reading the JavaScript sources at <a target="_blank" href="https://github.com/microsoft/pxt-radio-blockchain">https://github.com/microsoft/pxt-radio-blockchain</a>. To go right to the blockchain code, see this file:</p>
-<p><a target="_blank" href="https://github.com/Microsoft/pxt-radio-blockchain/blob/master/main.ts">main.ts</a> - contains the complete JavaScript source for the blockchain. Have a good read!</p>
-<h2>References</h2><ul>
+basic.showString("A=COINS B=CHAIN SHAKE=MINE")</code></pre><h2>ぶろっくちぇーんの こーどは どう うごくの？</h2><p><a target="_blank" href="https://makecode.microbit.org/pkg/microsoft/pxt-radio-blockchain">radio-blockchain</a> ぱっけーじは、むせんを つかって micro:bit の かんで ぶろっくを そうしんする。この ぱっけーじが どう うごくかは、<a target="_blank" href="https://github.com/microsoft/pxt-radio-blockchain">https://github.com/microsoft/pxt-radio-blockchain</a>. にある JavaScript そーすを よむと わかる。ぶろっくちぇーんの こーどに すぐ いくには、この ふぁいるを みよう:</p>
+<p><a target="_blank" href="https://github.com/Microsoft/pxt-radio-blockchain/blob/master/main.ts">main.ts</a> - ぶろっくちぇーんの かんぜんな JavaScript そーすが ふくまれている。よく よんでみよう！</p>
+<h2>さんこう</h2><ul>
 <li><a target="_blank" href="https://medium.com/@lhartikk/a-blockchain-in-200-lines-of-code-963cc1cc0e54">"A blockchain in 200 lines of code"</a>. <em>medium.com</em>.</li>
 <li><a target="_blank" href="https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b">"Let’s Build the Tiniest Blockchain"</a>. <em>medium.com</em>.</li>
 <li><a target="_blank" href="https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae">"How does the blockchain work?"</a>. <em>medium.com</em>.</li>

@@ -1694,56 +1694,56 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Infection</h1>
+        <h1>かんせん</h1>
     <div class='avatar avatar'>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>There is a disease outbreak! Will you find patient zero?!?</p>
+            <p>びょうきが はっせいした！さいしょの かんじゃを みつけられるかな！？</p>
 
         </div>
     </div>
-<p><strong>Infection</strong> is a distributed game which simulates
-the spread of an illness. <strong>The goal is to stop the outbreak before every player dies!</strong></p>
+<p><strong>かんせん</strong> は、びょうきの ひろがりを まねする ぶんさんがたの げーむだ。
+<strong>もくひょうは、ぜんいんが しんでしまう まえに りゅうこうを やめることだ！</strong></p>
 <ul>
-<li><strong>Number of players:</strong> 1 Master and 4, or more, additional players. The Master and all other players need a micro:bit with battery pack.</li>
+<li><strong>あそぶ にんの かず:</strong> ますたー 1にんと、ほかに 4にん いじょうの ぷれいやー。ますたーも ほかの ぷれいやーも、ばってりー ぱっくつきの micro:bit が ひつようだ。</li>
 </ul>
-<p>In this game, a Master micro:bit infects a single, initial player ("patient zero")
-with the illness. The infected player is contagious immediately but won't show any signs sickness
-during the incubation time. The sickness gets transmitted when two micro:bits get close enough to each other to "contract the disease".
-After the incubation period, a sad face appears on the screen. After the sickness period, the player will eventually die and a skull displays on the screen. Dead players are out of the game.</p>
-<p>If at least one player survives the outbreak, the game is won. Otherwise, try again!</p>
+<p>この げーむでは、ますたーの micro:bit が、さいしょの ぷれいやー 1にん (「さいしょの かんじゃ」) に びょうきを うつす。
+うつされた ぷれいやーは すぐに うつす ちからを もつが、せんぷくじかんの かんは びょうきの きざしを みせない。
+びょうきは、2つの micro:bit が 「びょうきに かかる」くらい ちかづいた ときに うつる。
+せんぷくきかんの のち、がめんに かなしい かおが あらわれる。びょうきの きかんの のち、ぷれいやーは やがて しに、がめんに どくろが ひょうじされる。しんだ ぷれいやーは げーむから ぬける。</p>
+<p>すくなくとも 1にんの ぷれいやーが りゅうこうを いきのこれば、げーむの かちだ。そうでなければ、もういちど やってみよう！</p>
 
     <div class="ui info message">
         <div class="content">
-            <p><strong>Infection</strong> is an engaging game that will get your students running around.
-We recommend playing it outside, or in a large open area, to give more space for the activity.</p>
+            <p><strong>かんせん</strong> は、せいとが はしりまわる たのしい げーむだ。
+かつどうの すぺーすを ひろく とれるよう、そとや ひろい ばしょで あそぶのが おすすめだ。</p>
 
         </div>
     </div>
-<h2>How to play</h2><p>Press <code>A+B</code> to enter Master mode (there's only one Master in a game).</p>
-<p>Wait for players to be paired. The number of paired players will display on the screen.
-When paired, a letter appears on the player's screen, this letter is the player's identity.</p>
-<p>Once all of your players are registered, press <code>A+B</code> to start the infection game.
-The game randomly picks a player as <strong>patient zero</strong>.</p>
-<p>A player will transmit the disease to another player if close enough (detecting a sufficient <code>RSSI</code>), and if a certain probability (<code>TRANSMISSIONPROB</code>) of disease transfer is reached.
-During the incubation phase (<code>INCUBATION</code>), the player does not show any sign of illness (happy face).
-After that phase, the player gets sick and shows a sad face on the screen. After the sick (sad) face, the player dies and a skull shows up.</p>
-<p>Once the game is over, the micro:bit will show the player's id (<code>A</code>, <code>B</code>, <code>C</code>...), health, and
-the id of the player who infected them. The Master micro:bit will show the identity of patient zero.</p>
-<p>Icons used in the game:</p>
+<h2>あそびかた</h2><p>ますたー もーどに いるには <code>A+B</code> を おす (げーむに ますたーは 1にんだけだ)。</p>
+<p>ぷれいやーが ぺあになるのを まとう。ぺあになった ぷれいやーの かずが がめんに ひょうじされる。
+ぺあになると、ぷれいやーの がめんに もじが あらわれる。この もじが ぷれいやーの ID だ。</p>
+<p>すべての ぷれいやーが とうろくされたら、<code>A+B</code> を おして かんせんげーむを はじめよう。
+げーむは らんだむに ぷれいやーを 1にん、<strong>さいしょの かんじゃ</strong> として えらぶ。</p>
+<p>ぷれいやーは、じゅうぶん ちかづいて (じゅうぶんな <code>RSSI</code> を けんちして)、びょうきが うつる かくりつ (<code>TRANSMISSIONPROB</code>) に たっしたばあいに、びょうきを ほかの ぷれいやーに うつす。
+せんぷくきかん (<code>INCUBATION</code>) の かん、ぷれいやーは びょうきの きざしを みせない (えがお)。
+その きかんが すぎると、ぷれいやーは びょうきに なり、がめんに かなしい かおが ひょうじされる。かなしい かおの のち、ぷれいやーは しに、どくろが ひょうじされる。</p>
+<p>げーむが おわると、micro:bit は ぷれいやーの ID (<code>A</code>, <code>B</code>, <code>C</code>...)、けんこうじょうたい、そして
+その ぷれいやーを かんせんさせた にんの ID を ひょうじする。ますたーの micro:bit は、さいしょの かんじゃが だれか ひょうじする。</p>
+<p>げーむで つかう あいこん:</p>
 <ul>
-<li>Pairing: <code>IconNames.Ghost</code></li>
-<li>Paired: <code>IconNames.Happy</code></li>
-<li>Dead: <code>IconNames.Skull</code></li>
-<li>Sick: <code>IconNames.Sad</code></li>
-<li>Incubating: <code>IconNames.Confused</code></li>
-<li>Healthy: <code>IconNames.Happy</code></li>
+<li>ぺありんぐちゅう: <code>IconNames.Ghost</code></li>
+<li>ぺありんぐずみ: <code>IconNames.Happy</code></li>
+<li>しんだ: <code>IconNames.Skull</code></li>
+<li>びょうき: <code>IconNames.Sad</code></li>
+<li>せんぷくちゅう: <code>IconNames.Confused</code></li>
+<li>けんこう: <code>IconNames.Happy</code></li>
 </ul>
 
     <div class="ui info message">
         <div class="content">
-            <p>Take a look at this video to see how the micro:bit uses radio to spread "disease"
-in this game:</p>
+            <p>この びでおを みて、micro:bit が むせんを つかって 「びょうき」を
+どう ひろげるか かくにんしよう:</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1755,15 +1755,15 @@ in this game:</p>
 
         </div>
     </div>
-<h2>Project share</h2>
+<h2>ぷろじぇくとの きょうゆう</h2>
     <div class="ui info message">
         <div class="content">
-            <p>This code uses language features, such as <code>switch</code> or <code>enum</code>, that are not supported in blocks.
-As a result, it will not convert back to blocks.</p>
+            <p>この こーどは、<code>switch</code> や <code>enum</code> のような、ぶろっくでは さぽーとされていない げんごきのうを つかっている。
+そのため、ぶろっくには もどせない。</p>
 
         </div>
     </div>
-<h2>JavaScript code</h2><pre><code class="lang-typescript">/**
+<h2>JavaScriptの こーど</h2><pre><code class="lang-typescript">/**
  * Infection game
  *
  * Flash all micro:bits with this script

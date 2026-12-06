@@ -1977,5 +1977,14 @@
   "set sprite to": "sprite を せっと",
   "decrease": "へらす",
   "show": "ひょうじ",
-  "pause": "いちじていし"
+  "pause": "いちじていし",
+  "on received number": "むせんでじゅしんしたとき",
+  "on radio received": "むせんでじゅしんしたとき",
+  "radio on received receivedNumber": "むせんでじゅしんしたとき",
+  "send number": "むせんですうちをそうしん",
+  "radio send number": "むせんですうちをそうしん",
+  "set group": "むせんのぐるーぷをせってい",
+  "radio set transmit power": "むせんのそうしんきょうどをせってい",
+  "ring tone": "おとをならす",
+  "set dice to": "dice を せっと"
 }

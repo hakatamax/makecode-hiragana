@@ -1,57 +1,57 @@
-# Tele-Potato
+# てれぽてと
 
-## @description The famous "Hot Potato" game revisit for @boardname@
+## @description ゆうめいな 「ほっとぽてと」げーむの @boardname@ ばん
 
 ## ~ avatar
 
-Don't keep the potato too long or you might lose the game!
+じゃがいもを ながく もちすぎないで。げーむに まけちゃうかも！
 
 ## ~
 
-![A teleporting potato](/static/mb/projects/tele-potato.png)
+![てれぽーとする じゃがいも](/static/mb/projects/tele-potato.png)
 
-Do you know the "Hot Potato" game? You toss around a potato while a timer counts down
-and the person holding it when the timer is up loses... It's super fun.
+「ほっとぽてと」げーむを しってる？たいまーが かうんとだうんする かん、じゃがいもを なげあって、
+たいまーが おわった ときに もっていた にんが まける…。すごく たのしいよ。
 
-In this project, we'll build a similar kind of game but instead we'll use a **virtual potato** and the @boardname@ radio.
+この ぷろじぇくとでは、にたような げーむを つくるが、かわりに **かそうの じゃがいも** と @boardname@ の むせんを つかう。
 
-## Teleporting potato?
+## てれぽーとする じゃがいも？
 
-Instead of passing a real potato around while a real clock counts down, we are going to **send a number** between @boardname@s. We can do that using the ``||radio:Radio||`` blocks. They use the antenna on the @boardname@ to send data over radio frequency signals, just like the phones or gadgets around you.
+ほんものの とけいが かうんとだうんする かん、ほんものの じゃがいもを まわす かわりに、@boardname@ の かんで **すうじを おくる** ことに する。それには ``||radio:Radio||`` ぶろっくを つかう。これらは、@boardname@ の あんてなを つかって、まわりの でんわや がじぇっとと おなじように、むせんしゅうはすうしんごうで でーたを おくる。
 
-![Using radio to send a potato](/static/mb/projects/tele-potato/radio-potato.jpg)
+![むせんで じゃがいもを おくっている ところ](/static/mb/projects/tele-potato/radio-potato.jpg)
 
-Now, what does it mean to have a number represent a potato? Well, we need to **model** the clock as **a number** being tossed around with the potato. We do this so that we can play the game using the radio. So what is so special about this potato clock? It ticks down the time and when it reaches 0, it rings.
+では、すうじが じゃがいもを あらわすとは どういう ことだろう？わたしたちは、じゃがいもと いっしょに なげられる **すうじとして** とけいを **もでるか** する ひつようが ある。そうすることで、むせんを つかって げーむを あそぶことが できる。では、この じゃがいもとけいの なにが とくべつなのだろう？じかんとともに へっていき、0 に なると なるのだ。
 
-To keep track of things, let's have a variable called **potato**:
+ものごとを はあくするために、**potato** という へんすうを よういしよう:
 
-* If the value of **potato** is positive, the player has the potato and the **potato** variable represents the **remaining time**
-* if value of **potato** reaches 0, the game is over
-* if the value of **potato** is negative, this means that the player doesn't have the potato in their hand
+* **potato** の あたいが ぷらすなら、ぷれいやーは potato を もっていて、**potato** へんすうは **のこりじかん** を あらわす
+* **potato** の あたいが 0 に なったら、げーむ おわり
+* **potato** の あたいが まいなすなら、ぷれいやーの てには potato が ない という こと
 
-![A diagram of the potato representation](/static/mb/projects/tele-potato/model.jpg)
+![じゃがいもの あらわしかたの ず](/static/mb/projects/tele-potato/model.jpg)
 
-Now that we know what the potato is, we need to come up with the user interactions. This is how will the user play the game:
+じゃがいもが なにか わかったので、つぎは ゆーざーの そうさを かんがえよう。ゆーざーは つぎのようにして げーむを あそぶ:
 
-* press the ``A+B`` button to start the game and send the first potato
-* when a potato is received, the screen displays some image
-* when the player shakes the @boardname@, they send the potato to other players
+* ``A+B`` ぼたんを おして げーむを はじめ、さいしょの じゃがいもを おくる
+* じゃがいもを うけとると、がめんに なにかの えが ひょうじされる
+* ぷれいやーが @boardname@ を ふると、じゃがいもを ほかの ぷれいやーに おくる
 
-## Let's get coding!
+## こーどを かきはじめよう！
 
-### Initialization
+### しょきか
 
-Let's start by creating the potato variable and initializing it to `-1` in ``||basic:on start||``. Remember, a negative potato value means you **don't** have the potato. We use [``||radio:radio set group||``](/reference/radio/set-group) to make sure players receive the messages.
+potato へんすうを つくって、``||basic:on start||`` の なかで `-1` に しょきかすることから はじめよう。potato の あたいが まいなすだと、potato を **もっていない** という いみだったね。ぷれいやーが めっせーじを うけとれるよう、[``||radio:radio set group||``](/reference/radio/set-group) を つかう。
 
 ```blocks
 let potato = -1
 radio.setGroup(1)
 ```
 
-### Starting the game
+### げーむを はじめる
 
-To start the game, we respond to the ``A+B`` button press and assign a positive number to the **potato** variable.
-To make the game less predictable, we use the ``||math:pick random||`` block to generate a value between `10` and `20`.
+げーむを はじめるには、``A+B`` ぼたんの おうかに はんのうして、**potato** へんすうに ぷらすの すうじを だいにゅうする。
+げーむを よそくしにくく するために、``||math:pick random||`` ぶろっくを つかって `10` から `20` の まの あたいを せいせいする。
 
 ```blocks
 let potato = 0
@@ -60,10 +60,10 @@ input.onButtonPressed(Button.AB, function () {
 })
 ```
 
-### Sending the potato
+### じゃがいもを おくる
 
-Sending the potato is done by shaking the @boardname@. If the **potato** variable is positive,
-we have the potato and we can send it. After sending it, we set the **potato** variable to `-1` since we don't have it anymore.
+じゃがいもを おくるのは、@boardname@ を ふって おこなう。**potato** へんすうが ぷらすなら、
+じゃがいもを もっているので おくることが できる。おくった のちは、もう もっていないので **potato** へんすうを `-1` に せっていする。
 
 ```blocks
 let potato = 0
@@ -75,10 +75,10 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-### Receiving the potato
+### じゃがいもを うけとる
 
-Receiving the potato is done in the [``||radio:on received number||``](/reference/radio/on-received-number) block.
-The **receivedNumber** represents the potato and is stored in the **potato** variable.
+じゃがいもを うけとるのは [``||radio:on received number||``](/reference/radio/on-received-number) ぶろっくで おこなう。
+**receivedNumber** は じゃがいもを あらわし、**potato** へんすうに ほぞんされる。
 
 ```blocks
 let potato = 0
@@ -87,13 +87,13 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-### Ticking the clock
+### とけいを きざむ
 
-Making the clock tick down is done with a ``||loops:forever||`` loop.
+とけいを きざませるのは ``||loops:forever||`` るーぷで おこなう。
 
-* If the **potato** is equal to `0` (``potato == 0``), KABOOM! you lose!
-* If the **potato** variable is negative (``potato < 0``), we don't have the potato so we clear the screen.
-* If the **potato** variable is positive (``potato > 0``), we display a potato image and decrease the variable by `1`.
+* **potato** が `0` と ひとしい (``potato == 0``) とき、どかーん！まけだ！
+* **potato** へんすうが まいなす (``potato < 0``) の ときは、potato を もっていないので がめんを けす。
+* **potato** へんすうが ぷらす (``potato > 0``) の ときは、じゃがいもの えを ひょうじして へんすうを `1` へらす。
 
 ```blocks
 let potato = 0
@@ -111,11 +111,11 @@ basic.forever(function () {
 })
 ```
 
-### It's game time!
+### げーむの じかんだ！
 
-Get two or more @boardname@s and download the code to them. One player starts the game by pressing ``A+B`` to receive the first potato. Good luck!
+@boardname@ を 2つ いじょう よういして、こーどを それぞれに だうんろーどしよう。1にんの ぷれいやーが ``A+B`` を おして げーむを はじめ、さいしょの じゃがいもを うけとろう。こううんを いのる！
 
-## Full source
+## ぜんぶの そーす
 
 ```blocks
 let potato = 0

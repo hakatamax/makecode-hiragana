@@ -1,24 +1,24 @@
-# Voting Machine
+# とうひょうましん
 
 ## ~ avatar
 
-Build a voting machine using many @boardname@s!
+たくさんの @boardname@ を つかって とうひょうましんを つくろう！
 
 ## ~
 
 https://youtu.be/77HOqf8BaNg
 
-In this project, a **voter** program is loaded onto a player's @boardname@. The player uses the buttons to vote either``yes`` or ``no`` 
-and the vote is sent to a **dashboard** @boardname@ using the radio. 
-The dashboard allocates one LED per player and turns it on or off based on the vote.
+この ぷろじぇくとでは、ぷれいやーの @boardname@ に **とうひょう** ぷろぐらむを よみこむ。ぷれいやーは ぼたんで ``yes`` か ``no`` の どちらかに とうひょうし、 
+とうひょうは むせんで **だっしゅぼーど** の @boardname@ に おくられる。 
+だっしゅぼーどは、ぷれいやー 1にんに LED を 1つ わりあて、とうひょうに おうじて つけたり けしたりする。
 
-## The voter program
+## とうひょうするひとの ぷろぐらむ
 
-Assuming button ``A`` is for a NO vote and ``B`` is for YES, the voter program works like this:
+ぼたん ``A`` は 「いいえ」の とうひょう、``B`` は 「はい」の とうひょうだとすると、とうひょうぷろぐらむは つぎのように うごく:
 
-### Transmit a NO vote
+### 「いいえ」の とうひょうを おくる
 
-When button ``A`` is pressed, a number ``0`` is sent via radio and the ``X`` symbol is shown on the screen.
+ぼたん ``A`` が おされると、すうじの ``0`` が むせんで おくられ、がめんに ``X`` の きごうが ひょうじされる。
 
 ```block
 input.onButtonPressed(Button.A, function () {
@@ -27,9 +27,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-### Transmit a YES vote
+### 「はい」の とうひょうを おくる
 
-When button ``B`` is pressed, a number ``255`` is sent via radio and the ``Y`` symbol is shown on the screen.
+ぼたん ``B`` が おされると、すうじの ``255`` が むせんで おくられ、がめんに ``Y`` の きごうが ひょうじされる。
 
 ```block
 input.onButtonPressed(Button.B, function () {
@@ -38,22 +38,22 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-### Set device serial number
+### ききの しりあるばんごうを せっとする
 
-In order to track the votes, we tell the radio to also transmit the device serial number.
+とうひょうを ついせきするために、むせんで ききの しりあるばんごうも そうしんするよう つたえる。
 
 ```block
 radio.setTransmitSerialNumber(true)
 ```
-### Set the radio group
+### むせんの ぐるーぷを せっとする
 
-We arbitrarily choose ``4`` as the group used for the communications.
+つうしんに つかう ぐるーぷとして、``4`` を にんいに えらぶ。
 
 ```block
 radio.setGroup(4)
 ```
 
-Putting all the parts together, here's the complete voter program:
+ぜんぶの ぶひんを あわせると、とうひょうぷろぐらむの かんせいかたちは こちら:
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -69,16 +69,16 @@ radio.setTransmitSerialNumber(true)
 basic.showIcon(IconNames.Ghost)
 ```
 
-## The dashboard
+## だっしゅぼーど
 
-The dashboard code is in the [radio dashboard](/examples/radio-dashboard) example.
+だっしゅぼーどの こーどは [むせん だっしゅぼーど](/examples/radio-dashboard) の れいに ある。
 
-Download the code from that example into the @boardname@ that will be used to display the result.
+その れいの こーどを、けっかを ひょうじするのに つかう @boardname@ に だうんろーどしよう。
 
-When the dashboard receives a message from a @boardname@, it find a pixel for that board (and remembers it)
-and uses the number received as the brightness of the LED.
+だっしゅぼーどが @boardname@ から めっせーじを うけとると、その ぼーどようの ぴくせるを みつけて (おぼえて)、
+うけとった すうじを LED の あかるさとして つかう。
 
-When a message hasn't been received by a board for some time, it's pixel will start to blink. After more time, it will simply turn off. 
+しばらく ぼーどから めっせーじを うけとっていない と、その ぴくせるは てんめつし はじめる。もっと じかんが へつと、たんに きえる。 
 
 ```package
 radio

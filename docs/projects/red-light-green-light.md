@@ -1,30 +1,30 @@
-# Red Light Green Light
+# あかしんごう あおしんごう
 
-This is the classic "Red Light, Green Light" game where one person is a virtual stoplight and gives commands to the other players to either stop or go.
+これは ていばんの 「あかしんごう、あおしんごう」げーむで、1にんが かそうの しんごうきに なり、ほかの ぷれいやーに とまるか すすむかの しじを だす。
 
-## Rules of play
+## あそびかたの るーる
 
-The player chosen as the current the stoplight says "Green Light!" and turns away from the other players. The other players move toward the stoplight player, from a distance set at the beginning of the game, and try to touch them. The stoplight player can at any time say "Red light!" and then turn around to face the other players. If the stop light player sees anyone still moving, they call them out and they are finished playing until a new game is started. The stoplight player repeats the red light, green light cycle. If one of the other players happens to touch the stop light player before they can turn around when saying "Red Light!", then the current stoplight player moves to the beginning of the course and the other player becomes the stoplight. The game continues until only the the stoplight player remains.
+いまの しんごうきやくに えらばれた ぷれいやーは 「あおしんごう！」と いって、ほかの ぷれいやーから せを むける。ほかの ぷれいやーは、げーむの はじめに きめた きょりから しんごうきやくの ぷれいやーに ちかづき、ふろうとする。しんごうきやくの ぷれいやーは、いつでも 「あかしんごう！」と いって、ほかの ぷれいやーの ほうを ふりむくことが できる。しんごうきやくの ぷれいやーが、まだ うごいている にんを みつけたら、その にんを してきし、その にんは あたらしい げーむが はじまるまで あそべなくなる。しんごうきやくの ぷれいやーは、あかしんごう・あおしんごうの さいくるを くりかえす。ほかの ぷれいやーの だれかが、「あかしんごう！」と いって ふりむく まえに しんごうきやくの ぷれいやーに ふることが できたら、いまの しんごうきやくの ぷれいやーは こーすの はじめに いどうし、その ぷれいやーが しんごうきやくに なる。げーむは、しんごうきやくの ぷれいやーだけが のこるまで つづく。
 
-In this remake of the game, we will use a @boardname@, its radio, and the accelerometer to enforce these rules!
+この げーむの りめいくでは、@boardname@ と その むせん、そして かそくどせんさーをつかって、これらの るーるを まもらせる！
 
 ### ~ hint
 
-### Multi editor
+### まるちえでぃたー
 
-This project uses radio to communicate status to other @boardname@s. It's helpful to know how a second @boardname@ will respond
-when it's sent a radio message. You can code and test two radio programs using the multi-editor feature. Open **https://makecode.com/multi** to launch 2 side-by-side micro:bit editors.
+この ぷろじぇくとは、むせんを つかって ほかの @boardname@ に じょうたいを つうしんする。2ばんめの @boardname@ が むせん めっせーじを おくられた ときに どう はんのうするか しっていると やくたつ。
+まるちえでぃたー きのうを つかって、2つの むせん ぷろぐらむを こーでぃんぐして てすとできる。**https://makecode.com/multi** を ひらくと、micro:bit えでぃたーを 2つ なべて きどうできる。
 
 ### ~
 
-## Creating the stoplight
+## しんごうきを つくる
 
-Let's start with the code running on the stoplight's @boardname@. Don't use this code for the other players!
+しんごうきの @boardname@ で うごく こーどから はじめよう。この こーどは ほかの ぷれいやーには つかわないで！
 
-### States
+### じょうたい
 
-We define two _states_, or game conditions, called ``GREENLIGHT`` and ``REDLIGHT``. A variable named ``state`` will store the current game state. When the stoplight player presses ``A``, the game goes into "green light" mode. When they press ``B``, the state goes into "red light" mode.
-The radio group for all game players is set to ``1``. We will set the same group in the player's code too.
+``GREENLIGHT`` と ``REDLIGHT`` と よばれる、2つの _じょうたい_、つまり げーむの じょうたいを ていぎする。``state`` という へんすうが げんざいの げーむの じょうたいを ほぞんする。しんごうきやくの ぷれいやーが ``A`` を おすと、げーむは 「あおしんごう」もーどに なる。``B`` を おすと、じょうたいは 「あかしんごう」もーどに なる。
+すべての げーむ ぷれいやーの むせん ぐるーぷは ``1`` に せっていされている。ぷれいやーの こーどでも おなじ ぐるーぷを せっていする。
 
 ```blocks
 let REDLIGHT = 0
@@ -35,9 +35,9 @@ REDLIGHT = 2
 radio.setGroup(1)
 ```
 
-### Communication
+### つうしん
 
-A ``||basic:forever||`` loop will broadcast the game state so that players continuously receive it.
+``||basic:forever||`` るーぷが げーむの じょうたいを ほうそうして、ぷれいやーが ずっと うけとり つづけられるようにする。
 
 ```blocks
 let state = 0
@@ -46,11 +46,11 @@ basic.forever(function () {
 })
 ```
 
-### Red light, green light
+### あかしんごう、あおしんごう
 
-Use the ``||input:on button pressed||`` block to run code when button ``A`` and ``B`` are pressed.
-When ``A`` is pressed, the game goes into ``GREENLIGHT`` mode. When ``B`` is pressed, the game
-goes into ``REDLIGHT`` mode. We also use ``||basic:show icon||`` to display the current game state.
+ぼたん ``A`` と ``B`` が おされた ときに こーどを じっこうするには、``||input:on button pressed||`` ぶろっくを つかう。
+``A`` が おされると、げーむは ``GREENLIGHT`` もーどに なる。``B`` が おされると、じょうたいは
+``REDLIGHT`` もーどに なる。げんざいの げーむの じょうたいを ひょうじするために、``||basic:show icon||`` も つかう。
 
 ```blocks
 let REDLIGHT = 0
@@ -66,9 +66,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-### Stoplight code
+### しんごうきの こーど
 
-All together the stoplight code looks like this:
+ぜんぶ あわせると、しんごうきの こーどは こうなる:
 
 ```blocks
 let REDLIGHT = 0
@@ -93,23 +93,23 @@ basic.forever(function () {
 
 ### ~ hint
 
-Make sure to rename this program to ``stoplight`` or something similar so that you don't confuse it with the player program!
+この ぷろぐらむには ``stoplight`` のような なまえを つけて、ぷれいやーの ぷろぐらむと こんどうしないように しよう！
 
 ### ~
 
-### Improve the game
+### げーむを かいりょうしよう
 
-* Use ``||music:ring tone||`` to play a sound while the game is in ``GREENLIGHT`` mode.
-* Attach a servo and move the arm based on the game state.
+* げーむが ``GREENLIGHT`` もーどの かん、``||music:ring tone||`` を つかって おとを ならす。
+* さーぼを とりつけて、げーむの じょうたいに あわせて うでを うごかす。
 
-## The players
+## ぷれいやーたち
 
-The code for the other players needs to listen for the stoplight's state.
+ほかの ぷれいやーの こーどは、しんごうきの じょうたいを ききとる ひつようが ある。
 
-### States
+### じょうたい
 
-First, we again define the state constants ``GREENLIGHT``, ``REDLIGHT``, and set the radio group to ``1``. 
-We also add a ``state`` variable that will store the state of the game.
+まず、じょうたいの ていすう ``GREENLIGHT`` と ``REDLIGHT`` を ふたたび ていぎし、むせん ぐるーぷを ``1`` に せっていする。 
+げーむの じょうたいを ほぞんする ``state`` へんすうも ついかする。
 
 ```blocks
 let REDLIGHT = 0
@@ -120,9 +120,9 @@ REDLIGHT = 2
 radio.setGroup(1)
 ```
 
-### Communication
+### つうしん
 
-We use the ``||radio:on received number||`` block to store the stoplight state into the ``state`` variable.
+``||radio:on received number||`` ぶろっくを つかって、しんごうきの じょうたいを ``state`` へんすうに ほぞんする。
 
 ```blocks
 let state = 0
@@ -131,10 +131,10 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-### Display
+### ひょうじ
 
-In a ``||basic:forever||`` loop, we display different icons based on the game state. Use a ``||logic:if||`` and
-``||basic:show icon||`` blocks to display the game state.
+``||basic:forever||`` るーぷのなかで、げーむの じょうたいに おうじて ことなる あいこんを ひょうじする。``||logic:if||`` と
+``||basic:show icon||`` ぶろっくを つかって げーむの じょうたいを ひょうじしよう。
 
 ```blocks
 let REDLIGHT = 0
@@ -149,19 +149,19 @@ basic.forever(function () {
 })
 ```
 
-### Movement check
+### うごきの ちぇっく
 
-If the ``state`` is equal to ``REDLIGHT``, we need to check that the player is not moving. 
-This is where the accelerometer comes into play. The accelerometer measures forces applied to the @boardname@.
-If the player moves, it's likely that the accelerometer will detect any small forces applied to the @boardname@.
-At all times, gravity is applied to the @boardname@, so the acceleration strength at rest is always near ``1000`` mg.
-If the acceleration strength is far from that value, say ``1100`` or ``900``, we can assume that the player is moving. To compute this we use the formula:
+``state`` が ``REDLIGHT`` と ひとしい ばあい、ぷれいやーが うごいていないか かくにんする ひつようが ある。 
+ここで かそくどせんさーの でばんだ。かそくどせんさーは、@boardname@ に くわわる ちからを はかる。
+ぷれいやーが うごくと、かそくどせんさーは @boardname@ に くわわる ちいさな ちからを けんちする かのうせいが たかい。
+いつでも、じゅうりょくは @boardname@ に くわわっているので、せいしときの かそくどの つよさは いつも ``1000`` mg の ちかくだ。
+かそくどの つよさが その あたいから おおきく はなれている ばあい、たとえば ``1100`` や ``900`` の ばあい、ぷれいやーが うごいていると かんがえられる。これを けいさんするには、つぎの しきを つかう:
 
 ```
 movement = | acc strength - 1000 |
 ```
 
-Now that we know the math for it, we can turn this into code.
+その けいさんほうほうが わかったので、こーどに かえよう。
 
 ```blocks
 let REDLIGHT = 0
@@ -178,9 +178,9 @@ basic.forever(function () {
 })
 ```
 
-### Player code
+### ぷれいやーの こーど
 
-All together, the code for the players is:
+ぜんぶ あわせると、ぷれいやーの こーどは こうなる:
 
 ```blocks
 let movement = 0
@@ -212,19 +212,19 @@ basic.forever(function () {
 
 ### ~ hint
 
-Make sure to rename this program to ``player`` or something like that so you don't confuse it with the stoplight program!
+この ぷろぐらむには ``player`` のような なまえを つけて、しんごうきの ぷろぐらむと こんどうしないように しよう！
 
 ### ~
 
 
-### Tuning
+### ちょうせい
 
-Does the movement check work? Try changing the ``100`` value to tune the detection sensitivity. Try ``64`` maybe.
+うごきの ちぇっくは うまく うごく？けんちの かんどを ちょうせいするために、``100`` の あたいを かえてみよう。``64`` は どうかな。
 
-### Improve the game
+### げーむを かいりょうしよう
 
-* Use ``||music:ring tone||`` to play a tone while in green mode.
-* Use the packet signal strength to detect that you've reached the stoplight.
+* あおしんごうの かん、``||music:ring tone||`` を つかって おとを ならす。
+* ぱけっとの しんごうの つよさを つかって、しんごうきに ついたことを けんちする。
 
 
 ```package

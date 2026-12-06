@@ -1,8 +1,8 @@
-# Make it: code it Examples
+# つくろう こーどしよう のれい
 
-Projects you can try out straight away or code from scratch.
+すぐに ためせる ぷろじぇくとと、ぜろから こーどを かける ぷろじぇくとだ。
 
-## Projects
+## ぷろじぇくと
 
 ```codecard
 [{

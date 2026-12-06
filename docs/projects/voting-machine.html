@@ -1694,11 +1694,11 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Voting Machine</h1>
+        <h1>とうひょうましん</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Build a voting machine using many micro:bits!</p>
+            <p>たくさんの micro:bit を つかって とうひょうましんを つくろう！</p>
 
         </div>
     </div>
@@ -1710,21 +1710,21 @@
             </div>
         </div>
     </div>
-<p>In this project, a <strong>voter</strong> program is loaded onto a player's micro:bit. The player uses the buttons to vote either<code>yes</code> or <code>no</code> 
-and the vote is sent to a <strong>dashboard</strong> micro:bit using the radio. 
-The dashboard allocates one LED per player and turns it on or off based on the vote.</p>
-<h2>The voter program</h2><p>Assuming button <code>A</code> is for a NO vote and <code>B</code> is for YES, the voter program works like this:</p>
-<h3>Transmit a NO vote</h3><p>When button <code>A</code> is pressed, a number <code>0</code> is sent via radio and the <code>X</code> symbol is shown on the screen.</p>
+<p>この ぷろじぇくとでは、ぷれいやーの micro:bit に <strong>とうひょう</strong> ぷろぐらむを よみこむ。ぷれいやーは ぼたんで <code>yes</code> か <code>no</code> の どちらかに とうひょうし、 
+とうひょうは むせんで <strong>だっしゅぼーど</strong> の micro:bit に おくられる。 
+だっしゅぼーどは、ぷれいやー 1にんに LED を 1つ わりあて、とうひょうに おうじて つけたり けしたりする。</p>
+<h2>とうひょうするひとの ぷろぐらむ</h2><p>ぼたん <code>A</code> は 「いいえ」の とうひょう、<code>B</code> は 「はい」の とうひょうだとすると、とうひょうぷろぐらむは つぎのように うごく:</p>
+<h3>「いいえ」の とうひょうを おくる</h3><p>ぼたん <code>A</code> が おされると、すうじの <code>0</code> が むせんで おくられ、がめんに <code>X</code> の きごうが ひょうじされる。</p>
 <pre><code class="lang-block">input.onButtonPressed(Button.A, function () {
     radio.sendNumber(0)
     basic.showIcon(IconNames.No)
-})</code></pre><h3>Transmit a YES vote</h3><p>When button <code>B</code> is pressed, a number <code>255</code> is sent via radio and the <code>Y</code> symbol is shown on the screen.</p>
+})</code></pre><h3>「はい」の とうひょうを おくる</h3><p>ぼたん <code>B</code> が おされると、すうじの <code>255</code> が むせんで おくられ、がめんに <code>Y</code> の きごうが ひょうじされる。</p>
 <pre><code class="lang-block">input.onButtonPressed(Button.B, function () {
     radio.sendNumber(255)
     basic.showIcon(IconNames.Yes)
-})</code></pre><h3>Set device serial number</h3><p>In order to track the votes, we tell the radio to also transmit the device serial number.</p>
-<pre><code class="lang-block">radio.setTransmitSerialNumber(true)</code></pre><h3>Set the radio group</h3><p>We arbitrarily choose <code>4</code> as the group used for the communications.</p>
-<pre><code class="lang-block">radio.setGroup(4)</code></pre><p>Putting all the parts together, here's the complete voter program:</p>
+})</code></pre><h3>ききの しりあるばんごうを せっとする</h3><p>とうひょうを ついせきするために、むせんで ききの しりあるばんごうも そうしんするよう つたえる。</p>
+<pre><code class="lang-block">radio.setTransmitSerialNumber(true)</code></pre><h3>むせんの ぐるーぷを せっとする</h3><p>つうしんに つかう ぐるーぷとして、<code>4</code> を にんいに えらぶ。</p>
+<pre><code class="lang-block">radio.setGroup(4)</code></pre><p>ぜんぶの ぶひんを あわせると、とうひょうぷろぐらむの かんせいかたちは こちら:</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
     radio.sendNumber(0)
     basic.showIcon(IconNames.No)
@@ -1735,11 +1735,11 @@ input.onButtonPressed(Button.B, function () {
 })
 radio.setGroup(4)
 radio.setTransmitSerialNumber(true)
-basic.showIcon(IconNames.Ghost)</code></pre><h2>The dashboard</h2><p>The dashboard code is in the <a href="/makecode-hiragana/docs/examples/radio-dashboard.html">radio dashboard</a> example.</p>
-<p>Download the code from that example into the micro:bit that will be used to display the result.</p>
-<p>When the dashboard receives a message from a micro:bit, it find a pixel for that board (and remembers it)
-and uses the number received as the brightness of the LED.</p>
-<p>When a message hasn't been received by a board for some time, it's pixel will start to blink. After more time, it will simply turn off. </p>
+basic.showIcon(IconNames.Ghost)</code></pre><h2>だっしゅぼーど</h2><p>だっしゅぼーどの こーどは <a href="/makecode-hiragana/docs/examples/radio-dashboard.html">むせん だっしゅぼーど</a> の れいに ある。</p>
+<p>その れいの こーどを、けっかを ひょうじするのに つかう micro:bit に だうんろーどしよう。</p>
+<p>だっしゅぼーどが micro:bit から めっせーじを うけとると、その ぼーどようの ぴくせるを みつけて (おぼえて)、
+うけとった すうじを LED の あかるさとして つかう。</p>
+<p>しばらく ぼーどから めっせーじを うけとっていない と、その ぴくせるは てんめつし はじめる。もっと じかんが へつと、たんに きえる。 </p>
 <pre><code class="lang-package">radio</code></pre>
     </div>
 

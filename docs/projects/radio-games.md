@@ -1,8 +1,8 @@
-# Radio Games
+# むせんげーむ
 
-Here are some cool projects that you can build with your @boardname@!
+@boardname@ で つくれる、かっこいい ぷろじぇくとが あるよ！
 
-## Multiplayer Games
+## みんなで あそぶ げーむ
 
 ```codecard
 [{

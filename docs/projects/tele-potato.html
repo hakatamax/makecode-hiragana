@@ -5,7 +5,7 @@
 <head>
 	<meta charset="UTF-8">
 	<title>マイクロビット ひらがなエディタ</title>
-	<meta name="Description" content="The famous &quot;Hot Potato&quot; game revisit for micro:bit" />
+	<meta name="Description" content="ゆうめいな 「ほっとぽてと」げーむの micro:bit ばん" />
 
 	<!-- ifdef incontexttranslations endif -->
 	
@@ -21,13 +21,13 @@
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:site" content="@msmakecode" />
 <meta name="twitter:title" content="マイクロビット ひらがなエディタ" />
-<meta name="twitter:description" content="The famous &quot;Hot Potato&quot; game revisit for micro:bit" />
+<meta name="twitter:description" content="ゆうめいな 「ほっとぽてと」げーむの micro:bit ばん" />
 <meta name="twitter:image" content="/static/mb/projects/tele-potato.png" />
 
 <meta property="og:title" content="マイクロビット ひらがなエディタ" />
 <meta property="og:site_name" content="Microsoft MakeCode" />
 <meta property="og:type" content="website" />
-<meta property="og:description" content="The famous &quot;Hot Potato&quot; game revisit for micro:bit" />
+<meta property="og:description" content="ゆうめいな 「ほっとぽてと」げーむの micro:bit ばん" />
 <meta property="fb:app_id" content="" />
 <meta property="og:image" content="/static/mb/projects/tele-potato.png" />
 
@@ -1694,59 +1694,59 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Tele-Potato</h1><!-- desc -->
+        <h1>てれぽてと</h1><!-- desc -->
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Don't keep the potato too long or you might lose the game!</p>
+            <p>じゃがいもを ながく もちすぎないで。げーむに まけちゃうかも！</p>
 
         </div>
     </div>
-<p><img class="ui image" src="/static/mb/projects/tele-potato.png" alt="A teleporting potato" loading="lazy" /></p>
-<p>Do you know the "Hot Potato" game? You toss around a potato while a timer counts down
-and the person holding it when the timer is up loses... It's super fun.</p>
-<p>In this project, we'll build a similar kind of game but instead we'll use a <strong>virtual potato</strong> and the micro:bit radio.</p>
-<h2>Teleporting potato?</h2><p>Instead of passing a real potato around while a real clock counts down, we are going to <strong>send a number</strong> between micro:bits. We can do that using the <code>||radio:Radio||</code> blocks. They use the antenna on the micro:bit to send data over radio frequency signals, just like the phones or gadgets around you.</p>
-<p><img class="ui image" src="/static/mb/projects/tele-potato/radio-potato.jpg" alt="Using radio to send a potato" loading="lazy" /></p>
-<p>Now, what does it mean to have a number represent a potato? Well, we need to <strong>model</strong> the clock as <strong>a number</strong> being tossed around with the potato. We do this so that we can play the game using the radio. So what is so special about this potato clock? It ticks down the time and when it reaches 0, it rings.</p>
-<p>To keep track of things, let's have a variable called <strong>potato</strong>:</p>
+<p><img class="ui image" src="/static/mb/projects/tele-potato.png" alt="てれぽーとする じゃがいも" loading="lazy" /></p>
+<p>「ほっとぽてと」げーむを しってる？たいまーが かうんとだうんする かん、じゃがいもを なげあって、
+たいまーが おわった ときに もっていた にんが まける…。すごく たのしいよ。</p>
+<p>この ぷろじぇくとでは、にたような げーむを つくるが、かわりに <strong>かそうの じゃがいも</strong> と micro:bit の むせんを つかう。</p>
+<h2>てれぽーとする じゃがいも？</h2><p>ほんものの とけいが かうんとだうんする かん、ほんものの じゃがいもを まわす かわりに、micro:bit の かんで <strong>すうじを おくる</strong> ことに する。それには <code>||radio:Radio||</code> ぶろっくを つかう。これらは、micro:bit の あんてなを つかって、まわりの でんわや がじぇっとと おなじように、むせんしゅうはすうしんごうで でーたを おくる。</p>
+<p><img class="ui image" src="/static/mb/projects/tele-potato/radio-potato.jpg" alt="むせんで じゃがいもを おくっている ところ" loading="lazy" /></p>
+<p>では、すうじが じゃがいもを あらわすとは どういう ことだろう？わたしたちは、じゃがいもと いっしょに なげられる <strong>すうじとして</strong> とけいを <strong>もでるか</strong> する ひつようが ある。そうすることで、むせんを つかって げーむを あそぶことが できる。では、この じゃがいもとけいの なにが とくべつなのだろう？じかんとともに へっていき、0 に なると なるのだ。</p>
+<p>ものごとを はあくするために、<strong>potato</strong> という へんすうを よういしよう:</p>
 <ul>
-<li>If the value of <strong>potato</strong> is positive, the player has the potato and the <strong>potato</strong> variable represents the <strong>remaining time</strong></li>
-<li>if value of <strong>potato</strong> reaches 0, the game is over</li>
-<li>if the value of <strong>potato</strong> is negative, this means that the player doesn't have the potato in their hand</li>
+<li><strong>potato</strong> の あたいが ぷらすなら、ぷれいやーは potato を もっていて、<strong>potato</strong> へんすうは <strong>のこりじかん</strong> を あらわす</li>
+<li><strong>potato</strong> の あたいが 0 に なったら、げーむ おわり</li>
+<li><strong>potato</strong> の あたいが まいなすなら、ぷれいやーの てには potato が ない という こと</li>
 </ul>
-<p><img class="ui image" src="/static/mb/projects/tele-potato/model.jpg" alt="A diagram of the potato representation" loading="lazy" /></p>
-<p>Now that we know what the potato is, we need to come up with the user interactions. This is how will the user play the game:</p>
+<p><img class="ui image" src="/static/mb/projects/tele-potato/model.jpg" alt="じゃがいもの あらわしかたの ず" loading="lazy" /></p>
+<p>じゃがいもが なにか わかったので、つぎは ゆーざーの そうさを かんがえよう。ゆーざーは つぎのようにして げーむを あそぶ:</p>
 <ul>
-<li>press the <code>A+B</code> button to start the game and send the first potato</li>
-<li>when a potato is received, the screen displays some image</li>
-<li>when the player shakes the micro:bit, they send the potato to other players</li>
+<li><code>A+B</code> ぼたんを おして げーむを はじめ、さいしょの じゃがいもを おくる</li>
+<li>じゃがいもを うけとると、がめんに なにかの えが ひょうじされる</li>
+<li>ぷれいやーが micro:bit を ふると、じゃがいもを ほかの ぷれいやーに おくる</li>
 </ul>
-<h2>Let's get coding!</h2><h3>Initialization</h3><p>Let's start by creating the potato variable and initializing it to <code>-1</code> in <code>||basic:on start||</code>. Remember, a negative potato value means you <strong>don't</strong> have the potato. We use <a href="/makecode-hiragana/docs/reference/radio/set-group.html"><code>||radio:radio set group||</code></a> to make sure players receive the messages.</p>
+<h2>こーどを かきはじめよう！</h2><h3>しょきか</h3><p>potato へんすうを つくって、<code>||basic:on start||</code> の なかで <code>-1</code> に しょきかすることから はじめよう。potato の あたいが まいなすだと、potato を <strong>もっていない</strong> という いみだったね。ぷれいやーが めっせーじを うけとれるよう、<a href="/makecode-hiragana/docs/reference/radio/set-group.html"><code>||radio:radio set group||</code></a> を つかう。</p>
 <pre><code class="lang-blocks">let potato = -1
-radio.setGroup(1)</code></pre><h3>Starting the game</h3><p>To start the game, we respond to the <code>A+B</code> button press and assign a positive number to the <strong>potato</strong> variable.
-To make the game less predictable, we use the <code>||math:pick random||</code> block to generate a value between <code>10</code> and <code>20</code>.</p>
+radio.setGroup(1)</code></pre><h3>げーむを はじめる</h3><p>げーむを はじめるには、<code>A+B</code> ぼたんの おうかに はんのうして、<strong>potato</strong> へんすうに ぷらすの すうじを だいにゅうする。
+げーむを よそくしにくく するために、<code>||math:pick random||</code> ぶろっくを つかって <code>10</code> から <code>20</code> の まの あたいを せいせいする。</p>
 <pre><code class="lang-blocks">let potato = 0
 input.onButtonPressed(Button.AB, function () {
     potato = randint(10, 20)
-})</code></pre><h3>Sending the potato</h3><p>Sending the potato is done by shaking the micro:bit. If the <strong>potato</strong> variable is positive,
-we have the potato and we can send it. After sending it, we set the <strong>potato</strong> variable to <code>-1</code> since we don't have it anymore.</p>
+})</code></pre><h3>じゃがいもを おくる</h3><p>じゃがいもを おくるのは、micro:bit を ふって おこなう。<strong>potato</strong> へんすうが ぷらすなら、
+じゃがいもを もっているので おくることが できる。おくった のちは、もう もっていないので <strong>potato</strong> へんすうを <code>-1</code> に せっていする。</p>
 <pre><code class="lang-blocks">let potato = 0
 input.onGesture(Gesture.Shake, function () {
     if (potato &gt; 0) {
         radio.sendNumber(potato)
         potato = -1
     }
-})</code></pre><h3>Receiving the potato</h3><p>Receiving the potato is done in the <a href="/makecode-hiragana/docs/reference/radio/on-received-number.html"><code>||radio:on received number||</code></a> block.
-The <strong>receivedNumber</strong> represents the potato and is stored in the <strong>potato</strong> variable.</p>
+})</code></pre><h3>じゃがいもを うけとる</h3><p>じゃがいもを うけとるのは <a href="/makecode-hiragana/docs/reference/radio/on-received-number.html"><code>||radio:on received number||</code></a> ぶろっくで おこなう。
+<strong>receivedNumber</strong> は じゃがいもを あらわし、<strong>potato</strong> へんすうに ほぞんされる。</p>
 <pre><code class="lang-blocks">let potato = 0
 radio.onReceivedNumber(function (receivedNumber) {
     potato = receivedNumber
-})</code></pre><h3>Ticking the clock</h3><p>Making the clock tick down is done with a <code>||loops:forever||</code> loop.</p>
+})</code></pre><h3>とけいを きざむ</h3><p>とけいを きざませるのは <code>||loops:forever||</code> るーぷで おこなう。</p>
 <ul>
-<li>If the <strong>potato</strong> is equal to <code>0</code> (<code>potato == 0</code>), KABOOM! you lose!</li>
-<li>If the <strong>potato</strong> variable is negative (<code>potato &lt; 0</code>), we don't have the potato so we clear the screen.</li>
-<li>If the <strong>potato</strong> variable is positive (<code>potato &gt; 0</code>), we display a potato image and decrease the variable by <code>1</code>.</li>
+<li><strong>potato</strong> が <code>0</code> と ひとしい (<code>potato == 0</code>) とき、どかーん！まけだ！</li>
+<li><strong>potato</strong> へんすうが まいなす (<code>potato &lt; 0</code>) の ときは、potato を もっていないので がめんを けす。</li>
+<li><strong>potato</strong> へんすうが ぷらす (<code>potato &gt; 0</code>) の ときは、じゃがいもの えを ひょうじして へんすうを <code>1</code> へらす。</li>
 </ul>
 <pre><code class="lang-blocks">let potato = 0
 basic.forever(function () {
@@ -1760,8 +1760,8 @@ basic.forever(function () {
         basic.showIcon(IconNames.Chessboard)
         potato += -1
     }
-})</code></pre><h3>It's game time!</h3><p>Get two or more micro:bits and download the code to them. One player starts the game by pressing <code>A+B</code> to receive the first potato. Good luck!</p>
-<h2>Full source</h2><pre><code class="lang-blocks">let potato = 0
+})</code></pre><h3>げーむの じかんだ！</h3><p>micro:bit を 2つ いじょう よういして、こーどを それぞれに だうんろーどしよう。1にんの ぷれいやーが <code>A+B</code> を おして げーむを はじめ、さいしょの じゃがいもを うけとろう。こううんを いのる！</p>
+<h2>ぜんぶの そーす</h2><pre><code class="lang-blocks">let potato = 0
 radio.onReceivedNumber(function (receivedNumber) {
     potato = receivedNumber
 })

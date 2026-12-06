@@ -1,34 +1,34 @@
-# Best Friends
+# なかよし
 
-## @description A game to find your "best friend" among the other players.
+## @description ほかの ぷれいやーの なかから 「しんゆう」を みつける げーむ
 
 ## ~ avatar
 
-You have a friend out there. Send out messages to find your best friend!
+ともだちは そこに いる。めっせーじを おくって、しんゆうを みつけよう！
 
 ## ~
 
-![Sending your friend message](/static/mb/projects/best-friends.png)
+![ともだちへの めっせーじを おくっている ところ](/static/mb/projects/best-friends.png)
 
-You’ve lost the ability to speak. Oh no! However, even in silence you can make new friends. A new discovery has been made, radio transmission. Eureka! Now you must find the other person in your group who you are friends with by sending and receiving messages.
+こえが だせなく なってしまった。ああ、たいへん！でも、しずかでも あたらしい ともだちは つくれる。あたらしい はっけんが あった、むせんそうしんだ。やった！これからは、めっせーじを おくったり うけとったりして、ぐるーぷの なかで ともだちに なれる あいてを みつけなければ ならない。
 
-## Playing the game
+## げーむで あそぶ
 
-You play "Best Friends" with lots of people like in a class full of students or as a party game. The number of players is even so that everyone will eventually find their own best friend. When using radio with the @boardname@, you transmit and receive with a _group_ number. This is like a channel number. Each pair of best friends will have their own group number.
+「しんゆう」げーむは、くらすの せいと ぜんいんや ぱーてぃー げーむのように、たくさんの にんと あそぶ。ぜんいんが さいしゅうてきに じぶんの しんゆうを みつけられるよう、ぷれいやーの かずは ぐうすうだ。@boardname@ で むせんを つかう ときは、_ぐるーぷ_ ばんごうで そうじゅしんする。これは ちゃんねるばんごうのような ものだ。しんゆうの ぺあ それぞれに、せんようの ぐるーぷばんごうが ある。
 
-### Assign group numbers
+### ぐるーぷばんごうを きめる
 
-Make small pieces of paper to write group numbers on for every player. Write down the same group number, starting with `1`, on two pieces of paper. Now, write the next group number `2` on two more pieces. Continue to write the next group numbers on pairs of paper until they all have numbers on them. Put all the pieces into a box, bag, bucket, or other container and have each player pull out a number. Players will code their game using their own group number.
+すべての ぷれいやーの ために、ぐるーぷばんごうを かく ちいさな かみを よういする。おなじ ぐるーぷばんごうを、`1` から はじめて、2まいの かみに かく。つぎに、つぎの ぐるーぷばんごう `2` を もう 2まいに かく。ぜんぶの かみに ばんごうが かけるまで、2まいずつ つぎの ぐるーぷばんごうを かきつづける。すべての かみを はこ、ふくろ、ばけつ、または ほかの ようきに いれて、かく ぷれいやーに 1まい ひかせる。ぷれいやーは じぶんの ぐるーぷばんごうを つかって げーむを こーでぃんぐする。
 
-### Finding your friend
+### ともだちを さがす
 
-Your radio group number is what will help you find your new friend. They will have the same number as you. Also, by setting your radio transmit power to `1`, the distance your message is sent is about one foot, so make sure you are close to whoever is trying to receive your message.
+むせん ぐるーぷばんごうは、あたらしい ともだちを みつける てだすけを する。あいても じぶんと おなじ ばんごうを もっている。また、むせんの そうしんしゅつりょくを `1` に せっていすると、めっせーじが おくられる きょりは やく 1 ふぃーとなので、めっせーじを うけとろうとしている にんの ちかくに いるように しよう。
 
-When you press **A**, the program sends a number  `1` and when you press **B**, it sends a `2`. You must also be able to receive messages from your friend by following these display clues:
+**A** を おすと、ぷろぐらむは すうじの `1` を おくり、**B** を おすと、`2` を おくる。つぎの ひょうじの てがかりに したがって、ともだちから めっせーじを うけとることも できなければ ならない:
 
-* At the beginning, show a half heart.
-* When receiving a `1` number, show a Smiley Face (friends).
-* When receiving a `2` number, show a Heart (best friends).
+* はじめに、はんぶんの はーとを ひょうじする。
+* `1` の すうじを うけとったら、えがお (ともだち) を ひょうじする。
+* `2` の すうじを うけとったら、はーと (しんゆう) を ひょうじする。
 
 ```sim
 let toggleIcon = false
@@ -51,20 +51,20 @@ basic.forever(function () {
 })
 ```
 
-## Code the game
+## げーむを こーどしよう
 
-### Set group and power
+### ぐるーぷと つよさを せっとする
 
-Get the ``||radio:radio set transmit power||`` block from ``||radio:Radio||`` and put it into the ``||basic:on start||``. Set the power level to `1`. Pull out the ``||radio:radio set group||`` and put it right after ``||radio:radio set transmit power||``. Change the group number to be the one that was assigned to you.
+``||radio:Radio||`` から ``||radio:radio set transmit power||`` ぶろっくを とりだして、``||basic:on start||`` の なかに いれる。しゅつりょくれべるを `1` に せっていする。``||radio:radio set group||`` を とりだして、``||radio:radio set transmit power||`` の すぐ うしろに おく。ぐるーぷばんごうを、わりあてられた ばんごうに かえる。
 
 ```blocks
 radio.setTransmitPower(1)
 radio.setGroup(212)
 ```
 
-### Initial expression
+### さいしょの ひょうじょう
 
-At first you haven't found your friend yet. So, you need an initial expression that shows this. Make this expression be a half heart. Drag out a ``||basic:show leds||`` block from ``||basic:Basic||`` and put it in the ``||basic:on start||`` block too. Draw a half heart in the LEDs.
+さいしょは、まだ ともだちが みつかっていない。だから、それを しめす さいしょの ひょうじょうが ひつようだ。その ひょうじょうを はんぶんの はーとに しよう。``||basic:Basic||`` から ``||basic:show leds||`` ぶろっくを とりだして、``||basic:on start||`` ぶろっくの なかにも いれよう。LED で はんぶんの はーとを えがこう。
 
 ```blocks
 radio.setTransmitPower(1)
@@ -78,9 +78,9 @@ basic.showLeds(`
     `)
 ```
 
-### Be friendly
+### なかよく しよう
 
-When you come close to another player, you can decide to be friendly. If you want to just be friends, you try and send them a `1`. Get an ``||input:on button A pressed||`` from ``||input:Input||``. Go over to ``||radio:Radio||`` again and get a ``||radio:radio send number||``. Place it inside the ``||input:on button A pressed||``. Make the number you send be a `1`.
+ちかくに いる ぷれいやーと ともだちに なりたいと きめたら、`1` を おくってみる。``||input:Input||`` から ``||input:on button A pressed||`` を とりだす。もういちど ``||radio:Radio||`` に いって、``||radio:radio send number||`` を とりだす。``||input:on button A pressed||`` の なかに おく。おくる すうじを `1` に する。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -88,7 +88,7 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-If you think you want to be best friends with a player you're close to, you try to send them the number `2`. Copy the ``||input:on button A pressed||`` block you already have in your workspace (right click on it and choose **Duplicate**). In the new block, change the button from **A** to **B**. Set the number you send to be `2` in the ``||radio:radio send number||``.
+ちかくに いる ぷれいやーと しんゆうに なりたいと おもったら、すうじの `2` を おくってみよう。すでに わーくすぺーすに ある ``||input:on button A pressed||`` ぶろっくを こぴーする (みぎくりっくして **Duplicate** を えらぶ)。あたらしい ぶろっくで、ぼたんを **A** から **B** に かえる。``||radio:radio send number||`` で おくる すうじを `2` に せっていする。
 
 ```blocks
 input.onButtonPressed(Button.B, function () {
@@ -96,16 +96,16 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-### Are we friends?
+### ともだちに なれた？
 
-If someone near you is your friend, you'll receive either the number `1` or `2` on the radio group assigned to you. Use the ``||radio:radio on received receivedNumber||`` block to get a friend message from another player. Go find it in ``||radio:Radio||`` and put it in the Workspace.
+ちかくに いる にんが ともだちなら、わりあてられた むせん ぐるーぷで すうじの `1` か `2` を うけとる。``||radio:radio on received receivedNumber||`` ぶろっくを つかって、べつの ぷれいやーからの ともだち めっせーじを うけとろう。``||radio:Radio||`` の なかで みつけて、わーくすぺーすに おこう。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-When you receive a message on your group, you need to check for the number in the message that says the other player is a friend or a best friend. From ``||logic:Logic||`` get an ``||logic:if then else||`` block an put inside the receive block. Go back to ``||logic:Logic||`` and get the ``||logic:0 = 0||`` condition. Place that after the ``||logic:if||`` on the ``||logic:if then else||``. 
+じぶんの ぐるーぷで めっせーじを うけとったら、その めっせーじの すうじが、あいての ぷれいやーが ともだちか しんゆうかを かくにんする ひつようが ある。``||logic:Logic||`` から ``||logic:if then else||`` ぶろっくを とりだして、うけとり ぶろっくの なかに おく。``||logic:Logic||`` に もどって、``||logic:0 = 0||`` じょうけんを とりだす。それを、``||logic:if then else||`` の ``||logic:if||`` の のちに おく。 
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -116,7 +116,7 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-Pull the ``||variables:receivedNumber||`` variable down from the ``||radio:radio on received receivedNumber||`` and put it in first slot of the ``||logic:0 = 0||``. Change the `0` in the second slot to `1`.
+``||variables:receivedNumber||`` へんすうを ``||radio:radio on received receivedNumber||`` から ひっぱってきて、``||logic:0 = 0||`` の さいしょの すろっとに いれる。2ばんめの すろっとの `0` を `1` に かえる。
 
 
 ```blocks
@@ -129,7 +129,7 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-Click the **(+)** at the bottom of the ``||logic:else||`` to open up another condition. Copy the ``||logic:receivedNumber = 1||`` and place the new block into the condition of the ``||logic:else if||``. Change the number in that block from `1` to `2`.
+``||logic:else||`` の かぶにある **(+)** を くりっくして、もう 1つ じょうけんを ひらく。``||logic:receivedNumber = 1||`` を こぴーして、その ぶろっくを ``||logic:else if||`` の じょうけんの なかに おく。その ぶろっくの すうじを `1` から `2` に かえる。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -143,7 +143,7 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-Inside the ``||logic:if then||`` section, put in a ``||basic:show icon||`` from ``||basic:Basic||``. Set the icon to the ``Smiley Face`` to mean that you're friends. Either copy that block or get another ``||basic:show icon||`` and put it into the ``||logic:else if||`` section. Change the icon for that one to be a ``Heart`` meaning you're best friends.
+``||logic:if then||`` せくしょんの なかに、``||basic:Basic||`` から ``||basic:show icon||`` を いれる。あいこんを ``Smiley Face`` に せっていして、ともだちだという いみに する。その ぶろっくを こぴーするか、べつの ``||basic:show icon||`` を とりだして ``||logic:else if||`` せくしょんに いれる。その あいこんを ``Heart`` に かえて、しんゆうだという いみに する。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -157,7 +157,7 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-You don't need the final ``||logic:else||`` section so click the **(-)** at the side of the last ``||logic:else||`` to hide it.
+さいごの ``||logic:else||`` せくしょんは ひつようないので、さいごの ``||logic:else||`` の よこにある **(-)** を くりっくして かくそう。
 
 ```blocks
 
@@ -170,9 +170,9 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-### We're friends!
+### ともだちに なれた！
 
-Your game is ready! Now go find your friend. Do you want to be a friend or best friends?
+げーむの じゅんびが できた！さあ、ともだちを みつけに いこう。ともだちに なりたい？それとも しんゆうに なりたい？
 
 ```package
 radio

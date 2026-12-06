@@ -1694,40 +1694,40 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Multi Dice</h1><h2>Introduction</h2><p><img class="ui image" src="/static/mb/projects/multi-dice.png" alt="Multiple micro:bit throwing a dice" loading="lazy" /></p>
-<p>Build a multi-player dice game using the <strong>radio</strong>. The <strong>radio</strong> blocks let you send wireless messages between a micro:bit and another micro:bit.</p>
-<p>In this game, you shake to "throw the dice" and send the result to the other micro:bit. If you receive a result of a dice throw equal or greater than yours, you lose.</p>
-<h2>Dice game</h2><p>Let's start by rebuilding the <strong>dice</strong> game. If you are unsure about the details, try the <strong>dice</strong> tutorial again.</p>
+        <h1>まるちさいころ</h1><h2>はじめに</h2><p><img class="ui image" src="/static/mb/projects/multi-dice.png" alt="たくさんの micro:bitが さいころを なげている ところ" loading="lazy" /></p>
+<p><strong>むせん</strong> を つかって、みんなで あそべる さいころ げーむを つくろう。<strong>むせん</strong> ぶろっくを つかえば、micro:bit から べつの micro:bit へ、むせんで めっせーじを おくれる。</p>
+<p>この げーむでは、ふって 「さいころを なげ」、けっかを ほかの micro:bit に おくる。じぶんの さいころの けっかと おなじか それいじょうの けっかを うけとったら、まけだ。</p>
+<h2>さいころ げーむ</h2><p><strong>さいころ</strong> げーむを つくりなおすことから はじめよう。しょうさいが わからなければ、<strong>さいころ</strong> ちゅーとりあるを もういちど やってみよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {
     basic.showNumber(randint(1, 6))
-})</code></pre><h2>Dice variable</h2><p>We need to store the result of the dice cast in a variable. A <strong>variable</strong> is like a place in the memory of the micro:bit where you save information, like numbers.</p>
+})</code></pre><h2>さいころの へんすう</h2><p>さいころを なげた けっかを へんすうに ほぞんする ひつようが ある。<strong>へんすう</strong> は、micro:bit の めもりの なかで、すうじのような じょうほうを ほぞんする ばしょのような ものだ。</p>
 <ul>
-<li>Go to the <strong>Variables</strong> toolbox and click <code>Make a Variable</code> to create a new variable. We will call it <strong>dice</strong>.</li>
-<li>Add a <code>||variables:set dice to||</code> block and drag the <code>||math:pick random||</code> into it.</li>
-<li>Drag a <code>||variables:dice||</code> variable from the <strong>Variables</strong> toolbox into the <code>||basic:show number||</code> block.</li>
+<li><strong>へんすう</strong> つーるぼっくすに いって、<code>へんすうをついかする...</code> を くりっくして あたらしい へんすうを つくる。なまえは <strong>dice</strong> とする。</li>
+<li><code>||variables:set dice to||</code> ぶろっくを ついかして、その なかに <code>||math:pick random||</code> を どらっぐする。</li>
+<li><strong>へんすう</strong> つーるぼっくすから <code>||variables:dice||</code> へんすうを <code>||basic:show number||</code> ぶろっくの なかに どらっぐする。</li>
 </ul>
 <pre><code class="lang-blocks">let dice = 0
 input.onGesture(Gesture.Shake, function () {
     dice = randint(1, 6)
     basic.showNumber(dice)
-})</code></pre><h2>Send the dice</h2><p>Put in a <code>||radio:send number||</code> and a <code>||variables:dice||</code> to send the value stored in the <code>||variables:dice||</code> variable via radio. Make sure to add a <code>||radio:set group||</code> to <code>||basic:on start||</code> with the group number set to the group you want to use.</p>
+})</code></pre><h2>さいころを おくる</h2><p><code>||radio:send number||</code> と <code>||variables:dice||</code> を いれて、<code>||variables:dice||</code> へんすうに ほぞんされた あたいを むせんで おくろう。つかいたい ぐるーぷばんごうを せっていした <code>||radio:set group||</code> を <code>||basic:on start||</code> に ついかするのを わすれずに。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 let dice = 0
 input.onGesture(Gesture.Shake, function () {
     dice = randint(1, 6)
     basic.showNumber(dice)
     radio.sendNumber(dice)
-})</code></pre><h2>Receive the dice</h2><p>Go get an <code>||radio:on received number||</code> event block. This event runs when a radio message from another micro:bit arrives. The <code>||variables:receivedNumber||</code> value is the value of the dice in this game.</p>
+})</code></pre><h2>さいころを うけとる</h2><p><code>||radio:on received number||</code> いべんと ぶろっくを とりだそう。この いべんとは、べつの micro:bit から むせん めっせーじが とどいた ときに じっこうされる。<code>||variables:receivedNumber||</code> の あたいは、この げーむでは さいころの あたいだ。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
-})</code></pre><h2>Check your cast</h2><p>Add a <code>||logic:if||</code> block to test if <code>||variables:receivedNumber||</code> is greater or equal to <code>||variables:dice||</code>.
-If is, you lost so display a sad face on the screen.</p>
+})</code></pre><h2>なげた めを たしかめよう</h2><p><code>||variables:receivedNumber||</code> が <code>||variables:dice||</code> いじょうか てすとするために、<code>||logic:if||</code> ぶろっくを ついかする。
+もし そうなら まけだ。がめんに かなしい かおを ひょうじしよう。</p>
 <pre><code class="lang-blocks">let dice = 0;
 radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber &gt;= dice) {
         basic.showIcon(IconNames.Sad)
     }
-})</code></pre><h2>Test it!</h2><p>Try pressing <strong>SHAKE</strong> in the simulator and see that a second micro:bit appears. You can play the game on both virtual boards.</p>
-<p>If you have more than one micro:bit, download your code onto each one and try playing the game with your friends!</p>
+})</code></pre><h2>ためしてみよう！</h2><p>しみゅれーたーで <strong>SHAKE</strong> を おしてみると、2つめの micro:bit が あらわれるのをかくにんしよう。りょうほうの かそうぼーどで げーむを あそべる。</p>
+<p>micro:bit を ふくすう もっている ばあいは、それぞれに こーどを だうんろーどして、ともだちと いっしょに げーむを あそんでみよう！</p>
 <pre><code class="lang-blocks">let dice = 0
 radio.setGroup(1)
 input.onGesture(Gesture.Shake, function () {

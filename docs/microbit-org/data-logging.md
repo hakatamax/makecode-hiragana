@@ -1,8 +1,8 @@
-# Data Logging Examples
+# でーたきろくのれい
 
-Use the micro:bit’s data logging feature in science and other experiments.
+micro:bit の でーたきろく きのうを、かがくや ほかの じっけんで つかおう。
 
-## Projects
+## ぷろじぇくと
 
 ```codecard
 [{

@@ -1,21 +1,21 @@
-# Hot or Cold
+# あつい さむい
 
-## @description A Hot-or-Cold treasure hunt game
+## @description あつい さむいの たからさがし げーむ
 
-In the Hot-Or-Cold game, the **seekers** @boardname@ look for @boardname@ **beacons** and display hot or cold hints
-based on the distance.
+あつい さむい げーむでは、**さがすひと** の @boardname@ が @boardname@ の **びーこん** を さがし、きょりに おうじて
+あつい・さむいの ひんとを ひょうじする。
 
 https://youtu.be/nbRfNug-RkY
 
-## Tutorials
+## ちゅーとりある
 
-* [Start both tutorials side-by-side](/---multi#tutorial:/projects/hot-or-cold/seekers:|:tutorial:/projects/hot-or-cold/beacon)
+* [2つの ちゅーとりあるを なべて はじめる](/---multi#tutorial:/projects/hot-or-cold/seekers:|:tutorial:/projects/hot-or-cold/beacon)
 
-You can also do them individually:
+こべつに おこなうことも できる:
 
-* [Seekers](/projects/hot-or-cold/seekers)
-* [Beacon](/projects/hot-or-cold/beacon)
+* [さがすひと](/projects/hot-or-cold/seekers)
+* [びーこん](/projects/hot-or-cold/beacon)
 
-## Extra
+## おまけ
 
-Make the hot-or-cold game multi beacon. [Start activity](/projects/hot-or-cold/multi-beacons)
+あつい さむい げーむを まるち びーこんに しよう。[かつどうを はじめる](/projects/hot-or-cold/multi-beacons)

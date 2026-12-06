@@ -1,18 +1,18 @@
-# Mood Radio
+# きぶんらじお
 
-## @description A mini mood messaging app using radio
+## @description むせんを つかった みに きぶんめっせーじ あぷり
 
-![@boardname@ sending moods around](/static/mb/projects/mood-radio.png)
+![@boardname@が きぶんを おくりあっている ところ](/static/mb/projects/mood-radio.png)
 
-This project uses the [radio](/reference/radio) to share your mood with other @boardname@s.
-When you press ``A``, your friends will see a **smiley** face. When you press ``B``, they will see a **frowny** face.
+この ぷろじぇくとは、[むせん](/reference/radio) を つかって、じぶんの きぶんを ほかの @boardname@ と わかちあう。
+``A`` を おすと、ともだちには **えがお** の かおが みえる。``B`` を おすと、**こまったかお** の かおが みえる。
 
-## Sending a smiley
+## えがおを おくる
 
-The @boardname@ can't understand mood but it is pretty good with numbers. In fact, it can send numbers
-between @boardname@s using the radio antenna, just like a phone can send text messages.
+@boardname@ は きぶんは わからないが、すうじは とても とくいだ。じっさい、でんわが てきすと めっせーじを おくるように、
+むせん あんてなを つかって @boardname@ の かんで すうじを おくることが できる。
 
-Let's add blocks that send a number when button ``A`` is pressed. We assume that `0` is the "mood code" to send for **smiley**.
+ぼたん ``A`` が おされた ときに すうじを おくる ぶろっくを ついかしよう。`0` は **えがお** を おくるための 「きぶんこーど」だと かていする。
 
 ```blocks
 radio.setGroup(1)
@@ -22,11 +22,11 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## Receiving a smiley
+## えがおを うけとる
 
-We add a ``||radio:on received number||`` block that will run code whenever a new "mood" message comes in.
-The ``receivedNumber`` variable contains the numeric value that was sent. Since we've decided that
-`0` is **smiley**, we add a conditional ``||logic:if then||`` statement to show this icon.
+あたらしい 「きぶん」めっせーじが きた ときに いつでも こーどを じっこうする、``||radio:on received number||`` ぶろっくを ついかする。
+``receivedNumber`` へんすうには、おくられた すうちが はいっている。`0` は
+**えがお** だと きめたので、この あいこんを ひょうじするために じょうけんつきの ``||logic:if then||`` ぶんを ついかする。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -36,9 +36,9 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## Sending a frowny
+## こまったかおを おくる
 
-Adding another mood to our messaging app done in a similar way. We decide that the "mood code" of `1` means **frowny**. We can add a ``B`` button event that sends that code.
+めっせーじんぐ あぷりに もう 1つ きぶんを ついかするのも、どうようの ほうほうで できる。「きぶんこーど」の `1` は **こまったかお** を いみすると きめよう。``B`` ぼたんの いべんとを ついかして、その こーどを おくることが できる。
 
 ```blocks
 input.onButtonPressed(Button.B, function () {
@@ -47,7 +47,7 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-If the ``||radio:on received number||`` event happens, we add in another conditional ``||logic:if then||`` statement to handle the **frowny** "mood code".
+``||radio:on received number||`` いべんとが はっせいしたら、**こまったかお** の 「きぶんこーど」を しょりするために、もう 1つ じょうけんつきの ``||logic:if then||`` ぶんを ついかする。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
@@ -60,13 +60,13 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-That's it. Download your code to multiple @boardname@s and try it out!
+いじょうだ。ふくすうの @boardname@ に こーどを だうんろーどして、ためしてみよう！
 
-## Challenges
+## ちょうせん
 
-Try adding a new code and use the ``||input:on shake||`` event to send it.
+あたらしい こーどを ついかして、``||input:on shake||`` いべんとを つかって おくってみよう。
 
-## Complete program
+## かんせいした ぷろぐらむ
 
 ```blocks
 radio.setGroup(1)

@@ -1,16 +1,16 @@
-# Multi Dice
+# まるちさいころ
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-![Multiple @boardname@ throwing a dice](/static/mb/projects/multi-dice.png)
+![たくさんの @boardname@が さいころを なげている ところ](/static/mb/projects/multi-dice.png)
 
-Build a multi-player dice game using the **radio**. The **radio** blocks let you send wireless messages between a @boardname@ and another @boardname@.
+**むせん** を つかって、みんなで あそべる さいころ げーむを つくろう。**むせん** ぶろっくを つかえば、@boardname@ から べつの @boardname@ へ、むせんで めっせーじを おくれる。
 
-In this game, you shake to "throw the dice" and send the result to the other @boardname@. If you receive a result of a dice throw equal or greater than yours, you lose.
+この げーむでは、ふって 「さいころを なげ」、けっかを ほかの @boardname@ に おくる。じぶんの さいころの けっかと おなじか それいじょうの けっかを うけとったら、まけだ。
 
-## {Dice game}
+## {さいころ げーむ}
 
-Let's start by rebuilding the **dice** game. If you are unsure about the details, try the **dice** tutorial again.
+**さいころ** げーむを つくりなおすことから はじめよう。しょうさいが わからなければ、**さいころ** ちゅーとりあるを もういちど やってみよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {
@@ -18,13 +18,13 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Dice variable}
+## {さいころの へんすう}
 
-We need to store the result of the dice cast in a variable. A **variable** is like a place in the memory of the @boardname@ where you save information, like numbers.
+さいころを なげた けっかを へんすうに ほぞんする ひつようが ある。**へんすう** は、@boardname@ の めもりの なかで、すうじのような じょうほうを ほぞんする ばしょのような ものだ。
 
-* Go to the **Variables** toolbox and click ``Make a Variable`` to create a new variable. We will call it **dice**.
-* Add a ``||variables:set dice to||`` block and drag the ``||math:pick random||`` into it.
-* Drag a ``||variables:dice||`` variable from the **Variables** toolbox into the ``||basic:show number||`` block.
+* **へんすう** つーるぼっくすに いって、``へんすうをついかする...`` を くりっくして あたらしい へんすうを つくる。なまえは **dice** とする。
+* ``||variables:set dice to||`` ぶろっくを ついかして、その なかに ``||math:pick random||`` を どらっぐする。
+* **へんすう** つーるぼっくすから ``||variables:dice||`` へんすうを ``||basic:show number||`` ぶろっくの なかに どらっぐする。
 
 ```blocks
 let dice = 0
@@ -34,9 +34,9 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Send the dice}
+## {さいころを おくる}
 
-Put in a ``||radio:send number||`` and a ``||variables:dice||`` to send the value stored in the ``||variables:dice||`` variable via radio. Make sure to add a ``||radio:set group||`` to ``||basic:on start||`` with the group number set to the group you want to use.
+``||radio:send number||`` と ``||variables:dice||`` を いれて、``||variables:dice||`` へんすうに ほぞんされた あたいを むせんで おくろう。つかいたい ぐるーぷばんごうを せっていした ``||radio:set group||`` を ``||basic:on start||`` に ついかするのを わすれずに。
 
 ```blocks
 radio.setGroup(1)
@@ -48,19 +48,19 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Receive the dice}
+## {さいころを うけとる}
 
-Go get an ``||radio:on received number||`` event block. This event runs when a radio message from another @boardname@ arrives. The ``||variables:receivedNumber||`` value is the value of the dice in this game.
+``||radio:on received number||`` いべんと ぶろっくを とりだそう。この いべんとは、べつの @boardname@ から むせん めっせーじが とどいた ときに じっこうされる。``||variables:receivedNumber||`` の あたいは、この げーむでは さいころの あたいだ。
 
 ```blocks
 radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## {Check your cast}
+## {なげた めを たしかめよう}
 
-Add a ``||logic:if||`` block to test if ``||variables:receivedNumber||`` is greater or equal to ``||variables:dice||``.
-If is, you lost so display a sad face on the screen.
+``||variables:receivedNumber||`` が ``||variables:dice||`` いじょうか てすとするために、``||logic:if||`` ぶろっくを ついかする。
+もし そうなら まけだ。がめんに かなしい かおを ひょうじしよう。
 
 ```blocks
 let dice = 0;
@@ -71,11 +71,11 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## {Test it!}
+## {ためしてみよう！}
 
-Try pressing **SHAKE** in the simulator and see that a second @boardname@ appears. You can play the game on both virtual boards.
+しみゅれーたーで **SHAKE** を おしてみると、2つめの @boardname@ が あらわれるのをかくにんしよう。りょうほうの かそうぼーどで げーむを あそべる。
 
-If you have more than one @boardname@, download your code onto each one and try playing the game with your friends!
+@boardname@ を ふくすう もっている ばあいは、それぞれに こーどを だうんろーどして、ともだちと いっしょに げーむを あそんでみよう！
 
 ```blocks
 let dice = 0

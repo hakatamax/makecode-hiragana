@@ -1,75 +1,75 @@
-# Infection
+# かんせん
 
 ## ~avatar avatar
 
-There is a disease outbreak! Will you find patient zero?!?
+びょうきが はっせいした！さいしょの かんじゃを みつけられるかな！？
 
 ## ~
 
-**Infection** is a distributed game which simulates
-the spread of an illness. **The goal is to stop the outbreak before every player dies!**
+**かんせん** は、びょうきの ひろがりを まねする ぶんさんがたの げーむだ。
+**もくひょうは、ぜんいんが しんでしまう まえに りゅうこうを やめることだ！**
 
-* **Number of players:** 1 Master and 4, or more, additional players. The Master and all other players need a @boardname@ with battery pack.
+* **あそぶ にんの かず:** ますたー 1にんと、ほかに 4にん いじょうの ぷれいやー。ますたーも ほかの ぷれいやーも、ばってりー ぱっくつきの @boardname@ が ひつようだ。
 
-In this game, a Master @boardname@ infects a single, initial player ("patient zero")
-with the illness. The infected player is contagious immediately but won't show any signs sickness
-during the incubation time. The sickness gets transmitted when two @boardname@s get close enough to each other to "contract the disease".
-After the incubation period, a sad face appears on the screen. After the sickness period, the player will eventually die and a skull displays on the screen. Dead players are out of the game.
+この げーむでは、ますたーの @boardname@ が、さいしょの ぷれいやー 1にん (「さいしょの かんじゃ」) に びょうきを うつす。
+うつされた ぷれいやーは すぐに うつす ちからを もつが、せんぷくじかんの かんは びょうきの きざしを みせない。
+びょうきは、2つの @boardname@ が 「びょうきに かかる」くらい ちかづいた ときに うつる。
+せんぷくきかんの のち、がめんに かなしい かおが あらわれる。びょうきの きかんの のち、ぷれいやーは やがて しに、がめんに どくろが ひょうじされる。しんだ ぷれいやーは げーむから ぬける。
 
-If at least one player survives the outbreak, the game is won. Otherwise, try again!
+すくなくとも 1にんの ぷれいやーが りゅうこうを いきのこれば、げーむの かちだ。そうでなければ、もういちど やってみよう！
 
 ## ~ hint
 
-**Infection** is an engaging game that will get your students running around.
-We recommend playing it outside, or in a large open area, to give more space for the activity.
+**かんせん** は、せいとが はしりまわる たのしい げーむだ。
+かつどうの すぺーすを ひろく とれるよう、そとや ひろい ばしょで あそぶのが おすすめだ。
 
 ## ~
 
-## How to play
+## あそびかた
 
-Press `A+B` to enter Master mode (there's only one Master in a game).
+ますたー もーどに いるには `A+B` を おす (げーむに ますたーは 1にんだけだ)。
 
-Wait for players to be paired. The number of paired players will display on the screen.
-When paired, a letter appears on the player's screen, this letter is the player's identity.
+ぷれいやーが ぺあになるのを まとう。ぺあになった ぷれいやーの かずが がめんに ひょうじされる。
+ぺあになると、ぷれいやーの がめんに もじが あらわれる。この もじが ぷれいやーの ID だ。
 
-Once all of your players are registered, press `A+B` to start the infection game.
-The game randomly picks a player as **patient zero**.
+すべての ぷれいやーが とうろくされたら、`A+B` を おして かんせんげーむを はじめよう。
+げーむは らんだむに ぷれいやーを 1にん、**さいしょの かんじゃ** として えらぶ。
 
-A player will transmit the disease to another player if close enough (detecting a sufficient `RSSI`), and if a certain probability (`TRANSMISSIONPROB`) of disease transfer is reached.
-During the incubation phase (`INCUBATION`), the player does not show any sign of illness (happy face).
-After that phase, the player gets sick and shows a sad face on the screen. After the sick (sad) face, the player dies and a skull shows up.
+ぷれいやーは、じゅうぶん ちかづいて (じゅうぶんな `RSSI` を けんちして)、びょうきが うつる かくりつ (`TRANSMISSIONPROB`) に たっしたばあいに、びょうきを ほかの ぷれいやーに うつす。
+せんぷくきかん (`INCUBATION`) の かん、ぷれいやーは びょうきの きざしを みせない (えがお)。
+その きかんが すぎると、ぷれいやーは びょうきに なり、がめんに かなしい かおが ひょうじされる。かなしい かおの のち、ぷれいやーは しに、どくろが ひょうじされる。
 
-Once the game is over, the @boardname@ will show the player's id (`A`, `B`, `C`...), health, and
-the id of the player who infected them. The Master @boardname@ will show the identity of patient zero.
+げーむが おわると、@boardname@ は ぷれいやーの ID (`A`, `B`, `C`...)、けんこうじょうたい、そして
+その ぷれいやーを かんせんさせた にんの ID を ひょうじする。ますたーの @boardname@ は、さいしょの かんじゃが だれか ひょうじする。
 
-Icons used in the game:
+げーむで つかう あいこん:
 
-* Pairing: `IconNames.Ghost`
-* Paired: `IconNames.Happy`
-* Dead: `IconNames.Skull`
-* Sick: `IconNames.Sad`
-* Incubating: `IconNames.Confused`
-* Healthy: `IconNames.Happy`
+* ぺありんぐちゅう: `IconNames.Ghost`
+* ぺありんぐずみ: `IconNames.Happy`
+* しんだ: `IconNames.Skull`
+* びょうき: `IconNames.Sad`
+* せんぷくちゅう: `IconNames.Confused`
+* けんこう: `IconNames.Happy`
 
 ## ~ hint
 
-Take a look at this video to see how the @boardname@ uses radio to spread "disease"
-in this game:
+この びでおを みて、@boardname@ が むせんを つかって 「びょうき」を
+どう ひろげるか かくにんしよう:
 
 https://www.youtube.com/watch?v=Re3H2ISfQE8
 
 ## ~
 
-## Project share
+## ぷろじぇくとの きょうゆう
 
 ### ~ hint
 
-This code uses language features, such as ``switch`` or ``enum``, that are not supported in blocks.
-As a result, it will not convert back to blocks.
+この こーどは、``switch`` や ``enum`` のような、ぶろっくでは さぽーとされていない げんごきのうを つかっている。
+そのため、ぶろっくには もどせない。
 
 ### ~
 
-## JavaScript code
+## JavaScriptの こーど
 
 ```typescript
 /**

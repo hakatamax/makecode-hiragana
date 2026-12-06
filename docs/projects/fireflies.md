@@ -1,35 +1,35 @@
-# Fireflies
+# ほたる
 
 ## ~ avatar
 
-Turn your @boardname@ into fireflies.
+@boardname@ を ほたるに かえよう。
 
 ## ~
 
 https://youtu.be/ZGvtnE1Wy6U
 
-## How do Fireflies synchronize?
+## ほたるは どうやって どうきするの？
 
-Go to http://ncase.me/fireflies/ and read about the fireflies synchronization phenomenon.
+http://ncase.me/fireflies/ に いって、ほたるの どうき げんしょうについて よんでみよう。
 
-## Code the firefly
+## ほたるを こーどしよう
 
-We want to create virtual fireflies using multiple @boardname@s (each @boardname@ acts as a firefly).
-Let's review some of the key points from the article:
+ふくすうの @boardname@ を つかって、かそうの ほたるを つくりたい (かく @boardname@ が ほたるの やくわりを する)。
+きじの じゅうような ぽいんとを いくつか かくにんしよう:
 
-### "Each firefly has its own individual internal clock..."
+### 「ほたるは それぞれ じぶんの なかに とけいを もっている…」
 
-A clock in this case is like a counter, so we will start by adding a ``clock`` variable to our program.
+この ばあいの とけいは かうんたーのような ものだ。だから、まず ``clock`` へんすうを ぷろぐらむに ついかすることから はじめよう。
 
 ```block
 // the clock ticker
 let clock = 1
 ```
 
-### "...and every time the clock 'strikes twelve', it flashes."
+### 「…そして とけいが 『12じ』を うつたびに、ぴかっと ひかる。」
 
-We can use a ``||basic:forever||`` loop to repeat code that increments the clock.
-When the clock reaches "noon" (let's pick `8` as noon), we turn on the screen briefly (by using the game score animation)
+``||basic:forever||`` るーぷを つかって、とけいを ふやす こーどを くりかえすことが できる。
+とけいが 「しょうご」に たっしたら (しょうごは `8` としよう)、がめんを みじかく てんとうさせる (げーむの すこあ あにめーしょんを つかって)
 
 ```block
 // the clock ticker
@@ -52,11 +52,11 @@ basic.forever(function () {
 })
 ```
 
-### When you see a nearby firefly flash, nudge your clock a little bit forward
+### ちかくの ほたるが ひかったら、じぶんの とけいを すこし すすめる
 
-The @boardname@ can send radio messages to a neighbor @boardname@. We can use these messages to simulate the "flashes" of light. 
+@boardname@ は、となりの @boardname@ に むせん めっせーじを おくることが できる。これらの めっせーじを つかって、ひかりの 「てんめつ」を さいげんできる。 
 
-When a firefly flashes, it also sends a number over radio using ``||radio:radio send number||``:
+ほたるが てんめつすると、``||radio:radio send number||`` を つかって むせんで すうじも おくる:
 
 ```block
 // the clock ticker
@@ -81,9 +81,9 @@ basic.forever(function () {
 })
 ```
 
-When a firefly receives a radio packet
-**and** it is not sending packet
-, it increments its clock by one:
+ほたるが むせん ぱけっとを うけとり、
+**かつ** ぱけっとを そうしんしていない とき、
+じぶんの とけいを 1つ すすめる:
 
 ```block
 // the clock ticker
@@ -96,13 +96,13 @@ radio.onReceivedNumber(function (receivedNumber) {
 })
 ```
 
-## Put it all together
+## ぜんぶ くみあわせよう
 
 https://youtu.be/XzZeB4yYnEw
 
-Download this program on as many @boardname@s as you can find and try it out in the dark!
+この ぷろぐらむを、みつけられる だけ たくさんの @boardname@ に だうんろーどして、くらい ところで ためしてみよう！
 
-**Note:** We've added a ``||radio:radio set group||`` block to specify which group the firefly will communicate on. 
+**めも:** ほたるが どの ぐるーぷで つうしんするか していできるよう、``||radio:radio set group||`` ぶろっくを ついかしてある。 
 
 ```blocks
 // the clock ticker

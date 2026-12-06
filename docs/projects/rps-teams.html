@@ -1694,11 +1694,11 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Rock Paper Scissors Teams</h1>
+        <h1>ちーむじゃんけん</h1>
     <div class='avatar avatar'>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Massively multi-player rock paper scissors!</p>
+            <p>たくさんの にんで あそぶ じゃんけん！</p>
 
         </div>
     </div>
@@ -1712,15 +1712,15 @@
     </div>
 <p><br /></p>
 
-<p>Playing rock paper scissors is usually a two player game... but it will work with many more players too!
-When playing with more than two players, it becomes a team game: all players shake at the same time,
-then the amount of <strong>rocks</strong>, <strong>paper</strong>, and <strong>scissors</strong> is tallied between all the players.
-Teams are formed automatically based on which tool is chosen by shaking the micro:bit. The team with the most players after the shake wins the game.</p>
-<p>Starting with the <a href="/makecode-hiragana/docs/projects/rock-paper-scissors.html">basic version of the RPS game</a>, we are going
-to change the code so that the micro:bit counts and displays the number of players on a team.
-The micro:bit will use <strong>radio</strong> communication to send its status and receive the status of the other boards.</p>
-<p>Let's get started!</p>
-<h2>Starting blocks</h2><p>Let's start out with the code from the original game. The basic version picks one of the tools in an <code>||input:on shake||</code> event and displays a matching icon. Take a peek at the code below to refresh your memory.</p>
+<p>じゃんけんは ふつう 2にんで あそぶ げーむだ…でも、もっと たくさんの にんでも できる！
+2にんより おおくで あそぶ ときは、ちーむ げーむに なる: ぜんいんが どうじに ふって、
+ぜん ぷれいやーの <strong>ぐー</strong>、<strong>ぱー</strong>、<strong>ちょき</strong> の かずが しゅうけいされる。
+ちーむは、micro:bit を ふって えらばれた どうぐに もとづいて じどうてきに つくられる。ふった のちに ぷれいやーが いちばん おおい ちーむが かちだ。</p>
+<p><a href="/makecode-hiragana/docs/projects/rock-paper-scissors.html">じゃんけん げーむの きほんばーじょん</a> を もとに、
+micro:bit が ちーむの ぷれいやーの かずを かぞえて ひょうじするよう、こーどを へんこうしていく。
+micro:bit は <strong>むせん</strong> つうしんを つかって じぶんの じょうたいを おくり、ほかの ぼーどの じょうたいを うけとる。</p>
+<p>はじめよう！</p>
+<h2>はじめの ぶろっく</h2><p>もとの げーむの こーどから はじめよう。きほんばーじょんは、<code>||input:on shake||</code> いべんとで どうぐの うち 1つを えらび、あった あいこんを ひょうじする。したの こーどを みて、おもいだして みよう。</p>
 <pre><code class="lang-blocks">let tool = 0
 input.onGesture(Gesture.Shake, function() {
     tool = randint(0, 2)
@@ -1731,7 +1731,7 @@ input.onGesture(Gesture.Shake, function() {
     } else {
         basic.showIcon(IconNames.Scissors)
     }
-});</code></pre><h2>Step 1: Refactoring the rendering</h2><p><strong>Refactoring</strong> is a funny word used in coding which pretty much means <code>reorganizing</code>. In this case, we are going to move the code that displays the rock/paper/scissor icon into its own <code>||basic:forever||</code> loop.</p>
+});</code></pre><h2>すてっぷ 1: ひょうじの りふぁくたりんぐ</h2><p><strong>りふぁくたりんぐ</strong> は、こーでぃんぐで つかう おもしろい ことばで、だいたい <code>reorganizing</code> という いみだ。この ばあいは、ぐー・ちょき・ぱーの あいこんを ひょうじする こーどを、それせんようの <code>||basic:forever||</code> るーぷへ いどうさせる。</p>
 <pre><code class="lang-blocks">let tool = 0
 input.onGesture(Gesture.Shake, function() {
     tool = randint(0, 2)
@@ -1745,8 +1745,8 @@ basic.forever(function() {
     } else {
         basic.showIcon(IconNames.Scissors)
     }
-});</code></pre><h2>Step 2: Send status via radio</h2><p>We send the value of <code>tool</code> over the radio to the other micro:bit in the <code>||basic:forever||</code> loop. Since a radio packet may or may not arrive, it's a good idea to keep sending them.</p>
-<p>We also set the radio group and send the device serial number (a number that uniquely identifies a micro:bit) as we will need that later.</p>
+});</code></pre><h2>すてっぷ 2: むせんで じょうたいを おくる</h2><p><code>tool</code> の あたいを、<code>||basic:forever||</code> るーぷのなかで ほかの micro:bit へ むせんで おくる。むせん ぱけっとは とどくことも とどかないことも あるので、おくりつづけるのが よい。</p>
+<p>むせん ぐるーぷも せっていし、ききの しりあるばんごう ( micro:bit を いちいに しきべつする ばんごう) を そうしんする。これは あとで ひつように なるからだ。</p>
 <pre><code class="lang-blocks">let tool = 0
 input.onGesture(Gesture.Shake, function() {
     tool = randint(0, 2)
@@ -1763,15 +1763,15 @@ basic.forever(function() {
     }
 });
 radio.setGroup(10)
-radio.setTransmitSerialNumber(true)</code></pre><h2>Step 3: the team roster</h2><p>All players are constantly broadcasting to the other players which tool they picked.
-Let's add the code that receives this status and counts it.</p>
-<p>We'll add an <strong><a href="/makecode-hiragana/docs/types/array.html">Array</a></strong> variable that contains all the players on the same team as the current player. This array, named <code>players</code>, is like your team roster: it contains the list of micro:bit serial numbers that are using the same tool as you.</p>
-<pre><code class="lang-block">let players: number[] = [0]</code></pre><h2>Step 4: Receiving a message (part 1)</h2><p>In an <code>||radio:on radio received||</code> event, we receive the status from another micro:bit. We use the <code>receivedNumber</code> value which comes directly from this block. This tells us which tool was chosen. There's other information available from the packet received when the <code>||radio:on radio received||</code> event happens. From the packet, we also want to use the serial number of the micro:bit that sent the tool message.</p>
-<p>We compute three values from the data received:</p>
+radio.setTransmitSerialNumber(true)</code></pre><h2>すてっぷ 3: ちーむの めんばーひょう</h2><p>すべての ぷれいやーは、じぶんが えらんだ どうぐを ほかの ぷれいやーに ずっと ほうそうしている。
+この じょうたいを うけとって かぞえる こーどを ついかしよう。</p>
+<p>げんざいの ぷれいやーと おなじ ちーむの すべての ぷれいやーを ふくむ、<strong><a href="/makecode-hiragana/docs/types/array.html">Array</a></strong> へんすうを ついかする。この はいれつは <code>players</code> と よばれ、ちーむの めいぼのような ものだ: じぶんと おなじ どうぐを つかっている micro:bit の しりあるばんごうの りすとが ふくまれている。</p>
+<pre><code class="lang-block">let players: number[] = [0]</code></pre><h2>すてっぷ 4: めっせーじを うけとる (その 1)</h2><p><code>||radio:on radio received||</code> いべんとでは、べつの micro:bit から じょうたいを うけとる。この ぶろっくから ちょくせつ えられる <code>receivedNumber</code> の あたいを つかう。これで、どの どうぐが えらばれたか わかる。<code>||radio:on radio received||</code> いべんとが はっせいした ときに うけとる ぱけっとには、ほかの じょうほうも ある。ぱけっとからは、どうぐの めっせーじを おくった micro:bit の しりあるばんごうも つかいたい。</p>
+<p>うけとった でーたから 3つの あたいを けいさんする:</p>
 <ul>
-<li><code>match</code> - a boolean value indicating whether or not the tool of the other micro:bit matches our current tool</li>
-<li><code>player_index</code> - the position in the array of the other board's serial number. It will be <code>-1</code> if it is not in the array</li>
-<li><code>found</code> - a boolean value indicating whether or not the micro:bit serial number is part of the <code>players</code> array</li>
+<li><code>match</code> - あいての micro:bit の どうぐが じぶんの どうぐと おなじかどうかを しめす しんぎち</li>
+<li><code>player_index</code> - はいれつの なかの、あいての ぼーどの しりあるばんごうの いち。はいれつに なければ <code>-1</code> になる</li>
+<li><code>found</code> - micro:bit の しりあるばんごうが <code>players</code> はいれつの いちぶかどうかを しめす しんぎち</li>
 </ul>
 <pre><code class="lang-blocks">let match = false
 let player_index = 0
@@ -1784,12 +1784,12 @@ radio.onReceivedNumber(function (receivedNumber) {
     match = tool == receivedNumber
     player_index = players.indexOf(serialNumber)
     found = player_index &gt;= 0
-})</code></pre><h2>Step 5: Receiving a message (part 2)</h2><p>There are two cases that we need to handle when looking at <code>match</code> and <code>found</code>:</p>
+})</code></pre><h2>すてっぷ 5: めっせーじを うけとる (その 2)</h2><p><code>match</code> と <code>found</code> を みる ときに しょりしなければ ならない ばあいが 2つ ある:</p>
 <ul>
-<li><strong>if</strong> we have a <code>match</code> <strong>and</strong> the player is <code>not found</code> in the list, <strong>then</strong> we <strong>add</strong> it to <code>players</code></li>
-<li><strong>if</strong> we don't have a <code>match</code> <strong>and</strong> the player is <code>found</code> in the list, <strong>then</strong> we <strong>remove</strong> it from <code>players</code></li>
+<li><strong>もし</strong> <code>match</code> が <strong>あり</strong>、ぷれいやーが りすとに <code>not found</code> なら、<code>players</code> に <strong>ついか</strong> する</li>
+<li><strong>もし</strong> <code>match</code> が <strong>なく</strong>、ぷれいやーが りすとに <code>found</code> なら、<code>players</code> から <strong>さくじょ</strong> する</li>
 </ul>
-<p>We turn the two rules above into two <code>||logic:if then||</code> statements where the serial number is added or removed.</p>
+<p>うえの 2つの るーるを、しりあるばんごうが ついかされたり さくじょされたりする 2つの <code>||logic:if then||</code> ぶんに かえる。</p>
 <pre><code class="lang-blocks">let match = false
 let player_index = 0
 let players: number[] = [0]
@@ -1808,18 +1808,18 @@ radio.onReceivedNumber(function (receivedNumber) {
     if (!(match) &amp;&amp; found) {
         temp = players.removeAt(player_index)
     }
-})</code></pre><h2>Step 6: Resetting the team</h2><p>What if some of the other players leave the game? They would stop broadcasting their status but would still stay in our list of players. To avoid this problem, we reset the <code>players</code> array each time we shake:</p>
+})</code></pre><h2>すてっぷ 6: ちーむを りせっとする</h2><p>ほかの ぷれいやーの だれかが げーむを はなれたら どうなる？その にんは じょうたいの ほうそうを やめるが、わたしたちの ぷれいやーの りすとには のこりつづける。この もんだいを さけるために、ふる たびに <code>players</code> はいれつを りせっとする:</p>
 <pre><code class="lang-block">input.onGesture(Gesture.Shake, function() {
     let players: number[] = [0]
     let tool = randint(0, 2)
-})</code></pre><h2>Step 7: Showing team score</h2><p>The team score is the number of players in that team... which is really just the <code>length</code> of the <code>players</code> array. We add a <code>||basic:show number||</code> block in the <code>||basic:forever||</code> loop to display it.</p>
+})</code></pre><h2>すてっぷ 7: ちーむの すこあを みせる</h2><p>ちーむの すこあは、その ちーむの ぷれいやーの かずだ…つまり、じつは <code>players</code> はいれつの <code>length</code> だ。<code>||basic:forever||</code> るーぷに <code>||basic:show number||</code> ぶろっくを ついかして ひょうじしよう。</p>
 <pre><code class="lang-block">let players: number[] = [0]
 let tool = 0
 basic.forever(function() {
     basic.showNumber(players.length)
-})</code></pre><h2>The final code</h2><p>Now, it's time to glue together all the pieces of our program.
-Go carefully through all the steps and assemble the various features. Eventually, it should look
-like the following program here. Download and play it with your friend<strong>ssss</strong>!</p>
+})</code></pre><h2>さいごの こーど</h2><p>さあ、ぷろぐらむの ぶひんを ぜんぶ くっつける じかんだ。
+すべての すてっぷを しんちょうに かくにんして、いろいろな きのうを くみたてよう。さいしゅうてきには、つぎのような
+ぷろぐらむに なるはずだ。だうんろーどして、ともだちと あそぼう！</p>
 <pre><code class="lang-blocks">let temp = 0
 let found = false
 let player_index = 0
