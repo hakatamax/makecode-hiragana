@@ -1694,19 +1694,19 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Compass</h1><h2>Introduction</h2><p>This tutorial shows you how to create a program that displays which direction the micro:bit is pointing. Let's get started!</p>
-<p><img class="ui image" src="/static/mb/projects/a5-compass.png" alt="A cartoon of a compass" loading="lazy" /></p>
-<h2>Step 1</h2><p>First, store the <code>||input:compass heading||</code> of the micro:bit in a variable called <code>||variables:degrees||</code> in the <code>||basic:forever||</code> loop.</p>
+        <h1>こんぱす</h1><h2>はじめに</h2><p>この ちゅーとりあるでは、micro:bit が どの むきを むいて いるかを ひょうじ する ぷろぐらむの つくりかたを しめすよ。さあ、はじめよう！</p>
+<p><img class="ui image" src="/static/mb/projects/a5-compass.png" alt="こんぱすの いらすと" loading="lazy" /></p>
+<h2>すてっぷ 1</h2><p>まず、<code>||basic:forever||</code> るーぷの なかで、micro:bit の <code>||input:compass heading||</code> を <code>||variables:degrees||</code> と いう へんすうに ほぞん しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
-})</code></pre><h2>Step 2</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> is <code>||logic:less than||</code> <code>45</code>, 
-then the compass heading is mostly pointing toward <strong>North</strong>. <code>||basic:Show||</code> <code>N</code> on the micro:bit.</p>
+})</code></pre><h2>すてっぷ 2</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> が <code>45</code> <code>||logic:less than||</code> なら、 
+こんぱすの むきは だいたい <strong>きた</strong> を むいて いるよ。micro:bit に <code>N</code> を <code>||basic:Show||</code> しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
     if (degrees &lt; 45) {
         basic.showString("N")
     }
-})</code></pre><h2>Step 3</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> is less than <code>135</code>, the micro:bit is mostly pointing <strong>East</strong>. <code>||basic:Show||</code> <code>E</code> on the micro:bit.</p>
+})</code></pre><h2>すてっぷ 3</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> が <code>135</code> より ちいさい なら、micro:bit は だいたい <strong>ひがし</strong> を むいて いるよ。micro:bit に <code>E</code> を <code>||basic:Show||</code> しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
     if (degrees &lt; 45) {
@@ -1715,8 +1715,8 @@ then the compass heading is mostly pointing toward <strong>North</strong>. <code
     else if (degrees &lt; 135) {
         basic.showString("E")
     }
-})</code></pre><h2>Step 4</h2><p>Go to the simulator and rotate the micro:bit logo to simulate changes in the compass heading.</p>
-<h2>Step 5</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> is less than <code>225</code>, the micro:bit is mostly pointing <strong>South</strong>. <code>||basic:Show||</code> <code>S</code> on the micro:bit.</p>
+})</code></pre><h2>すてっぷ 4</h2><p>しみゅれーたに いって、micro:bit の ろごを かいてんさせて、こんぱすの むきの へんかを まねて みよう。</p>
+<h2>すてっぷ 5</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> が <code>225</code> より ちいさい なら、micro:bit は だいたい <strong>みなみ</strong> を むいて いるよ。micro:bit に <code>S</code> を <code>||basic:Show||</code> しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
     if (degrees &lt; 45) {
@@ -1728,7 +1728,7 @@ then the compass heading is mostly pointing toward <strong>North</strong>. <code
     else if (degrees &lt; 225) {
         basic.showString("S")
     }
-})</code></pre><h2>Step 6</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> is less than <code>315</code>, the micro:bit is mostly pointing <strong>West</strong>. <code>||basic:Show||</code> <code>W</code> on the micro:bit.</p>
+})</code></pre><h2>すてっぷ 6</h2><p><code>||logic:If||</code> <code>||variables:degrees||</code> が <code>315</code> より ちいさい なら、micro:bit は だいたい <strong>にし</strong> を むいて いるよ。micro:bit に <code>W</code> を <code>||basic:Show||</code> しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
     if (degrees &lt; 45) {
@@ -1741,7 +1741,7 @@ then the compass heading is mostly pointing toward <strong>North</strong>. <code
     } else if (degrees &lt; 315) {
         basic.showString("W")
     }
-})</code></pre><h2>Step 7</h2><p><code>||logic:If||</code> none of these conditions returned true, then the micro:bit must be pointing <strong>North</strong> again. Display <code>N</code> on the micro:bit.</p>
+})</code></pre><h2>すてっぷ 7</h2><p><code>||logic:If||</code> これらの じょうけんが どれも あてはまらなければ、micro:bit は また <strong>きた</strong> を むいて いる はずだよ。micro:bit に <code>N</code> を ひょうじ しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let degrees = input.compassHeading()
     if (degrees &lt; 45) {
@@ -1759,7 +1759,7 @@ then the compass heading is mostly pointing toward <strong>North</strong>. <code
     else {
         basic.showString("N")
     }
-})</code></pre><h2>Step 9</h2><p>If you have a micro:bit, click <code>|Download|</code> and follow the screen instructions. You will have to follow the screen instructions to calibrate your compass.</p>
+})</code></pre><h2>すてっぷ 9</h2><p>micro:bit が あれば、<code>|Download|</code> を くりっくして、がめんの しじに したがおう。こんぱすを ちょうせい するために、がめんの しじに したがう ひつようが あるよ。</p>
 
     <div class="ui grid">
         <div class="ten wide column">

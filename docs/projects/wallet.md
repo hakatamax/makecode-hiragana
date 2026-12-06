@@ -1,27 +1,27 @@
-# Wallet
+# だくとてーぷさいふ
 
-## @description A beginner maker activity, building a duct tape wallet with the @boardname@  
+## @description @boardname@で だくとてーぷの さいふを つくる、しょしんしゃむけの ものづくり かつどう  
 
 ## ~avatar avatar
 
-Make a @boardname@ wallet with this guided tutorial!
+あんないつき ちゅーとりあるで @boardname@ さいふを つくろう！
 
 ## ~
 
-![wallet image](/static/mb/projects/wallet/wallet.jpg)
+![さいふの え](/static/mb/projects/wallet/wallet.jpg)
 
-## Activities
+## かつどう
 
-* [Make](/projects/wallet/make)  
-* [Code](/projects/wallet/code)
+* [つくろう](/projects/wallet/make)  
+* [こーどしよう](/projects/wallet/code)
 
 ## ~button /projects/wallet/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~
 
-## References
+## さんこう
 
-The wallet built in this activity is inspired from the duct tape wallet in 
+この かつどうで つくる さいふは、つぎの ほんに のっている だくとてーぷの さいふを さんこうに して いるよ 
 [A Kid's Guide to Awesome Duct Tape Projects: How to Make Your Own Wallets, Bags, Flowers, Hats, and Much, Much More!](https://www.amazon.com/gp/product/1629148016)

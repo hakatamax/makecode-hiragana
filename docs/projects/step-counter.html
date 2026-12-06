@@ -1694,28 +1694,28 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Step Counter</h1><h2>Count your steps with the micro:bit!</h2><p><img class="ui image" src="/static/mb/projects/step-counter.png" alt="A micro:bit attached on a foot" loading="lazy" /></p>
-<p>Turn your micro:bit into a step counter (also known as a pedometer). We'll use the motion sensor (also known as an accelerometer) to measure when we take a step with the micro:bit.</p>
-<h2>Step 1</h2><p>First we need to create a variable to keep track of the number of steps 🦶. A variable is a container for storing values.<br />Click on the <code>||variables:Variables||</code> category in the Toolbox. Click on the <strong>Make a Variable</strong> button. Give your new variable the name "steps" and click Ok.</p>
-<h2>Step 2</h2><p>Click on the <code>||variables:Variables||</code> category in the Toolbox. You'll notice that there are some new blocks that have appeared. Drag a <code>||variables:set steps||</code> block into the <code>||basic:on start||</code> block. This sets the value of our <code>||variables:steps||</code> variable to <strong>0</strong> when our program starts.</p>
-<pre><code class="lang-blocks">let steps = 0</code></pre><h2>Step 3</h2><p>Let's record a step every time our micro:bit shakes. Click on the <code>||input:Input||</code> category in the Toolbox. Drag an <code>||input:on shake||</code> block out to the workspace and place it anywhere.</p>
-<pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {})</code></pre><h2>Step 4</h2><p>Click on the <code>||variables:Variables||</code> category in the Toolbox. Drag a <code>||variables:change steps||</code> block into the <code>||input:on shake||</code> block. Now every time we shake our micro:bit (or take a step), we will add 1 to the value in our <code>||variables:steps||</code> variable.</p>
+        <h1>ほすうけい</h1><h2>micro:bitで ほすうを かぞえよう！</h2><p><img class="ui image" src="/static/mb/projects/step-counter.png" alt="あしに つけた micro:bit" loading="lazy" /></p>
+<p>micro:bit を ほすうけい（ぺどめーたーとも いう）に かえよう。うんどうせんさー（かそくどせんさーとも いう）を つかって、micro:bitで 1ぽ あるいた ときを はかるよ。</p>
+<h2>すてっぷ 1</h2><p>まず、ほすう 🦶 を きろくする へんすうを つくろう。へんすうは あたいを いれる いれもの だよ。<br />つーるぼっくすの <code>||variables:Variables||</code> かてごりを くりっくしよう。<strong>へんすうをついかする</strong> ぼたんを くりっくしよう。あたらしい へんすうに "steps" と いう なまえを つけて、OKを くりっくしよう。</p>
+<h2>すてっぷ 2</h2><p>つーるぼっくすの <code>||variables:Variables||</code> かてごりを くりっくしよう。あたらしい ぶろっくが ふえて いるのが わかるよ。<code>||variables:set steps||</code> ぶろっくを <code>||basic:on start||</code> ぶろっくの なかに どらっぐ しよう。これで、ぷろぐらむが はじまるときに <code>||variables:steps||</code> へんすうの あたいが <strong>0</strong> に なるよ。</p>
+<pre><code class="lang-blocks">let steps = 0</code></pre><h2>すてっぷ 3</h2><p>micro:bitが ゆれる たびに、1ほを きろく しよう。つーるぼっくすの <code>||input:Input||</code> かてごりを くりっくしよう。<code>||input:on shake||</code> ぶろっくを わーくすぺーすに どらっぐして、すきな ばしょに おこう。</p>
+<pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {})</code></pre><h2>すてっぷ 4</h2><p>つーるぼっくすの <code>||variables:Variables||</code> かてごりを くりっくしよう。<code>||variables:change steps||</code> ぶろっくを <code>||input:on shake||</code> ぶろっくの なかに どらっぐ しよう。これで、micro:bitを ゆらす（または 1ぽ あるく）たびに、<code>||variables:steps||</code> へんすうの あたいに 1が たされるよ。</p>
 <pre><code class="lang-blocks">let steps = 0
 input.onGesture(Gesture.Shake, function () {
     steps += 1
-})</code></pre><h2>Step 5</h2><p>Let's show the number of steps taken. Click on the <code>||basic:Basic||</code> category in the Toolbox. Drag a <code>||basic:show number||</code> block into the <code>||input:on shake||</code> block, underneath the <code>||variables:change steps||</code> block.</p>
+})</code></pre><h2>すてっぷ 5</h2><p>あるいた ほすうを ひょうじ しよう。つーるぼっくすの <code>||basic:Basic||</code> かてごりを くりっくしよう。<code>||basic:show number||</code> ぶろっくを <code>||input:on shake||</code> ぶろっくの なかに、<code>||variables:change steps||</code> ぶろっくの したに どらっぐ しよう。</p>
 <pre><code class="lang-blocks">let steps = 0
 input.onGesture(Gesture.Shake, function () {
     steps += 1
     basic.showNumber(0)
-})</code></pre><h2>Step 6</h2><p>Click on the <code>||variables:Variables||</code> category in the Toolbox. Drag a <code>||variables:steps||</code> block into the <code>||basic:show number||</code> block, replacing the number <strong>0</strong>.</p>
+})</code></pre><h2>すてっぷ 6</h2><p>つーるぼっくすの <code>||variables:Variables||</code> かてごりを くりっくしよう。<code>||variables:steps||</code> ぶろっくを <code>||basic:show number||</code> ぶろっくの なかに どらっぐして、すうじ <strong>0</strong> と いれかえよう。</p>
 <pre><code class="lang-blocks">let steps = 0
 input.onGesture(Gesture.Shake, function () {
     steps += 1
     basic.showNumber(steps)
-})</code></pre><h2>Step 7</h2><p>Let's test your code! Press the white <strong>SHAKE</strong> button on the micro:bit on-screen simulator, or move your cursor quickly back and forth over the simulator. Do you see the number of steps increasing on the micro:bit?  ⭐ Great job! ⭐</p>
-<h2>Step 8</h2><p>If you have a micro:bit device, connect it to your computer and click the <code>|Download|</code> button. Follow the instructions to transfer your code onto the micro:bit. Once your code has been downloaded, attach your micro:bit to a battery pack and put in your sock.  Walk around.  Is the micro:bit counting your steps?</p>
-<h2>Step 9</h2><p>Go further - you may notice the micro:bit can't count as fast you might run. That's because there is a delay while the micro:bit is displaying numbers. To correct for this, click on the Hint to see an alternate solution. Learn more about how the micro:bit acccelerometer works by watching <a target="_blank" href="https://youtu.be/byngcwjO51U">this video</a>.</p>
+})</code></pre><h2>すてっぷ 7</h2><p>こーどを てすと しよう！ がめんの micro:bit しみゅれーたの しろい <strong>SHAKE</strong> ぼたんを おすか、しみゅれーたの うえで かーそるを すばやく いったり きたり させよう。micro:bitの ほすうが ふえて いくのが みえる？ ⭐ よく できた！ ⭐</p>
+<h2>すてっぷ 8</h2><p>micro:bit が あれば、こんぴゅーたに つないで <code>|Download|</code> ぼたんを くりっくしよう。がめんの しじに したがって、こーどを micro:bit に おくろう。こーどが だうんろーど できたら、micro:bitに でんちぱっくを つけて、くつしたに いれよう。あるいて みよう。micro:bitは ほすうを かぞえて いる？</p>
+<h2>すてっぷ 9</h2><p>もっと すすもう - micro:bitは じぶんが はしれる はやさで かぞえられない ことに きづくかも。それは、micro:bitが すうじを ひょうじ している あいだに おくれが あるから。なおすには、ひんとを くりっくして べつの かいけつほうを みよう。micro:bit の かそくどせんさーの はたらきは、<a target="_blank" href="https://youtu.be/byngcwjO51U">この びでお</a> を みると もっと わかるよ。</p>
 <pre><code class="lang-blocks">let steps = 0
 input.onGesture(Gesture.Shake, function () {
     steps += 1

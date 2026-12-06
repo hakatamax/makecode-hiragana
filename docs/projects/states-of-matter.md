@@ -1,34 +1,34 @@
-# States of Matter
+# ぶっしつのじょうたい
 
-## @description A states of matter experiment made of cardboard
+## @description だんぼーるで つくる、ぶっしつの じょうたいの じっけん
 
 ## ~avatar avatar
 
-Make a states of matter experiment that responds to your micro:bit wand or micro:bit's movement!
+micro:bitの わんどや micro:bitの うごきに はんのうする、ぶっしつの じょうたいの じっけんを つくろう！
 
 ## ~
 
 https://youtu.be/Hdsy93yaQC0
 
-## Duration
+## じかん
 
-The activity is approx 30-45 min based on familiarity with the coding concepts
+この かつどうは、こーでぃんぐの かんかくに よって やく30-45ふん
 
-## Materials
+## ざいりょう
 
-* Cardboard 
-* Aluminum Foil
-* Permanent Markers (Red and Black)
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 4 Crocodile clips
+* だんぼーる 
+* あるみほいる
+* ゆせいまーかー（あかと くろ）
+* @boardname@ 1つ、でんちほるだーと たん3でんち 2つ
+* わにぐちくりっぷ 4つ
 
-## Activities
+## かつどう
 
-* [Make](/projects/states-of-matter/make)  
-* [Code](/projects/states-of-matter/code)  
+* [つくろう](/projects/states-of-matter/make)  
+* [こーどしよう](/projects/states-of-matter/code)  
 
 ## ~button /projects/states-of-matter/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

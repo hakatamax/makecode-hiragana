@@ -1,6 +1,6 @@
-# Toys
+# おもちゃ
 
-## Cardboard
+## だんぼーる
 
 ```codecard
 [{
@@ -41,7 +41,7 @@
 }]
 ```
 
-## Reusing toys
+## おもちゃの さいりよう
 
 ```codecard
 [{
@@ -57,7 +57,7 @@
 }]
 ```
 
-## Vintage
+## びんてーじ
 
 ```codecard
 [{

@@ -1694,20 +1694,20 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Light Level Meter</h1><h2>Introduction</h2><p>This program creates a light level meter. It uses the light sensor on the micro:bit
-to detect the amount of light.</p>
-<h2>Save a reading</h2><p>Create a variable, <code>||variables:reading||</code>, to set to the current <code>||input:light level||</code> inside the <code>||basic:forever||</code> loop.</p>
+        <h1>あかるさめーたー</h1><h2>はじめに</h2><p>この ぷろぐらむは、あかるさ めーたーを つくるよ。micro:bit の ひかりせんさーを つかって、
+ひかりの りょうを けんち するよ。</p>
+<h2>そくていちを ほぞんする</h2><p><code>||basic:forever||</code> るーぷの なかで、げんざいの <code>||input:light level||</code> を いれる へんすう <code>||variables:reading||</code> を つくろう。</p>
 <pre><code class="lang-blocks">let reading = 0
 basic.forever(function() {
     reading = input.lightLevel()
-})</code></pre><h2>Plot the light level</h2><p>Now, <code>||led:plot a bar graph||</code> of the <code>||variables:reading||</code> for the <code>||input:light level||</code>. Set the limit to <code>255</code>.</p>
+})</code></pre><h2>あかるさを ぐらふにしよう</h2><p>いま、<code>||input:light level||</code> の <code>||variables:reading||</code> を <code>||led:plot a bar graph||</code> に しよう。じょうげんを <code>255</code> に せってい しよう。</p>
 <pre><code class="lang-blocks">let reading = 0
 basic.forever(function() {
     reading = input.lightLevel()
     led.plotBarGraph(reading, 255)
-})</code></pre><h2>Adjust the light level</h2><p>Go to the simulator and watch the bar graph change while you adjust the light level control.</p>
-<h2>Show the reading as number</h2><p>Add the code to <code>||basic:show a number||</code> for the <code>||variables:reading||</code>  value
-<code>||logic:if||</code> the <code>||input:button A is pressed||</code>.</p>
+})</code></pre><h2>あかるさを ちょうせいしよう</h2><p>しみゅれーたに いって、あかるさの こんとろーるを ちょうせい しながら、ぼうぐらふが かわるのを みよう。</p>
+<h2>そくていちを すうじで ひょうじする</h2><p><code>||variables:reading||</code> の あたいを <code>||basic:show a number||</code> する こーどを たそう、
+<code>||input:button A is pressed||</code> の ときに <code>||logic:if||</code> で。</p>
 <pre><code class="lang-blocks">let reading = 0
 basic.forever(function() {
     reading = input.lightLevel()
@@ -1715,7 +1715,7 @@ basic.forever(function() {
     if (input.buttonIsPressed(Button.A)) {
         basic.showNumber(reading)
     }
-})</code></pre><h2>Download and try</h2><p>Download the code to your micro:bit and measure the light level around you!</p>
+})</code></pre><h2>だうんろーどして ためそう</h2><p>こーどを micro:bit に だうんろーどして、まわりの あかるさを はかって みよう！</p>
 
     </div>
 

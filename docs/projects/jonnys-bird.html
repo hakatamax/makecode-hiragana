@@ -1694,28 +1694,28 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Jonny's Bird</h1><p>The <code>||music:play sound||</code> block lets you create and play complex sounds beyond the simple sequence of tones in a melody. You can choose a sound waveform, change its frequency or volume, and add custom effects. Here's a program you can code to create fun bird sounds when you shake or tilt the micro:bit!</p>
-<h2>Use acceleration to set frequency</h2><p>The acceleration in the <code>X</code>and <code>Y</code> dimensions are used to set the frequencies of the sound. Make two variables named <code>||variables:currFreq||</code> and <code>||variables:lastFreq||</code>. One variable will hold the value for the current frequency as an input of acceleration in the <code>X</code> direction. The other will remember the previous frequency value.</p>
-<p>Get a <code>||loops:forever||</code> block and pull the <code>||variables:set currFreq||</code> and <code>||variables:set lastFreq||</code> blocks into it. Change the value for <code>||variables:set lastFreq||</code> from <code>0</code> to <code>||variables:currFreq||</code>.</p>
+        <h1>じょにーのとり</h1><p><code>||music:play sound||</code> ぶろっくを つかうと、めろでぃの かんたんな おとの れつを こえた、ふくざつな おとを つくって ならす ことが できるよ。おとの なみけいを えらんだり、しゅうはすうや おんりょうを かえたり、じぶんの こうかを たしたり できるよ。micro:bit を ゆらしたり かたむけたり したときに、たのしい とりの おとが なる ぷろぐらむは これだよ！</p>
+<h2>かそくどで しゅうはすうを せっていしよう</h2><p><code>X</code>と <code>Y</code> の むきの かそくどは、おとの しゅうはすうを せってい するのに つかわれるよ。<code>||variables:currFreq||</code> と <code>||variables:lastFreq||</code> と いう なまえの へんすうを 2つ つくろう。1つの へんすうには、<code>X</code> の むきの かそくどの にゅうりょくとして、げんざいの しゅうはすうの あたいが はいるよ。もう 1つの へんすうは、まえの しゅうはすうの あたいを おぼえて おくよ。</p>
+<p><code>||loops:forever||</code> ぶろっくを とって、<code>||variables:set currFreq||</code> と <code>||variables:set lastFreq||</code> の ぶろっくを なかに いれよう。<code>||variables:set lastFreq||</code> の あたいを <code>0</code> から <code>||variables:currFreq||</code> に かえよう。</p>
 <pre><code class="lang-blocks">let currfreq = 0
 let lastfreq = 0
 basic.forever(function () {
     currfreq = 0
     lastfreq = currfreq
-})</code></pre><p>Pull a <code>||math:map from to||</code> block into the value slot of the <code>||variables:set currFreq||</code>. Use <code>||input:acceleration (mg) x||</code> as the mapping value, set the <code>from</code> value range as <code>-1024</code> and <code>1023</code>. Set the <code>to</code> value range as <code>0</code> and <code>5000</code>.</p>
+})</code></pre><p><code>||math:map from to||</code> ぶろっくを、<code>||variables:set currFreq||</code> の あたいの すろっとに いれよう。まっぴんぐする あたいには <code>||input:acceleration (mg) x||</code> を つかい、<code>from</code> の はんいを <code>-1024</code> から <code>1023</code> に しよう。<code>to</code> の はんいを <code>0</code> から <code>5000</code> に しよう。</p>
 <pre><code class="lang-blocks">let currfreq = 0
 let lastfreq = 0
 basic.forever(function () {
     currfreq = Math.map(input.acceleration(Dimension.X), -1024, 1023, 1, 5000)
     lastfreq = currfreq
-})</code></pre><p>Go get a <code>||music:play sound until done||</code> block and place it in between the <code>||variables:set currFreq||</code> and <code>||variables:set lastFreq||</code>.</p>
+})</code></pre><p><code>||music:play sound until done||</code> ぶろっくを とって、<code>||variables:set currFreq||</code> と <code>||variables:set lastFreq||</code> の あいだに いれよう。</p>
 <pre><code class="lang-blocks">let currFreq = 0
 let lastFreq = 0
 basic.forever(function () {
     currFreq = Math.map(input.acceleration(Dimension.X), -1024, 1023, 0, 5000)
     music.playSoundEffect(music.createSoundEffect(WaveShape.Sine, 5000, 0, 255, 0, 500, SoundExpressionEffect.None, InterpolationCurve.Linear), SoundExpressionPlayMode.UntilDone)
     lastFreq = currFreq
-})</code></pre><p>Expand the sound effect parameters in <code>||music:play sound until done||</code> by clicking the <strong>(+)</strong> symbol. Duplicate <strong>2</strong> <code>||math:map from to||</code> blocks from <code>||variables:set currFreq||</code> and place one in the <code>start frequency</code> value and the other in the <code>end frequency</code> value. Change the acceleration direction in the <code>end frequency</code> value to the <code>y</code> direction.</p>
+})</code></pre><p><code>||music:play sound until done||</code> の <strong>(+)</strong> きごうを くりっくして、こうかおんの ぱらめーたを ひろげよう。<code>||variables:set currFreq||</code> から <code>||math:map from to||</code> ぶろっくを <strong>2</strong> つ ふくせいして、1つを <code>start frequency</code> の あたいに、もう 1つを <code>end frequency</code> の あたいに いれよう。<code>end frequency</code> の あたいの かそくどの むきを <code>y</code> の むきに かえよう。</p>
 <pre><code class="lang-blocks">let currFreq = 0
 let lastFreq = 0
 basic.forever(function () {
@@ -1728,8 +1728,8 @@ basic.forever(function () {
         500,
         SoundExpressionEffect.None, InterpolationCurve.Linear), SoundExpressionPlayMode.UntilDone)
     lastFreq = currFreq
-})</code></pre><h2>Add duration and volume</h2><p>Click the <strong>(+)</strong> symbol again on the sound effect block inside of <code>||music:play sound until done||</code>. This will show the volume parameters.</p>
-<p>Pull out <strong>3</strong> <code>||math:pick random||</code> blocks and put them in for the values of <code>duration</code>, <code>start volume</code>, and <code>end volume</code>. For <code>duration</code>, use a range of <code>40</code> to <code>100</code>. For both <code>start volume</code> and <code>end volume</code>, use a random range of <code>0</code> to <code>1024</code>. </p>
+})</code></pre><h2>ながさと おんりょうを たそう</h2><p><code>||music:play sound until done||</code> の なかの こうかおん ぶろっくの <strong>(+)</strong> きごうを もういちど くりっくしよう。おんりょうの ぱらめーたが ひょうじ されるよ。</p>
+<p><code>||math:pick random||</code> ぶろっくを <strong>3</strong> つ とりだして、<code>duration</code>、<code>start volume</code>、<code>end volume</code> の あたいに いれよう。<code>duration</code> には <code>40</code> から <code>100</code> の はんいを つかおう。<code>start volume</code> と <code>end volume</code> の りょうほうには、<code>0</code> から <code>1024</code> の らんだむな はんいを つかおう。 </p>
 <pre><code class="lang-blocks">let currFreq = 0
 let lastFreq = 0
 basic.forever(function () {
@@ -1742,7 +1742,7 @@ basic.forever(function () {
         randint(40, 100),
         SoundExpressionEffect.None, InterpolationCurve.Linear), SoundExpressionPlayMode.UntilDone)
     lastFreq = currFreq
-})</code></pre><h2>Set the effects</h2><p>Once again, click the <strong>(+)</strong> symbol again on the sound effect block inside of <code>||music:play sound until done||</code>. The effects parameters will appear. Change the setting for <code>effect</code> to <code>vibrato</code> and change <code>interpolation</code> to <code>curve</code>.</p>
+})</code></pre><h2>こうかを せっていしよう</h2><p>もういちど、<code>||music:play sound until done||</code> の なかの こうかおん ぶろっくの <strong>(+)</strong> きごうを くりっくしよう。こうかの ぱらめーたが あらわれるよ。<code>effect</code> の せっていを <code>vibrato</code> に かえて、<code>interpolation</code> を <code>curve</code> に かえよう。</p>
 <pre><code class="lang-blocks">let currfreq = 0
 let lastfreq = 0
 basic.forever(function () {
@@ -1759,7 +1759,7 @@ basic.forever(function () {
     ), 
     SoundExpressionPlayMode.UntilDone)
     lastfreq = currfreq
-})</code></pre><h2>Birds are singing!</h2><p>Transfer you program to the micro:bit, shake and tilt it. The birds are singing!</p>
+})</code></pre><h2>とりが うたっている！</h2><p>ぷろぐらむを micro:bit に おくって、ゆらしたり かたむけたり して みよう。とりが うたって いるよ！</p>
 
     </div>
 

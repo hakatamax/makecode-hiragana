@@ -1,54 +1,54 @@
 
-# Milk Carton Robot
+# ぎゅうにゅうぱっくろぼっと
 
-## @description A half gallon milk carton robot
+## @description はんがろんの ぎゅうにゅうぱっくの ろぼっと
 
 ## ~avatar avatar
 
-Make a funny Milk Carton robot!
+おもしろい ぎゅうにゅうぱっくの ろぼっとを つくろう！
 
 ## ~
 
 https://youtu.be/Ah4fEbJtklU
 
-## Duration
+## じかん
 
-3 Activities, approx 30-45 min each based on familiarity with the coding concepts
+3つの かつどう、こーでぃんぐの かんかくに よって 1つ やく30-45ふん
 
-## Materials
+## ざいりょう
 
-## Recycled
+## りさいくる
 
-* 1 Milk Carton **without a screwable cap**
-* 2 Coffee stirring wood sticks
-* 2 Straws
-* 2 clothespin (optional, can be replaced by glue)
+* ぎゅうにゅうぱっく 1つ（**ねじしきの きゃっぷ なし**）
+* こーひーを まぜる ぼう 2つ
+* すとろー 2つ
+* せんたくばさみ 2つ（なくてもよい、のりで も だいよう できる）
 
-## Electronics
+## でんしこうさく
 
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 3 Crocodile clips to pigtail cables
-* 1 micro servo 9g SG90
+* @boardname@ 1つ、でんちほるだーと たん3でんち 2つ
+* わにぐちくりっぷつきの ぴっぐてーるけーぶる 3つ
+* まいくろさーぼ 9g SG90 1つ
 
-## Tools
-* Scissors that can cut cardboard
-* Hole puncher (scissors will work too)
-* Glue gun
+## どうぐ
+* だんぼーるが きれる はさみ
+* あなあけぱんち（はさみでも だいよう できる）
+* ぐるーがん
 
-![Materials](/static/mb/projects/milk-carton-robot/materials.jpg)
+![ざいりょう](/static/mb/projects/milk-carton-robot/materials.jpg)
 
-## Preparation
+## じゅんび
 
-* [Equip the microservo with crocodile clips](/device/servo)
+* [まいくろさーぼに わにぐちくりっぷを つける](/device/servo)
 
-## Activities
+## かつどう
 
-* [Make](/projects/milk-carton-robot/make)  
-* [Code](/projects/milk-carton-robot/code)  
-* [Connect](/projects/milk-carton-robot/connect)  
+* [つくろう](/projects/milk-carton-robot/make)  
+* [こーどしよう](/projects/milk-carton-robot/code)  
+* [つなごう](/projects/milk-carton-robot/connect)  
 
 ## ~button /projects/milk-carton-robot/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

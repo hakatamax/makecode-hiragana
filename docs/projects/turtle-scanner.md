@@ -1,18 +1,18 @@
-# Turtle Scanner
+# すきゃなー
 
-## Setting up your project
+## ぷろじぇくとの じゅんび
 
-This project uses an **microturtle** Extension. You'll need to add it to your project to make it work.
+この ぷろじぇくとは、**microturtle** かくちょうきのうを つかうよ。うごくように するには、ぷろじぇくとに たす ひつようが あるよ。
 
-* create a new project
-* click on the gearwheel menu and click **Extensions**
-* select the **microturtle** extension
+* あたらしい ぷろじぇくとを つくる
+* ぎあの めにゅーを くりっくして **かくちょうきのう** を くりっくする
+* **microturtle** かくちょうきのうを えらぶ
 
-After the project reloads, you should see the **turtle** category in the blocks.
+ぷろじぇくとを よみこみなおすと、ぶろっくの なかに **たーとる** かてごりが みえるように なります。
 
-## Code
+## こーど
 
-The turtle scans the display over and over again.
+たーとるは、がめんを なんども なんども すきゃん するよ。
 
 ```blocks
 turtle.setPosition(0, 0)

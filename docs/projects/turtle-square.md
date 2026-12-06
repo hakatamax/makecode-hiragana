@@ -1,20 +1,20 @@
-# Turtle Square
+# しかく
 
-## Introduction @unplugged
+## はじめに @unplugged
 
-Imagine that there's a virtual turtle, as small as an LED, that you can control with commands. In this tutorial, you will learn to use the turtle and draw a square.
+LEDくらい ちいさい、かそうの たーとるが いて、めいれいで うごかせる と そうぞう して みよう。この ちゅーとりあるでは、たーとるの つかいかたと、しかくの かきかたを まなぶよ。
 
-## Moving the turtle
+## たーとるを うごかす
 
-The turtle starts in the center of the screen heading upward. Place a ``||turtle:forward||`` block to make it move up.
+たーとるは、がめんの まんなかから、うえを むいて すたーと するよ。``||turtle:forward||`` ぶろっくを おいて、うえに うごかそう。
 
 ```blocks
 turtle.forward(1)
 ```
 
-## Turning and moving
+## まがって すすむ
 
-Place a ``||turtle:turnRight||`` to turn the turtle and place another ``||turtle:forward||`` block to make it move again.
+たーとるを まわすために ``||turtle:turnRight||`` を おいて、また うごくように もう 1つ ``||turtle:forward||`` ぶろっくを おこう。
 
 ```blocks
 turtle.forward(1)
@@ -22,11 +22,11 @@ turtle.turnRight()
 turtle.forward(1)
 ```
 
-## Drawing a square
+## しかくを かく
 
-If you add enough ``||turtle:turnRight||`` and ``||turtle:forward||`` blocks, the turtle will eventually draw a square. 
+``||turtle:turnRight||`` と ``||turtle:forward||`` の ぶろっくを じゅうぶん たすと、たーとるは やがて しかくを かくよ。 
 
-You can move the blocks into a ``||input:on button pressed||`` to easily run the code again.
+ぶろっくを ``||input:on button pressed||`` の なかに いれると、こーどを かんたんに もういちど うごかせるよ。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
@@ -41,9 +41,9 @@ input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## "for" is for repetition
+## "for" で くりかえす
 
-Did you notice the pattern of repeated blocks needed to draw a square? Try using a ``for`` loop with an `index` limit of **3** to achieve the same effect.
+しかくを かくのに ひつような ぶろっくの くりかえしの ぱたーんに きづいた？ ``for`` るーぷを つかって、`index` の じょうげんを **3** に すると、おなじ ことが できるよ。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {
@@ -54,9 +54,9 @@ input.onButtonPressed(Button.A, function() {
 })
 ```
 
-## Leaving a trail
+## あしあとを のこす
 
-The turtle holds a **pen** that can turn on LEDs. If you add the ``||turtle:pen||`` block, it will leave a trail as the turtle moves.
+たーとるには、LEDを つけられる **ぺん** が あるよ。``||turtle:pen||`` ぶろっくを たすと、たーとるが うごくときに あしあとが のこるよ。
 
 ```blocks
 input.onButtonPressed(Button.A, function() {

@@ -1694,13 +1694,13 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Turtle Square</h1><h2>Introduction</h2><p>Imagine that there's a virtual turtle, as small as an LED, that you can control with commands. In this tutorial, you will learn to use the turtle and draw a square.</p>
-<h2>Moving the turtle</h2><p>The turtle starts in the center of the screen heading upward. Place a <code>||turtle:forward||</code> block to make it move up.</p>
-<pre><code class="lang-blocks">turtle.forward(1)</code></pre><h2>Turning and moving</h2><p>Place a <code>||turtle:turnRight||</code> to turn the turtle and place another <code>||turtle:forward||</code> block to make it move again.</p>
+        <h1>しかく</h1><h2>はじめに</h2><p>LEDくらい ちいさい、かそうの たーとるが いて、めいれいで うごかせる と そうぞう して みよう。この ちゅーとりあるでは、たーとるの つかいかたと、しかくの かきかたを まなぶよ。</p>
+<h2>たーとるを うごかす</h2><p>たーとるは、がめんの まんなかから、うえを むいて すたーと するよ。<code>||turtle:forward||</code> ぶろっくを おいて、うえに うごかそう。</p>
+<pre><code class="lang-blocks">turtle.forward(1)</code></pre><h2>まがって すすむ</h2><p>たーとるを まわすために <code>||turtle:turnRight||</code> を おいて、また うごくように もう 1つ <code>||turtle:forward||</code> ぶろっくを おこう。</p>
 <pre><code class="lang-blocks">turtle.forward(1)
 turtle.turnRight()
-turtle.forward(1)</code></pre><h2>Drawing a square</h2><p>If you add enough <code>||turtle:turnRight||</code> and <code>||turtle:forward||</code> blocks, the turtle will eventually draw a square. </p>
-<p>You can move the blocks into a <code>||input:on button pressed||</code> to easily run the code again.</p>
+turtle.forward(1)</code></pre><h2>しかくを かく</h2><p><code>||turtle:turnRight||</code> と <code>||turtle:forward||</code> の ぶろっくを じゅうぶん たすと、たーとるは やがて しかくを かくよ。 </p>
+<p>ぶろっくを <code>||input:on button pressed||</code> の なかに いれると、こーどを かんたんに もういちど うごかせるよ。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     turtle.forward(1)
     turtle.turnRight()
@@ -1710,13 +1710,13 @@ turtle.forward(1)</code></pre><h2>Drawing a square</h2><p>If you add enough <cod
     turtle.turnRight()
     turtle.forward(1)
     turtle.turnRight()
-})</code></pre><h2>"for" is for repetition</h2><p>Did you notice the pattern of repeated blocks needed to draw a square? Try using a <code>for</code> loop with an <code>index</code> limit of <strong>3</strong> to achieve the same effect.</p>
+})</code></pre><h2>"for" で くりかえす</h2><p>しかくを かくのに ひつような ぶろっくの くりかえしの ぱたーんに きづいた？ <code>for</code> るーぷを つかって、<code>index</code> の じょうげんを <strong>3</strong> に すると、おなじ ことが できるよ。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     for(let index = 0; index &lt;= 3; index++) {
         turtle.forward(1)
         turtle.turnRight()
     }
-})</code></pre><h2>Leaving a trail</h2><p>The turtle holds a <strong>pen</strong> that can turn on LEDs. If you add the <code>||turtle:pen||</code> block, it will leave a trail as the turtle moves.</p>
+})</code></pre><h2>あしあとを のこす</h2><p>たーとるには、LEDを つけられる <strong>ぺん</strong> が あるよ。<code>||turtle:pen||</code> ぶろっくを たすと、たーとるが うごくときに あしあとが のこるよ。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     turtle.pen(TurtlePenMode.Down)
     for(let index = 0; index &lt;= 3; index++) {

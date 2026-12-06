@@ -1,55 +1,55 @@
-# RC Car
+# Kitronik RCかーかいぞう
 
 ### ~avatar avatar
 
-Hack a toy RC car and control it with your @boardname@ and Kitronik parts!
+おもちゃの RCかーを かいぞうして、@boardname@ と Kitronikの ぶひんで うごかそう！
 
 ### ~
 
 https://youtu.be/xQJCZwVvjyw
 
 ### ~ hint
-**Warning**
+**ちゅうい**
 
-This activity involves opening an electronic toy, cutting its wires and reconnecting them. Your toy could end up becoming totally useless. Hacking has its risks and rewards!
+この かつどうでは、でんしおもちゃを あけて、わいやーを きって、つなぎなおすよ。きみの おもちゃが まったく つかえなく なるかも しれないよ。はっきんぐには りすくと ごほうびが あるよ！
 
 ### ~
 
-## Materials
+## ざいりょう
 
-* toy RC car with 4 or 6 AA batteries
-* 1 @boardname@ (optionally, another @boardname@ too if you want radio control)
-* wire trimmer
-* small Philips screw driver
-* [1 Kitronik motor driver](https://www.kitronik.co.uk/5620-motor-driver-board-for-the-bbc-microbit-v2.html)
+* おもちゃの RCかー（たん3でんち 4つか 6つで うごくもの）
+* @boardname@ 1つ（むせん こんとろーるしたい ときは、もう 1つ あってもよい）
+* わいやーを きる どうぐ
+* ちいさい ぷらすの どらいばー
+* [Kitronik もーたーどらいばー 1つ](https://www.kitronik.co.uk/5620-motor-driver-board-for-the-bbc-microbit-v2.html)
 
-## What's our hack plan?
+## かいぞうの けいかくは？
 
-Most toy RC cars use 3 small DC motors to operate:
-* 1 DC motor to spin (torque) the back wheels
-* 1 DC motor to spin (torque) the front wheels
-* 1 DC motor to steer the front wheels
+ほとんどの おもちゃの RCかーは、3つの ちいさい DCもーたーで うごくよ:
+* 1つの DCもーたーは、うしろの しゃりんを まわす（とるく）ため
+* 1つの DCもーたーは、まえの しゃりんを まわす（とるく）ため
+* 1つの DCもーたーは、まえの しゃりんの むきを かえるため
 
-What we're going to do is open up the RC car, remove the existing electronic controller, and replace it with the **Kitronik** motor driver that controls 2 DC motors. We will connect the two torque motors to one controller and the steering motor to the other controller.
+やる ことは、RCかーを あけて、もとの でんしこんとろーらーを はずして、2つの DCもーたーを うごかす **Kitronik** もーたーどらいばーに いれかえる ことだよ。2つの とるくもーたーを 1つの こんとろーらーに、すてありんぐもーたーを もう 1つの こんとろーらーに つなぐよ。
 
-After the motor driver is connected, we will use a @boardname@ to control it. Also, we can use another @boardname@ as a radio controller for the @boardname@ that's in the car.
+もーたーどらいばーを つないだら、@boardname@ で せいぎょ します。また、くるまの なかの @boardname@ よう の らじおこんとろーらーとして、もう 1つの @boardname@ も つかえます。
 
 ### ~ hint
 
-**Getting a car to hack**
+**かいぞうする くるまを さがす**
 
-Ask friends or family members if they have any old RC cars lying around. Scout around at thrift shops and other second hand stores for donated RC cars.
+ともだちや かぞくに、ふるい RCかーが ころがって いないか きいて みよう。ふりーまーけっとや りさいくるしょっぷで、きふされた RCかーを さがして みよう。
 
 ### ~
 
-## Activities
+## かつどう
 
-* [Make](/projects/rc-car/make)  
-* [Code](/projects/rc-car/code)
-* [Connect](/projects/rc-car/connect)
+* [つくろう](/projects/rc-car/make)  
+* [こーどしよう](/projects/rc-car/code)
+* [つなごう](/projects/rc-car/connect)
 
 ### ~button /projects/rc-car/make
 
-Let's make it!
+さあ、つくろう！
 
 ### ~

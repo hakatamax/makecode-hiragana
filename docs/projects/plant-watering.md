@@ -1,8 +1,8 @@
-# Plant Watering
+# しょくぶつのみずやり
 
 ## ~avatar avatar
 
-Water your plants automatically!
+しょくぶつに じどうで みずを やろう！
 
 ## ~
 
@@ -10,29 +10,29 @@ https://youtu.be/7eC_VjH1eP0
 
 ## ~ hint
 
-This is a follow up of the **[soil moisture project](/projects/soil-moisture)**.
+これは **[つちの すいぶんの ぷろじぇくと](/projects/soil-moisture)** の つづき だよ。
 
 ## ~
 
-## Materials
+## ざいりょう
 
-* 1 @boardname@ with battery pack and batteries
-* 2 long nails or silver
-* 2 crocodile clips
-* 1 micro servo  + 3 male-to-croc clips
-* 1 ice cream wooden stick
-* 2 elastics
-* 1 clear tape roll
-* 1 straw
-* 1 pair of scissors
+* @boardname@ 1つ（でんちぱっくと でんち つき）
+* ながい くぎ か ぎんぱく 2つ
+* わにぐちくりっぷ 2つ
+* まいくろさーぼ 1つ + おす-わにぐちくりっぷ 3つ
+* あいすの ぼう 1つ
+* わごむ 2つ
+* とうめいてーぷ 1ろーる
+* すとろー 1つ
+* はさみ 1つ
 
-## Activities
+## かつどう
 
-* [Make](/projects/plant-watering/make)  
-* [Code](/projects/plant-watering/code)
+* [つくろう](/projects/plant-watering/make)  
+* [こーどしよう](/projects/plant-watering/code)
 
 ## ~button /projects/plant-watering/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

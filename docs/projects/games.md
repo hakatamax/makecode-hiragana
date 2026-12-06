@@ -1,10 +1,10 @@
-# Games
+# げーむ
 
-Here are some cool game projects that you can build with your @boardname@!
+ここは @boardname@ で つくれる、かっこいい げーむの ぷろじぇくとが あつまっているよ！
 
-## Fun games
+## たのしい げーむ
 
-Fun games to build with your @boardname@.
+@boardname@ で つくる、たのしい げーむ。
 
 ```codecard
 [{

@@ -1,6 +1,6 @@
-# Science Projects
+# かがく
 
-## Physics
+## ぶつり
 
 ```codecard
 [{
@@ -11,7 +11,7 @@
 }]
 ```
 
-## Biology
+## せいぶつ
 
 ```codecard
 [{
@@ -27,7 +27,7 @@
 }]
 ```
 
-## Others
+## そのほか
 
 ```codecard
 [{

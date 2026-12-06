@@ -1694,20 +1694,20 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Level</h1><h2>Is it level?</h2><p>Is your table flat? Use the micro:bit as a level!</p>
-<p><img class="ui image" src="/static/mb/projects/level.png" alt="A level drawing" loading="lazy" /></p>
-<h2>Step 1</h2><p>Make a variable <code>||variables:x||</code> and store the <code>||input:acceleration x||</code> value
-in the <code>||basic:forever||</code> loop.</p>
+        <h1>すいへいうつわ</h1><h2>すいへいに なっている？</h2><p>micro:bit を すいへいきとして つかって、てーぶるが たいらか しらべよう！</p>
+<p><img class="ui image" src="/static/mb/projects/level.png" alt="すいへいきの え" loading="lazy" /></p>
+<h2>すてっぷ 1</h2><p>へんすう <code>||variables:x||</code> を つくって、<code>||input:acceleration x||</code> の あたいを
+<code>||basic:forever||</code> るーぷの なかに ほぞん しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     // @highlight
     let x = input.acceleration(Dimension.X);
-})</code></pre><h2>Step 2</h2><p>Make another variable <code>||variables:y||</code> and store the <code>||input:acceleration y||</code> value.</p>
+})</code></pre><h2>すてっぷ 2</h2><p>もう 1つ へんすう <code>||variables:y||</code> を つくって、<code>||input:acceleration y||</code> の あたいを ほぞん しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let x = input.acceleration(Dimension.X);
     // @highlight
     let y = input.acceleration(Dimension.Y);
-})</code></pre><h2>Step 3</h2><p>Add a code to test <code>||logic:if||</code> the <code>||Math:absolute value||</code> of <code>||variables:x||</code> is <code>||logic:greater than||</code> <code>32</code>. 
-If it is true, <code>||basic:show an icon||</code> to tell you that the micro:bit is not flat, <code>||logic:else||</code> show nothing, for now.</p>
+})</code></pre><h2>すてっぷ 3</h2><p><code>||variables:x||</code> の <code>||Math:absolute value||</code> が <code>32</code> <code>||logic:greater than||</code> かを <code>||logic:if||</code> で しらべる こーどを たそう。 
+ほんとうなら、micro:bit が たいらで ない ことを つたえるために <code>||basic:show an icon||</code> を ひょうじして、<code>||logic:else||</code> の ときは いまは なにも ひょうじ しない。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let x = input.acceleration(Dimension.X);
     let y = input.acceleration(Dimension.Y);
@@ -1717,8 +1717,8 @@ If it is true, <code>||basic:show an icon||</code> to tell you that the micro:bi
     } else {
 
     }
-})</code></pre><h2>Step 4</h2><p>Add an <code>||logic:else if||</code> to check that the <code>||Math:absolute value||</code> of <code>||variables:y||</code> is <code>||logic:greater than||</code> <code>32</code>. 
-If it is true, <code>||basic:show an icon||</code> that tells you the micro:bit is not flat.</p>
+})</code></pre><h2>すてっぷ 4</h2><p><code>||variables:y||</code> の <code>||Math:absolute value||</code> が <code>32</code> <code>||logic:greater than||</code> かを しらべる <code>||logic:else if||</code> を たそう。 
+ほんとうなら、micro:bit が たいらで ない ことを つたえる <code>||basic:show an icon||</code> を ひょうじする。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let x = input.acceleration(Dimension.X);
     let y = input.acceleration(Dimension.Y);
@@ -1730,7 +1730,7 @@ If it is true, <code>||basic:show an icon||</code> that tells you the micro:bit 
     } else {
 
     }
-})</code></pre><h2>Step 5</h2><p>The code under the <code>||logic:else||</code> will run if both acceleration <code>x</code> and <code>y</code> are small, which happens when the micro:bit is laying flat. Add code to <code>||basic:show a happy image||</code>.</p>
+})</code></pre><h2>すてっぷ 5</h2><p><code>||logic:else||</code> の したの こーどは、かそくど <code>x</code> と <code>y</code> の りょうほうが ちいさい ときに うごくよ。これは、micro:bit が たいらに おかれて いるときに おこるよ。<code>||basic:show a happy image||</code> を ひょうじ する こーどを たそう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     let x = input.acceleration(Dimension.X);
     let y = input.acceleration(Dimension.Y);
@@ -1742,8 +1742,8 @@ If it is true, <code>||basic:show an icon||</code> that tells you the micro:bit 
         // @highlight
         basic.showIcon(IconNames.Happy)        
     }
-})</code></pre><h2>Step 6</h2><p>If you have a micro:bit connected, click <code>|Download|</code> to transfer your code!
-Try it out on a table, counter, or window sill in your house!</p>
+})</code></pre><h2>すてっぷ 6</h2><p>micro:bit が つながって いれば、<code>|Download|</code> を くりっくして こーどを おくろう！
+いえの てーぶるや かうんたー、まどぎわで ためして みよう！</p>
 <pre><code class="lang-template">basic.forever(function() {})</code></pre>
     </div>
 

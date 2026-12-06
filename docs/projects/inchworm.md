@@ -1,43 +1,43 @@
-# Inchworm
+# しゃくとりむし
 
-## @description A inchworm-like robot built with the @boardname@
+## @description @boardname@で つくった、しゃくとりむしみたいな ろぼっと
 
 ## ~avatar avatar
 
-Make a funny inchworm robot!
+おもしろい しゃくとりむしの ろぼっとを つくろう！
 
 ## ~
 
 https://youtu.be/BiZLjugXMbM
 
-## Duration
+## じかん
 
-3 Activities, approx 30-45 min each based on familiarity with the coding concepts
+3つの かつどう、こーでぃんぐの かんかくに よって 1つ やく30-45ふん
 
-## Materials
+## ざいりょう
 
-* Cardboard pieces (recycle!)
-* Glue gun or Tape (masking, duct tape, and/or packing tape)
-* Scissors that can cut cardboard
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 3 Crocodile clips
-* 1 micro servo 9g SG90
-* 1 paper clip
+* だんぼーる（りさいくる！）
+* ぐるーがんか てーぷ（ますきんぐてーぷ、だくとてーぷ、こんぽうよう てーぷ など）
+* だんぼーるが きれる はさみ
+* @boardname@ 1つ、でんちほるだーと たん3でんち 2つ
+* わにぐちくりっぷ 3つ
+* まいくろさーぼ 9g SG90 1つ
+* ぜむくりっぷ 1つ
 
-![Materials](/static/mb/projects/inchworm/materials.jpg)
+![ざいりょう](/static/mb/projects/inchworm/materials.jpg)
 
-## Preparation
+## じゅんび
 
-* [Setup the microservo with crocodile clips](/device/servo)
+* [まいくろさーぼに わにぐちくりっぷを つける じゅんび](/device/servo)
 
-## Activities
+## かつどう
 
-* [Make](/projects/inchworm/make)  
-* [Code](/projects/inchworm/code)  
-* [Connect](/projects/inchworm/connect)  
+* [つくろう](/projects/inchworm/make)  
+* [こーどしよう](/projects/inchworm/code)  
+* [つなごう](/projects/inchworm/connect)  
 
 ## ~button /projects/inchworm/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

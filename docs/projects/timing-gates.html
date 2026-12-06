@@ -1694,34 +1694,34 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Timing Gates</h1>
+        <h1>たいみんぐげーと</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>This project explains the principles of timing gates using household materials.</p>
+            <p>この ぷろじぇくとは、かていようの ざいりょうを つかって、たいみんぐげーとの げんりを せつめい するよ。</p>
 
         </div>
     </div>
-<h2>Timing gates</h2><p>Two gates are connected to the micro:bit so it can detect a car passing through them.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgates.jpg" alt="" title="Sketch of the gates" loading="lazy" /></p>
-<p>As the car passes through the gate <code>0</code>, it sends an event to the micro:bit through the <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> block.
-The micro:bit records the time in a variable <code>t0</code>.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgate1.jpg" alt="" title="Sketch first gate" loading="lazy" /></p>
-<p>As the car passes through the gate <code>1</code>, it sends an event to the micro:bit through the <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> block.
-The micro:bit records the time in a variable <code>t1</code>.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgate2.jpg" alt="" title="Sketch first gate" loading="lazy" /></p>
-<p>The rest is a bit of math and physics. The time taken to cross the gates is computed as the difference of <code>t1 - t0</code>.
-By dividing the distance between the gates by the duration, we get the speed of the car!</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchmath.jpg" alt="" title="Sketch math" loading="lazy" /></p>
-<h2>Materials</h2><ul>
-<li>Cardboard</li>
-<li>Aluminum foil</li>
-<li>Double-side tape (carpet tape)</li>
-<li>4 crocodile clips</li>
-<li>A micro:bit board and USB cable</li>
+<h2>たいみんぐげーと</h2><p>2つの げーとが micro:bit に つながって いて、とおる くるまを けんち できるよ。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgates.jpg" alt="" title="げーとの すけっち" loading="lazy" /></p>
+<p>くるまが げーと <code>0</code> を とおると、<a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> ぶろっくを つうじて micro:bit に いべんとが おくられます。
+micro:bit は その じかんを へんすう <code>t0</code> に きろく します。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgate1.jpg" alt="" title="1つめの げーとの すけっち" loading="lazy" /></p>
+<p>くるまが げーと <code>1</code> を とおると、<a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> ぶろっくを つうじて micro:bit に いべんとが おくられます。
+micro:bit は その じかんを へんすう <code>t1</code> に きろく します。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchgate2.jpg" alt="" title="1つめの げーとの すけっち" loading="lazy" /></p>
+<p>のこりは、すこしの すうがくと ぶつりだよ。げーとを よこぎるのに かかった じかんは、<code>t1 - t0</code> の さで けいさん されるよ。
+げーとの あいだの きょりを その じかんで わると、くるまの はやさが わかるよ！</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sketchmath.jpg" alt="" title="けいさんの すけっち" loading="lazy" /></p>
+<h2>ざいりょう</h2><ul>
+<li>だんぼーる</li>
+<li>あるみほいる</li>
+<li>りょうめんてーぷ（かーぺっとよう てーぷ）</li>
+<li>わにぐちくりっぷ 4つ</li>
+<li>micro:bit ぼーどと USBけーぶる</li>
 </ul>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/materials.jpg" alt="" title="Materials" loading="lazy" /></p>
-<h2>blocks</h2><pre><code class="lang-cards">basic.showLeds(`
+<p><img class="ui image" src="/static/mb/projects/timing-gates/materials.jpg" alt="" title="ざいりょう" loading="lazy" /></p>
+<h2>ぶろっく</h2><pre><code class="lang-cards">basic.showLeds(`
         . . . . .
         . . . . .
         . . # . .
@@ -1733,23 +1733,23 @@ let t = 0
 input.runningTime()
 t - 1
 control.eventTimestamp()
-basic.showNumber(0)</code></pre><h2>Building the gate</h2><p>The sensor is made by tapping two strips of foil on the cardboard as close as possible.</p>
-<p>Add two strips of double-sided tape on the cardboard. Remove the protective film.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/tape.jpg" alt="" title="Double sided tape" loading="lazy" /></p>
-<p>Lay the Aluminum foil on the double-sided tape. Press firmly on the tape to get a good bonding of the foil.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/stickfoil.jpg" alt="" title="Foil sensor" loading="lazy" /></p>
-<p>Pull off the foil that's not touching the tape strips. That's all the foil in between and around  the tape strips. This clears out the extra foil and makes a gap between the foil on the tape strips. Make sure the gap is just enough so that both foil strips don't touch each other.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/spreadfoil.jpg" alt="" title="Foil taped" loading="lazy" /></p>
-<p>Connect a crocodile strip to each foil strip.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/connectsensor.jpg" alt="" title="Connecting sensor" loading="lazy" /></p>
-<p>Connect the crocodile plugs to the <code>GND</code> and <code>P0</code> pins on the micro:bit.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/connectcrocs.jpg" alt="" title="Connecting the micro:bit" loading="lazy" /></p>
-<p>The gate is ready to use! Your circuit should look like the picture below:</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sensordone.jpg" alt="" title="A single gate" loading="lazy" /></p>
-<h2>Detecting the car with code</h2><p>The micro:bit provides an event <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> 
-that is raised when a circuit between <code>GND</code> and a pin is detected. The circuit conductor could be a wire or even your body!
-We will attach a foil to the bottom of the car. When it passes over the gate, it connects both foil strips, closes the circuit and triggers the event. </p>
-<p>Open the <a href="/makecode-hiragana/docs/.html">code editor</a> and start a new project and add the following blocks. Notice that we are using pin <code>P0</code> here. </p>
+basic.showNumber(0)</code></pre><h2>げーとを つくる</h2><p>せんさーは、だんぼーるに 2まいの ほいるの ほそい てーぷを、できるだけ ちかづけて はって つくるよ。</p>
+<p>だんぼーるに りょうめんてーぷを 2ほん はろう。ほごふぃるむを はがそう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/tape.jpg" alt="" title="りょうめんてーぷ" loading="lazy" /></p>
+<p>りょうめんてーぷの うえに あるみほいるを おこう。ほいるが しっかり くっつくように、てーぷに しっかり おしつけよう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/stickfoil.jpg" alt="" title="ほいる せんさー" loading="lazy" /></p>
+<p>てーぷの ほそい ぶぶんに ふれて いない ほいるを はがそう。それは、てーぷの ほそい ぶぶんの あいだと まわりの ほいる すべて だよ。これで よぶんな ほいるが なくなり、ほいるの ほそい ぶぶんの あいだに すきまが できるよ。すきまは、2つの ほいるの ほそい ぶぶんが たがいに ふれない くらいに しよう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/spreadfoil.jpg" alt="" title="てーぷで はった ほいる" loading="lazy" /></p>
+<p>それぞれの ほいるの ほそい てーぷに、わにぐちの すとりっぷを 1つずつ つなごう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/connectsensor.jpg" alt="" title="せんさーを つなぐ ところ" loading="lazy" /></p>
+<p>micro:bit の <code>GND</code> と <code>P0</code> の ぴんに わにぐちぷらぐを つなごう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/connectcrocs.jpg" alt="" title="micro:bitを つなぐ ところ" loading="lazy" /></p>
+<p>げーとの じゅんびが できた！ きみの かいろは、したの しゃしんの ように なって いる はずだよ:</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sensordone.jpg" alt="" title="1つの げーと" loading="lazy" /></p>
+<h2>こーどで くるまを けんちする</h2><p>micro:bit には、<code>GND</code> と ぴんの あいだの かいろが けんち されたときに はっせい する いべんと <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> が あるよ。 
+かいろの どうたいは、わいやーや じぶんの からだでも いいよ！
+くるまの そこに ほいるを つけるよ。くるまが げーとの うえを とおると、2まいの ほいるの ほそい ぶぶんが つながって、かいろが とじて、いべんとが はっせい するよ。 </p>
+<p><a href="/makecode-hiragana/docs/.html">こーど えでぃたー</a> を ひらいて、あたらしい ぷろじぇくとを はじめて、つぎの ぶろっくを たそう。ここでは ぴん <code>P0</code> を つかって いることに ちゅうい しよう。 </p>
 <pre><code class="lang-blocks">basic.showLeds(`
         . . . . .
         . . . . .
@@ -1765,7 +1765,7 @@ input.onPinPressed(TouchPin.P0, function () {
         # . . . .
         # . . . .
         `)
-})</code></pre><p>Testing the code with our finger, we see a LED column turn on when pressing on both strips.</p>
+})</code></pre><p>ゆびで こーどを てすとすると、りょうほうの ほそい てーぷを おすと LEDの れつが つくのが みえるよ。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1774,10 +1774,10 @@ input.onPinPressed(TouchPin.P0, function () {
             </div>
         </div>
     </div>
-<h2>Upgrading the car</h2><p>In this lesson, we picked a random toy car and tapped foil to the bottom. 
-As the car goes through the gate, it will connect both sides of the gate and trigger it. Make sure to add enough foil to get a good connection on the ground.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/carfoil.jpg" alt="" title="Attaching foil to the car" loading="lazy" /></p>
-<p>By moving the car (slowly) through the gate, you will see that it triggers the <code>on pin pressed</code> event.</p>
+<h2>くるまを かいぞうする</h2><p>この れっすんでは、てきとうな おもちゃの くるまを えらんで、そこに ほいるを はったよ。 
+くるまが げーとを とおると、げーとの りょうがわが つながって、げーとが はたらくよ。じめんで しっかり つながるように、ほいるを じゅうぶんに たそう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/carfoil.jpg" alt="" title="くるまに ほいるを つける ところ" loading="lazy" /></p>
+<p>くるまを（ゆっくり）げーとに とおすと、<code>on pin pressed</code> いべんとが はっせい するのが わかるよ。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1789,16 +1789,16 @@ As the car goes through the gate, it will connect both sides of the gate and tri
 
     <div class="ui info message">
         <div class="content">
-            <p>It doesn't always work! Why? Sometimes the foil doesn't touch both strips for long enough time to be detected. This is due to the poor quality of our sensor. To fix this, you would need to use  better a sensor, maybe an IR detector or a Hall effect sensor.</p>
+            <p>いつも うまく いくとは かぎらない！ なぜ？ ときどき、ほいるが りょうほうの ほそい てーぷに じゅうぶんな じかん ふれて いなくて、けんち できない ことが ある。これは わたしたちの せんさーの しつが よくない せい。なおすには、もっと よい せんさーが ひつようで、たとえば IR けんちきや ほーるこうか せんさー など。</p>
 
         </div>
     </div>
-<h2>Adding the second gate</h2><p>Repeat the same process with tape and foil to build the first gate.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sensor2.jpg" alt="" title="Double foil sensors" loading="lazy" /></p>
-<p>Connect the crocodile plugs to the <code>GND</code> and <code>P1</code> pins on the micro:bit.</p>
-<p><img class="ui image" src="/static/mb/projects/timing-gates/sensormicrobit2.jpg" alt="" title="Sensor and microbit" loading="lazy" /></p>
-<h2>Detecting the second gate</h2><p>Since the second gate is connected to pin <code>P1</code>, we add a second <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> event
-that display 2 columns of LEDs.</p>
+<h2>2つめの げーとを たす</h2><p>てーぷと ほいるで おなじ ことを くりかえして、1つめの げーとを つくろう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sensor2.jpg" alt="" title="2つの ほいる せんさー" loading="lazy" /></p>
+<p>micro:bit の <code>GND</code> と <code>P1</code> の ぴんに わにぐちぷらぐを つなごう。</p>
+<p><img class="ui image" src="/static/mb/projects/timing-gates/sensormicrobit2.jpg" alt="" title="せんさーと micro:bit" loading="lazy" /></p>
+<h2>2つめの げーとを けんちする</h2><p>2つめの げーとは ぴん <code>P1</code> に つながって いるので、2つめの <a href="/makecode-hiragana/docs/reference/input/on-pin-pressed.html"><code>||input:on pin pressed||</code></a> いべんとを たして、
+LEDの 2れつを ひょうじ するよ。</p>
 <pre><code class="lang-blocks">basic.showLeds(`
         . . . . .
         . . . . .
@@ -1823,7 +1823,7 @@ input.onPinPressed(TouchPin.P1, function () {
         # . . . #
         # . . . #
         `)
-})</code></pre><p>Strolling the car over both gates, you can see how the first gate triggers then the second.</p>
+})</code></pre><p>くるまを りょうほうの げーとの うえに ころがすと、1つめの げーとが はたらいて、つぎに 2つめが はたらくのが みえるよ。</p>
 
     <div class="ui grid">
         <div class="ten wide column">
@@ -1832,9 +1832,9 @@ input.onPinPressed(TouchPin.P1, function () {
             </div>
         </div>
     </div>
-<h2>Computing time</h2><p>The micro:bit has a clock that measures time precisely. It measures how many seconds the micro:bit has been on. 
-We will record the time where each gate is tripped in variables <code>t0</code> and <code>t1</code>. 
-We take the different between <code>t1</code> and <code>t0</code> to compute the duration between the gates.</p>
+<h2>じかんを けいさんする</h2><p>micro:bit には、じかんを せいかくに はかる とけいが あるよ。それは、micro:bit の でんげんが はいってからの びょうすうを はかるよ。 
+それぞれの げーとが はたらいた じかんを、へんすう <code>t0</code> と <code>t1</code> に きろく するよ。 
+<code>t1</code> と <code>t0</code> の さを とって、げーとの あいだの じかんを けいさん するよ。</p>
 <pre><code class="lang-blocks">let t0 = 0
 let t1 = 0
 basic.showLeds(`
@@ -1873,8 +1873,8 @@ input.onPinPressed(TouchPin.P1, function () {
             </div>
         </div>
     </div>
-<h2>Computing velocity</h2><p>Measure the distance between the gates and apply Newton's laws to compute the velocity (how fast it's going) of the car.</p>
-<pre><code>v = d / t</code></pre><p>We'll let you try to code this one on your own!</p>
+<h2>そくどを けいさんする</h2><p>げーとの あいだの きょりを はかって、にゅーとんの ほうそくを つかって、くるまの そくど（どれくらい はやいか）を けいさん しよう。</p>
+<pre><code>v = d / t</code></pre><p>これは じぶんで こーどを かいて みよう！</p>
 
     </div>
 

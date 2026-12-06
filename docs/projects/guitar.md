@@ -1,40 +1,40 @@
-# Guitar
+# ぎたー
 
-## @description A beginner-intermediate maker activity, building a guitar with the @boardname@  
+## @description @boardname@で ぎたーを つくる、しょしんしゃから ちゅうきゅうしゃむけの ものづくり かつどう  
 
 ## ~avatar avatar
 
-Make a @boardname@ guitar with this guided tutorial!
+あんないつき ちゅーとりあるで @boardname@ ぎたーを つくろう！
 
 ## ~
 
 https://youtu.be/GYmdTFvxz80
 
-## Duration
+## じかん
 
-5 Activities, approx 30-45 min each based on familiarity with the coding concepts
+5つの かつどう、こーでぃんぐの かんかくに よって 1つ やく30-45ふん
 
-## Materials
+## ざいりょう
 
-* Cardboard large pieces (recycle!)
-* Tape (masking, duct tape, and/or packing tape)
-* Markers and/or paint
-* Aluminum Foil
-* Scissors that can cut cardboard
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 4-5 Crocodile clips
-* Headphones
+* おおきい だんぼーる（りさいくる！）
+* てーぷ（ますきんぐてーぷ、だくとてーぷ、こんぽうよう てーぷ など）
+* まーかーや えのぐ
+* あるみほいる
+* だんぼーるが きれる はさみ
+* @boardname@ 1つ、でんちほるだーと たん3でんち 2つ
+* わにぐちくりっぷ 4-5つ
+* へっどほん
 
-## Activities
+## かつどう
 
-* [Making the Guitar Body](/projects/guitar/make)  
-* [Buttons, Display & Sound](/projects/guitar/displaybuttons)  
-* [Light Sensor Tone control](/projects/guitar/lightsensor)  
-* [Accelerometer Beat control](/projects/guitar/accelerometer)  
-* [Pin Press Switch](/projects/guitar/pinpress)  
+* [ぎたーほんたいの つくりかた](/projects/guitar/make)  
+* [ぼたん、がめん、おと](/projects/guitar/displaybuttons)  
+* [ひかりせんさーで おとを かえる](/projects/guitar/lightsensor)  
+* [かそくどせんさーで びーとを かえる](/projects/guitar/accelerometer)  
+* [ぴんを おす すいっち](/projects/guitar/pinpress)  
 
 ## ~button /projects/guitar/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

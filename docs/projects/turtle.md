@@ -1,8 +1,8 @@
-# Turtle
+# たーとる
 
-Turtle graphics on your @boardname@ screen!
+@boardname@ の がめんで たーとる ぐらふぃっくす！
 
-## Turtle graphics
+## たーとる ぐらふぃっくす
 
 ```codecard
 [{

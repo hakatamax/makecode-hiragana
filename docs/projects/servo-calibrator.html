@@ -1694,11 +1694,11 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Servo Calibrator</h1><p>Use this program to calibrate the angles of a servo.
-Press <code>A</code> to reduce the angle by 5 and <code>B</code> to
-increase it by 5.</p>
-<p>The current angle is displayed on the screen
-in a loop.</p>
+        <h1>さーぼちょうせい</h1><p>この ぷろぐらむを つかって、さーぼの かくどを ちょうせい しよう。
+<code>A</code> を おすと かくどが 5 へり、<code>B</code> を おすと
+5 ふえるよ。</p>
+<p>げんざいの かくどは、るーぷの なかで がめんに
+ひょうじ されて いるよ。</p>
 <pre><code class="lang-blocks">let angle = 90
 input.onButtonPressed(Button.A, function () {
     angle = Math.max(0, angle - 5)
@@ -1713,7 +1713,7 @@ input.onButtonPressed(Button.B, function () {
 basic.forever(function () {
     basic.showNumber(angle)    
 })
-pins.servoWritePin(AnalogPin.P0, angle)</code></pre><h2>See also</h2><p><a target="_blank" href="https://kitronik.co.uk/blogs/resources/servos-brief-guide">Brief Guide to Servos</a></p>
+pins.servoWritePin(AnalogPin.P0, angle)</code></pre><h2>こちらも みてね</h2><p><a target="_blank" href="https://kitronik.co.uk/blogs/resources/servos-brief-guide">Brief Guide to Servos</a></p>
 
     </div>
 

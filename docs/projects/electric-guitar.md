@@ -1,27 +1,27 @@
-# Electric Guitar
+# えれきぎたー
 
 ## ~avatar avatar
 
-Make an electric guitar that you can play real chords with using the micro:bit.
+micro:bitを つかって、ほんものの わおんが ひける えれきぎたーを つくろう。
 
 ## ~
 
 https://youtu.be/Yocsl_80YsY
 
-## Materials
+## ざいりょう
 
-* micro:bit and optional battery pack
-* 4 crocodile clip leads
-* cardboard, scissors, glue, tin foil
-* headphones, buzzer, or powered speaker
+* micro:bitと、でんちぱっく（あれば）
+* わにぐちくりっぷの りーどせん 4つ
+* だんぼーる、はさみ、のり、あるみほいる
+* へっどほん、ぶざー、または でんげんつき すぴーかー
 
-## Activities
+## かつどう
 
-* [Make](/projects/electric-guitar/make)  
-* [Code](/projects/electric-guitar/code)
+* [つくろう](/projects/electric-guitar/make)  
+* [こーどしよう](/projects/electric-guitar/code)
 
 ## ~button /projects/electric-guitar/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

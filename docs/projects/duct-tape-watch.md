@@ -1,37 +1,37 @@
-# Duct Tape Watch
+# だくとてーぷとけい
 
-![Rock Paper Scissors game on wrist](/static/mb/projects/duct-tape-watch.jpg)
+![てくびの じゃんけんげーむ](/static/mb/projects/duct-tape-watch.jpg)
 
-## Materials
+## ざいりょう
 
-* @boardname@, battery holder and 2 AAA batteries
-* Roll of duct tape (maybe 2 rolls if you want another color)
-* Velcro
+* @boardname@、でんちほるだーと たん3でんち 2つ
+* だくとてーぷの ろーる（いろを かえたい ときは 2ろーる）
+* まじっくてーぷ
 
-## Steps
+## てじゅん
 
-### Step 1 - Cut the pieces of tape
+### すてっぷ 1 - てーぷを きろう
 
-Cut 2 Pieces of Duct Tape about 9-10 inches long. Press the sticky sides together to form one piece of tape (this is tricky!). This makes the band of your wrist cuff.
+だくとてーぷを 9-10いんち くらいの ながさに 2まい きろう。ねんちゃくめん どうしを くっつけて 1まいに しよう（これは むずかしい！）。これが てくびかふの ばんどに なるよ。
 
-![Cut and roll the tape](/static/mb/projects/duct-tape-watch/cut-roll-tape.jpg)
+![てーぷを きって まく ところ](/static/mb/projects/duct-tape-watch/cut-roll-tape.jpg)
 
-### Step 2 - Attach the micro:bit and battery pack
+### すてっぷ 2 - micro:bitと でんちぱっくを とりつけよう
 
-Mount the micro:bit in the center of your wrist cuff band by looping a piece of duct tape around in a circle.
+だくとてーぷを わっかに まいて、てくびかふの ばんどの まんなかに micro:bitを のせよう。
 
-![Attach a micro:bit](/static/mb/projects/duct-tape-watch/attach-mb.jpg)
+![micro:bitを とりつける ところ](/static/mb/projects/duct-tape-watch/attach-mb.jpg)
 
-Attach the battery pack to the micro:bit and tape it on the wrist cuff band on the opposite side from the micro:bit.
+でんちぱっくを micro:bitに つけて、micro:bitの はんたいがわの てくびかふの ばんどに てーぷで とめよう。
 
-### Step 3 - Add the wrist fasteners the micro:bit
+### すてっぷ 3 - てくびの とめぐを つけよう
 
-Attach Velcro tabs at the ends of the wrist cuff as fasteners. You may need to try it on your wrist to adjust the size.
+てくびかふの はしに、とめぐとして まじっくてーぷの たぶを つけよう。てくびに つけて、おおきさを ちょうせい する ひつようが あるかも。
 
-![Add wrist fasteners](/static/mb/projects/duct-tape-watch/wrist-fastener.jpg)
+![てくびの とめぐを つける ところ](/static/mb/projects/duct-tape-watch/wrist-fastener.jpg)
 
-### Step 4 - Decorate it!
+### すてっぷ 4 - かざりつけをしよう！
 
-Decorate the wrist cuff with stickers, glitter, markers, etc.
+てくびかふを しーる、らめ、まーかー などで かざろう。
 
-![Rock Paper Scissors game on wrist](/static/mb/projects/duct-tape-watch.jpg)
+![てくびの じゃんけんげーむ](/static/mb/projects/duct-tape-watch.jpg)

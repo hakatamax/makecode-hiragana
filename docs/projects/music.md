@@ -1,8 +1,8 @@
-# Music
+# おんがく
 
-Get your headphone and let's do music!
+へっどほんを もって、さあ おんがくを はじめよう！
 
-## Music
+## おんがく
 
 ```codecard
 [{

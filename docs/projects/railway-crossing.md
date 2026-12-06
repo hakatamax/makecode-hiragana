@@ -1,18 +1,18 @@
-# Railway Crossing
+# ふみきり
 
 ## ~
 
 https://youtu.be/xBInZN2ZWRI
 
-## Duration
+## じかん
 
-7 steps, about 15-30 minutes each.
+7つの すてっぷ、1つ やく15-30ふん。
 
-## Step 1: Light sensor
+## すてっぷ 1: ひかりせんさー
 
-We are going to use the light sensor to detect if a train is passing. We will do this by detecting the shadow of the train.
+ひかりせんさーを つかって、でんしゃが とおって いるかを けんち しよう。でんしゃの かげを けんち することで おこなうよ。
 
-Let's first explore how the light sensor works by downloading the following program onto our @boardname@.
+まず、つぎの ぷろぐらむを @boardname@ に だうんろーどして、ひかりせんさーの はたらきを しらべよう。
 
 ```block
 input.onButtonPressed(Button.A, function () {
@@ -20,33 +20,33 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-Now press button A and the @boardname@ responds with a number. This number indicates the amount of light that falls
-on the LEDs (yes, LEDs can also be used to detect light). If the number that you receive is either 255 or 0 it means
-the brightness sensor is initializing, so you need to press the button once more.
+いま ぼたん Aを おすと、@boardname@ が すうじで こたえるよ。この すうじは、LEDに あたる ひかりの りょうを あらわすよ
+（そう、LEDは ひかりを けんち するのにも つかえる）。もらった すうじが 255か 0の どちらかなら、あかるさ せんさーが じゅんびちゅう という ことなので、
+もういちど ぼたんを おす ひつようが あるよ。
 
-## Step 2: The scene
+## すてっぷ 2: ばめん
 
-NOTE: If you do not possess a train, you can also use a car or even your hand to create a shadow.
+ちゅうい: でんしゃを もって いない ときは、くるまや じぶんの てを つかって かげを つくる ことも できるよ。
 
-Detecting a shadow can be a bit tricky. For this to work we need to have a bright lamp on the other side of the train,
-that is not too high. A desk lamp should work. Furthermore, we do not want too much light from other light sources,
-so you may have to close curtains or blinds and dim ceiling lamps.
+かげを けんちするのは すこし むずかしい。うまく やるには、でんしゃの はんたいがわに あかるい らんぷが ひつようで、
+あまり たかくない ものが よい。つくえの らんぷで だいじょうぶな はず。さらに、ほかの ひかりが おおすぎると よくないので、
+かーてんや ぶらいんどを しめて、てんじょうの らんぷを くらく する ひつようが あるかも。
 
-You should now see a shadow of the train that is big enough to place your @boardname@ in. Make sure the board is laying
-down flat on the table and write down the amount of light that is measured in the shadow and the amount of light
-that is measured when there is no shadow. The number in the light should be at least 2 times the number in the shadow.
+いま、@boardname@ を おける くらい おおきい でんしゃの かげが みえる はずだよ。ぼーどが
+てーぶるに たいらに おかれて いることを たしかめて、かげの なかで はかった ひかりの りょうと、かげが ない ときに はかった ひかりの
+りょうを かきとめよう。ひかりの なかの すうじは、かげの すうじの すくなくとも 2ばいに なる はずだよ。
 
-## Step 3: Detecting the train
+## すてっぷ 3: でんしゃを けんちする
 
-![Train detection](/static/mb/projects/railway-crossing/railway-crossing-action.png)
+![でんしゃの けんち](/static/mb/projects/railway-crossing/railway-crossing-action.png)
 
-We are going to turn on the top-left LED on our @boardname@ when a train is passing by.
-For this you need to pick a threshold. This should be a number that is roughly in between the 
-two numbers you wrote down in step 2. 
-For example, if the brightness in the shadow was 20 and in the light it was 60, you should use 40 as the threshold. 
+でんしゃが とおる ときに、@boardname@ の ひだりうえの LEDを つけよう。
+そのために、しきいちを えらぶ ひつようが あるよ。それは、すてっぷ 2で かいた 2つの すうじの 
+だいたい まんなかの すうじが よいよ。 
+たとえば、かげの あかるさが 20で、ひかりの なかが 60なら、しきいちは 40を つかうと よいよ。 
 
-Add the following blocks to your program to make the top-left led indicate if a train is detected. 
-Replace 40 with your threshold.
+でんしゃを けんちしたら ひだりうえの LEDで しらせるため、つぎの ぶろっくを ぷろぐらむに たそう。 
+40は じぶんの しきいちに かえよう。
 
 ```block
 basic.forever(function () {
@@ -58,41 +58,41 @@ basic.forever(function () {
 })
 ```
 
-Now try it out! If the led turns on even when no train passes, you should try lowering the threshold.
-If the led does not turn on when a train passes, you should try increasing the threshold.
+さあ ためして みよう！ でんしゃが とおって いないのに LEDが つく ときは、しきいちを さげて みよう。
+でんしゃが とおっても LEDが つかない ときは、しきいちを あげて みよう。
 
-NOTE: If you cannot get this to work reliably, you can still continue with the rest of the steps and
-close the railway crossing using a button.
+ちゅうい: これが たしかに うまく いかない ときは、のこりの すてっぷを つづけて、
+ぼたんで ふみきりを しめる ことも できるよ。
 
-## Step 4: Making the lights
+## すてっぷ 4: らいとを つくる
 
-For the lights we need the following materials:
+らいとに ひつような ざいりょうは つぎの とおり:
 
- - A piece of cardboard (There is nothing wrong with recycling!)
- - Two red LEDs, preferably 5mm with diffused light and long connectors
- - A resistor that roughly matches the LEDs at 3 Volt
- - Crocodile clips
- - glue
- - tape
+ - だんぼーる（りさいくるひんでも OK！）
+ - あかい LED 2つ（5mmで ひかりが ひろがるもの、ながい あしの ものが おすすめ）
+ - LEDに あう ていこう（3ぼるとよう）
+ - わにぐちくりっぷ
+ - のり
+ - てーぷ
 
 https://youtu.be/No1qK51tHNQ
 
-The movie shows how to build the pole. A short summary:
- - Build the pole using cardboard
- - Put a resistor at the bottom of the pole and add 2 LEDs in parallel above it. 
-   These LEDs should be placed in opposite directions.
- - Use the crocodile clips to complete the circuit.
- - Now connect the circuit to the 3V and GND pins of the @boardname@. One of the LEDs should now light up.
- - Swap the crocodile clips and now the other LED should light up.
+むーびーは、ぽーるの つくりかたを しめして いるよ。みじかい まとめ:
+ - だんぼーるを つかって ぽーるを つくる
+ - ぽーるの したに ていこうを おいて、その うえに 2つの LEDを へいれつに たす。 
+   この LEDは、はんたいの むきに おく ひつようが あるよ。
+ - わにぐちくりっぷを つかって かいろを かんせい させる。
+ - いま、かいろを @boardname@ の 3Vと GNDの ぴんに つなごう。LEDの 1つが つく はずだよ。
+ - わにぐちくりっぷを いれかえると、いま もう 1つの LEDが つく はずだよ。
  
-## Step 5: Making the lights blink
+## すてっぷ 5: らいとを てんめつさせる
 
-Now we are going to program the @boardname@ to make the LEDs blink like a railway crossing. For this we are
-going to connect the lights from the previous step to pins 1 and 2 of the @boardname@. 
+いま、@boardname@ の LEDが ふみきりみたいに てんめつ するように ぷろぐらむ するよ。そのために、
+まえの すてっぷの らいとを、@boardname@ の ぴん 1と 2に つなぐよ。 
 
-We can turn on one LED by writing a digital 1 to one pin and a digital 0 to the other
-(digital 1 means 3 Volt, digital 0 means GND). The other LED can be turned on by swapping 0 and 1. 
-Now use the following program to make the lights blink indefinitely.
+1つの ぴんに でじたる 1を かき、もう 1つの ぴんに でじたる 0を かくことで、1つの LEDを つける ことが できるよ
+（でじたる 1は 3ぼると、でじたる 0は GNDと いう いみ）。もう 1つの LEDは、0と 1を いれかえると つけられるよ。 
+いま、つぎの ぷろぐらむを つかって、らいとを ずっと てんめつ させよう。
 
 ```block
 basic.forever(function () {
@@ -105,17 +105,17 @@ basic.forever(function () {
 })
 ```
 
-## Step 6: Programming the railway crossing
+## すてっぷ 6: ふみきりの ぷろぐらむ
 
-In order to make a safe railway crossing, we want the railway crossing to keep the lights 
-flashing for 5 more times after a train is no longer detected.
-This means that our program needs to remember how many flashes are remaining. 
-For this we use a variable called `flashes_remaining`.
-When a train is detected, we set this variable to 5 and after each flash, 
-we subtract 1 from the variable until it reaches 0. Then the flashing stops.
+あんぜんな ふみきりを つくるため、でんしゃが けんち されなく なった あとも、らいとを 
+あと 5かい てんめつ させ つづけたい。
+つまり、ぷろぐらむは のこりの てんめつ かいすうを おぼえて おく ひつようが ある。 
+そのために、`flashes_remaining` と いう へんすうを つかう。
+でんしゃが けんち されたら、この へんすうを 5に して、てんめつの たびに、 
+へんすうから 1を ひいて、0に なるまで つづける。それから てんめつは とまる。
 
-We also want to manually close the railway when button B is pressed.
-First of all, remove the forever block from step 5. Then add the following code:
+ぼたん Bを おした ときに、てどうで ふみきりを しめる ことも したい。
+まず、すてっぷ 5の forever ぶろっくを はずそう。それから、つぎの こーどを たそう:
 
 ```block
 let flashes_remaining = 0
@@ -138,41 +138,41 @@ basic.forever(function () {
 })
 ```
 
-The lights will now flash for 5 times when button B is pressed.
-You can now go ahead and add blocks to the train detection program from step 3 to start flashing the lights 
-when a train is detected.
+ぼたん Bを おすと、らいとは いま 5かい てんめつ するよ。
+いま、すてっぷ 3の でんしゃ けんち ぷろぐらむに ぶろっくを たして、でんしゃが けんち されたら らいとが 
+てんめつ しはじめるように できるよ。
 
-## Step 7: Adding the barrier
+## すてっぷ 7: しゃだんきを たす
 
-![Railway crossing with servo](/static/mb/projects/railway-crossing/railway-crossing-with-servo.jpg)
+![さーぼつきの ふみきり](/static/mb/projects/railway-crossing/railway-crossing-with-servo.jpg)
 
-For the barrier you need:
+しゃだんきに ひつような もの:
 
- - An SG90 9g servo, [equipped with crocodile clips](../device/servo)
- - A straw (preferably white)
- - Some red tape for decoration
+ - SG90 9g さーぼ（[わにぐちくりっぷを つけたもの](../device/servo)）
+ - すとろー（できれば しろいもの）
+ - かざりつけよう あかい てーぷ
  
-## Instructions
+## つくりかた
 
- - Glue the servo to the pole
- - Glue a strip of cardboard over it for stability
- - Tape the straw to the servo
- - Add the instructions below at the right location in your program
- - Connect the servo to the 3V, GND and PIN0 as shown in the simulator
+ - さーぼを ぼーるに のりで つける
+ - あんていさせるため、うえに だんぼーるの ほそい てーぷを のりで はる
+ - すとろーを さーぼに てーぷで とめる
+ - ぷろぐらむの ただしい ばしょに、したの しじを たす
+ - しみゅれーたの とおりに、さーぼを 3V、GND、PIN0 に つなぐ
  
-### Open the barrier
+### しゃだんきを あける
 ```block 
 pins.servoWritePin(AnalogPin.P0, 90)
 ```
  
-### Close the barrier
+### しゃだんきを しめる
 ```block
 pins.servoWritePin(AnalogPin.P0, 180)
 ```
  
-Good luck and have fun!
+がんばって、たのしんでね！
    
 ## ~
 
-## about the author
-This project was contributed by Johan Gorter [@JohanGorter](https://twitter.com/JohanGorter).
+## さくしゃについて
+この ぷろじぇくとは Johan Gorter [@JohanGorter](https://twitter.com/JohanGorter) さんの きこうだよ。

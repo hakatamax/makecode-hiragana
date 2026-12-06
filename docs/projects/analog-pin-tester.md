@@ -1,7 +1,7 @@
-# Analog Pin Tester
+# あなろぐぴんてすたー
 
-Use this program to graph the analog values that are read from pin ``P0``.
-Press ``A`` to scroll the value on the screen.
+この ぷろぐらむを つかって、ぴん ``P0`` から よんだ あなろぐの あたいを ぐらふに しよう。
+``A`` を おすと、がめんに あたいが すくろーる するよ。
 
 ```blocks
 let reading = 0

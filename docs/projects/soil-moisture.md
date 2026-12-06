@@ -1,28 +1,28 @@
-# Soil Moisture
+# つちのすいぶん
 
 
 ## ~avatar avatar
 
-Track the soil moisture of your plants!
+しょくぶつの つちの すいぶんを おいかけよう！
 
 ## ~
 
 ![](/static/mb/projects/soil-moisture/soil-moisture.jpg)
 
-## Materials
+## ざいりょう
 
-* 1 @boardname@ with battery pack and batteries
-* 2 long nails or silver
-* 2 crocodile clips
+* @boardname@ 1つ（でんちぱっくと でんち つき）
+* ながい くぎ か ぎんぱく 2つ
+* わにぐちくりっぷ 2つ
 
-## Activities
+## かつどう
 
-* [Make](/projects/soil-moisture/make)  
-* [Code](/projects/soil-moisture/code)
-* [Connect](/projects/soil-moisture/connect)
+* [つくろう](/projects/soil-moisture/make)  
+* [こーどしよう](/projects/soil-moisture/code)
+* [つなごう](/projects/soil-moisture/connect)
 
 ## ~button /projects/soil-moisture/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

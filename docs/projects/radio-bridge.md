@@ -1,6 +1,6 @@
-# Radio Bridge
+# むせんぶりっじ
 
-Transfer the packet data received from the radio to the serial port. Use buttons **A** and **B** to select a radio group number.
+むせんで うけとった ぱけっとでーたを、しりあるぽーとに おくろう。ぼたん **A** と **B** を つかって、むせん ぐるーぷの ばんごうを えらぼう。
 
 ```typescript
 /**

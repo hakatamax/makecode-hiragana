@@ -1,12 +1,12 @@
-# Plot Acceleration
+# かそくどぐらふ
 
-## Introduction @unplugged
+## はじめに @unplugged
 
-The ``||led:plot bar graph||`` uses the screen to display the _magnitude_ (how big a number is whether it's positive or negative) of a value. This is a great tool to understand the data returned by sensors... like the accelerometer.
+``||led:plot bar graph||`` は、がめんを つかって あたいの _おおきさ_（すうじが ぷらすか まいなすかは かんけいなく、どれくらい おおきいか）を ひょうじ するよ。これは、せんさーから かえってくる でーたを りかい するのに とても よい どうぐだよ… かそくどせんさー みたいに ね。
 
-## Acceleration
+## かそくど
 
-In a ``||basic:forever||`` loop, ``||led:plot||`` ``||input:acceleration||`` in the ``x`` dimension on the LEDs.
+``||basic:forever||`` るーぷの なかで、LEDの うえに ``x`` の むきの ``||input:acceleration||`` を ``||led:plot||`` しよう。
 
 ```blocks
 basic.forever(function() {
@@ -17,9 +17,9 @@ basic.forever(function() {
 })
 ```
 
-## Console
+## こんそーる
 
-Click on the **(+)** in the ``||led:plot bar graph||`` block to expand it. The ``||led:serial write||`` parameter will appear and is set to **ON**. Now, after a moment, the **Show data Simulator** button will show up near the simulator. Click on it to see a chart of the values plotted by the block over a period of time. Hover over the board in the simulator to make a force in the ``x`` dimension.
+``||led:plot bar graph||`` ぶろっくの **(+)** を くりっくして ひろげよう。``||led:serial write||`` ぱらめーたが あらわれ、**ON** に せってい されているよ。すこしすると、しみゅれーたの ちかくに **でーたをひょうじ** ぼたんが あらわれるよ。それを くりっくすると、ぶろっくが じかんと ともに かいた あたいの ぐらふが みられるよ。ぼーどの うえに かーそるを のせて、``x`` の むきに ちからを かけて みよう。
 
 ```blocks
 basic.forever(function() {
@@ -31,10 +31,10 @@ basic.forever(function() {
 })
 ```
 
-## Maximum value
+## さいだいち
 
-If you specify the maximum value, the block can do a better job at displaying the data. 
-For example, we can tell the block that we don't expect values beyond ``1000`` mg.
+さいだいちを してい すると、ぶろっくは でーたを もっと うまく ひょうじ できるよ。 
+たとえば、``1000`` mgを こえる あたいは こないと、ぶろっくに つたえる ことが できるよ。
 
 ```blocks
 basic.forever(function() {
@@ -46,9 +46,9 @@ basic.forever(function() {
 })
 ```
 
-## Other sensors
+## ほかの せんさー
 
-You can use this block for pretty much any kind of data. Try it out! Plot the ``||input:light level||`` inside the ``||basic:forever||`` instead. Play with the light sensor in the simulator. 
+この ぶろっくは、ほとんど どんな でーたにも つかえるよ。ためして みよう！ かわりに、``||basic:forever||`` の なかで ``||input:light level||`` を かいて みよう。しみゅれーたで ひかりせんさーを あそんで みよう。 
 
 ```blocks
 basic.forever(function() {
@@ -60,9 +60,9 @@ basic.forever(function() {
 })
 ```
 
-## Download and try
+## だうんろーどして ためそう
 
-Download the code to your @boardname@ and test the sensors.
+こーどを @boardname@ に だうんろーどして、せんさーを てすと しよう。
 
 ```template
 basic.forever(function() {})

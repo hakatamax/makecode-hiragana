@@ -1,6 +1,6 @@
-# Tools
+# どうぐ
 
-## Utilities
+## べんりどうぐ
 
 ```codecard
 [
@@ -54,7 +54,7 @@
 ]
 ```
 
-## Sensors
+## せんさー
 
 ```codecard
 [
@@ -85,7 +85,7 @@
 }]
 ```
 
-## Streaming
+## すとりーみんぐ
 
 ```codecard
 [{

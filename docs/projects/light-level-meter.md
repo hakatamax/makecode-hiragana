@@ -1,13 +1,13 @@
-# Light Level Meter
+# あかるさめーたー
 
-## Introduction @unplugged
+## はじめに @unplugged
 
-This program creates a light level meter. It uses the light sensor on the @boardname@
-to detect the amount of light.
+この ぷろぐらむは、あかるさ めーたーを つくるよ。@boardname@ の ひかりせんさーを つかって、
+ひかりの りょうを けんち するよ。
 
-## Save a reading
+## そくていちを ほぞんする
 
-Create a variable, ``||variables:reading||``, to set to the current ``||input:light level||`` inside the ``||basic:forever||`` loop.
+``||basic:forever||`` るーぷの なかで、げんざいの ``||input:light level||`` を いれる へんすう ``||variables:reading||`` を つくろう。
 
 ```blocks
 let reading = 0
@@ -16,9 +16,9 @@ basic.forever(function() {
 })
 ```
 
-## Plot the light level
+## あかるさを ぐらふにしよう
 
-Now, ``||led:plot a bar graph||`` of the ``||variables:reading||`` for the ``||input:light level||``. Set the limit to `255`.
+いま、``||input:light level||`` の ``||variables:reading||`` を ``||led:plot a bar graph||`` に しよう。じょうげんを `255` に せってい しよう。
 
 ```blocks
 let reading = 0
@@ -28,14 +28,14 @@ basic.forever(function() {
 })
 ```
 
-## Adjust the light level
+## あかるさを ちょうせいしよう
 
-Go to the simulator and watch the bar graph change while you adjust the light level control.
+しみゅれーたに いって、あかるさの こんとろーるを ちょうせい しながら、ぼうぐらふが かわるのを みよう。
 
-## Show the reading as number
+## そくていちを すうじで ひょうじする
 
-Add the code to ``||basic:show a number||`` for the ``||variables:reading||``  value
-``||logic:if||`` the ``||input:button A is pressed||``.
+``||variables:reading||`` の あたいを ``||basic:show a number||`` する こーどを たそう、
+``||input:button A is pressed||`` の ときに ``||logic:if||`` で。
 
 ```blocks
 let reading = 0
@@ -48,6 +48,6 @@ basic.forever(function() {
 })
 ```
 
-## Download and try
+## だうんろーどして ためそう
 
-Download the code to your @boardname@ and measure the light level around you!
+こーどを @boardname@ に だうんろーどして、まわりの あかるさを はかって みよう！

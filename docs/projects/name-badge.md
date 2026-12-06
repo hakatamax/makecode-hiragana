@@ -1,16 +1,16 @@
-# Name Badge
+# なふだばっじ
 
-![Name badge project](/static/mb/projects/name-badge/header.png)
+![なふだばっじの ぷろじぇくと](/static/mb/projects/name-badge/header.png)
 
-Make yourself known with a fancy name badge powered by your @boardname@!
+おしゃれな なふだで、じぶんを しらせよう。@boardname@ で うごくよ！
 
-## Code
+## こーど
 
-First, let's get your name to display on the screen.
+まず、じぶんの なまえを がめんに ひょうじ させよう。
 
-### Button press 
+### ぼたんを おす 
 
-From the ``||input:Input||`` Toolbox drawer, drag an ``||input:on button A pressed||`` block onto the Workspace.
+``||input:Input||`` つーるぼっくすの ひきだしから、``||input:on button A pressed||`` ぶろっくを わーくすぺーすに どらっぐ しよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -18,9 +18,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-### Show a string
+### もじれつを ひょうじする
 
-From the ``||basic:Basic||`` Toolbox drawer drag a ``||basic:show string||`` block into the ``||input:on button A pressed||`` block.
+``||basic:Basic||`` つーるぼっくすの ひきだしから、``||basic:show string||`` ぶろっくを ``||input:on button A pressed||`` ぶろっくの なかに どらっぐ しよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -28,9 +28,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-### Show my name
+### わたしの なまえを ひょうじする
 
-In the ``||basic:show string||`` block, type your name.
+``||basic:show string||`` ぶろっくの なかに、じぶんの なまえを にゅうりょく しよう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -38,9 +38,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-### Test the badge
+### ばっじを ためそう
 
-Go to the simulator and test your name badge by pressing button **A**.
+しみゅれーたに いって、ぼたん **A** を おして なふだを てすと しよう。
 
 ```sim
 input.onButtonPressed(Button.A, function () {
@@ -48,51 +48,51 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-### Download
+### だうんろーど
 
-Download the program to your @boardname@:
+ぷろぐらむを @boardname@ に だうんろーどしよう:
 
-1. Make sure your @boardname@ is plugged into the computer.
-2. Click the `|Download|` button.
+1. @boardname@ が こんぴゅーたに つながっているか たしかめよう。
+2. `|Download|` ぼたんを くりっくしよう。
 
-## Make
+## つくる
 
-Now that you have your name showing on the @boardname@, let's make a proper badge to  wear and display it on.
+これで @boardname@ に なまえが ひょうじ できるように なったので、みに つけて ひょうじ できる、ちゃんとした ばっじを つくろう。
 
-Cut out a badge shape from a piece of colored construction paper.
+いろがみの かみから ばっじの かたちを きりぬこう。
 
-![Construction paper and scisssors](/static/mb/projects/name-badge/picture1.png)
+![こうさくようしと はさみ](/static/mb/projects/name-badge/picture1.png)
 
-Loop a piece of duct tape and stick it on the back of your @boardname@.
+だくとてーぷを わっかに して、@boardname@ の うらに はろう。
 
-![Roll of tape with the other materials](/static/mb/projects/name-badge/picture2.png)
+![ほかの ざいりょうと てーぷの ろーる](/static/mb/projects/name-badge/picture2.png)
 
-Stick your @boardname@ onto the front of your badge.
+@boardname@ を ばっじの まえに はろう。
 
-![Board attached to the paper](/static/mb/projects/name-badge/picture3.png)
+![かみに とりつけた ぼーど](/static/mb/projects/name-badge/picture3.png)
 
-Using a hole-punch, punch out 2 holes in the top of your badge.
+あなあけぱんちを つかって、ばっじの うえに 2つの あなを あけよう。
 
-![Holes punched in the paper](/static/mb/projects/name-badge/picture4.png)
+![かみに あけた あな](/static/mb/projects/name-badge/picture4.png)
 
-Attach the battery pack to the @boardname@.
+でんちぱっくを @boardname@ に つけよう。
 
-![Battery pack connected to the board](/static/mb/projects/name-badge/picture5.png)
+![ぼーどに つないだ でんちぱっく](/static/mb/projects/name-badge/picture5.png)
 
-Tape battery pack onto the back of the badge.
+でんちぱっくを ばっじの うらに てーぷで とめよう。
 
-![Battery pack taped on](/static/mb/projects/name-badge/picture6.png)
+![てーぷで とめた でんちぱっく](/static/mb/projects/name-badge/picture6.png)
 
-Thread a shoelace through the top 2 holes of your badge.
+くつひもを、ばっじの うえの 2つの あなに とおそう。
 
-![Shoelace threaded through a hole](/static/mb/projects/name-badge/picture7.png)
+![あなに とおした くつひも](/static/mb/projects/name-badge/picture7.png)
 
-Tie a knot at the end of your shoelace
+くつひもの さきに むすびめを つくろう
 
-![Ends of shoelace tied together](/static/mb/projects/name-badge/picture8.png)
+![むすんだ くつひもの さき](/static/mb/projects/name-badge/picture8.png)
 
-Decorate your badge with colored paper, markers, stickers, glitter.
+ばっじを いろがみ、まーかー、しーる、らめで かざろう。
 
-![Completed name badge](/static/mb/projects/name-badge/picture9.png)
+![かんせいした なふだばっじ](/static/mb/projects/name-badge/picture9.png)
 
-It's now finished! your badge is ready let others know who you are.
+もう かんせい！ ばっじの じゅんびが できたから、ほかの ひとに じぶんを しらせよう。

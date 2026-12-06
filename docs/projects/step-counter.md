@@ -1,35 +1,35 @@
-# Step Counter
+# ほすうけい
 
-## Count your steps with the micro:bit! @unplugged
+## micro:bitで ほすうを かぞえよう！ @unplugged
 
-![A @boardname@ attached on a foot](/static/mb/projects/step-counter.png)
+![あしに つけた @boardname@](/static/mb/projects/step-counter.png)
 
-Turn your @boardname@ into a step counter (also known as a pedometer). We'll use the motion sensor (also known as an accelerometer) to measure when we take a step with the micro:bit.
+@boardname@ を ほすうけい（ぺどめーたーとも いう）に かえよう。うんどうせんさー（かそくどせんさーとも いう）を つかって、micro:bitで 1ぽ あるいた ときを はかるよ。
 
-## {Step 1}
+## {すてっぷ 1}
 
-First we need to create a variable to keep track of the number of steps 🦶. A variable is a container for storing values.  
-Click on the ``||variables:Variables||`` category in the Toolbox. Click on the **Make a Variable** button. Give your new variable the name "steps" and click Ok.
+まず、ほすう 🦶 を きろくする へんすうを つくろう。へんすうは あたいを いれる いれもの だよ。  
+つーるぼっくすの ``||variables:Variables||`` かてごりを くりっくしよう。**へんすうをついかする** ぼたんを くりっくしよう。あたらしい へんすうに "steps" と いう なまえを つけて、OKを くりっくしよう。
 
-## {Step 2}
+## {すてっぷ 2}
 
-Click on the ``||variables:Variables||`` category in the Toolbox. You'll notice that there are some new blocks that have appeared. Drag a ``||variables:set steps||`` block into the ``||basic:on start||`` block. This sets the value of our ``||variables:steps||`` variable to **0** when our program starts.
+つーるぼっくすの ``||variables:Variables||`` かてごりを くりっくしよう。あたらしい ぶろっくが ふえて いるのが わかるよ。``||variables:set steps||`` ぶろっくを ``||basic:on start||`` ぶろっくの なかに どらっぐ しよう。これで、ぷろぐらむが はじまるときに ``||variables:steps||`` へんすうの あたいが **0** に なるよ。
 
 ```blocks
 let steps = 0
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Let's record a step every time our micro:bit shakes. Click on the ``||input:Input||`` category in the Toolbox. Drag an ``||input:on shake||`` block out to the workspace and place it anywhere.
+micro:bitが ゆれる たびに、1ほを きろく しよう。つーるぼっくすの ``||input:Input||`` かてごりを くりっくしよう。``||input:on shake||`` ぶろっくを わーくすぺーすに どらっぐして、すきな ばしょに おこう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {})
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Click on the ``||variables:Variables||`` category in the Toolbox. Drag a ``||variables:change steps||`` block into the ``||input:on shake||`` block. Now every time we shake our micro:bit (or take a step), we will add 1 to the value in our ``||variables:steps||`` variable.
+つーるぼっくすの ``||variables:Variables||`` かてごりを くりっくしよう。``||variables:change steps||`` ぶろっくを ``||input:on shake||`` ぶろっくの なかに どらっぐ しよう。これで、micro:bitを ゆらす（または 1ぽ あるく）たびに、``||variables:steps||`` へんすうの あたいに 1が たされるよ。
 
 ```blocks
 let steps = 0
@@ -38,9 +38,9 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Let's show the number of steps taken. Click on the ``||basic:Basic||`` category in the Toolbox. Drag a ``||basic:show number||`` block into the ``||input:on shake||`` block, underneath the ``||variables:change steps||`` block.
+あるいた ほすうを ひょうじ しよう。つーるぼっくすの ``||basic:Basic||`` かてごりを くりっくしよう。``||basic:show number||`` ぶろっくを ``||input:on shake||`` ぶろっくの なかに、``||variables:change steps||`` ぶろっくの したに どらっぐ しよう。
 
 ```blocks
 let steps = 0
@@ -50,9 +50,9 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-Click on the ``||variables:Variables||`` category in the Toolbox. Drag a ``||variables:steps||`` block into the ``||basic:show number||`` block, replacing the number **0**.
+つーるぼっくすの ``||variables:Variables||`` かてごりを くりっくしよう。``||variables:steps||`` ぶろっくを ``||basic:show number||`` ぶろっくの なかに どらっぐして、すうじ **0** と いれかえよう。
 
 ```blocks
 let steps = 0
@@ -62,17 +62,17 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-Let's test your code! Press the white **SHAKE** button on the micro:bit on-screen simulator, or move your cursor quickly back and forth over the simulator. Do you see the number of steps increasing on the micro:bit?  ⭐ Great job! ⭐
+こーどを てすと しよう！ がめんの micro:bit しみゅれーたの しろい **SHAKE** ぼたんを おすか、しみゅれーたの うえで かーそるを すばやく いったり きたり させよう。micro:bitの ほすうが ふえて いくのが みえる？ ⭐ よく できた！ ⭐
 
-## {Step 8}
+## {すてっぷ 8}
 
-If you have a @boardname@ device, connect it to your computer and click the ``|Download|`` button. Follow the instructions to transfer your code onto the @boardname@. Once your code has been downloaded, attach your micro:bit to a battery pack and put in your sock.  Walk around.  Is the micro:bit counting your steps?
+@boardname@ が あれば、こんぴゅーたに つないで ``|Download|`` ぼたんを くりっくしよう。がめんの しじに したがって、こーどを @boardname@ に おくろう。こーどが だうんろーど できたら、micro:bitに でんちぱっくを つけて、くつしたに いれよう。あるいて みよう。micro:bitは ほすうを かぞえて いる？
 
-## {Step 9}
+## {すてっぷ 9}
 
-Go further - you may notice the micro:bit can't count as fast you might run. That's because there is a delay while the micro:bit is displaying numbers. To correct for this, click on the Hint to see an alternate solution. Learn more about how the @boardname@ acccelerometer works by watching [this video](https://youtu.be/byngcwjO51U).
+もっと すすもう - micro:bitは じぶんが はしれる はやさで かぞえられない ことに きづくかも。それは、micro:bitが すうじを ひょうじ している あいだに おくれが あるから。なおすには、ひんとを くりっくして べつの かいけつほうを みよう。@boardname@ の かそくどせんさーの はたらきは、[この びでお](https://youtu.be/byngcwjO51U) を みると もっと わかるよ。
 
 ```blocks
 let steps = 0

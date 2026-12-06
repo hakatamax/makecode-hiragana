@@ -1,55 +1,55 @@
-# Rotary Dial Radio
+# だいやるしきらじお
 
-Rotary dial phones may not be one of the latest tech fashions but they've still got some wings if you pair them with a @boardname@. If you are lucky enough to still own one of these antiques, follow this guide and you can bring it into the 21st century.
+かいせんしき だいやる でんわは、さいしんの てくのろじーの はやりでは ないかも しれないけれど、@boardname@ と くみあわせれば、まだまだ つかえるよ。こんな こっとうひんを まだ もって いる らっきーな ひとは、この がいどに したがって、21せいきに よみがえらせよう。
 
-![A rotary dial phone connected to a @boardname@](/static/mb/projects/rotary-dial-radio/final.jpg)
+![@boardname@に つないだ だいやるしき でんわ](/static/mb/projects/rotary-dial-radio/final.jpg)
 
-This guide is mainly a journal of notes and techniques used to convert a 1945 rotary dial into a @boardname@ radio encoder. This is an example of **reverse engineering**, a treasure hunt for engineers if you wish.
+この がいどは、1945ねんの かいせんしき だいやるを @boardname@ の むせん えんこーだーに かえるのに つかった、めもと てくにっくの にっし だよ。これは **りばーすえんじにありんぐ** の れいで、えんじにあの たからさがし みたいな ものだよ。
 
 ### ~ hint
 
-### Stay safe
+### あんぜんに きをつけよう
 
-Opening and handling any electrical device can be very dangerous. Make sure to unplug all sources of power. Unless you know what you are doing, stay away from wall power outlets (AC).
+でんき そうちを あけたり あつかったり するのは、とても きけん なことが あるよ。すべての でんげんを ぬくことを たしかめよう。なにを して いるか わからない ときは、かべの でんげん こんせんと（AC）に ちかづかないで。
 
 ### ~
 
-## What is Pulse dialing?
+## ぱるすだいやるとは？
 
 
-The phone below is a Belgium rotary dial phone from 1945. It's really heavy and the dial makes a wonderful clicking noise when it turns.
+したの でんわは、1945ねんの べるぎーの かいせんしき だいやる でんわだよ。ほんとうに おもくて、だいやるが まわるときに すてきな かちかちという おとが するよ。
 
-![Antique rotary dial phone](/static/mb/projects/rotary-dial-radio/oldphone.jpg)
+![こっとうひんの だいやるしき でんわ](/static/mb/projects/rotary-dial-radio/oldphone.jpg)
 
-If you skim through the WikiPedia on "rotary dial phones", you'll quickly learn that they operated by using something called **pulse dialing** (https://en.wikipedia.org/wiki/Pulse_dialing). In a nutshell, the dialing mechanism opens and closes a circuit while it rotates which sends a series of electrical pulses on the phone line. One pulse for number 1, two pulses for number 2, and so on. (Hey, what about 0?)
+「かいせんしき だいやる でんわ」に ついて Wikipediaを みれば、「ぱるすだいやる」(https://en.wikipedia.org/wiki/Pulse_dialing) と よばれる ほうしきで うごいて いたことが すぐ わかるよ。かんたんに いうと、だいやるの しくみが まわりながら かいろを あけたり しめたり して、でんわせんに でんき ぱるすの れつを おくる。すうじ 1には ぱるす 1つ、すうじ 2には ぱるす 2つ、と いうように。（ねえ、0は どうなるの？）
 
-## Digging into the phone
+## でんわの なかを しらべる
 
-Fortunately for us, the bottom of the phone is easily removed by pressing lever. It reveals the internals of the phone. One can see the two massive bells to ring the phone and some other capacitors and circuitry. 
+うれしいことに、でんわの そこは ればーを おすだけで かんたんに はずれる。なかみが みえるよ。でんわを ならす 2つの おおきい べるや、ほかの こんでんさや かいろが みえるよ。 
 
-![Inside of a rotary phone](/static/mb/projects/rotary-dial-radio/guts.jpg)
+![だいやるしき でんわの なか](/static/mb/projects/rotary-dial-radio/guts.jpg)
 
-Most interestingly, there are 8 terminals near the 2 holes in the case for wires.
+いちばん おもしろいのは、けーすの せんよう の 2つの あなの ちかくに、8つの たんしが あること。
 
-* The 2 terminals on each side are connected by a black wire. This is most likely the ground wire.
-* The phone line was missing but there is still a hole for it. Since phone lines carry a bit of electrical current, we'll inject electricity on those terminals.
-* Three (3) terminals seem to be used by the handset so they must be carrying some kind of microphone/speaker signal. We'll try each of them.
+* りょうがわの 2つの たんしは、くろい せんで つながっている。これは たぶん ぐらうんどの せん。
+* でんわせんは なかったが、せんよう の あなは のこっている。でんわせんには すこし でんきが ながれているので、その たんしに でんきを いれてみる。
+* 3つの たんしが はんどせっとに つかわれているようなので、まいくや すぴーかーの しんごうが ながれているはず。その 1つずつを ためしてみる。
 
-At this point, we have enough information to start "scoping" the lines and hopefully get lucky and see the pulses. (Did I mention treasure hunting?)
+ここまでで、せんを「しらべる」ための じょうほうが そろった。うまく すれば ぱるすが みえるかも。（たからさがし みたいだと いったよね？）
 
-## Scoping the lines
+## せんを しらべる
 
-Electrical engineers use tools called "scopes" to "see" the eletrical signals on the line. In our case, we'd like to see the pulses generated when the phone is dialing. We don't have a scope so we'll use the @boardname@ instead.
+でんき えんじにあは「すこーぷ」と よばれる どうぐを つかって、せんの うえの でんき しんごうを「みる」よ。わたしたちの ばあい、でんわが だいやるしたときに でる ぱるすを みたい。すこーぷは ないので、かわりに @boardname@ を つかうよ。
 
-We connect the @boardname@ to the phone using 3 croc clips:
+わにぐちくりっぷ 3つを つかって、@boardname@ を でんわに つなぐよ:
 
-* **GND** pin goes to the ground terminal
-* **3v** pin connects at the positive terminal on the phone line
-* **P0** is attacned to one of the headset lines (not **GND**)
+* **GND** ぴんは、ぐらうんど たんしに つなぐ
+* **3v** ぴんは、でんわせんの ぷらす たんしに つなぐ
+* **P0** は、へっどせっとの せんの 1つに つなぐ（**GND** ではないほう）
 
-![Wiring](/static/mb/projects/rotary-dial-radio/wired.jpg)
+![はいせん](/static/mb/projects/rotary-dial-radio/wired.jpg)
 
-In the MakeCode, we upload a program that reads the analog input on **P0** and plots it on the screen. If you pair your @boardname@, you can also see the data in the console view.
+MakeCodeでは、**P0** の あなろぐにゅうりょくを よんで がめんに かく ぷろぐらむを あっぷろーど するよ。@boardname@ を ぺありんぐ すれば、こんそーるがめんでも でーたが みられるよ。
 
 ```blocks
 basic.forever(function () {
@@ -60,13 +60,13 @@ basic.forever(function () {
 })
 ```
 
-Try moving the dial slowly...click, click and you should see the pulses, e.g. the signal going high and low. If you don't see anything, keep trying other cables. Be patient, don't give up.
+だいやるを ゆっくり うごかして みよう…かちっ、かちっと、ぱるすが みえる はずだよ。たとえば、しんごうが たかく なったり ひくく なったり するよ。なにも みえない ときは、ほかの けーぶるを ためし つづけよう。あせらずに、あきらめないで。
 
 https://youtu.be/po9o77IEDaI
 
-## Detecting the pulses
+## ぱるすを けんちする
 
-The @boardname@ can raise an event when an electrical signal on **P0** goes low or high. This is the most important step as it allows us to precisely detect and count pulses. Try the following program with the phone. When you move the dial, you see the first LED turn on and off as the line goes high and low.
+@boardname@ は、**P0** の でんき しんごうが ひくく なったり たかく なったり したときに いべんとを おこせるよ。これが いちばん たいせつな すてっぷで、ぱるすを せいかくに けんち して かぞえる ことが できるよ。つぎの ぷろぐらむを でんわで ためして みよう。だいやるを うごかすと、せんが たかく なったり ひくく なったり するのに あわせて、1つめの LEDが ついたり きえたり するのが みえるよ。
 
 ```blocks
 pins.onPulsed(DigitalPin.P0, PulseValue.High, function () {
@@ -77,9 +77,9 @@ pins.onPulsed(DigitalPin.P0, PulseValue.Low, function () {
 })
 ```
 
-## Counting the pulses
+## ぱるすを かぞえる
 
-Now that we are detecting pulses, we can use a variable to count them too. In this test program, we increment the **pulseCount** variable by one on each high pulse and we display the number when pressing the **A** button. Try dialing a number; then press A.
+ぱるすを けんち できるように なったので、へんすうを つかって ぱるすを かぞえる ことも できるよ。この てすと ぷろぐらむでは、たかい ぱるすの たびに **pulseCount** へんすうに 1を たして、**A** ぼたんを おすと すうじを ひょうじ するよ。すうじを だいやるして みて、それから Aを おして みよう。
 
 ```blocks
 let pulseCount = 0
@@ -96,12 +96,12 @@ pins.onPulsed(DigitalPin.P0, PulseValue.Low, function () {
 })
 ```
 
-## Digits and Numbers
+## けたと すうじ
 
-Our next task is to detect that the pulses for a digit have finished and we should then record the final number. The phone generates a train of pulses (typically 10 per second) per digit; the user might then move the dial back to start the next digit. This leaves a window of time when nothing happens on the line. If our decoder detects that nothing happens on the line for a long time, say 200ms, we assume that the train is done and save the digit.
+つぎの しごとは、1けたの ぱるすが おわったことを けんち して、さいごの すうじを きろく すること。でんわは 1けた ごとに ぱるすの れつ（ふつう 1びょうに 10こ）を つくるよ。つぎの けたの ために だいやるを もどす あいだ、せんの うえでは なにも おこらない じかんが あるよ。でこーだーが、たとえば 200ms の あいだ せんの うえで なにも おこらないことを けんち したら、れつが おわったと かんがえて、その けたを ほぞん するよ。
 
-Instead of using button **A**, we add a **forever** loop that monitors the elapsed time since the last pulse. 
-If we have had a pulse (``pulseCount > 0``) **and** the last pulse was more than 200ms ago, we have a digit and we can send it. 
+ぼたん **A** を つかう かわりに、さいごの ぱるすからの けいか じかんを みはからう **forever** るーぷを たすよ。 
+ぱるすが あり（``pulseCount > 0``）**かつ**、さいごの ぱるすから 200ms いじょう たって いれば、すうじが 1つ きまったので、おくる ことが できるよ。 
 
 ```blocks
 let pulseCount = 0
@@ -123,9 +123,9 @@ basic.forever(function () {
 })
 ```
 
-## What about 0?
+## 0は どうなるの？
 
-Great question! ``0`` is  a special case and is represented by 10 pulses, so we need to update our decoder to take this into account.
+いい しつもん！ ``0`` は とくべつな ばあいで、10この ぱるすで あらわされる。だから、でこーだーを それに あうように なおす ひつようが あるよ。
 
 ```blocks
 let pulseCount = 0
@@ -150,9 +150,9 @@ basic.forever(function () {
 })
 ```
 
-## Numbers and more
+## すうじと そのほか
 
-Improving the program is left as a challenge for you (treasure hunt). The following program was the result of the initial investigation; it waits 3 seconds between digits to send the entire number over radio and uses the screen to display how many digits were entered. This is just an example, you can come up with your own twist on this too!
+ぷろぐらむを よくするのは、きみへの ちょうせん（たからさがし）として のこして おくよ。つぎの ぷろぐらむは、さいしょの ちょうさの けっかで、すうじの あいだに 3びょう まって、すうじ ぜんたいを むせんで おくり、がめんで にゅうりょくした けたすうを ひょうじ するよ。これは れいに すぎないから、じぶんの くふうを しても いいよ！
 
 https://youtu.be/gW6rLH7qH5Q
 

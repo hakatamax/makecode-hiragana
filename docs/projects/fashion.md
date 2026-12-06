@@ -1,6 +1,6 @@
-# Fashion
+# ふぁっしょん
 
-## Essentials
+## えっせんしゃる
 
 ```codecard
 [{

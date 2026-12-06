@@ -1,11 +1,11 @@
-# Servo Calibrator
+# さーぼちょうせい
 
-Use this program to calibrate the angles of a servo.
-Press ``A`` to reduce the angle by 5 and ``B`` to
-increase it by 5.
+この ぷろぐらむを つかって、さーぼの かくどを ちょうせい しよう。
+``A`` を おすと かくどが 5 へり、``B`` を おすと
+5 ふえるよ。
 
-The current angle is displayed on the screen
-in a loop.
+げんざいの かくどは、るーぷの なかで がめんに
+ひょうじ されて いるよ。
 
 ```blocks
 let angle = 90
@@ -25,6 +25,6 @@ basic.forever(function () {
 pins.servoWritePin(AnalogPin.P0, angle)
 ```
 
-## See also
+## こちらも みてね
 
 [Brief Guide to Servos](https://kitronik.co.uk/blogs/resources/servos-brief-guide)

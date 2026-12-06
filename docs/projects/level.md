@@ -1,16 +1,16 @@
-# Level
+# すいへいうつわ
 
-## Is it level? @unplugged
+## すいへいに なっている？ @unplugged
 
-Is your table flat? Use the @boardname@ as a level!
+@boardname@ を すいへいきとして つかって、てーぶるが たいらか しらべよう！
 
-![A level drawing](/static/mb/projects/level.png)
+![すいへいきの え](/static/mb/projects/level.png)
 
 
-## {Step 1}
+## {すてっぷ 1}
 
-Make a variable ``||variables:x||`` and store the ``||input:acceleration x||`` value
-in the ``||basic:forever||`` loop.
+へんすう ``||variables:x||`` を つくって、``||input:acceleration x||`` の あたいを
+``||basic:forever||`` るーぷの なかに ほぞん しよう。
 
 ```blocks
 basic.forever(function() {
@@ -19,9 +19,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Make another variable ``||variables:y||`` and store the ``||input:acceleration y||`` value.
+もう 1つ へんすう ``||variables:y||`` を つくって、``||input:acceleration y||`` の あたいを ほぞん しよう。
 
 ```blocks
 basic.forever(function() {
@@ -31,10 +31,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Add a code to test ``||logic:if||`` the ``||Math:absolute value||`` of ``||variables:x||`` is ``||logic:greater than||`` ``32``. 
-If it is true, ``||basic:show an icon||`` to tell you that the @boardname@ is not flat, ``||logic:else||`` show nothing, for now.
+``||variables:x||`` の ``||Math:absolute value||`` が ``32`` ``||logic:greater than||`` かを ``||logic:if||`` で しらべる こーどを たそう。 
+ほんとうなら、@boardname@ が たいらで ない ことを つたえるために ``||basic:show an icon||`` を ひょうじして、``||logic:else||`` の ときは いまは なにも ひょうじ しない。
 
 ```blocks
 basic.forever(function() {
@@ -49,10 +49,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Add an ``||logic:else if||`` to check that the ``||Math:absolute value||`` of ``||variables:y||`` is ``||logic:greater than||`` ``32``. 
-If it is true, ``||basic:show an icon||`` that tells you the @boardname@ is not flat.
+``||variables:y||`` の ``||Math:absolute value||`` が ``32`` ``||logic:greater than||`` かを しらべる ``||logic:else if||`` を たそう。 
+ほんとうなら、@boardname@ が たいらで ない ことを つたえる ``||basic:show an icon||`` を ひょうじする。
 
 ```blocks
 basic.forever(function() {
@@ -69,9 +69,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-The code under the ``||logic:else||`` will run if both acceleration ``x`` and ``y`` are small, which happens when the @boardname@ is laying flat. Add code to ``||basic:show a happy image||``.
+``||logic:else||`` の したの こーどは、かそくど ``x`` と ``y`` の りょうほうが ちいさい ときに うごくよ。これは、@boardname@ が たいらに おかれて いるときに おこるよ。``||basic:show a happy image||`` を ひょうじ する こーどを たそう。
 
 ```blocks
 basic.forever(function() {
@@ -88,10 +88,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-If you have a @boardname@ connected, click ``|Download|`` to transfer your code!
-Try it out on a table, counter, or window sill in your house!
+@boardname@ が つながって いれば、``|Download|`` を くりっくして こーどを おくろう！
+いえの てーぶるや かうんたー、まどぎわで ためして みよう！
 
 ```template
 basic.forever(function() {})

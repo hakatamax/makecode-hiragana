@@ -1,24 +1,24 @@
-# Stopwatch
+# すとっぷうぉっち
 
-## Time is ticking! @unplugged
+## じかんが たっていく！ @unplugged
 
-![A @boardname@ stopwatch toon image](/static/mb/projects/stopwatch.png)
+![@boardname@ すとっぷうぉっちの いらすと](/static/mb/projects/stopwatch.png)
 
-This project turns the @boardname@ into a simple stopwatch. Pressing **A** starts the timer. Pressing **B** displays the elapsed seconds.
+この ぷろじぇくとは、@boardname@ を かんたんな すとっぷうぉっちに かえるよ。**A** を おすと たいまーが すたーと するよ。**B** を おすと、けいかした びょうが ひょうじ されるよ。
 
-## {Step 1}
+## {すてっぷ 1}
 
-Use an event to run code when ``||input:button A is pressed||``.
+``||input:button A is pressed||`` の ときに こーどを うごかす いべんとを つかおう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Add code to store the current ``||input:running time||``
-in a variable ``||variables:start||``. This is the start time.
+げんざいの ``||input:running time||`` を
+へんすう ``||variables:start||`` に ほぞんする こーどを たそう。これが すたーとの じかん だよ。
 
 ```blocks
 let start = 0
@@ -27,19 +27,19 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Add an event to run code when ``||input:button B is pressed||``.
+``||input:button B is pressed||`` の ときに こーどを うごかす いべんとを たそう。
 
 ```blocks
 input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Add code to compute the difference between the ``||input:running time||`` 
-and ``||variables:value||`` time. This is the elapsed millisecond since pressing button A.
+``||input:running time||`` と 
+``||variables:value||`` の じかんの さを けいさんする こーどを たそう。これが ぼたん Aを おしてからの けいか みりびょう だよ。
 
 ```blocks
 let start = 0;
@@ -48,10 +48,10 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Add code to ``||basic:show||`` the number of milliseconds ``||variables:elapsed||``. 
-Use ``||Math:integer division||`` to divide ``||variables:elapsed||`` by ``1000`` and get seconds.
+``||variables:elapsed||`` の みりびょうの かずを ``||basic:show||`` する こーどを たそう。 
+``||Math:integer division||`` を つかって ``||variables:elapsed||`` を ``1000`` で わり、びょうを もとめよう。
 
 ```blocks
 let start = 0;
@@ -61,13 +61,13 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-Try your program in the simulator. Press **A** to start the stopwatch and press **B** to get the current elapsed time. You can press **B** multiple times.
+しみゅれーたで ぷろぐらむを ためして みよう。**A** を おして すとっぷうぉっちを すたーとして、**B** を おして げんざいの けいか じかんを みよう。**B** は なんども おせるよ。
 
-## {Step 7}
+## {すてっぷ 7}
 
-If you have a @boardname@ connected, click ``|Download|`` to transfer your code!
+@boardname@ が つながって いれば、``|Download|`` を くりっくして こーどを おくろう！
 
 ```template
 input.onButtonPressed(Button.A, function () {})

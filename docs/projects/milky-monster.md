@@ -1,60 +1,60 @@
-# Milk Monster
+# ぎゅうにゅうもんすたー
 
-## @description A milky-monster like robot built with the @boardname@
+## @description @boardname@で つくった、ぎゅうにゅうもんすたーみたいな ろぼっと
 
 ## ~avatar avatar
 
-Make a funny milky-monster robot!
+おもしろい ぎゅうにゅうもんすたーの ろぼっとを つくろう！
 
 ## ~
 
 https://youtu.be/egl3fNAYylk
 
-## Duration
+## じかん
 
-3 Activities, approx 30-45 min each based on familiarity with the coding concepts
+3つの かつどう、こーでぃんぐの かんかくに よって 1つ やく30-45ふん
 
-## Materials
+## ざいりょう
 
-### Recycled
+### りさいくる
 
-* 1 Milk Carton (with a screwable top cap)
-* 1 Small cord - recycle string from a used tea bag 
-* 1 Paper clip
+* ぎゅうにゅうぱっく 1つ（ねじしきの きゃっぷつき）
+* みじかい ひも（つかった てぃーばっくの ひもを りさいくる） 
+* ぜむくりっぷ 1つ
 
-### Electronics
+### でんしこうさく
 
-* 1 @boardname@, battery holder and 2 AAA batteries
-* 3 Crocodile clips
-* 1 micro servo 9g SG90
-* 1 servo clip designed for Milky Monster, download at [thingiverse](http://www.thingiverse.com/thing:2185971) (optional). Teachers may prefer to download the classroom pack (16 servo clips).
+* @boardname@ 1つ、でんちほるだーと たん3でんち 2つ
+* わにぐちくりっぷ 3つ
+* まいくろさーぼ 9g SG90 1つ
+* Milky Monster ように つくられた さーぼくりっぷ（[thingiverse](http://www.thingiverse.com/thing:2185971) から だうんろーど、なくてもよい）。せんせいは きょうしつようぱっく（さーぼくりっぷ 16こ）の だうんろーどが おすすめ。
 
-### Tools
+### どうぐ
 
-* Small knife and scissors that can cut cardboard
-* Tape (masking, duct tape, and/or packing tape)
-* Glue gun
+* だんぼーるが きれる ほうちょうと はさみ
+* てーぷ（ますきんぐてーぷ、だくとてーぷ、こんぽうよう てーぷ など）
+* ぐるーがん
 
-![Materials](/static/mb/projects/milky-monster/materials.jpg)
+![ざいりょう](/static/mb/projects/milky-monster/materials.jpg)
 
-## Preparation
+## じゅんび
 
-* Equip the [micro servo](/device/servo) with crocodile clips
-* Get the [cutout template](/static/mb/projects/milky-monster/template.pdf)
-* Download and 3D-print the servo clip designed for Milky Monster from [thingiverse](http://www.thingiverse.com/thing:2185971) (this is optional). Teachers may prefer to download the classroom pack (16 servo clips).
+* [まいくろさーぼ](/device/servo) に わにぐちくりっぷを つける
+* [きりぬきよう てんぷれーと](/static/mb/projects/milky-monster/template.pdf) を もらう
+* Milky Monster ように つくられた さーぼくりっぷを [thingiverse](http://www.thingiverse.com/thing:2185971) から だうんろーどして 3Dぷりんと する（なくてもよい）。せんせいは きょうしつようぱっく（さーぼくりっぷ 16こ）が おすすめ。
 
-## Activities
+## かつどう
 
-* [Make](/projects/milky-monster/make)  
-* [Code](/projects/milky-monster/code)  
-* [Connect](/projects/milky-monster/connect)  
+* [つくろう](/projects/milky-monster/make)  
+* [こーどしよう](/projects/milky-monster/code)  
+* [つなごう](/projects/milky-monster/connect)  
 
 ## ~button /projects/milky-monster/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~
 
-## About the author
+## さくしゃについて
 
-This project was contributed by Peter Heldens [@peterheldens](https://twitter.com/peterheldens). You can checkout his [@boardname@ makershow](https://aka.ms/microbit-makershow) channel on youtube for more projects.
+この ぷろじぇくとは Peter Heldens [@peterheldens](https://twitter.com/peterheldens) さんの きこうだよ。youtubeの [@boardname@ makershow](https://aka.ms/microbit-makershow) ちゃんねるで、もっと おおくの ぷろじぇくとが みられるよ。

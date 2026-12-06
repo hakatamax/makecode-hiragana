@@ -1694,36 +1694,36 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Plot Acceleration</h1><h2>Introduction</h2><p>The <code>||led:plot bar graph||</code> uses the screen to display the <em>magnitude</em> (how big a number is whether it's positive or negative) of a value. This is a great tool to understand the data returned by sensors... like the accelerometer.</p>
-<h2>Acceleration</h2><p>In a <code>||basic:forever||</code> loop, <code>||led:plot||</code> <code>||input:acceleration||</code> in the <code>x</code> dimension on the LEDs.</p>
+        <h1>かそくどぐらふ</h1><h2>はじめに</h2><p><code>||led:plot bar graph||</code> は、がめんを つかって あたいの <em>おおきさ</em>（すうじが ぷらすか まいなすかは かんけいなく、どれくらい おおきいか）を ひょうじ するよ。これは、せんさーから かえってくる でーたを りかい するのに とても よい どうぐだよ… かそくどせんさー みたいに ね。</p>
+<h2>かそくど</h2><p><code>||basic:forever||</code> るーぷの なかで、LEDの うえに <code>x</code> の むきの <code>||input:acceleration||</code> を <code>||led:plot||</code> しよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     led.plotBarGraph(
         input.acceleration(Dimension.X),
         0
     )
-})</code></pre><h2>Console</h2><p>Click on the <strong>(+)</strong> in the <code>||led:plot bar graph||</code> block to expand it. The <code>||led:serial write||</code> parameter will appear and is set to <strong>ON</strong>. Now, after a moment, the <strong>Show data Simulator</strong> button will show up near the simulator. Click on it to see a chart of the values plotted by the block over a period of time. Hover over the board in the simulator to make a force in the <code>x</code> dimension.</p>
+})</code></pre><h2>こんそーる</h2><p><code>||led:plot bar graph||</code> ぶろっくの <strong>(+)</strong> を くりっくして ひろげよう。<code>||led:serial write||</code> ぱらめーたが あらわれ、<strong>ON</strong> に せってい されているよ。すこしすると、しみゅれーたの ちかくに <strong>でーたをひょうじ</strong> ぼたんが あらわれるよ。それを くりっくすると、ぶろっくが じかんと ともに かいた あたいの ぐらふが みられるよ。ぼーどの うえに かーそるを のせて、<code>x</code> の むきに ちからを かけて みよう。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     led.plotBarGraph(
         input.acceleration(Dimension.X),
         0,
         true
     )
-})</code></pre><h2>Maximum value</h2><p>If you specify the maximum value, the block can do a better job at displaying the data. 
-For example, we can tell the block that we don't expect values beyond <code>1000</code> mg.</p>
+})</code></pre><h2>さいだいち</h2><p>さいだいちを してい すると、ぶろっくは でーたを もっと うまく ひょうじ できるよ。 
+たとえば、<code>1000</code> mgを こえる あたいは こないと、ぶろっくに つたえる ことが できるよ。</p>
 <pre><code class="lang-blocks">basic.forever(function() {
     led.plotBarGraph(
         input.acceleration(Dimension.X),
         1000,
         true
     )
-})</code></pre><h2>Other sensors</h2><p>You can use this block for pretty much any kind of data. Try it out! Plot the <code>||input:light level||</code> inside the <code>||basic:forever||</code> instead. Play with the light sensor in the simulator. </p>
+})</code></pre><h2>ほかの せんさー</h2><p>この ぶろっくは、ほとんど どんな でーたにも つかえるよ。ためして みよう！ かわりに、<code>||basic:forever||</code> の なかで <code>||input:light level||</code> を かいて みよう。しみゅれーたで ひかりせんさーを あそんで みよう。 </p>
 <pre><code class="lang-blocks">basic.forever(function() {
     led.plotBarGraph(
         input.lightLevel(),
         0,
         true
     )
-})</code></pre><h2>Download and try</h2><p>Download the code to your micro:bit and test the sensors.</p>
+})</code></pre><h2>だうんろーどして ためそう</h2><p>こーどを micro:bit に だうんろーどして、せんさーを てすと しよう。</p>
 <pre><code class="lang-template">basic.forever(function() {})</code></pre>
     </div>
 

@@ -1,8 +1,8 @@
-# Projects
+# ぷろじぇくと
 
-Here are some cool tutorials to get you started with your @boardname@!
+ここは @boardname@ を はじめるのに ぴったりの、かっこいい ちゅーとりあるが あつまっているよ！
 
-## Basic
+## きほん
 
 ```codecard
 [{

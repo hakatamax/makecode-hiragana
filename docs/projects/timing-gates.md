@@ -1,44 +1,44 @@
-# Timing Gates
+# たいみんぐげーと
 
 ## ~avatar
 
-This project explains the principles of timing gates using household materials.
+この ぷろじぇくとは、かていようの ざいりょうを つかって、たいみんぐげーとの げんりを せつめい するよ。
 
 ## ~
 
-## Timing gates
+## たいみんぐげーと
 
-Two gates are connected to the @boardname@ so it can detect a car passing through them.
+2つの げーとが @boardname@ に つながって いて、とおる くるまを けんち できるよ。
 
-![](/static/mb/projects/timing-gates/sketchgates.jpg "Sketch of the gates")
+![](/static/mb/projects/timing-gates/sketchgates.jpg "げーとの すけっち")
 
-As the car passes through the gate ``0``, it sends an event to the @boardname@ through the [``||input:on pin pressed||``](/reference/input/on-pin-pressed) block.
-The @boardname@ records the time in a variable ``t0``.
+くるまが げーと ``0`` を とおると、[``||input:on pin pressed||``](/reference/input/on-pin-pressed) ぶろっくを つうじて @boardname@ に いべんとが おくられます。
+@boardname@ は その じかんを へんすう ``t0`` に きろく します。
 
-![](/static/mb/projects/timing-gates/sketchgate1.jpg "Sketch first gate")
+![](/static/mb/projects/timing-gates/sketchgate1.jpg "1つめの げーとの すけっち")
 
-As the car passes through the gate ``1``, it sends an event to the @boardname@ through the [``||input:on pin pressed||``](/reference/input/on-pin-pressed) block.
-The @boardname@ records the time in a variable ``t1``.
+くるまが げーと ``1`` を とおると、[``||input:on pin pressed||``](/reference/input/on-pin-pressed) ぶろっくを つうじて @boardname@ に いべんとが おくられます。
+@boardname@ は その じかんを へんすう ``t1`` に きろく します。
 
-![](/static/mb/projects/timing-gates/sketchgate2.jpg "Sketch first gate")
+![](/static/mb/projects/timing-gates/sketchgate2.jpg "1つめの げーとの すけっち")
 
-The rest is a bit of math and physics. The time taken to cross the gates is computed as the difference of ``t1 - t0``.
-By dividing the distance between the gates by the duration, we get the speed of the car!
+のこりは、すこしの すうがくと ぶつりだよ。げーとを よこぎるのに かかった じかんは、``t1 - t0`` の さで けいさん されるよ。
+げーとの あいだの きょりを その じかんで わると、くるまの はやさが わかるよ！
 
-![](/static/mb/projects/timing-gates/sketchmath.jpg "Sketch math")
+![](/static/mb/projects/timing-gates/sketchmath.jpg "けいさんの すけっち")
 
 
-## Materials
+## ざいりょう
 
-* Cardboard
-* Aluminum foil
-* Double-side tape (carpet tape)
-* 4 crocodile clips
-* A @boardname@ board and USB cable
+* だんぼーる
+* あるみほいる
+* りょうめんてーぷ（かーぺっとよう てーぷ）
+* わにぐちくりっぷ 4つ
+* @boardname@ ぼーどと USBけーぶる
 
-![](/static/mb/projects/timing-gates/materials.jpg "Materials")
+![](/static/mb/projects/timing-gates/materials.jpg "ざいりょう")
 
-## blocks
+## ぶろっく
 
 ```cards
 basic.showLeds(`
@@ -56,42 +56,42 @@ control.eventTimestamp()
 basic.showNumber(0)
 ```
 
-## Building the gate
+## げーとを つくる
 
-The sensor is made by tapping two strips of foil on the cardboard as close as possible.
+せんさーは、だんぼーるに 2まいの ほいるの ほそい てーぷを、できるだけ ちかづけて はって つくるよ。
 
-Add two strips of double-sided tape on the cardboard. Remove the protective film.
+だんぼーるに りょうめんてーぷを 2ほん はろう。ほごふぃるむを はがそう。
 
-![](/static/mb/projects/timing-gates/tape.jpg "Double sided tape")
+![](/static/mb/projects/timing-gates/tape.jpg "りょうめんてーぷ")
 
-Lay the Aluminum foil on the double-sided tape. Press firmly on the tape to get a good bonding of the foil.
+りょうめんてーぷの うえに あるみほいるを おこう。ほいるが しっかり くっつくように、てーぷに しっかり おしつけよう。
 
-![](/static/mb/projects/timing-gates/stickfoil.jpg "Foil sensor")
+![](/static/mb/projects/timing-gates/stickfoil.jpg "ほいる せんさー")
 
-Pull off the foil that's not touching the tape strips. That's all the foil in between and around  the tape strips. This clears out the extra foil and makes a gap between the foil on the tape strips. Make sure the gap is just enough so that both foil strips don't touch each other.
+てーぷの ほそい ぶぶんに ふれて いない ほいるを はがそう。それは、てーぷの ほそい ぶぶんの あいだと まわりの ほいる すべて だよ。これで よぶんな ほいるが なくなり、ほいるの ほそい ぶぶんの あいだに すきまが できるよ。すきまは、2つの ほいるの ほそい ぶぶんが たがいに ふれない くらいに しよう。
 
-![](/static/mb/projects/timing-gates/spreadfoil.jpg "Foil taped")
+![](/static/mb/projects/timing-gates/spreadfoil.jpg "てーぷで はった ほいる")
 
-Connect a crocodile strip to each foil strip.
+それぞれの ほいるの ほそい てーぷに、わにぐちの すとりっぷを 1つずつ つなごう。
 
-![](/static/mb/projects/timing-gates/connectsensor.jpg "Connecting sensor")
+![](/static/mb/projects/timing-gates/connectsensor.jpg "せんさーを つなぐ ところ")
 
-Connect the crocodile plugs to the ``GND`` and ``P0`` pins on the @boardname@.
+@boardname@ の ``GND`` と ``P0`` の ぴんに わにぐちぷらぐを つなごう。
 
-![](/static/mb/projects/timing-gates/connectcrocs.jpg "Connecting the @boardname@")
+![](/static/mb/projects/timing-gates/connectcrocs.jpg "@boardname@を つなぐ ところ")
 
-The gate is ready to use! Your circuit should look like the picture below:
+げーとの じゅんびが できた！ きみの かいろは、したの しゃしんの ように なって いる はずだよ:
 
-![](/static/mb/projects/timing-gates/sensordone.jpg "A single gate")
+![](/static/mb/projects/timing-gates/sensordone.jpg "1つの げーと")
 
 
-## Detecting the car with code
+## こーどで くるまを けんちする
 
-The @boardname@ provides an event [``||input:on pin pressed||``](/reference/input/on-pin-pressed) 
-that is raised when a circuit between ``GND`` and a pin is detected. The circuit conductor could be a wire or even your body!
-We will attach a foil to the bottom of the car. When it passes over the gate, it connects both foil strips, closes the circuit and triggers the event. 
+@boardname@ には、``GND`` と ぴんの あいだの かいろが けんち されたときに はっせい する いべんと [``||input:on pin pressed||``](/reference/input/on-pin-pressed) が あるよ。 
+かいろの どうたいは、わいやーや じぶんの からだでも いいよ！
+くるまの そこに ほいるを つけるよ。くるまが げーとの うえを とおると、2まいの ほいるの ほそい ぶぶんが つながって、かいろが とじて、いべんとが はっせい するよ。 
 
-Open the [code editor](/) and start a new project and add the following blocks. Notice that we are using pin ``P0`` here. 
+[こーど えでぃたー](/) を ひらいて、あたらしい ぷろじぇくとを はじめて、つぎの ぶろっくを たそう。ここでは ぴん ``P0`` を つかって いることに ちゅうい しよう。 
 
 ```blocks
 basic.showLeds(`
@@ -112,41 +112,41 @@ input.onPinPressed(TouchPin.P0, function () {
 })
 ```
 
-Testing the code with our finger, we see a LED column turn on when pressing on both strips.
+ゆびで こーどを てすとすると、りょうほうの ほそい てーぷを おすと LEDの れつが つくのが みえるよ。
 
 https://youtu.be/zi_-NAmdDpY
 
-## Upgrading the car
+## くるまを かいぞうする
 
-In this lesson, we picked a random toy car and tapped foil to the bottom. 
-As the car goes through the gate, it will connect both sides of the gate and trigger it. Make sure to add enough foil to get a good connection on the ground.
+この れっすんでは、てきとうな おもちゃの くるまを えらんで、そこに ほいるを はったよ。 
+くるまが げーとを とおると、げーとの りょうがわが つながって、げーとが はたらくよ。じめんで しっかり つながるように、ほいるを じゅうぶんに たそう。
 
-![](/static/mb/projects/timing-gates/carfoil.jpg "Attaching foil to the car")
+![](/static/mb/projects/timing-gates/carfoil.jpg "くるまに ほいるを つける ところ")
 
-By moving the car (slowly) through the gate, you will see that it triggers the ``on pin pressed`` event.
+くるまを（ゆっくり）げーとに とおすと、``on pin pressed`` いべんとが はっせい するのが わかるよ。
 
 https://youtu.be/M3DIUvDPlIA
 
 ## ~hint
 
-It doesn't always work! Why? Sometimes the foil doesn't touch both strips for long enough time to be detected. This is due to the poor quality of our sensor. To fix this, you would need to use  better a sensor, maybe an IR detector or a Hall effect sensor.
+いつも うまく いくとは かぎらない！ なぜ？ ときどき、ほいるが りょうほうの ほそい てーぷに じゅうぶんな じかん ふれて いなくて、けんち できない ことが ある。これは わたしたちの せんさーの しつが よくない せい。なおすには、もっと よい せんさーが ひつようで、たとえば IR けんちきや ほーるこうか せんさー など。
 
 ## ~
 
-## Adding the second gate
+## 2つめの げーとを たす
 
-Repeat the same process with tape and foil to build the first gate.
+てーぷと ほいるで おなじ ことを くりかえして、1つめの げーとを つくろう。
 
-![](/static/mb/projects/timing-gates/sensor2.jpg "Double foil sensors")
+![](/static/mb/projects/timing-gates/sensor2.jpg "2つの ほいる せんさー")
 
-Connect the crocodile plugs to the ``GND`` and ``P1`` pins on the @boardname@.
+@boardname@ の ``GND`` と ``P1`` の ぴんに わにぐちぷらぐを つなごう。
 
-![](/static/mb/projects/timing-gates/sensormicrobit2.jpg "Sensor and microbit")
+![](/static/mb/projects/timing-gates/sensormicrobit2.jpg "せんさーと micro:bit")
 
-## Detecting the second gate
+## 2つめの げーとを けんちする
 
-Since the second gate is connected to pin ``P1``, we add a second [``||input:on pin pressed||``](/reference/input/on-pin-pressed) event
-that display 2 columns of LEDs.
+2つめの げーとは ぴん ``P1`` に つながって いるので、2つめの [``||input:on pin pressed||``](/reference/input/on-pin-pressed) いべんとを たして、
+LEDの 2れつを ひょうじ するよ。
 
 ```blocks
 basic.showLeds(`
@@ -175,15 +175,15 @@ input.onPinPressed(TouchPin.P1, function () {
         `)
 })
 ```
-Strolling the car over both gates, you can see how the first gate triggers then the second.
+くるまを りょうほうの げーとの うえに ころがすと、1つめの げーとが はたらいて、つぎに 2つめが はたらくのが みえるよ。
 
 https://youtu.be/N4bWQcu6yWs
 
-## Computing time
+## じかんを けいさんする
 
-The @boardname@ has a clock that measures time precisely. It measures how many seconds the @boardname@ has been on. 
-We will record the time where each gate is tripped in variables ``t0`` and ``t1``. 
-We take the different between ``t1`` and ``t0`` to compute the duration between the gates.
+@boardname@ には、じかんを せいかくに はかる とけいが あるよ。それは、@boardname@ の でんげんが はいってからの びょうすうを はかるよ。 
+それぞれの げーとが はたらいた じかんを、へんすう ``t0`` と ``t1`` に きろく するよ。 
+``t1`` と ``t0`` の さを とって、げーとの あいだの じかんを けいさん するよ。
 
 ```blocks
 let t0 = 0
@@ -221,10 +221,10 @@ input.onPinPressed(TouchPin.P1, function () {
 
 https://youtu.be/piyym_ux1EM
 
-## Computing velocity
+## そくどを けいさんする
 
-Measure the distance between the gates and apply Newton's laws to compute the velocity (how fast it's going) of the car.
+げーとの あいだの きょりを はかって、にゅーとんの ほうそくを つかって、くるまの そくど（どれくらい はやいか）を けいさん しよう。
 
     v = d / t
 
-We'll let you try to code this one on your own!
+これは じぶんで こーどを かいて みよう！

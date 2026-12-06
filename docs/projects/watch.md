@@ -1,40 +1,40 @@
-# The Watch
+# とけい
 
 ## ~avatar
 
-Build your own @boardname@ watch from an old pair of jeans and T-shirt!
+ふるい じーんずと Tしゃつから、じぶんの @boardname@ とけいを つくろう！
 
 ## ~
 
 ![](/static/mb/lessons/the-watch-1.png)
 
-## Materials
+## ざいりょう
 
-* @boardname@, battery holder and 2 AAA batteries
-* Old T-shirt
-* Old Jeans
-* Velcro with sticky back – 5cm x 5cm
-* Double-sided tape – 22cm x 5cm. You can find carpet tape in your local hardware shop
-* Ruler and pen
-* Scissors
+* @boardname@、でんちほるだーと たん3でんち 2つ
+* ふるい Tしゃつ
+* ふるい じーんず
+* うらに のりの ついた まじっくてーぷ – 5cm x 5cm
+* りょうめんてーぷ – 22cm x 5cm。かーぺっとよう てーぷは ちかくの ほーむせんたーで かえるよ
+* じょうぎと ぺん
+* はさみ
 
-## Activities
+## かつどう
 
-* [Make](/projects/watch/make)  
-* [Code](/projects/watch/code)
+* [つくろう](/projects/watch/make)  
+* [こーどしよう](/projects/watch/code)
 
 ## ~button /projects/watch/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~
 
-## Additional coding activities
+## ほかの こーでぃんぐ かつどう
 
-* [Countdown timer](/projects/watch/timer)
-* [Digital watch](/projects/watch/digital-watch)
+* [かうんとだうんたいまー](/projects/watch/timer)
+* [でじたるとけい](/projects/watch/digital-watch)
 
-## Acknowledgements
+## しゃじ
 
-Artistic design by Melinda Hoeneisen.
+あーとでざいんは Melinda Hoeneisen さん。
 

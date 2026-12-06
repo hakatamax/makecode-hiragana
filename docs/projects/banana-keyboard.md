@@ -1,29 +1,29 @@
-# Banana Keyboard
+# ばななきーぼーど
 
-## @description A beginner maker activity, building a piano from bananas.
+## @description ばななで ぴあのを つくる、しょしんしゃむけの ものづくり かつどう
 
 ## ~avatar
 
-Build your own @boardname@ piano using bananas!
+ばななを つかって、じぶんの @boardname@ ぴあのを つくろう！
 
 ## ~
 
 ![](/static/mb/lessons/banana-keyboard-0.png)
 
-## Duration: ~20 minutes.
+## じかん: やく20ふん。
 
-## Materials
+## ざいりょう
 
-* @boardname@, battery holder and 2 AAA batteries
-* Banana
-* Orange
-* Crocodile clips
+* @boardname@、でんちほるだーと たん3でんち 2つ
+* ばなな
+* おれんじ
+* わにぐちくりっぷ
 
-## Activities
+## かつどう
 
-* [Make](/projects/banana-keyboard/make)  
-* [Code](/projects/banana-keyboard/code)
+* [つくろう](/projects/banana-keyboard/make)  
+* [こーどしよう](/projects/banana-keyboard/code)
 
 ## ~button /projects/banana-keyboard/make
-Let's get started!
+さあ、はじめよう！
 ## ~

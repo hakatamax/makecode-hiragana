@@ -1,12 +1,12 @@
-# Jonny's Bird
+# じょにーのとり
 
-The ``||music:play sound||`` block lets you create and play complex sounds beyond the simple sequence of tones in a melody. You can choose a sound waveform, change its frequency or volume, and add custom effects. Here's a program you can code to create fun bird sounds when you shake or tilt the @boardname@!
+``||music:play sound||`` ぶろっくを つかうと、めろでぃの かんたんな おとの れつを こえた、ふくざつな おとを つくって ならす ことが できるよ。おとの なみけいを えらんだり、しゅうはすうや おんりょうを かえたり、じぶんの こうかを たしたり できるよ。@boardname@ を ゆらしたり かたむけたり したときに、たのしい とりの おとが なる ぷろぐらむは これだよ！
 
-## Use acceleration to set frequency
+## かそくどで しゅうはすうを せっていしよう
 
-The acceleration in the `X`and `Y` dimensions are used to set the frequencies of the sound. Make two variables named ``||variables:currFreq||`` and ``||variables:lastFreq||``. One variable will hold the value for the current frequency as an input of acceleration in the `X` direction. The other will remember the previous frequency value.
+`X`と `Y` の むきの かそくどは、おとの しゅうはすうを せってい するのに つかわれるよ。``||variables:currFreq||`` と ``||variables:lastFreq||`` と いう なまえの へんすうを 2つ つくろう。1つの へんすうには、`X` の むきの かそくどの にゅうりょくとして、げんざいの しゅうはすうの あたいが はいるよ。もう 1つの へんすうは、まえの しゅうはすうの あたいを おぼえて おくよ。
 
-Get a ``||loops:forever||`` block and pull the ``||variables:set currFreq||`` and ``||variables:set lastFreq||`` blocks into it. Change the value for ``||variables:set lastFreq||`` from `0` to ``||variables:currFreq||``.
+``||loops:forever||`` ぶろっくを とって、``||variables:set currFreq||`` と ``||variables:set lastFreq||`` の ぶろっくを なかに いれよう。``||variables:set lastFreq||`` の あたいを `0` から ``||variables:currFreq||`` に かえよう。
 
 ```blocks
 let currfreq = 0
@@ -17,7 +17,7 @@ basic.forever(function () {
 })
 ```
 
-Pull a ``||math:map from to||`` block into the value slot of the ``||variables:set currFreq||``. Use ``||input:acceleration (mg) x||`` as the mapping value, set the `from` value range as `-1024` and `1023`. Set the `to` value range as `0` and `5000`.
+``||math:map from to||`` ぶろっくを、``||variables:set currFreq||`` の あたいの すろっとに いれよう。まっぴんぐする あたいには ``||input:acceleration (mg) x||`` を つかい、`from` の はんいを `-1024` から `1023` に しよう。`to` の はんいを `0` から `5000` に しよう。
 
 ```blocks
 let currfreq = 0
@@ -28,7 +28,7 @@ basic.forever(function () {
 })
 ```
 
-Go get a ``||music:play sound until done||`` block and place it in between the ``||variables:set currFreq||`` and ``||variables:set lastFreq||``.
+``||music:play sound until done||`` ぶろっくを とって、``||variables:set currFreq||`` と ``||variables:set lastFreq||`` の あいだに いれよう。
 
 ```blocks
 let currFreq = 0
@@ -40,7 +40,7 @@ basic.forever(function () {
 })
 ```
 
-Expand the sound effect parameters in ``||music:play sound until done||`` by clicking the **(+)** symbol. Duplicate **2** ``||math:map from to||`` blocks from ``||variables:set currFreq||`` and place one in the `start frequency` value and the other in the `end frequency` value. Change the acceleration direction in the `end frequency` value to the `y` direction.
+``||music:play sound until done||`` の **(+)** きごうを くりっくして、こうかおんの ぱらめーたを ひろげよう。``||variables:set currFreq||`` から ``||math:map from to||`` ぶろっくを **2** つ ふくせいして、1つを `start frequency` の あたいに、もう 1つを `end frequency` の あたいに いれよう。`end frequency` の あたいの かそくどの むきを `y` の むきに かえよう。
 
 ```blocks
 let currFreq = 0
@@ -58,11 +58,11 @@ basic.forever(function () {
 })
 ```
 
-## Add duration and volume
+## ながさと おんりょうを たそう
 
-Click the **(+)** symbol again on the sound effect block inside of ``||music:play sound until done||``. This will show the volume parameters.
+``||music:play sound until done||`` の なかの こうかおん ぶろっくの **(+)** きごうを もういちど くりっくしよう。おんりょうの ぱらめーたが ひょうじ されるよ。
 
-Pull out **3** ``||math:pick random||`` blocks and put them in for the values of `duration`, `start volume`, and `end volume`. For `duration`, use a range of `40` to `100`. For both `start volume` and `end volume`, use a random range of `0` to `1024`. 
+``||math:pick random||`` ぶろっくを **3** つ とりだして、`duration`、`start volume`、`end volume` の あたいに いれよう。`duration` には `40` から `100` の はんいを つかおう。`start volume` と `end volume` の りょうほうには、`0` から `1024` の らんだむな はんいを つかおう。 
 
 ```blocks
 let currFreq = 0
@@ -80,9 +80,9 @@ basic.forever(function () {
 })
 ```
 
-## Set the effects
+## こうかを せっていしよう
 
-Once again, click the **(+)** symbol again on the sound effect block inside of ``||music:play sound until done||``. The effects parameters will appear. Change the setting for `effect` to `vibrato` and change `interpolation` to `curve`.
+もういちど、``||music:play sound until done||`` の なかの こうかおん ぶろっくの **(+)** きごうを くりっくしよう。こうかの ぱらめーたが あらわれるよ。`effect` の せっていを `vibrato` に かえて、`interpolation` を `curve` に かえよう。
 
 
 ```blocks
@@ -105,6 +105,6 @@ basic.forever(function () {
 })
 ```
 
-## Birds are singing!
+## とりが うたっている！
 
-Transfer you program to the @boardname@, shake and tilt it. The birds are singing!
+ぷろぐらむを @boardname@ に おくって、ゆらしたり かたむけたり して みよう。とりが うたって いるよ！

@@ -1,37 +1,37 @@
-# Hack Your Headphones 
+# へっどほんかいぞう 
 
-## @description An intermediate maker activity, making a @boardname@ music player using headphones
+## @description へっどほんを つかって @boardname@ おんがくぷれーやーを つくる、ちゅうきゅうしゃむけの ものづくり かつどう
 
 ## ~avatar
 
-Build your own @boardname@ music player using headphones.
+へっどほんを つかって、じぶんの @boardname@ おんがくぷれーやーを つくろう。
 
 ## ~
 
 ![](/static/mb/lessons/hack-your-headphones-0.png)
 
 
-## Duration: ~15 minutes.
+## じかん: やく15ふん。
 
-## Materials
+## ざいりょう
 
-* @boardname@, battery holder and 2 AAA batteries
-* Headphones
-* Crocodile clips
+* @boardname@、でんちほるだーと たん3でんち 2つ
+* へっどほん
+* わにぐちくりっぷ
 
 # ~hint
 
-**No crocodile clips!?!?!** Use [wires or aluminium foil](/device/foil-circuits)!
+**わにぐちくりっぷが ない！？！？** [わいやーや あるみほいる](/device/foil-circuits) を つかおう！
 
 # ~
 
-## Activities
+## かつどう
 
-* [Make](/projects/hack-your-headphones/make)
-* [Code](/projects/hack-your-headphones/code)
+* [つくろう](/projects/hack-your-headphones/make)
+* [こーどしよう](/projects/hack-your-headphones/code)
 
 ## ~button /projects/hack-your-headphones/make
 
-Let's get started!
+さあ、はじめよう！
 
 ## ~

@@ -1694,30 +1694,30 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Stopwatch</h1><h2>Time is ticking!</h2><p><img class="ui image" src="/static/mb/projects/stopwatch.png" alt="A micro:bit stopwatch toon image" loading="lazy" /></p>
-<p>This project turns the micro:bit into a simple stopwatch. Pressing <strong>A</strong> starts the timer. Pressing <strong>B</strong> displays the elapsed seconds.</p>
-<h2>Step 1</h2><p>Use an event to run code when <code>||input:button A is pressed||</code>.</p>
+        <h1>すとっぷうぉっち</h1><h2>じかんが たっていく！</h2><p><img class="ui image" src="/static/mb/projects/stopwatch.png" alt="micro:bit すとっぷうぉっちの いらすと" loading="lazy" /></p>
+<p>この ぷろじぇくとは、micro:bit を かんたんな すとっぷうぉっちに かえるよ。<strong>A</strong> を おすと たいまーが すたーと するよ。<strong>B</strong> を おすと、けいかした びょうが ひょうじ されるよ。</p>
+<h2>すてっぷ 1</h2><p><code>||input:button A is pressed||</code> の ときに こーどを うごかす いべんとを つかおう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function () {
-})</code></pre><h2>Step 2</h2><p>Add code to store the current <code>||input:running time||</code>
-in a variable <code>||variables:start||</code>. This is the start time.</p>
+})</code></pre><h2>すてっぷ 2</h2><p>げんざいの <code>||input:running time||</code> を
+へんすう <code>||variables:start||</code> に ほぞんする こーどを たそう。これが すたーとの じかん だよ。</p>
 <pre><code class="lang-blocks">let start = 0
 input.onButtonPressed(Button.A, function () {
     start = input.runningTime()
-})</code></pre><h2>Step 3</h2><p>Add an event to run code when <code>||input:button B is pressed||</code>.</p>
+})</code></pre><h2>すてっぷ 3</h2><p><code>||input:button B is pressed||</code> の ときに こーどを うごかす いべんとを たそう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.B, function () {
-})</code></pre><h2>Step 4</h2><p>Add code to compute the difference between the <code>||input:running time||</code> 
-and <code>||variables:value||</code> time. This is the elapsed millisecond since pressing button A.</p>
+})</code></pre><h2>すてっぷ 4</h2><p><code>||input:running time||</code> と 
+<code>||variables:value||</code> の じかんの さを けいさんする こーどを たそう。これが ぼたん Aを おしてからの けいか みりびょう だよ。</p>
 <pre><code class="lang-blocks">let start = 0;
 input.onButtonPressed(Button.B, function () {
     let elapsed = input.runningTime() - start;
-})</code></pre><h2>Step 5</h2><p>Add code to <code>||basic:show||</code> the number of milliseconds <code>||variables:elapsed||</code>. 
-Use <code>||Math:integer division||</code> to divide <code>||variables:elapsed||</code> by <code>1000</code> and get seconds.</p>
+})</code></pre><h2>すてっぷ 5</h2><p><code>||variables:elapsed||</code> の みりびょうの かずを <code>||basic:show||</code> する こーどを たそう。 
+<code>||Math:integer division||</code> を つかって <code>||variables:elapsed||</code> を <code>1000</code> で わり、びょうを もとめよう。</p>
 <pre><code class="lang-blocks">let start = 0;
 input.onButtonPressed(Button.B, function () {
     let elapsed = input.runningTime() - start;
     basic.showNumber(Math.idiv(elapsed, 1000))
-})</code></pre><h2>Step 6</h2><p>Try your program in the simulator. Press <strong>A</strong> to start the stopwatch and press <strong>B</strong> to get the current elapsed time. You can press <strong>B</strong> multiple times.</p>
-<h2>Step 7</h2><p>If you have a micro:bit connected, click <code>|Download|</code> to transfer your code!</p>
+})</code></pre><h2>すてっぷ 6</h2><p>しみゅれーたで ぷろぐらむを ためして みよう。<strong>A</strong> を おして すとっぷうぉっちを すたーとして、<strong>B</strong> を おして げんざいの けいか じかんを みよう。<strong>B</strong> は なんども おせるよ。</p>
+<h2>すてっぷ 7</h2><p>micro:bit が つながって いれば、<code>|Download|</code> を くりっくして こーどを おくろう！</p>
 <pre><code class="lang-template">input.onButtonPressed(Button.A, function () {})</code></pre>
     </div>
 

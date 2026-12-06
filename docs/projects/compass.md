@@ -1,14 +1,14 @@
-# Compass
+# こんぱす
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-This tutorial shows you how to create a program that displays which direction the @boardname@ is pointing. Let's get started!
+この ちゅーとりあるでは、@boardname@ が どの むきを むいて いるかを ひょうじ する ぷろぐらむの つくりかたを しめすよ。さあ、はじめよう！
 
-![A cartoon of a compass](/static/mb/projects/a5-compass.png)
+![こんぱすの いらすと](/static/mb/projects/a5-compass.png)
 
-## {Step 1}
+## {すてっぷ 1}
 
-First, store the ``||input:compass heading||`` of the @boardname@ in a variable called ``||variables:degrees||`` in the ``||basic:forever||`` loop.
+まず、``||basic:forever||`` るーぷの なかで、@boardname@ の ``||input:compass heading||`` を ``||variables:degrees||`` と いう へんすうに ほぞん しよう。
 
 ```blocks
 basic.forever(function() {
@@ -16,10 +16,10 @@ basic.forever(function() {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-``||logic:If||`` ``||variables:degrees||`` is ``||logic:less than||`` `45`, 
-then the compass heading is mostly pointing toward **North**. ``||basic:Show||`` `N` on the @boardname@.
+``||logic:If||`` ``||variables:degrees||`` が `45` ``||logic:less than||`` なら、 
+こんぱすの むきは だいたい **きた** を むいて いるよ。@boardname@ に `N` を ``||basic:Show||`` しよう。
 
 ```blocks
 basic.forever(function() {
@@ -30,9 +30,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-``||logic:If||`` ``||variables:degrees||`` is less than `135`, the @boardname@ is mostly pointing **East**. ``||basic:Show||`` `E` on the @boardname@.
+``||logic:If||`` ``||variables:degrees||`` が `135` より ちいさい なら、@boardname@ は だいたい **ひがし** を むいて いるよ。@boardname@ に `E` を ``||basic:Show||`` しよう。
 
 ```blocks
 basic.forever(function() {
@@ -46,13 +46,13 @@ basic.forever(function() {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-Go to the simulator and rotate the @boardname@ logo to simulate changes in the compass heading.
+しみゅれーたに いって、@boardname@ の ろごを かいてんさせて、こんぱすの むきの へんかを まねて みよう。
 
-## {Step 5}
+## {すてっぷ 5}
 
-``||logic:If||`` ``||variables:degrees||`` is less than `225`, the @boardname@ is mostly pointing **South**. ``||basic:Show||`` `S` on the @boardname@.
+``||logic:If||`` ``||variables:degrees||`` が `225` より ちいさい なら、@boardname@ は だいたい **みなみ** を むいて いるよ。@boardname@ に `S` を ``||basic:Show||`` しよう。
 
 ```blocks
 basic.forever(function() {
@@ -69,9 +69,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 6}
+## {すてっぷ 6}
 
-``||logic:If||`` ``||variables:degrees||`` is less than `315`, the @boardname@ is mostly pointing **West**. ``||basic:Show||`` `W` on the @boardname@.
+``||logic:If||`` ``||variables:degrees||`` が `315` より ちいさい なら、@boardname@ は だいたい **にし** を むいて いるよ。@boardname@ に `W` を ``||basic:Show||`` しよう。
 
 ```blocks
 basic.forever(function() {
@@ -89,9 +89,9 @@ basic.forever(function() {
 })
 ```
 
-## {Step 7}
+## {すてっぷ 7}
 
-``||logic:If||`` none of these conditions returned true, then the @boardname@ must be pointing **North** again. Display `N` on the @boardname@.
+``||logic:If||`` これらの じょうけんが どれも あてはまらなければ、@boardname@ は また **きた** を むいて いる はずだよ。@boardname@ に `N` を ひょうじ しよう。
 
 ```blocks
 basic.forever(function() {
@@ -114,8 +114,8 @@ basic.forever(function() {
 })
 ```
 
-## {Step 9 @unplugged}
+## {すてっぷ 9 @unplugged}
 
-If you have a @boardname@, click `|Download|` and follow the screen instructions. You will have to follow the screen instructions to calibrate your compass.
+@boardname@ が あれば、`|Download|` を くりっくして、がめんの しじに したがおう。こんぱすを ちょうせい するために、がめんの しじに したがう ひつようが あるよ。
 
 https://youtu.be/IL5grHtz_MU
