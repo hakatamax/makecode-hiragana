@@ -1694,16 +1694,16 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Hello JavaScript</h1>
+        <h1>はろー JavaScript</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Want to learn to code the micro:bit using JavaScript? Follow along this step-by-step project to get started.</p>
+            <p>JavaScriptをつかって micro:bit をこーどするほうほうをまなびたいですか？このすてっぷばいすてっぷのぷろじぇくとにしたがってはじめよう。</p>
 
         </div>
     </div>
-<h2>Step 1 - Flashing heart</h2><p>Let's start with dragging out the blocks to create a <strong>flashing heart</strong> animation.
-You can do that by stacking two <code>||basic:show leds||</code> blocks in a <code>||basic:forever||</code> loop.</p>
+<h2>すてっぷ 1 - てんめつはーと</h2><p>ぶろっくをとりだして、<strong>てんめつするはーと</strong> のあにめーしょんをつくることからはじめましょう。
+それは、2つの <code>||basic:show leds||</code> ぶろっくを <code>||basic:forever||</code> るーぷのなかにかさねることでできます。</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     basic.showLeds(`
         . # . # .
@@ -1719,9 +1719,9 @@ You can do that by stacking two <code>||basic:show leds||</code> blocks in a <co
         . . . . .
         . . . . .
         `)
-})</code></pre><h2>Step 2 - Converting blocks to JavaScript</h2><p>Click on the <strong>{} JavaScript</strong> button on the top of the editor to <strong>convert your blocks into JavaScript</strong>.</p>
-<p><img class="ui image" src="/static/mb/blocks2js/toggle.gif" alt="Toggle to JavaScript" loading="lazy" /></p>
-<p>Once the JavaScript editor is loaded, your code will look like this:</p>
+})</code></pre><h2>すてっぷ 2 - ぶろっくを JavaScriptに へんかん</h2><p>えでぃたのじょうぶにある <strong>{} JavaScript</strong> ぼたんをくりっくして、<strong>ぶろっくをJavaScriptにへんかんしよう</strong>。</p>
+<p><img class="ui image" src="/static/mb/blocks2js/toggle.gif" alt="JavaScriptへの きりかえ" loading="lazy" /></p>
+<p>JavaScriptえでぃたがよみこまれると、こーどはつぎのようになります:</p>
 <pre><code class="lang-typescript">basic.forever(function () {
     basic.showLeds(`
         . # . # .
@@ -1737,7 +1737,7 @@ You can do that by stacking two <code>||basic:show leds||</code> blocks in a <co
         . . . . .
         . . . . .
         `)
-})</code></pre><p>Although it looks really different, the JavaScript code (text) has the same meaning as your blocks. Let's add comments in the code to explain what it does. Comments are lines that start with <code>//</code>.</p>
+})</code></pre><p>みためはかなりちがいますが、JavaScriptこーど（てきすと）もぶろっくとおなじいみです。こーどにこめんとをくわえて、なにをするのかせつめいしましょう。こめんとは <code>//</code> ではじまるぎょうです。</p>
 <pre><code class="lang-typescript">// this is the "forever" block.
 // It makes the code inside of it run in a loop, over and over again.
 basic.forever(function () {
@@ -1761,8 +1761,8 @@ basic.forever(function () {
         . . . . .
         `)
 // Every open bracket '{' or parenthesis '(' needs to be closed with a matching '}' or a ')'
-})</code></pre><p>The comments will show up in the blocks too. Quickly switch over to <strong>Blocks</strong> and back if you want to see what it looks like.</p>
-<h2>Step 3 - Changing some LEDs</h2><p>Let's draw a small heart in the second <code>basic.show leds</code> string. We'll do that by replacing some of the <code>.</code> characters with a <code>#</code>. As you make your changes, the simulator should restart and modify the animation just like when you're coding with blocks.</p>
+})</code></pre><p>こめんとはぶろっくにもひょうじされます。どのようにみえるかみたいばあいは、<strong>ぶろっく</strong> にすばやくきりかえてもどそう。</p>
+<h2>すてっぷ 3 - LEDを すこし かえよう</h2><p>2つめの <code>basic.show leds</code> もじれつのなかに、ちいさなはーとをえがきましょう。そのために、<code>.</code> のもじのいくつかを <code>#</code> におきかえます。へんこうをおこなうと、しみゅれーたがさいきどうして、ぶろっくでこーでぃんぐしているときとおなじようにあにめーしょんがかわるはずです。</p>
 <pre><code class="lang-typescript">basic.forever(function () {
     basic.showLeds(`
         . # . # .
@@ -1779,19 +1779,19 @@ basic.forever(function () {
         . . # . .
         . . . . .
         `)
-})</code></pre><h2>Step 4 - "I broke my code!"</h2><p>Javascript can be very picky with the <em>syntax</em> (syntax is the proper use of words and symbols) of your code. Just one misplaced letter and it will refuse to run again. <strong>It is quite normal to make lots of mistakes!</strong> Let's see how you can handle most situations with a magical trick: <strong>Undo</strong>.</p>
-<p>Let's break the code by adding some random text in the editor. After a few seconds, you should see squiggles show up under the code, just like you do a typo when writing a message.</p>
-<p><img class="ui image" src="/static/mb/blocks2js/squiggles.png" alt="JavaScript with squiggles" loading="lazy" /></p>
-<p>The code editor really needs this error fixed before it can run your code. If you hover over the squiggle with your mouse, you'll get an explanation for what's wrong... that might sound even more confusing! </p>
-<p><img class="ui image" src="/static/mb/blocks2js/squigglesmessage.png" alt="JavaScript with squiggles and message" loading="lazy" /></p>
-<p>This is OK, simply use <strong>Undo</strong> to trace back your changes until you are back to code that does not have any errors.</p>
+})</code></pre><h2>すてっぷ 4 - 「こーどを こわしちゃった！」</h2><p>JavaScriptは、こーどの <em>こうぶん</em>（こうぶんとは、ことばやきごうのただしいつかいかたです）にとてもうるさいことがあります。もじが1つまちがったばしょにあるだけで、ふたたびうごくことをきょひします。<strong>たくさんまちがえるのは、とてもふつうのことです！</strong> まほうのとりっくでほとんどのじょうきょうにたいしょするほうほうをみましょう: <strong>もとにもどす</strong> です。</p>
+<p>えでぃたにらんだむなてきすとをついかして、こーどをこわしてみましょう。すうびょうご、めっせーじをかくときにたいぷみすをしたときのように、こーどのしたになみせんがひょうじされるはずです。</p>
+<p><img class="ui image" src="/static/mb/blocks2js/squiggles.png" alt="なみせんのある JavaScript" loading="lazy" /></p>
+<p>こーどえでぃたは、こーどをじっこうするまえに、このえらーをほんとうにしゅうせいするひつようがあります。なみせんのうえにまうすをおくと、なにがまちがっているかのせつめいがえられます...それはもっとこんらんするようにきこえるかもしれません！ </p>
+<p><img class="ui image" src="/static/mb/blocks2js/squigglesmessage.png" alt="なみせんと めっせーじのある JavaScript" loading="lazy" /></p>
+<p>これはだいじょうぶです。こーどにえらーがなくなるまで、<strong>もとにもどす</strong> をつかってへんこうをさかのぼろう。</p>
 <ul>
-<li>Click the <strong>Undo</strong> button (bottom toolbar) until your code is correct again. </li>
-<li>If you go too far in undoing, click <strong>Redo</strong> to bring the previous code back.</li>
+<li>こーどがただしくなるまで、<strong>もとにもどす</strong> ぼたん（したのつーるばー）をくりっくしよう。 </li>
+<li>もどしすぎたら、<strong>もとにもどしたののやりなおし</strong> をくりっくすると、まえのこーどがもどります。</li>
 </ul>
-<h2>Step 5 - Dragging code from the toolbox</h2><p><img class="ui image" src="/static/mb/blocks2js/dragblock.gif" alt="Example of dragging a code snippet" loading="lazy" /></p>
-<p>Writing new code is a bit harder than modifying it since you don't know the syntax yet.
-Good news though, you can drag snippets of code from the toolbox... just like in blocks. Click on the <strong>Basic</strong> category, then drag the <code>||basic:show leds||</code> code block into the JavaScript editor to add a new image.</p>
+<h2>すてっぷ 5 - つーるぼっくすから こーどを どらっぐ</h2><p><img class="ui image" src="/static/mb/blocks2js/dragblock.gif" alt="こーどすにぺっとを どらっぐする れい" loading="lazy" /></p>
+<p>あたらしいこーどをかくことは、それをへんこうすることよりもすこしむずかしいです。こうぶんをまだしらないためです。
+でもよいにゅーすがあります。つーるぼっくすからこーどのすにぺっとをどらっぐできます...ぶろっくとおなじように。<strong>きほん</strong> かてごりをくりっくして、<code>||basic:show leds||</code> こーどぶろっくをJavaScriptえでぃたにどらっぐして、あたらしいがぞうをついかしよう。</p>
 <pre><code class="lang-typescript">basic.forever(function () {
     basic.showLeds(`
         . # . # .
@@ -1819,7 +1819,7 @@ Good news though, you can drag snippets of code from the toolbox... just like in
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Well done! You've just coded using a "text programming" language! Starting from blocks, you learned to convert them to JavaScript and then modify the code in the blocks as text. Wow, you're a pro now! Go back to <a href="/makecode-hiragana/docs/courses/blocks-to-javascript.html">Blocks To JavaScript</a> to continue with another challenge.</p>
+            <p>よくできました！てきすとぷろぐらみんぐげんごをつかってこーでぃんぐしたところです！ぶろっくからはじめて、それらをJavaScriptにへんかんし、てきすととしてぶろっくのなかのこーどをへんこうするほうほうをまなびました。わあ、もうぷろですね！<a href="/makecode-hiragana/docs/courses/blocks-to-javascript.html">ぶろっくからJavaScriptへ</a> にもどって、べつのちゃれんじをつづけよう。</p>
 
         </div>
     </div>

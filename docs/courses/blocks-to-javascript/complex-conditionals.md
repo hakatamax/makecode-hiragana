@@ -1,8 +1,8 @@
-# Complex conditionals
+# ふくざつなじょうけんぶんき
 
-## Multiple conditions
+## ふくすうの じょうけん
 
-Sometimes there is code you want to run if two or more conditions are true. The ``||logic:if then||`` block lets you combine conditions with the ``||logic:and||`` and the ``||logic:or||`` blocks. For example, if we want to see if a random number is between `0` and `9`, we can put two conditions in an ``||logic:if then||`` and connect them with an ``||logic:and||``.
+2ついじょうのじょうけんがしんであるばあいにじっこうしたいこーどがあることがあります。``||logic:if then||`` ぶろっくでは、``||logic:and||`` ぶろっくと ``||logic:or||`` ぶろっくでじょうけんをくみあわせられます。たとえば、らんすうが `0` から `9` のまにあるかみたいばあい、2つのじょうけんを ``||logic:if then||`` にいれて、``||logic:and||`` でつなげられます。
 
 ```blocks
 let rando = randint(-20, 20)
@@ -11,7 +11,7 @@ if (rando >= 0 && rando < 10) {
 }
 ```
 
-This is how to check if a result is within a range of values, in this case it's from `0` to `9`. What if we want to include the values between `15` and `18` too? We just add another range check and connect them with an ``||logic:or||``.
+これは、けっかがあたいのはんいないにあるかどうかをちぇっくするほうほうです。このばあいは `0` から `9` です。`15` から `18` のまのあたいもふくめたいばあいはどうでしょう？もう1つのはんいちぇっくをついかして、``||logic:or||`` でつなげるだけです。
 
 ```blocks
 let rando = randint(-20, 20)
@@ -20,7 +20,7 @@ if ((rando >= 0 && rando < 10) || (rando >= 15 && rando < 18)) {
 }
 ```
 
-Having all of these conditions in one ``||logic:if then||`` makes a large and complicated block. It can be hard to see how the complete conditional does both of the range checks. At times, it's easier to read the code in the JavaScript editor to better see the order and connections of the conditions.
+これらすべてのじょうけんを1つの ``||logic:if then||`` にいれると、おおきくてふくざつなぶろっくになります。かんぜんなじょうけんぶんがりょうほうのはんいちぇっくをどのようにおこなうかみにくくなります。ときには、JavaScriptえでぃたでこーどをよむほうが、じょうけんのじゅんじょやつながりがみやすくなります。
 
 ```typescript
 let rando = randint(-20, 20)
@@ -29,11 +29,11 @@ if ((rando >= 0 && rando < 10) || (rando >= 15 && rando < 18)) {
 }
 ```
 
-As you can see, reading the code for this conditional is might seem easier in JavaScript.
+みてのとうり、このじょうけんのこーどをよむことは、JavaScriptのほうがかんたんにおもえるかもしれません。
 
-## Nested `if` statements
+## いれこの `if` ぶん
 
-If one ``||logic:if then||`` block is placed inside another, then each condition for checking the random number is placed in its own ``||logic:if then||``. This give the same result as before with the two conditions in the ``||logic:if then||``.
+1つの ``||logic:if then||`` ぶろっくがべつのぶろっくのなかにおかれたばあい、らんすうをちぇっくするためのかくじょうけんは、それぞれじぶんの ``||logic:if then||`` のなかにいれられます。これにより、まえに2つのじょうけんを ``||logic:if then||`` にいれたばあいとおなじけっかがえられます。
 
 ```block
 let rando = randint(-20, 20)
@@ -44,7 +44,7 @@ if (rando >= 0) {
 }
 ```
 
-When we switch the editor to JavaScript view, we see that the second ``if ()`` statement is indented and contained inside the `{ }` of the first. This matches the second ``||logic:if then||`` block that fits inside the first one. These are called _nested_ if statements.
+えでぃたをJavaScriptひょうじにきりかえると、2つめの ``if ()`` ぶんがじさげされていて、1つめの `{ }` のなかにはいっていることがわかります。これは、1つめのなかにおさまる2つめの ``||logic:if then||`` ぶろっくといっちします。これらは _いれこの_ ifぶんとよばれます。
 
 ```typescript
 let rando = randint(-20, 20)
@@ -55,9 +55,9 @@ if (rando >= 0) {
 }
 ```
 
-## Parallel `if` conditions
+## へいれつの `if` じょうけん
 
-When you want to check if one condition or another is true, you can connect them with an ``||logic:or||`` block. As an example, let's show a square shaped icon when either button **A** or **B** is pressed.
+1つのじょうけんかべつのじょうけんがしんであるかをちぇっくしたいばあい、それらを ``||logic:or||`` ぶろっくでつなげられます。れいとして、ぼたん **A** か **B** のどちらかがおされたときに、せいほうけいのあいこんをひょうじしましょう。
 
 ```blocks
 basic.forever(function () {
@@ -69,9 +69,9 @@ basic.forever(function () {
 })
 ```
 
-The two ``||input:button is pressed||`` blocks are connected with an ``||logic:or||`` in the ``||logic:if then||`` conditional to make the check to see if one of the two buttons is currently pressed.
+2つの ``||input:button is pressed||`` ぶろっくは、``||logic:if then||`` じょうけんぶんのなかで ``||logic:or||`` でつながっていて、2つのぼたんのうちの1つがいまおされているかどうかをちぇっくします。
 
-Looking at the condition inside the ``if`` statement in the JavaScript editor, we see that the two conditions are connected with the OR (``||``) operator which makes the condition `true` if either button is pressed. So, the conditions work in _parallel_.
+JavaScriptえでぃたの ``if`` ぶんのなかのじょうけんをみると、2つのじょうけんがOR（``||``）えんざんしでつながっていて、どちらかのぼたんがおされればじょうけんが `true` になることがわかります。つまり、じょうけんは _へいれつに_ どうさします。
 
 ```typescript-ignore
 if (input.buttonIsPressed(Button.A) || input.buttonIsPressed(Button.B)) {
@@ -79,7 +79,7 @@ if (input.buttonIsPressed(Button.A) || input.buttonIsPressed(Button.B)) {
 }
 ```
 
-We can create the same conditional check as in the code above but with a different form. Changing the code slightly, we can insert an ``||logic:else if||`` and put one of the button press conditions inside of it. This version checks for either button press like before but it needs another ``||basic:show icon||`` which adds more code.
+うえのこーどとおなじじょうけんちぇっくを、ことなるかたちでつくることができます。こーどをすこしへんこうして、``||logic:else if||`` をそうにゅうし、ぼたんおしのじょうけんの1つをそのなかにいれられます。このばーじょんはまえのようにどちらかのぼたんおしをちぇっくしますが、もう1つの ``||basic:show icon||`` がひつようで、こーどがふえます。
 
 
 ```blocks
@@ -94,9 +94,9 @@ basic.forever(function () {
 })
 ```
 
-## Conditional expressions
+## じょうけんしき
 
-Often you will need to set a boolean variable to remember the result of a conditional test. If we want to set a boolean variable called ``cold`` to `true` when the temperature is less than `10` degrees, we could do it using an ``||logic:if then else||`` block.
+おおくのばあい、じょうけんてすとのけっかをおぼえておくために、しんぎちのへんすうをせっとするひつようがあります。おんどが `10` どみまんのときに `true` になるしんぎちのへんすう ``cold`` をせっとしたいばあい、``||logic:if then else||`` ぶろっくをつかっておこなえます。
 
 ```block
 let cold = false
@@ -107,19 +107,19 @@ if (input.temperature() < 10) {
 }
 ```
 
-A more direct way to do this is to set a boolean variable to the result of a _conditional expression_. This done by taking the condition that normally goes inside the ``||logic:if then||`` block and just assigning a boolean variable to it.
+これをもっとちょくせつてきにおこなうほうほうは、しんぎちのへんすうに _じょうけんしき_ のけっかをせっとすることです。これは、ふつう ``||logic:if then||`` ぶろっくのなかにいれるじょうけんをとりだして、そのまましんぎちのへんすうにだいにゅうすることでおこないます。
 
 ```block
 let cold = input.temperature() < 10
 ```
 
-In the JavaScript editor, this block appears as this simple variable assignment:
+JavaScriptえでぃたでは、このぶろっくはつぎのようなかんたんなへんすうへのだいにゅうとしてひょうじされます:
 
 ```typescript-ignore
 let cold = input.temperature() < 10
 ```
 
-Conditional expressions also work for setting variables of other types too. We'll take the ``||logic:if then else||`` block from the previous example but this time let's set a message string to say when it's warm or cold.
+じょうけんしきは、ほかのかたのへんすうをせっていするためにもつかえます。まえのれいの ``||logic:if then else||`` ぶろっくをつかいますが、こんどは、あたたかいときやさむいときにいうめっせーじのもじれつをせっていしましょう。
 
 ```blocks
 let heatMessage = ""
@@ -130,12 +130,12 @@ if (input.temperature() < 10) {
 }
 ```
 
-Now let's use the condition in the ``||logic:if then else||`` block to set the string variable ``heatMessage`` directly. To do this we need to switch over to the JavaScript editor. Instead of using the result of the conditional expression to set the value of the variable, the expression will determine a value option for ``heatMessage``.
+こんどは、``||logic:if then else||`` ぶろっくのじょうけんをつかって、もじれつへんすう ``heatMessage`` をちょくせつせっとしましょう。そのために、JavaScriptえでぃたにきりかえるひつようがあります。じょうけんしきのけっかをつかってへんすうのあたいをせっとするかわりに、しきが ``heatMessage`` のあたいのせんたくしをきめます。
 
-To set the variable based on the result of the expression, the value options are placed right after the expression using a `?`. The the value option for a `true` result is stated first and then followed by a `:` with the value option for a `false` result after that. It looks like this:
+しきのけっかにもとづいてへんすうをせっとするために、あたいのせんたくしは、しきのちょくごに `?` をつかっておかれます。`true` のけっかのあたいのせんたくしがさいしょにのべられ、つぎに `:` がつづき、そののちに `false` のけっかのあたいのせんたくしがつづきます。つぎのようになります:
 
 ```typescript
 let heatMessage = input.temperature() < 10 ? "COLD" : "WARM"
 ```
 
-The ``heatMessage`` variable is set to the string saying ``"COLD"`` if the temperature is less than `10` degrees celsius or to ``"WARM"`` when it's `10` degrees or warmer.
+``heatMessage`` へんすうは、おんどがせっし `10` どみまんのばあいは ``"COLD"`` というもじれつに、おんどが `10` どいじょうのばあいは ``"WARM"`` にせっとされます。

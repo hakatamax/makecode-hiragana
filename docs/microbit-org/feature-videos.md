@@ -1,8 +1,8 @@
-# Introductory micro:bit Feature Videos
+# micro:bitのきのうしょうかいびでお
 
-Short animated videos to share with learners.
+がくしゅうしゃときょうゆうするための、みじかいあにめーしょんどうが。
 
-## Videos
+## どうが
 
 ```codecard
 [{

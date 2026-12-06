@@ -1,263 +1,263 @@
-# AI sports trainer
+# AIすぽーつとれーなー
 ![](https://studio.code.org/api/hour/begin_aisportstrainer.png)
-Can AI help improve how you shoot a basket, throw a baseball, or swing a tennis racquet?
+AIは、ばすけっとをきめたり、やきゅうのぼーるをなげたり、てにすらけっとをふったりするほうほうのじょうたつをたすけられるでしょうか？
 
-![ ](/static/mb/projects/sports-trainer/ai-sports-trainer.png "AI sports trainer")
+![ ](/static/mb/projects/sports-trainer/ai-sports-trainer.png "AIすぽーつとれーなー")
 
-In this lesson, students will use a micro:bit to record sports movements, train a Machine Learning model, and then compete for points to see how accurate their AI models are at recognizing their movements.
+このれっすんでは、せいとはmicro:bitをつかってすぽーつのうごきをきろくし、きかいがくしゅうもでるをくんれんし、それからぽいんとをきそって、AIもでるがじぶんたちのうごきをどれくらいせいかくににんしきできるかみます。
 
-## Lesson overview
+## れっすんの がいよう
 
-**For:** grades 6-10, students working in pairs
+**たいしょう:** 6〜10ねんせい、ぺあでとりくむせいと
 
-**Time:** 1 hour
+**じかん:** 1じかん
 
-**Materials:** 
-- one micro:bit, micro-USB cable, and battery pack for each student pair
-- a wristband or way to attach the micro:bit (optional)
-- sports equipment (like racquets, balls, etc.)
-- space to move around
+**ざいりょう:** 
+- せいとのぺあごとに、micro:bit、micro-USBけーぶる、でんちぱっくが1つずつ
+- りすとばんど、またはmicro:bitをみにつけるほうほう（にんい）
+- すぽーつようひん（らけっとやぼーるなど）
+- からだをうごかすすぺーす
 
-Recommended kits: 
+おすすめのきっと: 
 - [micro:bit wearable](https://microbit.org/buy/microbit-wearable)
 - [CHARGE Kit](https://forwardedu.com/collections/micro-bits/products/charge-for-micro-bit)
 
-**Technology Requirements:**
-- A desktop, laptop, or Chromebook running Chrome or Edge browsers, with access to the [micro:bit CreateAI](https://createai.microbit.org) website
-- Bluetooth enabled on the device for collecting movement data. Note: if Bluetooth is unavailable, you can use a second micro:bit connected by USB as the radio-link bridge.
+**ぎじゅつのようけん:**
+- [micro:bit CreateAI](https://createai.microbit.org) うぇぶさいとにあくせすできる、ChromeまたはEdgeぶらうざがうごくですくとっぷ、のーとぱそこん、またはChromebook
+- うごきのでーたをあつめるために、でばいすでBluetoothをゆうこうにすること。ちゅうい: Bluetoothがつかえないばあいは、USBでせつぞくした2つめのmicro:bitをむせんりんくのはしわたしとしてつかえます。
 
-**Educator Resources:**
-- [PowerPoint presentation](https://1drv.ms/p/c/416406873cb120ab/IQBmktHOL5rnTqjeGbSfmviTAdZYES48H7bHAHoEwL6gnjI?e=AHm6Kc)
-- [CreateAI Educator resources](https://microbit.org/teach/teaching-tools/#micro:bit-createai)
+**せんせいむけりそーす:**
+- [PowerPointぷれぜんてーしょん](https://1drv.ms/p/c/416406873cb120ab/IQBmktHOL5rnTqjeGbSfmviTAdZYES48H7bHAHoEwL6gnjI?e=AHm6Kc)
+- [CreateAI せんせいむけりそーす](https://microbit.org/teach/teaching-tools/#micro:bit-createai)
 
-**Learning Outcomes:**
-By the end of this lesson, students will be able to:
-- Understand what Artificial Intelligence refers to.
-- Understand at a high level how Machine Learning works and the Machine Learning process.
-- Describe what an accelerometer measures.
-- Collect accelerometer data with the micro:bit.
-- Train, test, and improve a machine learning model.
-- Combine learned recognition with explicit rules in a program.
-- Understand how ML models are only as good as the data they are trained on.
+**がくしゅうのせいか:**
+このれっすんのおわりまでに、せいとはつぎのことができるようになります:
+- じんこうちのうとはなにをさすかりかいする。
+- きかいがくしゅうがどのようにはたらくか、きかいがくしゅうのぷろせすをおおまかにりかいする。
+- かそくどせんさーがなにをはかるかせつめいする。
+- micro:bitでかそくどせんさーのでーたをあつめる。
+- きかいがくしゅうもでるをくんれんし、てすとし、かいぜんする。
+- まなんだにんしきと、ぷろぐらむのなかのめいかくなるーるをくみあわせる。
+- MLもでるは、くんれんにつかったでーたのしつによってきまることをりかいする。
 
-**CSTA Standards Alignment:**
-- MS-ALG-ML-06: Hypothesize how a machine learning model generates classifications or predictions.
-- MS-ALG-ML-07: Investigate ways to improve the accuracy of a machine learning model and reduce bias by refining the quality of examples and nonexamples in the training data.
-- MS-ALG-ML-08: Evaluate the features and limitations of a machine learning model.
-- MS-PRO-TR-19: Use systematic strategies to test, refine, and document changes to a computing technology to meet the intended purpose.
-- MS-DAT-DC-24: Analyze options to address a data quality issue.
-- MS-DAT-DI-25: Use a computational tool to identify relationships among variables in a dataset and make a classification or prediction.
+**CSTAのきじゅんとのたいおう:**
+- MS-ALG-ML-06: きかいがくしゅうもでるが、どのようにぶんるいやよそくをうみだすかかせつをたてます。
+- MS-ALG-ML-07: くんれんでーたのれいとれいでないもののしつをたかめることで、きかいがくしゅうもでるのせいかくさをたかめ、かたよりをへらすほうほうをしらべます。
+- MS-ALG-ML-08: きかいがくしゅうもでるのとくちょうとげんかいをひょうかします。
+- MS-PRO-TR-19: もくてきにあうよう、こんぴゅーたぎじゅつへのへんこうをてすとし、かいぜんし、きろくするために、たいけいてきなほうほうをつかいます。
+- MS-DAT-DC-24: でーたのしつのもんだいにたいしょするためのせんたくしをぶんせきします。
+- MS-DAT-DI-25: けいさんつーるをつかって、でーたせっとのなかのへんすうのかんけいをみつけ、ぶんるいやよそくをおこないます。
 
-**Suggested curriculum tie-in:**
-- Physical Education
-- Data Science and Math
-- Physics 
+**おすすめのかりきゅらむれんけい:**
+- たいいく
+- でーたさいえんすとすうがく
+- ぶつり 
 
-## Educator preparation
+## せんせいの じゅんび
 
-**Prior to the lesson:**
-- Read through this lesson guide, review the Educator Resources linked above.
-- Decide how to assign student pairs:
-  >- One student should assume the role of the "**athlete**" who will be wearing the micro:bit sensor and performing the sports movements
-  >- One student should assume the role of the "**coach**" who operates the computer and records observations.
-  >- Encourage students to swap roles midway through.
-- Download micro:bit Receiver code (Section 7 below) onto a Teacher micro:bit.
-- Download student code (Section 6 below) onto another micro:bit and test interaction.
+**れっすんのまえに:**
+- このれっすんがいどをよみとうし、うえにりんくしたせんせいむけりそーすをかくにんします。
+- せいとのぺあのわりあてほうをきめます:
+  >- 1にんのせいとは、micro:bitせんさーをみにつけてすぽーつのうごきをおこなう「**あすりーと**」のやくわりをたんとうします
+  >- 1にんのせいとは、こんぴゅーたをそうさしてかんさつをきろくする「**こーち**」のやくわりをたんとうします。
+  >- とちゅうでやくわりをこうたいするようせいとにすすめます。
+- micro:bitじゅしんようのこーど（したのせくしょん7）を、せんせいのmicro:bitにだうんろーどします。
+- せいとようのこーど（したのせくしょん6）をべつのmicro:bitにだうんろーどして、やりとりをてすとします。
 
 
-**Pacing:** 
-- Hoop Dreams (10)
-- Intro AI and ML (10)
-- Data collection (15)
-- Training and testing (5)
-- Programming (5)
-- Teams competing (10)
-- Reflection (5)
+**ぺーすはいぶん:** 
+- ふーぷどりーむす (10)
+- AIとMLのしょうかい (10)
+- でーたあつめ (15)
+- くんれんとてすと (5)
+- ぷろぐらみんぐ (5)
+- ちーむたいこうせん (10)
+- ふりかえり (5)
 
-**Key vocabulary:**
-- **Artificial Intelligence (AI)** - the ability of a computer or robot to appear to think and act like a human
-- **Machine Learning (ML)** - a subset of AI that enables computers to learn from data
-- **ML model** - an algorithm trained on data to recognize patterns and make predictions
-- **Sensor** - a device that can measure environmental data
-- **Accelerometer** - a sensor that measures motion along 3 axis
-- **Certainty or Confidence level** - how certain or confident the ML model is at recognizing a pattern or making a prediction
+**たいせつなことば:**
+- **じんこうちのう (AI)** - こんぴゅーたやろぼっとが、にんげんのようにかんがえたりこうどうしたりしているようにみえるのうりょく
+- **きかいがくしゅう (ML)** - でーたからこんぴゅーたがまなべるようにする、AIのいちぶんや
+- **MLもでる** - ぱたーんをにんしきしてよそくするために、でーたでくんれんされたあるごりずむ
+- **せんさー** - かんきょうのでーたをはかることができるそうち
+- **かそくどせんさー** - 3つのじくにそったうごきをはかるせんさー
+- **かくじつせいまたはじしんれべる** - MLもでるが、ぱたーんのにんしきやよそくについて、どれくらいかくじつか、じしんがあるか
 
-## 1. Hoop Dreams
+## 1. ふーぷどりーむす
 
-![ ](/static/mb/projects/sports-trainer/hoop-dreams.png "Hoop Dreams")
+![ ](/static/mb/projects/sports-trainer/hoop-dreams.png "ふーぷどりーむす")
 
-**[Hoop dreams: How a coach's vision for a high-tech basketball gym is inspiring kids to aim for the perfect shot](https://aka.ms/hoopdreams)**
+**[ふーぷどりーむす: はいてくなばすけっとぼーるじむをめざすこーちのびじょんが、こどもたちにかんぺきなしゅーとをめざすきっかけをあたえているはなし](https://aka.ms/hoopdreams)**
 
-Read or listen to this article about [Shoot 360](https://www.shoot360.com), a company that's using real-time data and AI models to train young basketball players.
+りあるたいむでーたとAIもでるをつかってわかいばすけっとぼーるせんしゅをくんれんしているかいしゃ、[Shoot 360](https://www.shoot360.com) についてのこのきじをよんだりきいたりしよう。
 
-Discuss the following questions with the class or with your partner:
-1. How does Shoot 360 use technology and data to improve players' basketball shots?
-2. How is the basketball training facilities like a video game?  Would these gamification features motivate you to practice? Why might these features encourage some students but discourage others?
-3. Why do you think Shoot 360 uses both technology and human coaches? What could a coach notice or help with that a computer might miss?
+くらすやぱーとなーと、つぎのしつもんについてはなしあおう:
+1. Shoot 360は、せんしゅのばすけっとぼーるのしゅーとをかいぜんするために、ぎじゅつとでーたをどのようにつかっていますか？
+2. ばすけっとぼーるのとれーにんぐしせつは、どのようにびでおげーむのようですか？このようなげーむかのとくちょうは、れんしゅうへのやるきにつながりますか？なぜ、これらのとくちょうがやるきになるせいととならないせいとがいるのでしょうか？
+3. Shoot 360がぎじゅつとにんげんのこーちのりょうほうをつかうのはなぜだとおもいますか？こんぴゅーたがみのがすかもしれないことに、こーちがきづいたりてだすけしたりできるのはどんなことですか？
 
-## 2. Artificial Intelligence and Machine Learning
+## 2. じんこうちのうと きかいがくしゅう
 
-At a very high level, the term "Artificial Intelligence" (AI) is used to describe computer systems, applications or robots that can produce output or behave in a way that mimics humans and human intelligence.
+おおまかにいうと、「じんこうちのう」（AI）ということばは、にんげんやにんげんのちせいをまねたほうほうでしゅつりょくをうみだしたりこうどうしたりできる、こんぴゅーたしすてむ、あぷりけーしょん、ろぼっとをあらわすためにつかわれます。
 
-AI is a field of study in computer science that dates back to the 1950's with the first definition of AI as a computer that could pass the [Turing Test](https://en.wikipedia.org/wiki/Turing_test). This was a test whereby if a computer could carry on a conversation with a human, and be indistinguishable from an actual human, then the machine could indeed "think" and be "artificially intelligent".
+AIは1950ねんだいにさかのぼるこんぴゅーたかがくのけんきゅうぶんやで、さいしょのAIのていぎは、[ちゅーりんぐてすと](https://en.wikipedia.org/wiki/Turing_test) にごうかくできるこんぴゅーたでした。これは、にんげんとかいわをつづけ、ほんもののにんげんとくべつがつかなければ、そのきかいはほんとうに「かんがえる」ことができ、「じんこうてきにちてき」であるといえる、というてすとでした。
 
-![ ](/static/mb/projects/sports-trainer/turing-test-diagram.png "Diagram of Turing Test")
-<br/>_Turing Test_
+![ ](/static/mb/projects/sports-trainer/turing-test-diagram.png "ちゅーりんぐてすとの ず")
+<br/>_ちゅーりんぐてすと_
 
-Discuss the following questions with the class or with your partner:
-1. What does it mean to 'think' like a human?
-2. What are some of the ways you've seen AI be helpful in your daily life?  What do you use AI tools for?
-3. What are some ways you've seen AI can be harmful?  Or have unintended consequences?
+くらすやぱーとなーと、つぎのしつもんについてはなしあおう:
+1. にんげんのように「かんがえる」とはどういういみですか？
+2. にちじょうせいかつでAIがやくにたっているのをみたのはどんなときですか？AIつーるをなににつかいますか？
+3. AIがゆうがいになりうるほうほうにはどんなものがありますか？または、いとしないけっかをもたらすことはありますか？
 
-Machine Learning is an area of Artificial Intelligence that focuses on data-driven learning for AI models. Unlike traditional programming algorithms where you have to give the computer very specific step-by-step instructions to do something; in machine learning, the computer uses data and example patterns to infer what to do.
+きかいがくしゅうは、でーたしゅどうのがくしゅうにしょうてんをあてたじんこうちのうのいちぶんやです。こんぴゅーたになにかをするためのかなりぐたいてきなすてっぷばいすてっぷのしじをあたえなければならないじゅうらいのぷろぐらみんぐあるごりずむとはことなり、きかいがくしゅうでは、こんぴゅーたはでーたとれいのぱたーんをつかって、なにをすべきかをすいそくします。
 
-Making a Peanut Butter and Jelly Sandwich is the canonical example for rule-based algorithms - which is like a recipe where you have to tell the computer exactly what to do using step-by-step instructions.
+ぴーなっつばたー＆じぇりーさんどいっちをつくることは、るーるべーすのあるごりずむのだいひょうてきなれいです - これはれしぴのようなもので、こんぴゅーたにすてっぷばいすてっぷのしじで、せいかくになにをすべきかつたえなければなりません。
 
-![ ](/static/mb/projects/sports-trainer/pbj-recipe.png "PB&J Algorithm")
-<br/>_Peanut Butter and Jelly algorithm_
+![ ](/static/mb/projects/sports-trainer/pbj-recipe.png "PB&Jの あるごりずむ")
+<br/>_ぴーなっつばたー＆じぇりーのあるごりずむ_
 
-In Machine Learning, the idea is that instead of a rule-based algorithm, you feed the computer a bunch of data - like different variations of peanut butter and jelly sandwiches, and examples of people making peanut butter and jelly sandwiches.
-And instead of giving the computer explicit instructions, the computer can infer from the data what to do.
+きかいがくしゅうでは、るーるべーすのあるごりずむのかわりに、こんぴゅーたにたくさんのでーたをあたえるというかんがえかたです - たとえば、ぴーなっつばたー＆じぇりーさんどいっちのいろいろなばりえーしょんや、にんがぴーなっつばたー＆じぇりーさんどいっちをつくるれいなどです。
+そして、こんぴゅーたにめいかくなしじをあたえるかわりに、こんぴゅーたはでーたからなにをすべきかをすいそくできます。
 
-![ ](/static/mb/projects/sports-trainer/pbj-ml.jpg "PB&J Machine Learning")
-<br/>_Peanut Butter and Jelly with Machine Learning_
+![ ](/static/mb/projects/sports-trainer/pbj-ml.jpg "PB&Jの きかいがくしゅう")
+<br/>_ぴーなっつばたー＆じぇりーときかいがくしゅう_
 
-## Process to create a Machine Learning model
+## きかいがくしゅうもでるを つくる てじゅん
 
-![ ](/static/mb/projects/sports-trainer/ml-process.png "ML process")
-<br/>_Machine Learning Process_
+![ ](/static/mb/projects/sports-trainer/ml-process.png "MLの ぷろせす")
+<br/>_きかいがくしゅうのぷろせす_
 
-A machine learning model is the result of training an algorithm on data so it can recognize patterns and then respond to new inputs based on these patterns.
+きかいがくしゅうもでるは、あるごりずむをでーたでくんれんしたけっかであり、ぱたーんをにんしきし、それらのぱたーんにもとづいてあたらしいにゅうりょくにおうとうできるようになったものです。
 
-The process for creating a machine learning model starts with determining the type of model you want to create - is it a Peanut Butter and Jelly Sandwich making model? Is it an English-Japanese language translator?  Is it a car purchasing assistant?  Whatever model you decide to create determines the type of data you will want to feed it.
+きかいがくしゅうもでるをつくるぷろせすは、つくりたいもでるのしゅるいをきめることからはじまります - ぴーなっつばたー＆じぇりーさんどいっちをつくるもでるですか？えいにちほんやくですか？くるまのこうにゅうあしすたんとですか？つくることにきめたもでるが、あたえたいでーたのしゅるいをきめます。
 
-The second step is to go out and source the data you need for your model.
+2つめのすてっぷは、もでるにひつようなでーたをさがしにいくことです。
 
-The third step is to analyze the data you've collected. And part of that analysis may require cleaning the data to make sure you have a representative data sample and that there's no bias or bad data that will throw off the model. And visualizing the data also helps with understanding the data in your sample to make sure you have no outliers or anomalies.
+3つめのすてっぷは、あつめたでーたをぶんせきすることです。そして、そのぶんせきのいちぶでは、だいひょうてきなでーたさんぷるがあること、そしてもでるをくるわせるかたよりやわるいでーたがないことをかくにんするために、でーたをきれいにするひつようがあるかもしれません。また、でーたをしかくかすることは、さんぷるのでーたをりかいするのにもやくたち、はずれあたいやいじょうがないことをかくにんできます。
 
-The fourth step is training the model on the data and testing it.  And in this step, you want to make sure the model is behaving the way you expect given the data.  If it's not, then you want to go back and either give it more data, or make sure that the data it's trained on is accurate and representative.
+4つめのすてっぷは、でーたでもでるをくんれんし、てすとすることです。そしてこのすてっぷでは、でーたをあたえたときに、もでるがきたいどおりにどうさしているかかくにんしたいところです。もしそうでなければ、もどって、もっとでーたをついかするか、くんれんにつかうでーたがせいかくでだいひょうてきであることをかくにんするひつようがあります。
 
-And finally the fifth step is to actually use the model you created to perform a function - like making a 1000 PB&J sandwiches for your friends and neighbors!
+そしてさいごの5つめのすてっぷは、つくったもでるをじっさいにつかってきのうをじっこうすることです - たとえば、ともだちやきんじょのにんのためにぴーなっつばたー＆じぇりーさんどいっちを1000こつくるようなことです！
 
-A real-world example might be to create an AI driving assistant.  We need to collect data about local traffic maps and weather. Then we need to analyze the data to make sure it's accurate and up-to-date. Then we should train and test our model using this data to make sure the recommendations it gives us are reasonable. If not, we may need to go back and make sure the data is up-to-date and accurate - because these models are only as good as their data. And then finally, we can use our AI driving assistant to ask what's the fastest and safest way to get home today, and hopefully it will respond with an optimal route.
+じっせかいのれいとしては、AIのうんてんあしすたんとをつくることがかんがえられます。じもとのこうつうまっぷとてんきについてのでーたをあつめるひつようがあります。つぎに、そのでーたがせいかくでさいしんかどうかをかくにんするためにぶんせきするひつようがあります。つぎに、そのでーたをつかってもでるをくんれんしててすとし、だすおすすめがだとうかどうかをかくにんします。もしだとうでなければ、でーたがさいしんでせいかくかどうかをかくにんしにもどるひつようがあるかもしれません - これらのもでるは、でーたのしつによってきまるからです。そしてさいごに、AIうんてんあしすたんとに、きょういえにかえるいちばんはやくてあんぜんなほうほうをきくことができ、うまくいけばさいてきなるーとをこたえてくれるでしょう。
 
-## 3. Getting Started with CreateAI
+## 3. CreateAIを はじめよう
 
-Follow the instructions to get setup with CreateAI:
-1. Open a browser window to [createai.microbit.org](https://createai.microbit.org).
-2. Click to create a **New project**.
-3. Name your project "_Sports Trainer_" and click **Create project**.
-4. Click **Connect** and **Next** buttons.
-5. Using the USB cable, connect your micro:bit to your computer, then click **Next**.
-6. Click **Next** again, and then select the BBC micro:bit device in the browser dialog window and click **Connect**.
+CreateAIのせっとあっぷのために、つぎのしじにじゅうおう:
+1. ぶらうざうぃんどうで [createai.microbit.org](https://createai.microbit.org) をひらこう。
+2. くりっくして **New project** をつくろう。
+3. ぷろじぇくとに「_Sports Trainer_」となまえをつけて、**Create project** をくりっくしよう。
+4. **Connect** と **Next** のぼたんをくりっくしよう。
+5. USBけーぶるでmicro:bitをこんぴゅーたにつないで、**Next** をくりっくしよう。
+6. もういちど **Next** をくりっくして、ぶらうざのだいあろぐうぃんどうでBBC micro:bitでばいすをえらんで、**Connect** をくりっくしよう。
 
-Now your micro:bit is connected to your browser window and the CreateAI data collection file will be copied over. This allows CreateAI to collect data from your micro:bit.
+これでmicro:bitがぶらうざうぃんどうにせつぞくされ、CreateAIのでーたしゅうしゅうふぁいるがこぴーされます。これにより、CreateAIがあなたのmicro:bitからでーたをあつめられるようになります。
 
-**Note** - if your micro:bit did not connect to your browser window and the data file was not copied over automatically, you can manually drag and drop or copy and paste the _data-collection-program.hex_ file from your downloads folder to the MICROBIT drive on your computer.
+**ちゅうい** - micro:bitがぶらうざうぃんどうにせつぞくされず、でーたふぁいるがじどうでこぴーされなかったばあいは、だうんろーどふぉるだから _data-collection-program.hex_ ふぁいるを、こんぴゅーたのMICROBITどらいぶへしゅどうでどらっぐ＆どろっぷするか、こぴー＆ぺーすとできます。
 
-### Bluetooth Connection
+### Bluetooth せつぞく
 
-To be able to send data from the micro:bit to your computer wirelessly, we need to setup a bluetooth connection.
-1. Disconnect your micro:bit from the USB cable.
-2. Connect a battery pack to your micro:bit and make sure the power switch is turned on (if there is a power switch).
-3. Click the **Next** button on your computer screen.
-4. Check to make sure the pattern of LED lights on your computer matches what's showing on your micro:bit device. If not, click on the green columns of lights on your computer to match the pattern you see on your micro:bit. 
-5. Then click the **Next** button, and click **Next** again.
-6. In the browser dialog window that opens in the top left corner, select the BBC micro:bit device and click **Pair**.
+micro:bitからこんぴゅーたにわいやれすででーたをおくれるようにするには、Bluetoothせつぞくをせっとあっぷするひつようがあります。
+1. micro:bitをUSBけーぶるからはずそう。
+2. でんちぱっくをmicro:bitにせつぞくして、でんげんすいっちがおんになっていることをかくにんしよう（でんげんすいっちがあるばあい）。
+3. こんぴゅーたのがめんで **Next** ぼたんをくりっくしよう。
+4. こんぴゅーたうえのLEDらいとのぱたーんが、micro:bitでばいすにひょうじされているものといっちしていることをかくにんしよう。いっちしないばあいは、こんぴゅーたうえのりょくしょくのらいとのれつをくりっくして、micro:bitにみえるぱたーんとあわせよう。 
+5. つぎに **Next** ぼたんをくりっくして、もういちど **Next** をくりっくしよう。
+6. ひだりうえにひらくぶらうざのだいあろぐうぃんどうで、BBC micro:bitでばいすをえらんで、**Pair** をくりっくしよう。
 
-Now your micro:bit is connected to your browser window wirelessly through web bluetooth.
+これでmicro:bitが、うぇぶBluetoothをつうじてわいやれすでぶらうざうぃんどうにせつぞくされました。
 
-## 4. Explore the accelerometer
+## 4. かそくどせんさーを たんけんしよう
 
-Look at the Live data graph at the bottom of the screen while you move around your micro:bit.
+micro:bitをうごかしながら、がめんのかぶにあるらいぶでーたぐらふをみよう。
 
-The accelerometer, or the motion sensor, on the micro:bit measures acceleration along three axes:
-- X-axis (red line) measures tilting left and right
-- Y-axis (green line) measures tilting forward and backward
-- Z-axis (blue line) measures moving up and down
+micro:bitのかそくどせんさー、つまりもーしょんせんさーは、3つのじくにそったかそくどをはかります:
+- Xじく（あかいせん）は、さゆうのかたむきをはかります
+- Yじく（みどりのせん）は、ぜんごのかたむきをはかります
+- Zじく（あおいせん）は、じょうげのうごきをはかります
 
-![ ](/static/mb/projects/sports-trainer/accelerometer.png "Accelerometer")
-<br/>_Accelerometer on the micro:bit_
+![ ](/static/mb/projects/sports-trainer/accelerometer.png "かそくどせんさー")
+<br/>_micro:bitのかそくどせんさー_
 
-Try holding your micro:bit in one hand and doing the following:
+かたてでmicro:bitをもって、つぎのことをためしてみよう:
 
-1. Keep your wrist relaxed and still for a few seconds. Can you detect any movement?
-2. Slowly tilt your hand left and right, then tilt it forward and back. Which lines move the most?
-3. Now try moving your whole hand straight up and down. Can you get the blue line to move?
-4. What happens when you jolt the micro:bit - like clapping, or banging on a surface?
+1. てくびのちからをぬいて、すうびょうかんせいしさせよう。うごきはけんしゅつできますか？
+2. てをゆっくりさゆうにかたむけ、つぎにぜんごにかたむけよう。どのせんがいちばんうごきますか？
+3. つぎに、てぜんたいをまっすぐじょうげにうごかしてみよう。あおいせんをうごかせますか？
+4. micro:bitをがつんとゆらすとどうなりますか - てをたたいたり、ひょうめんをたたいたりしたときのように？
 
-## 5. Collect data for the model
+## 5. もでるの でーたを あつめよう
 
-To start, let's record a baseline gesture so our machine learning model can recognize when the micro:bit is still.
+まず、きかいがくしゅうもでるが、micro:bitがせいししているときをにんしきできるように、きじゅんのじぇすちゃーをきろくしましょう。
 
-1. Place the micro:bit on a table or flat surface and don't move it.
-2. Type in "_still_" as the name of the action on the CreateAI Data samples page.
-3. Choose an icon to display for when the micro:bit is still.
-4. Click on the 3 dots at the end of the **Record** button.
-5. And select **Record for 10 seconds**.
+1. micro:bitをてーぶるかたいらなめんにおいて、うごかさないでおこう。
+2. CreateAIのでーたさんぷるぺーじで、あくしょんのなまえとして「_still_」とにゅうりょくしよう。
+3. micro:bitがせいししているときにひょうじするあいこんをえらぼう。
+4. **Record** ぼたんのはじにある3つのてんをくりっくしよう。
+5. そして **Record for 10 seconds** をえらぼう。
 
-This will collect 10 different data samples (1 second each) of the micro:bit being still.  All the lines for the accelerometer values should be flat.
+これにより、micro:bitがせいししているじょうたいの、10このことなるでーたさんぷる（それぞれ1びょう）があつまります。かそくどせんさーのあたいのせんは、すべてたいらになるはずです。
 
 ![ ](/static/mb/projects/sports-trainer/still.png "still")
-<br/>_Data samples for when the micro:bit is still_
+<br/>_micro:bitがせいししているときのでーたさんぷる_
 
-## 6. Collect your sports training data samples
+## 6. すぽーつとれーにんぐの でーたさんぷるを あつめよう
 
-You and your partner should decide on 3 different sports movements to train your model to recognize.  Things to keep in mind when deciding:
-- How well can the micro:bit record the movement if it's attached to different parts of your body (wrist, ankle)?
-- Is there the necessary space and equipment available to perform the movement safely?
-- Can you record each gesture within a 1 second window?
+あなたとぱーとなーは、もでるににんしきさせる3つのことなるすぽーつのうごきをきめます。きめるときにきをつけること:
+- micro:bitがからだのことなるぶぶん（てくび、あしくび）にとりつけられているばあい、そのうごきをどれだけうまくきろくできますか？
+- そのうごきをあんぜんにおこなうためにひつようなすぺーすとどうぐがありますか？
+- それぞれのじぇすちゃーを1びょうのわくないにきろくできますか？
 
-Some examples - 
-- Basketball free throw
-- Volleyball set
-- Ping-pong paddle swing
-- Cheer or dance move
-- Soccer kick
+いくつかのれい - 
+- ばすけっとぼーるのふりーすろー
+- ばれーぼーるのせっと
+- たっきゅうのらけっとすいんぐ
+- ちあやだんすのうごき
+- さっかーのきっく
 
-Rehearse the movements. Make them distinct, comfortable, and reproducible. The "athlete" should be doing the sports movement while the "coach" should be operating and monitoring the data collection. The "athlete" should not move too far away from the computer or you will lose your bluetooth connection.
+うごきをれんしゅうしよう。はっきりしていて、かいてきで、さいげんかのうなうごきにしよう。「あすりーと」はすぽーつのうごきをおこない、「こーち」はでーたしゅうしゅうをそうさしてかんしします。「あすりーと」はこんぴゅーたからはなれすぎないようにしよう。Bluetoothせつぞくがきれてしまいます。
 
-For each of the sports movements:
+それぞれのすぽーつのうごきについて:
 
-1. Click on the **Add action** button.
-2. Type in a descriptive action label (like "_ball toss_").
-3. Choose a representative icon for the action.
-4. **Record** each movement separately, or as 10 samples/seconds in a row.
-5. Make sure to record at least 10 data samples.
-6. Visually inspect your data samples to ensure they are consistent.
+1. **Add action** ぼたんをくりっくしよう。
+2. わかりやすいあくしょんのらべるをにゅうりょくしよう（れい: 「_ball toss_」）。
+3. あくしょんにあったあいこんをえらぼう。
+4. それぞれのうごきをべつべつに **Record** するか、10さんぷる/10びょうふんをつづけてきろくしよう。
+5. すくなくとも10このでーたさんぷるをきろくしよう。
+6. でーたさんぷるをめでみて、ばらつきがないかかくにんしよう。
 
-Tips:
-- Remove any accidental data samples - for example, data that was recorded between movements or before the movement started.
-- You do not necessarily need to delete a data sample just because it looks slightly different: some variation helps the model handle real life movements.
-- More data = more accurate models, record as many samples as you have time for!
+ひんと:
+- ぐうぜんのでーたさんぷるはとりのぞこう - たとえば、うごきのあいまや、うごきがはじまるまえにきろくされたでーたなどです。
+- でーたさんぷるがすこしちがうようにみえるからといって、かならずしもさくじょするひつようはありません: あるていどのばらつきは、もでるがげんじつのうごきにたいおうするたすけになります。
+- でーたがおおい = よりせいかくなもでる。じかんのゆるすかぎりたくさんのさんぷるをきろくしよう！
 
-By the end of this step, you should have 3 different sports movements as well as the "still" baseline action.
+このすてっぷのおわりまでに、「still」のきじゅんあくしょんにくわえて、3つのことなるすぽーつのうごきがあるはずです。
 
-![ ](/static/mb/projects/sports-trainer/sports-actions.png "sports actions")
-<br/>_Data samples for 3 different sports movements_
+![ ](/static/mb/projects/sports-trainer/sports-actions.png "すぽーつの うごき")
+<br/>_3つのことなるすぽーつのうごきのでーたさんぷる_
 
-## 7. Train and test the model
+## 7. もでるを くんれんして てすとしよう
 
-Once you have all the data samples collected for your sports movements, the next step is to train your Machine Learning model using this data, so it will be able to recognize these movements in the future.
+すぽーつのうごきのでーたさんぷるをすべてあつめたら、つぎのすてっぷは、このでーたをつかってきかいがくしゅうもでるをくんれんすることです。そうすることで、しょうらいこれらのうごきをにんしきできるようになります。
 
-1. Click on the **Train model** button in the bottom right of the screen.
-2. Then click **Start training**.
+1. がめんのみぎしたにある **Train model** ぼたんをくりっくしよう。
+2. つぎに **Start training** をくりっくしよう。
 
-In the training screen, test your ML model's accuracy by moving the micro:bit to see if the model can correctly identify which sports movement you are doing.
+くんれんがめんで、micro:bitをうごかしてMLもでるのせいかくさをてすとし、もでるがあなたがしているすぽーつのうごきをただしくしきべつできるかかくにんしよう。
 
-- The **Certainty** level shows how certain or confident the ML model is that you are doing that movement.
-- The **Recognition point** sets the certainty threshold for recognition of an action.  You can set this yourself - the default is 80% recognition. The higher this value, the more exact your gestures must be.
-- The **Estimated action** is what the model recognizes as the current movement you are making.
+- **かくじつせい** のれべるは、あなたがそのうごきをしているとMLもでるがどれくらいかくじつか、じしんがあるかをしめします。
+- **にんしきぽいんと** は、あくしょんをにんしきするためのかくじつせいのしきいあたいをせっていします。じぶんでせっていできます - しょきちは80%にんしきです。このあたいがたかいほど、じぇすちゃーはよりせいかくでなければなりません。
+- **すいていあくしょん** は、もでるが、あなたがいましているうごきとしてにんしきしたものです。
 
-![ ](/static/mb/projects/sports-trainer/training-screen-callouts.png "training screen")
-<br/>_User interface elements of the training screen_
+![ ](/static/mb/projects/sports-trainer/training-screen-callouts.png "くんれんがめん")
+<br/>_くんれんがめんのゆーざーいんたーふぇーすようそ_
 
-1. First, keep the micro:bit still.  Does the model recognize "still" as the baseline action?  With what percentage of certainty?
-2. Then try a mix of the 3 different sports movements one after the other and record your results in the table below.
+1. まず、micro:bitをせいしさせよう。もでるは「still」をきじゅんのあくしょんとしてにんしきしますか？かくじつせいはなにぱーせんとですか？
+2. つぎに、3つのことなるすぽーつのうごきを1つずつつづけてためして、けっかをしたのおもてにきろくしよう。
 
-The "athlete" should perform the actions while the "coach" records the results. Also be sure to document uncertain or unknown results.
+「あすりーと」はあくしょんをおこない、「こーち」はけっかをきろくします。ふかくじつなけっかやふめいなけっかもかならずきろくしよう。
 
-| Trial | Intended action | Recognized action or unknown | Recognition point | Percentage Certainty |
+| しこう | いとしたあくしょん | にんしきされたあくしょんまたはふめい | にんしきぽいんと | かくじつせいのぱーせんと |
 | --- | --- | --- | --- | --- |
 | 1 | still | still | 80% | 100% |
 | 2 | ____ | ____ | ____ | ____ |
@@ -265,73 +265,73 @@ The "athlete" should perform the actions while the "coach" records the results. 
 | 4 | ____ | ____ | ____ | ____ |
 | 5 | ____ | ____ | ____ | ____ |
 
-### Analyze data and Evaluate results
+### でーたを ぶんせきして けっかを ひょうかしよう
 
-If the ML model is confused, or not recognizing your actions with a high degree of consistency or certainty, then you need to go back a step and edit your data samples.
+MLもでるがこんらんしていたり、たかいいっかんせいやかくじつせいであなたのあくしょんをにんしきしていなかったりするばあいは、1すてっぷもどって、でーたさんぷるをへんしゅうするひつようがあります。
 
-1. Click the **Edit data samples** button in the top left corner of the screen.
-2. Visually inspect the data samples collected for your sports actions and remove any data samples that may be throwing off your model.
-3. Record more data samples for the different sports actions. Try switching the "athlete" and "coach" roles - there may be some differences between how people perform different actions. A model trained only on one person's movement may work less well for someone else.
-4. Click on the **Testing model** button to re-train and re-test your model.
+1. がめんのひだりうえにある **Edit data samples** ぼたんをくりっくしよう。
+2. すぽーつあくしょんのためにあつめたでーたさんぷるをめでみて、もでるのじゃまをしていそうなでーたさんぷるをとりのぞこう。
+3. いろいろなすぽーつあくしょんのでーたさんぷるをもっときろくしよう。「あすりーと」と「こーち」のやくわりをこうたいしてみよう - にんによってあくしょんのやりほうがちがうことがあります。1にんのにんのうごきだけでくんれんしたもでるは、ほかのにんではうまくはたらかないことがあります。
+4. **Testing model** ぼたんをくりっくして、もでるをさいくんれんしてさいてすとしよう。
 
 ### ~tip
 
-#### Educator checkpoint
+#### せんせいの ちぇっくぽいんと
 
-Walk around the classroom and ask each student if their ML model was confused during testing, and if so, ask them to explain their improvement plan. Ask, "Whose movements are represented by the data? Who might be excluded? How might you make your model more inclusive?"
+きょうしつをあるきまわって、かくせいとに、てすとなかにMLもでるがこんらんしたかどうかきき、もしそうなら、かいぜんけいかくをせつめいしてもらおう。「でーたはだれのうごきをあらわしていますか？だれがじょがいされるかもしれませんか？もでるをもっとほうかつてきにするにはどうすればいいですか？」ときこう。
 
 ### ~
 
-## 8. Use your model in a Sports Trainer program
+## 8. すぽーつとれーなーの ぷろぐらむで もでるを つかおう
 
-Now let's use our model in a Sports Trainer MakeCode project.
+もでるを、すぽーつとれーなーのMakeCodeぷろじぇくとでつかいましょう。
 
-**1.** From the CreateAI trainer screen, click on the **Edit in MakeCode** button.
+**1.** CreateAIのとれーなーがめんで、**Edit in MakeCode** ぼたんをくりっくしよう。
 
-This creates a project containing your model and its generated Machine Learning action blocks that will show a different icon when it recognizes the gesture.
+これにより、じぇすちゃーをにんしきしたときにことなるあいこんをひょうじする、せいせいされたきかいがくしゅうあくしょんぶろっくとあなたのもでるをふくむぷろじぇくとがつくられます。
 
-**2.** In the MakeCode Toolbox, click on **Extensions** and type in _**thsparks/ai-gesture-extension**_ into the search field
+**2.** MakeCodeのつーるぼっくすで **かくちょうきのう** をくりっくして、けんさくふぃーるどに _**thsparks/ai-gesture-extension**_ とにゅうりょくしよう
 
 ![ ](/static/mb/projects/sports-trainer/makecode-screen.png "MakeCode")
-<br/>_MakeCode project_
+<br/>_MakeCodeぷろじぇくと_
 
-**3.** Then click on the _**gesture-extension**_ to add it to your project.
+**3.** つぎに _**gesture-extension**_ をくりっくして、ぷろじぇくとについかしよう。
 
-You will see a new category appear in your Toolbox called "AI Gestures" that includes a couple blocks which automate the sending of data to a receiver micro:bit.  If you are curious how this extension works, you can look at the custom code [here](https://github.com/thsparks/ai-gesture-extension/blob/master/custom.ts).
+つーるぼっくすに「AI Gestures」というあたらしいかてごりがひょうじされ、じゅしんようmicro:bitへのでーたそうしんをじどうかするぶろっくがいくつかふくまれています。このかくちょうきのうがどのようにどうさするかきょうみがあるばあいは、[こちら](https://github.com/thsparks/ai-gesture-extension/blob/master/custom.ts) でかすたむこーどをみることができます。
 
-**4.** From the ``||gesture_palooza:AI Gestures||`` Toolbox category, drag out 3 ``||gesture_palooza:send gesture||`` blocks, and drop one each into the ``||ml:on ML start||`` events that represent your sports movements.
+**4.** ``||gesture_palooza:AI Gestures||`` つーるぼっくすかてごりから、``||gesture_palooza:send gesture||`` ぶろっくを3つどらっぐして、すぽーつのうごきをあらわす ``||ml:on ML start||`` いべんとのなかに1つずついれよう。
 
-**5.** In each ``||gesture_palooza:send gesture||`` block, type the name of the action.
+**5.** それぞれの ``||gesture_palooza:send gesture||`` ぶろっくに、あくしょんのなまえをにゅうりょくしよう。
 
-![ ](/static/mb/projects/sports-trainer/add-gesture-blocks.png "AI gesture blocks")
+![ ](/static/mb/projects/sports-trainer/add-gesture-blocks.png "AIじぇすちゃーぶろっく")
 
-For each correct sports movement our ML model detects, it will send a message to the receiver micro:bit with the name of the movement that it has detected.
+MLもでるがただしいすぽーつのうごきをけんしゅつするたびに、けんしゅつしたうごきのなまえとともに、じゅしんようmicro:bitにめっせーじをおくります。
 
-Now let's create a 1-minute timer for the AI Sports Trainer competition!
+AIすぽーつとれーなーのたいかいのために、1ふんかんのたいまーをつくりましょう！
 
-**6.** From the ``||input:Input||`` Toolbox category, drag out a ``||input:on button A pressed||`` and drop on the Workspace.
+**6.** ``||input:Input||`` つーるぼっくすかてごりから ``||input:on button A pressed||`` をどらっぐして、わーくすぺーすにおこう。
 
-**7.** From the ``||gesture_palooza:AI Gestures||`` Toolbox category, drag a ``||gesture_palooza:start timer||`` block and drop into the ``||input:on button A pressed||`` block.
+**7.** ``||gesture_palooza:AI Gestures||`` つーるぼっくすかてごりから ``||gesture_palooza:start timer||`` ぶろっくをどらっぐして、``||input:on button A pressed||`` ぶろっくのなかにいれよう。
 
-Your full program should look something like this:
+かんせいしたぷろぐらむは、つぎのようなかんじになるはずです:
 
-![ ](/static/mb/projects/sports-trainer/full-program.png "Complete program")
+![ ](/static/mb/projects/sports-trainer/full-program.png "かんせいした ぷろぐらむ")
 
-Example program - https://makecode.microbit.org/_H5gU4UL90Vkw
+れいのぷろぐらむ - https://makecode.microbit.org/_H5gU4UL90Vkw
 
-**8.** Click the purple **Download** button in the bottom left of the screen, and click **Next**.
+**8.** がめんのひだりしたにあるむらさきいろの **だうんろーど** ぼたんをくりっくして、**Next** をくりっくしよう。
 
-**9.** Select the **Same micro:bit** and click **Next**.
+**9.** **Same micro:bit** をえらんで、**Next** をくりっくしよう。
 
-**10.** Using the USB cable, connect your micro:bit to your computer, then click **Next**.
+**10.** USBけーぶるでmicro:bitをこんぴゅーたにつないで、**Next** をくりっくしよう。
 
-**11.** Click **Next** again, and then select the BBC micro:bit device in the browser dialog window and click **Connect**.
+**11.** もういちど **Next** をくりっくして、ぶらうざのだいあろぐうぃんどうでBBC micro:bitでばいすをえらんで、**Connect** をくりっくしよう。
 
-This will download your program to the micro:bit.
+これにより、ぷろぐらむがmicro:bitにだうんろーどされます。
 
-## 9. Prepare the Receiver micro:bit
+## 9. うけとりよう micro:bitを じゅんびしよう
 
-To conduct the AI Sports Trainer competition, the Teacher or facilitator should download the following program onto their micro:bit.
+AIすぽーつとれーなーのたいかいをおこなうには、せんせいまたはしんこうやくは、つぎのぷろぐらむをじぶんのmicro:bitにだうんろーどします。
 
 ```blocks
 let total = 0
@@ -394,48 +394,48 @@ input.onButtonPressed(Button.B, function () {
 ```
 https://makecode.microbit.org/_8i7535eWbE7T
 
-## 10. Compete for the best AI sports trainer!
+## 10. さいこうの AIすぽーつとれーなーを きそおう！
 
-Follow the steps below to compete for the best AI sports trainer model!
+さいこうのAIすぽーつとれーなーもでるをきそうために、したのすてっぷにじゅうおう！
 
-1. The teacher or class facilitator should have the receiver micro:bit on (either connected to a battery or USB cable).
-2. The teacher should **press button A** on the receiver micro:bit to reset (they will see a check icon appear and hear a beep).
-3. One at a time, each team should send their "athlete" representative to the front of the class to stand next to the teacher's micro:bit. The athlete should have their micro:bit connected to a battery pack, powered on, and secured to their body.
-4. The athlete should **press button A** to start the timer on their micro:bit (they will see a 3 second countdown along with some sounds).
-5. They have 1 minute to do as many sports movements as possible. Each movement that your ML model recognizes scores a point. The student should see the movement icon appear and a sound play for each correct score. And the teacher should see a + symbol appear on the receiver micro:bit.
-6. After the time is up, the student should see an X appear on their micro:bit along with a sound.
-7. The teacher should **press button B** on the receiver micro:bit to tally up the score
-7. The teacher should connect the receiver micro:bit to the computer via a USB cable, open their File Explorer, navigate to the MICROBIT drive, and double click the MY_DATA.HTM file to see the student score. Note - if the micro:bit is already connected, you many have to disconnect and reconnect to the USB cable to refresh the MY_DATA.HTM file.
+1. せんせいまたはくらすのしんこうやくは、じゅしんようmicro:bitのでんげんをいれておきます（でんちかUSBけーぶるにせつぞくします）。
+2. せんせいはじゅしんようmicro:bitの **ぼたんAをおして** りせっとします（ちぇっくのあいこんがひょうじされ、びーぷおとがきこえます）。
+3. かくちーむは1つずつ、「あすりーと」のだいひょうしゃをくらすのまえにおくり、せんせいのmicro:bitのとなりにたたせます。あすりーとは、micro:bitをでんちぱっくにせつぞくし、でんげんをいれて、からだにこていしておきます。
+4. あすりーとは **ぼたんAをおして** 、じぶんのmicro:bitのたいまーをかいしします（おととともに3びょうのかうんとだうんがみえます）。
+5. すぽーつのうごきをできるだけたくさんするじかんが1ふんあります。MLもでるがにんしきしたうごきごとに1ぽいんとです。せいとは、ただしくとくてんするたびに、うごきのあいこんがひょうじされ、おとがなるのがみえるはずです。そしてせんせいは、じゅしんようmicro:bitに + のきごうがひょうじされるのがみえるはずです。
+6. じかんがおわると、せいとはじぶんのmicro:bitにおととともにXがひょうじされるのがみえるはずです。
+7. せんせいはじゅしんようmicro:bitの **ぼたんBをおして** とくてんをごうけいします
+7. せんせいはじゅしんようmicro:bitをUSBけーぶるでこんぴゅーたにせつぞくし、ふぁいるえくすぷろーらーをひらいて、MICROBITどらいぶにいどうし、MY_DATA.HTMふぁいるをだぶるくりっくしてせいとのとくてんをみます。ちゅうい - micro:bitがすでにせつぞくされているばあいは、MY_DATA.HTMふぁいるをこうしんするために、USBけーぶるをいちどぬいてつなぎなおすひつようがあるかもしれません。
 
-![ ](/static/mb/projects/sports-trainer/my-data.png "micro:bit data log")
-<br/>_MY DATA log file_
+![ ](/static/mb/projects/sports-trainer/my-data.png "micro:bitの でーたろぐ")
+<br/>_MY DATAろぐふぁいる_
 
-## 11. Reflect and extend
+## 11. ふりかえりと はってん
 
-With their partners or as a class, students can discuss the following questions:
+ぱーとなーと、またはくらすとして、せいとはつぎのしつもんについてはなしあえます:
 
-- Which sports movements were the easiest for the ML model to recognize? Why do you think that is?
-- Could high confidence still produce an incorrect prediction?
-- From your experience, how many data samples did you need for the ML model to consistently recognize the movement?
-- Who was represented in the training data? How could you test more fairly?
-- In your program, which decisions came from the model, and which were explicit code rules?
-- How might AI gesture recognition models be used in real-life?
+- MLもでるがにんしきしやすかったすぽーつのうごきはどれですか？なぜだとおもいますか？
+- じしんがたかくても、まちがったよそくになることはありますか？
+- あなたのけいけんでは、MLもでるがうごきをあんていしてにんしきするために、でーたさんぷるはいくつひつようでしたか？
+- くんれんでーたには、だれがあらわれていましたか？もっとこうへいにてすとするにはどうすればいいですか？
+- あなたのぷろぐらむでは、どのはんだんがもでるからきて、どのはんだんがめいかくなこーどのるーるでしたか？
+- AIのじぇすちゃーにんしきもでるは、じっせいかつでどのようにつかわれるでしょうか？
 
-Possible extensions: 
-- Use the data logger to record specific X, Y, and Z accelerometer values for each sports movement, and use Microsoft Excel or other spreadsheet software to analyze patterns in the data.
-- Use your ML model in a real sports game to see if/how trained movements correlate to actual game outcomes or performance.
+かのうなはってん: 
+- でーたろがーをつかって、それぞれのすぽーつのうごきについて、かそくどせんさーのX、Y、Zのぐたいてきなあたいをきろくし、Microsoft Excelやほかのひょうけいさんそふとうぇあをつかって、でーたのぱたーんをぶんせきします。
+- じっさいのすぽーつげーむでMLもでるをつかって、くんれんしたうごきがじっさいのげーむのけっかやぱふぉーまんすとどのようにかんけいするかをみます。
 
-### Additional learning and references
+### さらに まなぶ・さんこうしりょう
 
 - [micro:bit CreateAI](https://createai.microbit.org/)
-- [micro:bit CreateAI Lessons](https://microbit.org/teach/lessons/?filters=createai)
-- [micro:bit in Sports](https://microbit.org/news/2026-04-14/5-ways-to-use-the-bbc-microbit-in-sport)
-- [micro:bit CreateAI user guide](https://microbit.org/get-started/user-guide/microbit-createai/)
-- [micro:bit CreateAI tablet apps](https://microbit.org/get-started/user-guide/mobile/#micro:bit-createai-app)
-- [MakeCode accelerometer reference](https://makecode.microbit.org/reference/input/acceleration)
-- [MakeCode radio reference](https://makecode.microbit.org/reference/radio)
-- [MakeCode data logger reference](https://makecode.microbit.org/reference/datalogger)
-- [Data logger user guide](https://microbit.org/get-started/user-guide/data-logging/)
+- [micro:bit CreateAI れっすん](https://microbit.org/teach/lessons/?filters=createai)
+- [すぽーつでのmicro:bit](https://microbit.org/news/2026-04-14/5-ways-to-use-the-bbc-microbit-in-sport)
+- [micro:bit CreateAI ゆーざーがいど](https://microbit.org/get-started/user-guide/microbit-createai/)
+- [micro:bit CreateAI たぶれっとあぷり](https://microbit.org/get-started/user-guide/mobile/#micro:bit-createai-app)
+- [MakeCode かそくどせんさーのりふぁれんす](https://makecode.microbit.org/reference/input/acceleration)
+- [MakeCode むせんのりふぁれんす](https://makecode.microbit.org/reference/radio)
+- [MakeCode でーたろがーのりふぁれんす](https://makecode.microbit.org/reference/datalogger)
+- [でーたろがーのゆーざーがいど](https://microbit.org/get-started/user-guide/data-logging/)
 
 ```package
 datalogger

@@ -1,8 +1,8 @@
-# Behind the MakeCode Hardware
+# MakeCodeはーどうぇあのうらがわ
 
-* [Watch Playlist on Youtube](https://www.youtube.com/watch?v=qqBmvHD5bCw&list=PLMMBk9hE-SeqDYtw9pGNPsQ10V_EGMyGe)
+* [YouTubeでぷれいりすとをみる](https://www.youtube.com/watch?v=qqBmvHD5bCw&list=PLMMBk9hE-SeqDYtw9pGNPsQ10V_EGMyGe)
 
-## Videos
+## どうが
 
 ```codecard
 [

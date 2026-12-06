@@ -1,18 +1,18 @@
-# Starter Blocks
+# はじめのぶろっく
 
 ## ~ hint
 
-Use your knowledge of blocks to learn JavaScript faster.
+ぶろっくのちしきをつかって、JavaScriptをよりはやくまなぼう。
 
 ## ~
 
-MakeCode can convert your blocks to JavaScript and back. Start your program with blocks and then jump into JavaScript as an easy way to begin working in the code.
+MakeCodeは、ぶろっくをJavaScriptに、そしてもどすことができます。ぶろっくでぷろぐらむをはじめてから、JavaScriptにじゃんぷするのは、こーどのさぎょうをはじめるかんたんなほうほうです。
 
-## Do it blocks then convert
+## ぶろっくで やってから へんかんしよう
 
-So you are pretty familiar with the blocks editor and still getting used to JavaScript? MakeCode can convert any block code into JavaScript. Let's see it in action.
+ぶろっくえでぃたにはかなりなれていて、JavaScriptにはまだなれているとちゅうですか？MakeCodeは、どんなぶろっくこーどでもJavaScriptにへんかんできます。じっさいにみてみましょう。
 
-* Create a simple program in the code editor.
+* こーどえでぃたで、かんたんなぷろぐらむをつくろう。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -26,7 +26,7 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-* Click on the **{} JavaScript** button in the top menu to convert the blocks to JavaScript. Voila!
+* うえのめにゅーの **{} JavaScript** ぼたんをくりっくすると、ぶろっくをJavaScriptにへんかんできます。じゃーん！
 
 ```typescript
 input.onButtonPressed(Button.A, function () {
@@ -40,11 +40,11 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## Go back to blocks
+## ぶろっくに もどろう
 
-Do you want to go back to editing with blocks again? MakeCode can convert your JavaScript code back into blocks.
+またぶろっくでへんしゅうすることにもどりたいですか？MakeCodeは、あなたのJavaScriptこーどをぶろっくにへんかんしなおせます。
 
-* Replace a few dots `.` with hash marks `#`.
+* いくつかのてん `.` をはっしゅまーく `#` におきかえよう。
 
 ```typescript
 input.onButtonPressed(Button.A, function () {
@@ -60,11 +60,11 @@ input.onButtonPressed(Button.A, function () {
 
 ### ~ hint
 
-Well, you changed your JavaScript code and nothing works anymore. You see gobs of red squiggles and you don't understand why... Don't panic, use the **Undo** button to revert your changes until everything works again.
+JavaScriptこーどをへんこうしたら、なにもうごかなくなりました。あかいなみせんがたくさんみえて、りゆうがわかりません...ぱにっくにならないで、**もとにもどす** ぼたんをつかって、すべてがふたたびうごくようになるまでへんこうをもとにもどそう。
 
 ### ~
 
-* Click on the **Blocks** button in the top to convert the JavaScript back to blocks.
+* うえの **ぶろっく** ぼたんをくりっくすると、JavaScriptをぶろっくにもどせます。
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -78,11 +78,11 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-## Grey blocks are a good sign!
+## はいいろの ぶろっくは よい しるし！
 
-If you start to write more complex JavaScript (it's great that you are!), MakeCode might not be able to convert it back to blocks. In that case, you will see _grey blocks_ in your block code. They represent chunks of JavaScript that are too complicated for blocks.
+もっとふくざつなJavaScriptをかきはじめたら（かいているのはすばらしいことです！）、MakeCodeがそれをぶろっくにもどせないばあいがあります。そのばあい、ぶろっくこーどのなかに _はいいろのぶろっく_ がひょうじされます。それらは、ぶろっくにはふくざつすぎるJavaScriptのかいをあらわしています。
 
-* Go back to **JavaScript** and add a second frame to create animation. This is something you can do in JavaScript but not in blocks.
+* **JavaScript** にもどって、2つめのふれーむをたして、あにめーしょんをつくろう。これはJavaScriptではできるけれど、ぶろっくではできないことです。
 
 ```typescript
 input.onButtonPressed(Button.A, function () {
@@ -96,7 +96,7 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-* Go to the **Blocks** editor and you will see a big **grey** block in the button handler. This is because you are creating code too complex for the blocks. Take it as a compliment!
+* **ぶろっく** えでぃたにいくと、ぼたんのはんどらーのなかにおおきな **はいいろ** のぶろっくがみえます。これは、ぶろっくにはふくざつすぎるこーどをつくっているためです。ほめことばだとおもいおう！
 
 ```blocks-ignore
 input.onButtonPressed(Button.A, function () {

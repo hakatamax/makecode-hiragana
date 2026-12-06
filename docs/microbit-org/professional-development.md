@@ -1,8 +1,8 @@
-# Educator Professional Development
+# せんせいのためのけんしゅう
 
-Professional development courses from the Micro:bit Educational Foundation.
+Micro:bit Educational Foundationによる、せんせいのせんもんのうりょくかいはつこーす。
 
-## Courses
+## こーす
 
 ```codecard
 [{

@@ -1694,19 +1694,19 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Writing Functions</h1>
+        <h1>かんすうをかこう</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Create functions to keep the code you want to use again. You can make really useful functions when you write them in JavaScript.</p>
+            <p>さいりようしたいこーどをたもつためにかんすうをつくろう。JavaScriptでかくと、とてもべんりなかんすうがつくれます。</p>
 
         </div>
     </div>
-<p>Often you'll want to use some portion of code to do a similar task multiple times. Rather than putting that code in your program at multiple places, you can put it in a function and reuse it!</p>
-<h2>The function</h2><p>You might have some code that shows your name on the screen:</p>
+<p>おおくのばあい、にたたすくをふくすうかいおこなうために、こーどのいちぶをつかいたくなります。ぷろぐらむのふくすうのばしょにそのこーどをおくかわりに、かんすうのなかにおいてさいりようできます！</p>
+<h2>かんすう</h2><p>がめんになまえをひょうじするこーどがあるかもしれません:</p>
 <pre><code class="lang-blocks">basic.showString("My name is: ")
 basic.pause(300)
-basic.showString("Super Coder")</code></pre><p>If you want to display your name from multiple places in your program, you need to repeat these three blocks at each place. This example displays your name two times by using the same three blocks of code twice:</p>
+basic.showString("Super Coder")</code></pre><p>ぷろぐらむのふくすうのばしょからなまえをひょうじしたいばあいは、それぞれのばしょでこの3つのぶろっくをくりかえすひつようがあります。このれいでは、おなじ3つのこーどのぶろっくを2かいつかって、なまえを2かいひょうしめしています:</p>
 <pre><code class="lang-blocks">// Countdown to show my name
 let count = 10
 while (count &gt; 0) {
@@ -1721,23 +1721,23 @@ basic.pause(2000)
 // show my name again...
 basic.showString("My name is: ")
 basic.pause(300)
-basic.showString("Super Coder")</code></pre><p>With a function you can put all of the code for showing your name in just one place and reuse it by <em>calling</em> the function. Let's give it a try!</p>
-<p>In the Blocks editor, go over to the Toolbox and click on <strong>Advanced</strong>. Some more block categories should appear and one of them is <code>||functions:Functions||</code>. Click on <code>||functions:Functions||</code> and press the <strong>Make a Function</strong> button. Name the function as <code>"showMyName"</code> and click <strong>OK</strong>. Add in the three blocks used to display your name. Go back to <code>||functions:Functions||</code> and pull out <code>||functions:call function showMyName||</code> and put it into <code>||basic:on start||</code>.</p>
+basic.showString("Super Coder")</code></pre><p>かんすうをつかえば、なまえをひょうじするためのすべてのこーどを1かところにおいて、それを <em>よびだす</em> ことでさいりようできます。ためしてみましょう！</p>
+<p>ぶろっくえでぃたで、つーるぼっくすにいって <strong>じょうきゅうしゃむけ</strong> をくりっくしよう。ぶろっくかてごりがもっとひょうじされ、その1つが <code>||functions:Functions||</code> です。<code>||functions:Functions||</code> をくりっくして、<strong>Make a Function</strong> ぼたんをおそう。かんすうに <code>"showMyName"</code> となまえをつけて、<strong>OK</strong> をくりっくしよう。なまえをひょうじするためにつかう3つのぶろっくをついかしよう。<code>||functions:Functions||</code> にもどって、<code>||functions:call function showMyName||</code> をとりだして、<code>||basic:on start||</code> のなかにいれよう。</p>
 <pre><code class="lang-blocks">function showMyName() {
     basic.showString("My name is: ")
     basic.pause(300)
     basic.showString("Super Coder")
 }
 
-showMyName()</code></pre><p>You now have a function that shows your name and the code inside it is run by when the function is called using its name. Switch over to the JavaScript editor to look at your function's code:</p>
+showMyName()</code></pre><p>これで、なまえをひょうじするかんすうができ、そのなかのこーどは、なまえをつかってかんすうがよびだされたときにじっこうされます。JavaScriptえでぃたにきりかえて、かんすうのこーどをみよう:</p>
 <pre><code class="lang-typescript">function showMyName() {
     basic.showString("My name is: ")
     basic.pause(300)
     basic.showString("Super Coder")
 }
 
-showMyName()</code></pre><p>In JavaScript, a function uses the <code>function</code> statement, it has a name, like <strong>showMyName</strong>, and the code for showing your name is inside brackets <code>{</code> and <code>}</code>. Code that is put inside the function, between the brackets, is called the <em>body</em> of the function. To use the function, you <em>call</em> it. This means that you use the function name at some place in the program to actually run the code inside the function.</p>
-<p>Here, the program to display your name twice now uses the <strong>showMyName</strong> function instead of repeating the same three blocks of display code:</p>
+showMyName()</code></pre><p>JavaScriptでは、かんすうは <code>function</code> ぶんをつかい、<strong>showMyName</strong> のようななまえをもち、なまえをひょうじするためのこーどはなかかっこ <code>{</code> と <code>}</code> のなかにあります。かんすうのなか、かっこのまにいれられたこーどは、かんすうの <em>ほんたい</em> とよばれます。かんすうをつかうには、それを <em>よびだします</em> 。これは、ぷろぐらむのどこかでかんすうのなまえをつかって、じっさいにそのなかのこーどをじっこうすることをいみします。</p>
+<p>ここでは、なまえを2かいひょうしめするぷろぐらむは、おなじ3つのひょうじこーどのぶろっくをくりかえすかわりに、<strong>showMyName</strong> かんすうをつかっています:</p>
 <pre><code class="lang-blocks">// A function to show my name
 function showMyName() {
     basic.showString("My name is: ")
@@ -1756,17 +1756,17 @@ showMyName()
 // wait 2 seconds and show my name again
 basic.pause(2000)
 // show my name again...
-showMyName()</code></pre><p>You see that we used, or called, the function <strong>showMyName</strong> two times and didn't need to use those blocks to display your name over again.</p>
-<h2>Function parameter</h2><p>You can see that a function is really useful when you want to reuse some code, especially if it's a lot of code! But wait, functions are even more powerful when you can send them some information to work with!</p>
-<p>The <strong>showMyName</strong> function would really be awesome if it could display anyone's name. So, how can we make it do that? Well, let's use a <em>parameter</em>. A parameter is like a variable but it's a special variable only for the function. It allows your program to send, or <em>pass</em>, a value to the function. Just like a variable, the parameter has a <a href="/makecode-hiragana/docs/types.html">type</a> for the value passed in it. To use a parameter with a function, we need to work with its code in the JavaScript editor since using a parameter makes the function too complex to be a block.</p>
-<p>Go over to the JavaScript editor and change the function's name from <strong>showMyName</strong> to just <strong>showName</strong>. Give it a parameter to display anyone's name by inserting <code>name: string</code> in between the <code>(</code> <code>)</code> after the function name.</p>
+showMyName()</code></pre><p>かんすう <strong>showMyName</strong> を2かいつかった（よびだした）ことがわかります。そして、なまえをひょうじするためにそれらのぶろっくをふたたびつかうひつようはありませんでした。</p>
+<h2>かんすうの ぱらめーた</h2><p>かんすうは、とくにたくさんのこーどのばあい、こーどをさいりようしたいときにほんとうにべんりだということがわかります！でもまってください、かんすうは、さぎょうするためのじょうほうをおくることができると、さらにきょうりょくになります！</p>
+<p><strong>showMyName</strong> かんすうは、だれのなまえでもひょうじできればほんとうにすばらしいものになります。では、どうすればそれができるでしょうか？ <em>ひきすう</em> をつかいましょう。ひきすうはへんすうのようなものですが、かんすうのためだけのとくべつなへんすうです。ぷろぐらむがかんすうにあたいをおくる、つまり <em>わたす</em> ことをかのうにします。へんすうとおなじように、ひきすうには、わたされるあたいの <a href="/makecode-hiragana/docs/types.html">かた</a> があります。かんすうでひきすうをつかうには、JavaScriptえでぃたでそのこーどをあつかうひつようがあります。ひきすうをつかうと、かんすうはぶろっくにするにはふくざつすぎるためです。</p>
+<p>JavaScriptえでぃたにいって、かんすうのなまえを <strong>showMyName</strong> から <strong>showName</strong> だけにへんこうしよう。かんすうのなまえのうしろの <code>(</code> <code>)</code> のまに <code>name: string</code> をそうにゅうして、だれのなまえでもひょうじできるひきすうをあたえよう。</p>
 <pre><code class="lang-typescript">// A function to show anyone's name
 function showName(name: string) {
     basic.showString("My name is: ")
     basic.pause(300)
     basic.showString(name)
-}</code></pre><p>The parameter for <strong>showName</strong> has the name of, well, <code>name</code> of course. The parameter has a type of <a href="/makecode-hiragana/docs/types/string.html">string</a> so it can have the text of anyone's name. The function is used, or called, with this new name and the text for someone's name is passed to it inside the function's parentheses <code>(</code> and <code>)</code>.</p>
-<p>Inside the function, the parameter is used with <code>basic.showString(name)</code>. The text value in the parameter will display on the screen rather than the actual, or <em>literal</em> text of someone's name like before. This is how a name is <em>passed to</em> and <em>used by</em> this function. Now that the function has its new, extra power, let's use it! Add the extra lines of code shown here:</p>
+}</code></pre><p><strong>showName</strong> のひきすうのなまえは、もちろん <code>name</code> です。ひきすうは <a href="/makecode-hiragana/docs/types/string.html">もじれつ</a> かたなので、だれのなまえのてきすとでもいれることができます。かんすうはこのあたらしいなまえでつかわれ、つまりよびだされ、だれかのなまえのてきすとはかんすうのかっこ <code>(</code> と <code>)</code> のなかでわたされます。</p>
+<p>かんすうのなかでは、ひきすうは <code>basic.showString(name)</code> といっしょにつかわれます。ひきすうのてきすとあたいががめんにひょうじされます。これは、いぜんのようにだれかのなまえのじっさいの、つまり <em>りてらるな</em> てきすとではありません。これが、なまえがかんすうに <em>わたされ</em> 、かんすうで <em>つかわれる</em> ほうほうです。かんすうがあたらしいちからをえたので、つかってみましょう！ここにしめしたついかのおこなをくわえよう:</p>
 <pre><code class="lang-typescript">// my friend's name
 let friendName = "Ace Debugger"
 
@@ -1782,8 +1782,8 @@ showName("Super Coder")
 // wait 2 seconds and show my friend's name
 basic.pause(2000)
 // show my friend's name...
-showName(friendName)</code></pre><p>Like before, we used the function two times except now we are sending the names to the function. The first call to <strong>showName</strong> uses a literal text string <code>"Super Coder"</code> as the value for the <code>name</code> parameter. Since the parameter is a string, we can also send a value from another string variable to the function. This is done when <code>friendName</code> is passed to <strong>showName</strong>.</p>
-<p>Remember, since your function now uses a parameter, it's too complicated to convert into a block. So, a grey block is shown for it when you switch over to <strong>Blocks</strong> view.</p>
+showName(friendName)</code></pre><p>まえのように、かんすうを2かいつかいましたが、こんどはなまえをかんすうにおくっています。<strong>showName</strong> のさいしょのよびだしは、<code>name</code> ひきすうのあたいとしてりてらるなてきすともじれつ <code>"Super Coder"</code> をつかっています。ひきすうはもじれつなので、べつのもじれつへんすうのあたいをかんすうにおくることもできます。これは、<code>friendName</code> が <strong>showName</strong> にわたされるときにおこなわれます。</p>
+<p>おぼえておこう: かんすうはいまやひきすうをつかっているので、ぶろっくにへんかんするにはふくざつすぎます。そのため、<strong>ぶろっく</strong> ひょうじにきりかえると、そのかんすうははいいろのぶろっくとしてひょうじされます。</p>
 <pre><code class="lang-blocks">// A function to show anyone's name
 function showName(name: string) {
     basic.showString("My name is: ")
@@ -1792,13 +1792,13 @@ function showName(name: string) {
 }
 
 // show my name...
-showName("Super Coder")</code></pre><h2>Return value</h2><p>Now you probably think that functions can't possibly be anymore awesome, right? Well, they get better still. A function can give you back a value after it finishes doing it's work. How amazing is that? This is called a <em>return value</em> which is the result of some work or computation the function did. Not all functions have or need a return value. The function for showing a name just displayed it on the screen. It didn't need to give your program back any result. You can make functions though that work on some data and provide you with a result.</p>
-<p>As an example, you might want to know what the total for a series of numbers is, starting from <code>1</code> to <code>100</code>. This could be calculated in a loop:</p>
+showName("Super Coder")</code></pre><h2>もどりち</h2><p>もうかんすうはこれいじょうすばらしくなれないとおもっているでしょう？ところが、もっとよくなります。かんすうは、しごとをおえたのちにあたいをかえすことができます。すごいでしょう？これは <em>もどりち</em> とよばれ、かんすうがいったしごとやけいさんのけっかです。すべてのかんすうにもどりちがあるわけでも、ひつようなわけでもありません。なまえをひょうじするかんすうは、がめんにひょうじしただけです。ぷろぐらむにけっかをかえすひつようはありませんでした。しかし、でーたをつかってさぎょうし、けっかをていきょうするかんすうをつくることもできます。</p>
+<p>れいとして、<code>1</code> から <code>100</code> までのすうちのごうけいをしりたいとします。これはるーぷでけいさんできます:</p>
 <pre><code class="lang-blocks">let sum = 0
 for (let i = 0; i &lt;= 100 - 1; i++) {
     sum += i + 1
 }
-basic.showNumber(sum)</code></pre><p>A better way to do this is to make a function that will add up the numbers. We could even give it a parameter so the maximum number is passed in and not limited to just <code>100</code>. In the JavaScript editor we can make a function to do this:</p>
+basic.showNumber(sum)</code></pre><p>これをおこなうもっとよいほうほうは、すうちをごうけいするかんすうをつくることです。さいだいのかずをひきすうとしてわたせるようにすれば、<code>100</code> だけにかぎらなくなります。JavaScriptえでぃたでは、つぎのようなかんすうをつくれます:</p>
 <pre><code class="lang-typescript">function seriesSum(n: number) {
     let sum = 0;
     for (let i = 1; i &lt;= n; i++) {
@@ -1809,14 +1809,14 @@ basic.showNumber(sum)</code></pre><p>A better way to do this is to make a functi
 
 seriesSum(100)
 basic.pause(2000)
-seriesSum(25)</code></pre><p>What if you didn't want to show the series total but wanted to use the value somewhere else in the program? We can get the number by adding a return value to the function.</p>
+seriesSum(25)</code></pre><p>きゅうすうのごうけいをひょうじしたくないけれど、そのあたいをほかのばしょでつかいたいばあいはどうでしょう？かんすうにもどりちをついかすることで、そのかずがえられます。</p>
 <pre><code class="lang-typescript">function seriesSum(n: number) {
     let sum = 0;
     for (let i = 1; i &lt;= n; i++) {
         sum += i
     }
     return sum
-}</code></pre><p>This is done with the <code>return</code> statement along with the value to return. The return value could be a literal value such as <code>1</code>, or a variable like <code>sum</code>. We can now use the return value from <strong>seriesSum</strong> in other parts of the program.</p>
+}</code></pre><p>これは、かえすあたいといっしょに <code>return</code> ぶんをつかっておこないます。もどりちは、<code>1</code> のようなりてらるあたいでも、<code>sum</code> のようなへんすうでもかまいません。これで、<strong>seriesSum</strong> からのもどりちを、ぷろぐらむのほかのぶぶんでつかえるようになりました。</p>
 <pre><code class="lang-typescript">let total = 0
 
 function seriesSum(n: number) {
@@ -1828,7 +1828,7 @@ function seriesSum(n: number) {
 }
 
 total = seriesSum(100)
-basic.showNumber(total)</code></pre><p>Let's use the function multiple times in different ways. Copy this code into the JavaScript editor and watch the values from the different uses of <strong>seriesSum</strong> appear on the screen.</p>
+basic.showNumber(total)</code></pre><p>かんすうをいろいろなほうほうでなんかいもつかいましょう。このこーどをJavaScriptえでぃたにこぴーして、<strong>seriesSum</strong> のいろいろなつかいかたであたいががめんにひょうじされるのをみよう。</p>
 <pre><code class="lang-typescript">let total = 0
 
 function seriesSum(n: number) {
@@ -1852,11 +1852,11 @@ total = seriesSum(total)
 basic.showNumber(total)
 basic.pause(2000)
 // use the return code of the function as a parameter
-basic.showNumber(seriesSum(100))</code></pre><p>Your getting the idea that functions are really useful and quite versatile in what they can do and how you can use them!</p>
-<h2>Functions and code changes</h2><p>One real advantage to using functions is to limit <em>side-effects</em> when modifying your code. You might realize that the code inside the <strong>seriesSum</strong> function could be replaced with a simple math formula that calculates the sum in one operation. The entire <code>for</code> loop can be replaced to make the function body really simple:</p>
+basic.showNumber(seriesSum(100))</code></pre><p>かんすうはほんとうにべんりで、できることやつかいかたのはばがひろいというかんがえがつかめてきました！</p>
+<h2>かんすうと こーどの へんこう</h2><p>かんすうをつかうほんとうのりてんの1つは、こーどをへんこうするさいの <em>ふくさよう</em> をせいげんすることです。<strong>seriesSum</strong> かんすうのなかのこーどは、1かいのえんざんでごうけいをけいさんするかんたんなすうしきにおきかえられることにきづくかもしれません。<code>for</code> るーぷぜんたいをおきかえて、かんすうのほんたいをほんとうにかんたんにできます:</p>
 <pre><code class="lang-typescript">function seriesSum(n: number) {
     return (n * (n + 1)) / 2
-}</code></pre><p>If a program wasn't using a function to calculate the series sum and you wanted to make this change, you would need to find every place in the program that had this <code>for</code> loop. That really increases both the work you have to do and the chances of making errors in your code. By using a function, a code change is just in one place and the rest of your program doesn't need to be changed. That helps limit where any new errors or strange behaviors might happen.</p>
+}</code></pre><p>ぷろぐらむがきゅうすうのごうけいをけいさんするためにかんすうをつかっていなくて、このへんこうをしたいばあい、ぷろぐらむのなかの、この <code>for</code> るーぷがあるすべてのばしょをみつけるひつようがあります。それにより、さぎょうりょうも、こーどにまちがいがはいりこむかのうせいもおおきくふえます。かんすうをつかうことで、こーどのへんこうは1かところだけですみ、ぷろぐらむののこりのぶぶんはへんこうするひつようがありません。これにより、あたらしいえらーやおかしなどうさがおこりうるばしょをげんていできます。</p>
 
     </div>
 

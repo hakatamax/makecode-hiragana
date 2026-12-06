@@ -1,12 +1,12 @@
-# Conditional Loops
+# じょうけんるーぷ
 
 ## ~ avatar
 
-Work with your conditional loop blocks in JavaScript and make them do more.
+JavaScriptでじょうけんつきるーぷぶろっくをあつかい、もっといろいろできるようにしよう。
 
 ## ~
 
-The conditional loops let you run some part of a program multiples times while some condition remains true. In MakeCode these conditional loops are in the **[while](/blocks/loops/while)**, **[for](/blocks/loops/for)**, and **[repeat](/blocks/loops/repeat)** blocks:
+じょうけんつきるーぷでは、じょうけんがしんであるかん、ぷろぐらむのいちぶをふくすうかいじっこうできます。MakeCodeでは、これらのじょうけんつきるーぷは **[while](/blocks/loops/while)**、**[for](/blocks/loops/for)**、**[repeat](/blocks/loops/repeat)** のぶろっくにあります:
 
 ```block
 while (true) {}
@@ -20,7 +20,7 @@ for (let index = 0; index <= 4; index++) {}
 for (let i = 0; i < 4; i++) {}
 ```
 
-In JavaScript, the code inside the loops is surrounded by a loop statement, its condition, and some braces `{ }`. The condition says whether the loop continues or stops and is inside parentheses ``( )`` right next to the loop statement. Go to the editor and drag out the three blocks shown above, then switch to JavaScript. You'll see that the code for them, without the comments, is just like this:
+JavaScriptでは、るーぷのなかのこーどは、るーぷぶんと、そのじょうけん、そしてなかかっこ `{ }` でかこまれています。じょうけんは、るーぷがつづくかとまるかをしめし、るーぷぶんのすぐとなりのまるかっこ ``( )`` のなかにあります。えでぃたにいって、うえにしめした3つのぶろっくをとりだして、JavaScriptにきりかえよう。こめんとをのぞいたそのこーどは、ちょうどつぎのようになっているはずです:
 
 ```typescript
 // the 'while' loop of course
@@ -39,11 +39,11 @@ for (let i = 0; i < 4; i++) {
 }
 ```
 
-One thing you may not have expected is that the ``||loops:repeat||`` block is actually a ``for () { }`` loop in JavaScript. We'll talk about that a little later.
+よそうしていなかったかもしれないことの1つは、``||loops:repeat||`` ぶろっくは、じっさいにはJavaScriptでは ``for () { }`` るーぷだということです。これについてはあとですこしはなします。
 
-## While Loop
+## while るーぷ
 
-The ``||loops:while||`` loop is probably the simplest of the loops. It has just a single condition that, while true, causes the code inside the loop to continue to run. The loop here will show the number in the ``count`` variable on the screen until ``count`` reaches the value of `5`.
+``||loops:while||`` るーぷは、おそらくもっともたんじゅんなるーぷです。じょうけんは1つだけで、それがしんであるかん、なかのこーどがうごきつづけます。ここのるーぷは、``count`` が `5` のあたいにたっするまで、``count`` へんすうのすうちをがめんにひょうじします。
 
 
 ```block
@@ -55,7 +55,7 @@ while (count < 5) {
 }
 ```
 
-In JavaScript, the code inside the loop is surrounded by the **while** loop, its condition, and the braces `{ }`. The condition is inside parentheses right next to the **while** statement. Go ahead and copy this code into the JavaScript editor:
+JavaScriptでは、るーぷのなかのこーどは **while** るーぷと、そのじょうけん、なかかっこ `{ }` でかこまれています。じょうけんは、**while** ぶんのすぐとなりのまるかっこのなかにあります。このこーどをJavaScriptえでぃたにこぴーしよう:
 
 ```typescript
 let count = 0
@@ -66,9 +66,9 @@ while (count < 5) {
 }
 ```
 
-Watch in the simulator and see how the value of ``count`` goes from `0` to `4`.
+しみゅれーたでみて、``count`` のあたいが `0` から `4` にどうかわるかかくにんしよう。
 
-Alright, now take the ``while (count < 5)`` out from the beginning of the loop and place at the end of loop on the same line as the `}` that closes the loop. Your loop should look like:
+では、るーぷのさいしょから ``while (count < 5)`` をとりだして、るーぷのおわりの、るーぷをとじる `}` とおなじおこにおこう。るーぷはつぎのようになるはずです:
 
 ```typescript-ignore
 let count = 0
@@ -79,7 +79,7 @@ let count = 0
 } while (count < 5)
 ```
 
-You'll have a squiggle at the end of the line with ``} while (count < 5)`` which means we have invalid code. Don't worry, we'll fix that right now! At the beginning of the loop, insert the word ``do`` just before left brace `{`. The error should go away and the simulator will count from `0` to `4` just like before when the word ``while`` was at the beginning of the loop.
+``} while (count < 5)`` のあるおこのさいごになみせんがひょうじされます。これは、こーどがむこうであることをいみします。しんぱいしないで、いますぐなおしましょう！るーぷのさいしょで、さちゅうかっこ `{` のちょくぜんに ``do`` というたんごをそうにゅうしよう。えらーがきえて、しみゅれーたは、るーぷのさいしょに ``while`` というたんごがあったときとおなじように、`0` から `4` までかぞえるはずです。
 
 ```typescript
 let count = 0
@@ -90,11 +90,11 @@ do {
 } while (count < 5)
 ```
 
-What we've just done is created a **do** loop or, as it's sometimes called, a **do while** loop. It's a **while** loop with its outsides flipped around. It works just like a regular **while** except that the loop's condition isn't checked until at the end. It expects that when the first time the code in the loop is run, the condition in the loop is satisfactory to run the code inside. However, if the value for ``count`` was initialized to something invalid, say ``let count = 5``, before loop, then the code inside will run even for a value we don't want. The **do** loop isn't used very often but it can be useful in some cases.
+いまいったことは、**do** るーぷ、またはときには **do while** るーぷとよばれるものをつくったことです。これは、そとがわがうらかえしになった **while** るーぷです。つうじょうの **while** とおなじようにどうさしますが、るーぷのじょうけんはさいごまでちぇっくされません。るーぷのなかのこーどがさいしょにじっこうされるとき、るーぷのじょうけんが、なかのこーどをじっこうするのにじゅうぶんであることをぜんていとしています。しかし、``count`` のあたいが、るーぷのまえに ``let count = 5`` のようなむこうなあたいでしょきかされていたばあい、なかのこーどは、のぞまないあたいでもじっこうされてしまいます。**do** るーぷはあまりつかわれませんが、ばあいによってはべんりです。
 
-## For Loop
+## for るーぷ
 
-The ``||loops:for||`` loop block is super useful since it gives you both an index value and a condition to stop the loop with. The index value let's you _iterate_, or move, from one sequential value to the next. The condition for the loop can include the index value as part of it's check to continue the loop, like when the last value you want to use is reached. For our example that counts from `0` to `4`, we can just use the index as our count. Pull out the blocks for this example in the Blocks editor:
+``||loops:for||`` るーぷぶろっくは、いんでっくすのあたいと、るーぷをやめるじょうけんのりょうほうをあたえてくれるので、とてもべんりです。いんでっくすのあたいにより、れんぞくしたあたいを1つずつ _くりかえしすすめる_ ことができます。るーぷのじょうけんには、いんでっくすのあたいをちぇっくのいちぶとしてふくめることができます。たとえば、つかいたいさいごのあたいにたっしたときなどです。`0` から `4` までかぞえるれいでは、いんでっくすをそのままかうんととしてつかえます。ぶろっくえでぃたで、このれいのぶろっくをとりだそう:
 
 ```block
 for (let index = 0; index <= 4; index++) {
@@ -103,7 +103,7 @@ for (let index = 0; index <= 4; index++) {
 }
 ```
 
-What if we want to change the direction of iteration and display the values of `4` to `0` by iterating in the negative direction (a decreasing index)? Switch over to the JavaScript editor and let's make this change. In the **for** statement line, change ``index = 0`` to ``index = 4``. Then, change the condition from ``index <= 4`` to ``index >= 0``. Finally, change the iterator ``index++`` to ``index--``.
+くりかえしのほうこうをかえて、いんでっくすをふのほうこうにくりかえす（げんしょうするいんでっくす）ことで、`4` から `0` のあたいをひょうじしたいばあいはどうでしょう？JavaScriptえでぃたにきりかえて、このへんこうをしましょう。**for** ぶんのぎょうで、``index = 0`` を ``index = 4`` にへんこうしよう。つぎに、じょうけんを ``index <= 4`` から ``index >= 0`` にへんこうしよう。さいごに、いてれーた ``index++`` を ``index--`` にへんこうしよう。
 
 
 ```typescript
@@ -113,7 +113,7 @@ for (let index = 4; index >= 0; index--) {
 }
 ```
 
-You'll now see in the simulator that the value displayed on the screen counts down from `4` to `0`. This form of the **for** loop is too complicated for blocks so when you switch back to the Blocks editor the entire loop is shown in a grey block.
+しみゅれーたでは、がめんにひょうじされるあたいが `4` から `0` へかうんとだうんするのがみえるようになりました。このかたちの **for** るーぷはぶろっくにはふくざつすぎるので、ぶろっくえでぃたにきりかえると、るーぷぜんたいがはいいろのぶろっくにひょうじされます。
 
 ```block-ignore
 for (let index = 4; index >= 0; index--) {
@@ -122,9 +122,9 @@ for (let index = 4; index >= 0; index--) {
 }
 ```
 
-### For Loop Condition
+### for るーぷの じょうけん
 
-The condition in the **for** loop statement doesn't have to use the loop's index. You can use some other conditional value if you want. Let's restore our first example and pull in a ``||input:on button A pressed||``. Make a variable called ``showNumbers`` and set it to `true`. Inside ``||input:on button A pressed||`` set ``showNumbers`` to ``false``.
+**for** るーぷぶんのじょうけんは、るーぷのいんでっくすをつかうひつようはありません。のぞむなら、ほかのじょうけんのあたいをつかうこともできます。さいしょのれいをふくげんして、``||input:on button A pressed||`` をとりこもう。``showNumbers`` というへんすうをつくって、`true` にせっとしよう。``||input:on button A pressed||`` のなかで、``showNumbers`` を ``false`` にせっとしよう。
 
 ```blocks
 let showNumbers = true
@@ -137,7 +137,7 @@ for (let index = 0; index <= 4; index++) {
 }
 ```
 
-The button press will change ``showNumbers`` to `true` but it doesn't do anything to the loop. Switch to JavaScript and change the condition in the **for** loop from ``index <= 4`` to be just ``showNumbers``. This is equivalent to the check for ``showNumbers == true`` but it's a shorter way to say it.
+ぼたんをおすと ``showNumbers`` が `true` にかわりますが、るーぷにはなにもしません。JavaScriptにきりかえて、**for** るーぷのじょうけんを ``index <= 4`` から ``showNumbers`` だけにへんこうしよう。これは ``showNumbers == true`` のちぇっくとおなじですが、よりみじかいかきかたです。
 
 ```typescript
 let showNumbers = true
@@ -150,11 +150,11 @@ for (let index = 0; showNumbers; index++) {
 }
 ```
 
-Now that we changed the condition from using the index, the loop will keep counting forever until you press button **A**.
+じょうけんをいんでっくすをつかうことからへんこうしたので、ぼたん **A** をおすまで、るーぷはえいえんにかぞえつづけます。
 
-## Repeat Loop
+## くりかえしるーぷ
 
-So, as you saw earlier, the ``||loops:repeat||`` loop block actually turns out to be a **for** loop. Yes it's true, but this form of the **for** loop is used to simply repeat the code inside the loop. The code inside doesn't do anything with the index value used in the **for** loop statement.
+そう、まえにみたように、``||loops:repeat||`` るーぷぶろっくは、じつは **for** るーぷであることがわかります。ほんとうです。ただし、このかたちの **for** るーぷは、るーぷのなかのこーどをたんにくりかえすためにつかわれます。なかみのこーどは、**for** るーぷぶんでつかわれるいんでっくすのあたいではなにもしません。
 
 ```block
 let count = 0
@@ -165,7 +165,7 @@ for (let index = 0; index < 5; index++) {
 }
 ```
 
-Let's modify the code for the ``||loops:repeat||`` block just a little. Pull out the block for the ``||loops:repeat||`` loop and the blocks inside it for counting and displaying the number `0` to `4`. Switch to JavaScript.
+``||loops:repeat||`` ぶろっくのこーどをすこしだけへんこうしましょう。``||loops:repeat||`` るーぷのぶろっくと、`0` から `4` までかぞえてひょうじするためのなかのぶろっくをとりだそう。JavaScriptにきりかえよう。
 
 ```typescript
 let count = 0
@@ -176,7 +176,7 @@ for (let index = 0; index < 5; index++) {
 }
 ```
 
-Add the index value of ``index`` to ``count`` inside ``basic.showNumber()``. Also, delete the line for ``count += ``. Your code should now look like this:
+``index`` のいんでっくすのあたいを、``basic.showNumber()`` のなかの ``count`` にくわえよう。また、``count += `` のぎょうさくじょしよう。こーどはつぎのようになるはずです:
 
 ```typescript
 let count = 0
@@ -186,7 +186,7 @@ for (let index = 0; index < 5; index++) {
 }
 ```
 
-When run in the simulator, this code behaves just like before except that you're now increasing the value shown on the screen with the loop's index rather than with just the value of ``count`` itself. Now, switch back to Blocks and see what it looks like:
+しみゅれーたでじっこうすると、このこーどはまえとおなじようにどうさしますが、こんどはがめんにひょうじされるあたいが、``count`` じたいのあたいではなく、るーぷのいんでっくすでふえていきます。では、ぶろっくにもどして、どのようにみえるかかくにんしよう:
 
 ```block
 let count = 0
@@ -196,4 +196,4 @@ for (let index = 0; index < 5; index++) {
 }
 ```
 
-Ah! Our original ``||loops:repeat||`` loop changed to a ``||loops:for||`` loop! Why? Well, this is because the code inside the loop used the index from the loop statement. This makes the loop more complex and it's no longer just simply repeating what's inside of it.
+あれ！もとの ``||loops:repeat||`` るーぷが ``||loops:for||`` るーぷにかわりました！なぜでしょう？それは、るーぷのなかのこーどが、るーぷぶんのいんでっくすをつかったためです。これによりるーぷはよりふくざつになり、たんになかみをくりかえすだけではなくなります。

@@ -1,12 +1,12 @@
-# Blocks to JavaScript
+# ぶろっくからJavaScriptへ
 
 ## ~ avatar
 
-Are you ready to try JavaScript to write your code?
+こーどをかくのにJavaScriptをためすじゅんびはできましたか？
 
 ## ~
 
-### Projects
+### ぷろじぇくと
 
 ```codecard
 [
@@ -62,12 +62,12 @@ Are you ready to try JavaScript to write your code?
 ]
 ```
 
-## See Also
+## もっとみる
 
-[Hello JavaScript](/courses/blocks-to-javascript/hello-javascript),
-[Starter Blocks](/courses/blocks-to-javascript/starter-blocks),
-[Writing Code](/courses/blocks-to-javascript/writing-code),
-[Complex Conditionals](/courses/blocks-to-javascript/complex-conditionals),
-[Conditional Loops](/courses/blocks-to-javascript/conditional-loops),
-[Command Responder](/courses/blocks-to-javascript/command-responder),
-[Writing Functions](/courses/blocks-to-javascript/writing-functions)
+[はろー JavaScript](/courses/blocks-to-javascript/hello-javascript),
+[はじめのぶろっく](/courses/blocks-to-javascript/starter-blocks),
+[こーどをかこう](/courses/blocks-to-javascript/writing-code),
+[ふくざつなじょうけんぶんき](/courses/blocks-to-javascript/complex-conditionals),
+[じょうけんるーぷ](/courses/blocks-to-javascript/conditional-loops),
+[こまんどれすぽんだー](/courses/blocks-to-javascript/command-responder),
+[かんすうをかこう](/courses/blocks-to-javascript/writing-functions)

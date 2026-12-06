@@ -1,10 +1,10 @@
 # Jacdac
 
-Connect and Code. Instantly.
+つないでこーど。すぐに。
 
-## Getting started
+## はじめよう
 
-[Jacdac](https://aka.ms/jacdac) is a plug-and-play hardware accessory system that provides simulation and physical device twin in MakeCode.
+[Jacdac](https://aka.ms/jacdac) は、MakeCodeでしみゅれーしょんとぶつりでばいすのついんをていきょうする、ぷらぐあんどぷれいのはーどうぇああくせさりしすてむです。
 
 ```codecard
 [{
@@ -15,7 +15,7 @@ Connect and Code. Instantly.
 }]
 ```
 
-## Projects
+## ぷろじぇくと
 
 ```codecard
 [

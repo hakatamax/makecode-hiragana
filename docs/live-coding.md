@@ -1,8 +1,8 @@
-# MakeCode for micro:bit live
+# らいぶこーでぃんぐ
 
-Live coding of tutorials for MakeCode for micro:bit on https://mixer.com/MakeCode
+https://mixer.com/MakeCode での、MakeCode for micro:bitのちゅーとりあるのらいぶこーでぃんぐ
 
-## Videos
+## どうが
 
 ```codecard
 [
@@ -240,7 +240,7 @@ Live coding of tutorials for MakeCode for micro:bit on https://mixer.com/MakeCod
 ]
 ```
 
-## See Also
+## もっとみる
 
-[YouTube Playlist](https://www.youtube.com/playlist?list=PLMMBk9hE-SepocOwueEtTDyOPI_TBE9yC)
+[YouTubeぷれいりすと](https://www.youtube.com/playlist?list=PLMMBk9hE-SepocOwueEtTDyOPI_TBE9yC)
 

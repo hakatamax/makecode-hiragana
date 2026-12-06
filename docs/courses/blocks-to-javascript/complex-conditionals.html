@@ -1694,43 +1694,43 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Complex conditionals</h1><h2>Multiple conditions</h2><p>Sometimes there is code you want to run if two or more conditions are true. The <code>||logic:if then||</code> block lets you combine conditions with the <code>||logic:and||</code> and the <code>||logic:or||</code> blocks. For example, if we want to see if a random number is between <code>0</code> and <code>9</code>, we can put two conditions in an <code>||logic:if then||</code> and connect them with an <code>||logic:and||</code>.</p>
+        <h1>ふくざつなじょうけんぶんき</h1><h2>ふくすうの じょうけん</h2><p>2ついじょうのじょうけんがしんであるばあいにじっこうしたいこーどがあることがあります。<code>||logic:if then||</code> ぶろっくでは、<code>||logic:and||</code> ぶろっくと <code>||logic:or||</code> ぶろっくでじょうけんをくみあわせられます。たとえば、らんすうが <code>0</code> から <code>9</code> のまにあるかみたいばあい、2つのじょうけんを <code>||logic:if then||</code> にいれて、<code>||logic:and||</code> でつなげられます。</p>
 <pre><code class="lang-blocks">let rando = randint(-20, 20)
 if (rando &gt;= 0 &amp;&amp; rando &lt; 10) {
     basic.showNumber(rando)
-}</code></pre><p>This is how to check if a result is within a range of values, in this case it's from <code>0</code> to <code>9</code>. What if we want to include the values between <code>15</code> and <code>18</code> too? We just add another range check and connect them with an <code>||logic:or||</code>.</p>
+}</code></pre><p>これは、けっかがあたいのはんいないにあるかどうかをちぇっくするほうほうです。このばあいは <code>0</code> から <code>9</code> です。<code>15</code> から <code>18</code> のまのあたいもふくめたいばあいはどうでしょう？もう1つのはんいちぇっくをついかして、<code>||logic:or||</code> でつなげるだけです。</p>
 <pre><code class="lang-blocks">let rando = randint(-20, 20)
 if ((rando &gt;= 0 &amp;&amp; rando &lt; 10) || (rando &gt;= 15 &amp;&amp; rando &lt; 18)) {
     basic.showNumber(rando)
-}</code></pre><p>Having all of these conditions in one <code>||logic:if then||</code> makes a large and complicated block. It can be hard to see how the complete conditional does both of the range checks. At times, it's easier to read the code in the JavaScript editor to better see the order and connections of the conditions.</p>
+}</code></pre><p>これらすべてのじょうけんを1つの <code>||logic:if then||</code> にいれると、おおきくてふくざつなぶろっくになります。かんぜんなじょうけんぶんがりょうほうのはんいちぇっくをどのようにおこなうかみにくくなります。ときには、JavaScriptえでぃたでこーどをよむほうが、じょうけんのじゅんじょやつながりがみやすくなります。</p>
 <pre><code class="lang-typescript">let rando = randint(-20, 20)
 if ((rando &gt;= 0 &amp;&amp; rando &lt; 10) || (rando &gt;= 15 &amp;&amp; rando &lt; 18)) {
     basic.showNumber(rando)
-}</code></pre><p>As you can see, reading the code for this conditional is might seem easier in JavaScript.</p>
-<h2>Nested <code>if</code> statements</h2><p>If one <code>||logic:if then||</code> block is placed inside another, then each condition for checking the random number is placed in its own <code>||logic:if then||</code>. This give the same result as before with the two conditions in the <code>||logic:if then||</code>.</p>
+}</code></pre><p>みてのとうり、このじょうけんのこーどをよむことは、JavaScriptのほうがかんたんにおもえるかもしれません。</p>
+<h2>いれこの <code>if</code> ぶん</h2><p>1つの <code>||logic:if then||</code> ぶろっくがべつのぶろっくのなかにおかれたばあい、らんすうをちぇっくするためのかくじょうけんは、それぞれじぶんの <code>||logic:if then||</code> のなかにいれられます。これにより、まえに2つのじょうけんを <code>||logic:if then||</code> にいれたばあいとおなじけっかがえられます。</p>
 <pre><code class="lang-block">let rando = randint(-20, 20)
 if (rando &gt;= 0) {
     if (rando &lt; 10) {
         basic.showNumber(rando)
     }
-}</code></pre><p>When we switch the editor to JavaScript view, we see that the second <code>if ()</code> statement is indented and contained inside the <code>{ }</code> of the first. This matches the second <code>||logic:if then||</code> block that fits inside the first one. These are called <em>nested</em> if statements.</p>
+}</code></pre><p>えでぃたをJavaScriptひょうじにきりかえると、2つめの <code>if ()</code> ぶんがじさげされていて、1つめの <code>{ }</code> のなかにはいっていることがわかります。これは、1つめのなかにおさまる2つめの <code>||logic:if then||</code> ぶろっくといっちします。これらは <em>いれこの</em> ifぶんとよばれます。</p>
 <pre><code class="lang-typescript">let rando = randint(-20, 20)
 if (rando &gt;= 0) {
     if (rando &lt; 10) {
         basic.showNumber(rando)
     }
-}</code></pre><h2>Parallel <code>if</code> conditions</h2><p>When you want to check if one condition or another is true, you can connect them with an <code>||logic:or||</code> block. As an example, let's show a square shaped icon when either button <strong>A</strong> or <strong>B</strong> is pressed.</p>
+}</code></pre><h2>へいれつの <code>if</code> じょうけん</h2><p>1つのじょうけんかべつのじょうけんがしんであるかをちぇっくしたいばあい、それらを <code>||logic:or||</code> ぶろっくでつなげられます。れいとして、ぼたん <strong>A</strong> か <strong>B</strong> のどちらかがおされたときに、せいほうけいのあいこんをひょうじしましょう。</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     if (input.buttonIsPressed(Button.A) || input.buttonIsPressed(Button.B)) {
         basic.showIcon(IconNames.Square)
     } else {
         basic.showIcon(IconNames.No)
     }
-})</code></pre><p>The two <code>||input:button is pressed||</code> blocks are connected with an <code>||logic:or||</code> in the <code>||logic:if then||</code> conditional to make the check to see if one of the two buttons is currently pressed.</p>
-<p>Looking at the condition inside the <code>if</code> statement in the JavaScript editor, we see that the two conditions are connected with the OR (<code>||</code>) operator which makes the condition <code>true</code> if either button is pressed. So, the conditions work in <em>parallel</em>.</p>
+})</code></pre><p>2つの <code>||input:button is pressed||</code> ぶろっくは、<code>||logic:if then||</code> じょうけんぶんのなかで <code>||logic:or||</code> でつながっていて、2つのぼたんのうちの1つがいまおされているかどうかをちぇっくします。</p>
+<p>JavaScriptえでぃたの <code>if</code> ぶんのなかのじょうけんをみると、2つのじょうけんがOR（<code>||</code>）えんざんしでつながっていて、どちらかのぼたんがおされればじょうけんが <code>true</code> になることがわかります。つまり、じょうけんは <em>へいれつに</em> どうさします。</p>
 <pre><code class="lang-typescript-ignore">if (input.buttonIsPressed(Button.A) || input.buttonIsPressed(Button.B)) {
     basic.showIcon(IconNames.Square)
-}</code></pre><p>We can create the same conditional check as in the code above but with a different form. Changing the code slightly, we can insert an <code>||logic:else if||</code> and put one of the button press conditions inside of it. This version checks for either button press like before but it needs another <code>||basic:show icon||</code> which adds more code.</p>
+}</code></pre><p>うえのこーどとおなじじょうけんちぇっくを、ことなるかたちでつくることができます。こーどをすこしへんこうして、<code>||logic:else if||</code> をそうにゅうし、ぼたんおしのじょうけんの1つをそのなかにいれられます。このばーじょんはまえのようにどちらかのぼたんおしをちぇっくしますが、もう1つの <code>||basic:show icon||</code> がひつようで、こーどがふえます。</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     if (input.buttonIsPressed(Button.A)) {
         basic.showIcon(IconNames.Square)
@@ -1739,23 +1739,23 @@ if (rando &gt;= 0) {
     } else {
         basic.showIcon(IconNames.No)
     }
-})</code></pre><h2>Conditional expressions</h2><p>Often you will need to set a boolean variable to remember the result of a conditional test. If we want to set a boolean variable called <code>cold</code> to <code>true</code> when the temperature is less than <code>10</code> degrees, we could do it using an <code>||logic:if then else||</code> block.</p>
+})</code></pre><h2>じょうけんしき</h2><p>おおくのばあい、じょうけんてすとのけっかをおぼえておくために、しんぎちのへんすうをせっとするひつようがあります。おんどが <code>10</code> どみまんのときに <code>true</code> になるしんぎちのへんすう <code>cold</code> をせっとしたいばあい、<code>||logic:if then else||</code> ぶろっくをつかっておこなえます。</p>
 <pre><code class="lang-block">let cold = false
 if (input.temperature() &lt; 10) {
     cold = true
 } else {
     cold = false
-}</code></pre><p>A more direct way to do this is to set a boolean variable to the result of a <em>conditional expression</em>. This done by taking the condition that normally goes inside the <code>||logic:if then||</code> block and just assigning a boolean variable to it.</p>
-<pre><code class="lang-block">let cold = input.temperature() &lt; 10</code></pre><p>In the JavaScript editor, this block appears as this simple variable assignment:</p>
-<pre><code class="lang-typescript-ignore">let cold = input.temperature() &lt; 10</code></pre><p>Conditional expressions also work for setting variables of other types too. We'll take the <code>||logic:if then else||</code> block from the previous example but this time let's set a message string to say when it's warm or cold.</p>
+}</code></pre><p>これをもっとちょくせつてきにおこなうほうほうは、しんぎちのへんすうに <em>じょうけんしき</em> のけっかをせっとすることです。これは、ふつう <code>||logic:if then||</code> ぶろっくのなかにいれるじょうけんをとりだして、そのまましんぎちのへんすうにだいにゅうすることでおこないます。</p>
+<pre><code class="lang-block">let cold = input.temperature() &lt; 10</code></pre><p>JavaScriptえでぃたでは、このぶろっくはつぎのようなかんたんなへんすうへのだいにゅうとしてひょうじされます:</p>
+<pre><code class="lang-typescript-ignore">let cold = input.temperature() &lt; 10</code></pre><p>じょうけんしきは、ほかのかたのへんすうをせっていするためにもつかえます。まえのれいの <code>||logic:if then else||</code> ぶろっくをつかいますが、こんどは、あたたかいときやさむいときにいうめっせーじのもじれつをせっていしましょう。</p>
 <pre><code class="lang-blocks">let heatMessage = ""
 if (input.temperature() &lt; 10) {
     heatMessage = "COLD"
 } else {
     heatMessage = "WARM"
-}</code></pre><p>Now let's use the condition in the <code>||logic:if then else||</code> block to set the string variable <code>heatMessage</code> directly. To do this we need to switch over to the JavaScript editor. Instead of using the result of the conditional expression to set the value of the variable, the expression will determine a value option for <code>heatMessage</code>.</p>
-<p>To set the variable based on the result of the expression, the value options are placed right after the expression using a <code>?</code>. The the value option for a <code>true</code> result is stated first and then followed by a <code>:</code> with the value option for a <code>false</code> result after that. It looks like this:</p>
-<pre><code class="lang-typescript">let heatMessage = input.temperature() &lt; 10 ? "COLD" : "WARM"</code></pre><p>The <code>heatMessage</code> variable is set to the string saying <code>"COLD"</code> if the temperature is less than <code>10</code> degrees celsius or to <code>"WARM"</code> when it's <code>10</code> degrees or warmer.</p>
+}</code></pre><p>こんどは、<code>||logic:if then else||</code> ぶろっくのじょうけんをつかって、もじれつへんすう <code>heatMessage</code> をちょくせつせっとしましょう。そのために、JavaScriptえでぃたにきりかえるひつようがあります。じょうけんしきのけっかをつかってへんすうのあたいをせっとするかわりに、しきが <code>heatMessage</code> のあたいのせんたくしをきめます。</p>
+<p>しきのけっかにもとづいてへんすうをせっとするために、あたいのせんたくしは、しきのちょくごに <code>?</code> をつかっておかれます。<code>true</code> のけっかのあたいのせんたくしがさいしょにのべられ、つぎに <code>:</code> がつづき、そののちに <code>false</code> のけっかのあたいのせんたくしがつづきます。つぎのようになります:</p>
+<pre><code class="lang-typescript">let heatMessage = input.temperature() &lt; 10 ? "COLD" : "WARM"</code></pre><p><code>heatMessage</code> へんすうは、おんどがせっし <code>10</code> どみまんのばあいは <code>"COLD"</code> というもじれつに、おんどが <code>10</code> どいじょうのばあいは <code>"WARM"</code> にせっとされます。</p>
 
     </div>
 

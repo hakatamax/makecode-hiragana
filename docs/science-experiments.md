@@ -1,8 +1,8 @@
-# Science Experiments
+# かがくじっけん
 
-* [Watch Playlist on Youtube](https://www.youtube.com/playlist?list=PLMMBk9hE-SepXDy_290SeRmEpGA2u1pwW)
+* [YouTubeでぷれいりすとをみる](https://www.youtube.com/playlist?list=PLMMBk9hE-SepXDy_290SeRmEpGA2u1pwW)
 
-## Videos
+## どうが
 
 ```codecard
 [

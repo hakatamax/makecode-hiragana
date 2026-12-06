@@ -2012,5 +2012,16 @@
   "change steps": "steps をふやす",
   "set currFreq": "currFreq を せっと",
   "set lastFreq": "lastFreq を せっと",
-  "set steps": "steps を せっと"
+  "set steps": "steps を せっと",
+  "call function showMyName": "showMyName をよびだす",
+  "AI Gestures": "AI じぇすちゃー",
+  "send gesture": "じぇすちゃーをおくる",
+  "start timer": "たいまーをはじめる",
+  "button is pressed": "ぼたんがおされている",
+  "temperature": "おんど（℃）",
+  "and": "かつ",
+  "repeat": "くりかえし",
+  "on ML start": "MLがはじまったとき",
+  "radio send value": "むせんでそうしん",
+  "set response to": "response を せっと"
 }

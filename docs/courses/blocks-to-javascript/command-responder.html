@@ -1694,30 +1694,30 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Command Responder</h1>
+        <h1>こまんどれすぽんだー</h1>
     <div class='avatar '>
         <div class='avatar-image'></div>
         <div class='ui compact message'>
-            <p>Code a network command responder and learn how to use the switch statement.</p>
+            <p>ねっとわーくこまんどおうとうぷろぐらむをつくって、switchぶんのつかいかたをまなぼう。</p>
 
         </div>
     </div>
-<h2>Make a protocol</h2><p>Effective network communication requires a method of receiving requests from a sender and a way to send back a response so that the sender can understand it. This is done by using a format for data that both the sender and receiver agree to use. The sequence of actions and format to request some data, and receive a response, is called a communication <em>protocol</em>.</p>
-<h2>Receive a command request</h2><p>For the micro:bit we can make a simple protocol which just responds with some data that relates to a command request from the sender. To get started, we'll create a command called <code>"temp"</code> which asks the receiving micro:bit to reply with its current measured temperature. We can call the program that does this a "command responder".</p>
-<p>Our command responder code fits inside an <code>||radio:on radio received||</code> block using the <code>receivedString</code> parameter. Go get a <code>||radio:on radio received||</code> block and put it in the workspace. Inside that block, put in a <code>||logic:if then||</code>. Set the condition to check that <code>receivedString</code> is equal to <code>"temp"</code>. Then, in the <code>||logic:if then||</code>, send the current value for the temperature back to the requester using <code>||radio:radio send value||</code>. The value name is the same as the command in <code>receivedString</code>. This forms the response part of our protocol.</p>
+<h2>ぷろとこるを つくろう</h2><p>こうかてきなねっとわーくつうしんには、そうしんしゃからりくえすとをうけとるほうほうと、そうしんしゃがりかいできるようにおうとうをおくりかえすほうほうがひつようです。これは、そうしんしゃとじゅしんしゃのりょうほうがつかうことにどういしたでーたのけいしきをつかうことでおこなわれます。いちれんのどうさと、でーたをようきゅうしておうとうをうけとるためのけいしきは、つうしん <em>ぷろとこる</em> とよばれます。</p>
+<h2>こまんどりくえすとを うけとろう</h2><p>micro:bit のために、そうしんしゃからのこまんどようきゅうにかんれんするでーたをおうとうするだけの、かんたんなぷろとこるをつくれます。まず、じゅしんがわの micro:bit にげんざいのそくていおんどをへんしんするようもとめる <code>"temp"</code> というこまんどをつくりましょう。これをおこなうぷろぐらむを「こまんどおうとうぷろぐらむ」とよべます。</p>
+<p>こまんどおうとうぷろぐらむのこーどは、<code>receivedString</code> ひきすうをつかって、<code>||radio:on radio received||</code> ぶろっくのなかにおさまります。<code>||radio:on radio received||</code> ぶろっくをとりだして、わーくすぺーすにおこう。そのぶろっくのなかに、<code>||logic:if then||</code> をいれよう。じょうけんを、<code>receivedString</code> が <code>"temp"</code> とひとしいことをちぇっくするようせっていしよう。それから、<code>||logic:if then||</code> のなかで、<code>||radio:radio send value||</code> をつかって、おんどのげんざいのあたいをようきゅうしゃにおくりかえそう。あたいのなまえは、<code>receivedString</code> のなかのこまんどとおなじです。これが、ぷろとこるのおうとうのぶぶんをけいせいします。</p>
 <pre><code class="lang-block">radio.onReceivedString(function (receivedString) {
     if (receivedString == "temp") {
         radio.sendValue(receivedString, input.temperature())
     } 
-})</code></pre><p>We can make our protocol more useful by allowing the sender to give more commands. Let's add 3 more responses for light level, compass heading, and acceleration. The commands for these that the the requester can send are: <code>"light"</code>, <code>"heading"</code>, <code>"accel"</code>.</p>
-<p>Drag out the <code>||radio:radio send value||</code> block from the <code>||logic:if then||</code> and put it just after it. Make a new variable and name it <code>response</code>. Pull out the <code>||variables:response||</code> variable from the <code>||variables:Variables||</code> drawer and put it in <code>||radio:radio send value||</code> where the the <code>||input:temperature||</code> block is. Get a <code>||variables:set response to||</code>, put it into the <code>||logic:if then||</code>. Place a <code>||input:temperature||</code> in the value slot where <code>0</code> is. We now have the <code>"temp"</code> command response refactored to let us easily add the other command responses.</p>
+})</code></pre><p>そうしんしゃがもっとおおくのこまんどをあたえられるようにして、ぷろとこるをもっとべんりにできます。ひかりのれべる、こんぱすのほうい、かそくどについての3つのおうとうをついかしましょう。ようきゅうしゃがおくれるこれらのこまんどは: <code>"light"</code>、<code>"heading"</code>、<code>"accel"</code> です。</p>
+<p><code>||radio:radio send value||</code> ぶろっくを <code>||logic:if then||</code> からとりだして、そのすぐうしろにおこう。あたらしいへんすうをつくって <code>response</code> となまえをつけよう。<code>||variables:Variables||</code> のひきだしから <code>||variables:response||</code> へんすうをとりだして、<code>||input:temperature||</code> ぶろっくがあるばしょの <code>||radio:radio send value||</code> にいれよう。<code>||variables:set response to||</code> をとりだして、<code>||logic:if then||</code> のなかにいれよう。あたいのすろっとの <code>0</code> があるばしょに <code>||input:temperature||</code> をおこう。これで、<code>"temp"</code> こまんどのおうとうがりふぁくたりんぐされ、ほかのこまんどのおうとうをかんたんについかできるようになりました。</p>
 <pre><code class="lang-block">let response = 0
 radio.onReceivedString(function (receivedString) {
     if (receivedString == "temp") {
         response = input.temperature()
     }
     radio.sendValue(receivedString, response)
-})</code></pre><p>Find the <strong>(+)</strong> symbol on the <code>||logic:if then||</code> block and click it 4 times to make <strong>3</strong> <code>||logic:else if||</code> sections and <strong>1</strong> <code>||logic:else||</code> section. For each <code>||logic:else if||</code> condition, copy the condition from <code>||logic:if then||</code> and put in the strings for the remaining 3 commands. Also, for each one, set <code>response</code> to the proper <code>||input:Input||</code> value. Finally, in the <code>||logic:else||</code> section, set <code>response</code> to <code>0</code> in case an unknown command is received.</p>
+})</code></pre><p><code>||logic:if then||</code> ぶろっくの <strong>(+)</strong> きごうをみつけて、4かいくりっくして、<strong>3</strong> つの <code>||logic:else if||</code> せくしょんと <strong>1</strong> つの <code>||logic:else||</code> せくしょんをつくろう。それぞれの <code>||logic:else if||</code> のじょうけんについて、<code>||logic:if then||</code> からじょうけんをこぴーして、のこりの3つのこまんどのもじれつをいれよう。また、それぞれについて、<code>response</code> にてきせつな <code>||input:Input||</code> のあたいをせっとしよう。さいごに、<code>||logic:else||</code> せくしょんでは、みちのこまんどをうけとったばあいにそなえて、<code>response</code> を <code>0</code> にせっとしよう。</p>
 <pre><code class="lang-blocks">let response = 0
 radio.onReceivedString(function (receivedString) {
     if (receivedString == "temp") {
@@ -1732,22 +1732,22 @@ radio.onReceivedString(function (receivedString) {
         response = 0
     }
     radio.sendValue(receivedString, response)
-})</code></pre><h2>The <code>switch</code> statement</h2><p>JavaScript has a very powerful way to write code to check multiple values. It's really useful for processing communications messages that are sent using a protocol like in the command responder we just made. It's called a <strong>switch</strong> statement. It works by checking for one or more cases of possible values for a variable. When a case is matched to the value in the variable, you can run some code just for that case. You have to go to the JavaScript editor to use the switch statement.</p>
-<p>To compare the <code>switch</code> statement to the <code>||logic:if then||</code>, let's look at just the <code>"temp"</code> command case again, this time in the JavaScript editor. Make this code again in Blocks:</p>
+})</code></pre><h2><code>switch</code> ぶん</h2><p>JavaScriptには、ふくすうのあたいをちぇっくするこーどをかくための、とてもきょうりょくなほうほうがあります。これは、さきほどつくったこまんどおうとうぷろぐらむのような、ぷろとこるをつかっておくられるつうしんめっせーじをしょりするのにほんとうにべんりです。これは <strong>switch</strong> ぶんとよばれます。へんすうのとりうるあたいの1ついじょうのけーすをちぇっくすることでどうさします。けーすがへんすうのあたいといっちすると、そのけーすせんようのこーどをじっこうできます。switchぶんをつかうには、JavaScriptえでぃたにいくひつようがあります。</p>
+<p><code>switch</code> ぶんと <code>||logic:if then||</code> をひかくするために、<code>"temp"</code> こまんどのけーすだけをもういちどみてみましょう。こんどはJavaScriptえでぃたで。このこーどをぶろっくでもういちどつくろう:</p>
 <pre><code class="lang-blocks">let response = 0
 radio.onReceivedString(function (receivedString) {
     if (receivedString == "temp") {
         response = input.temperature()
     }
     radio.sendValue(receivedString, response)
-})</code></pre><p>Now switch over to JavaScript:</p>
+})</code></pre><p>JavaScriptにきりかえよう:</p>
 <pre><code class="lang-typescript">let response = 0
 radio.onReceivedString(function (receivedString) {
     if (receivedString == "temp") {
         response = input.temperature()
     }
     radio.sendValue(receivedString, response)
-})</code></pre><p>For the complete <code>if</code> statement, which earlier was our <code>||logic:if then||</code> block, we'll replace it with a <code>switch</code> statement having 1 case for the <code>"temp"</code> command. Change your <code>if</code> statement to a <code>switch</code> statement like this:</p>
+})</code></pre><p>かんぜんな <code>if</code> ぶん（いぜんは <code>||logic:if then||</code> ぶろっくでした）については、<code>"temp"</code> こまんどようのけーすが1つある <code>switch</code> ぶんにおきかえます。<code>if</code> ぶんをつぎのような <code>switch</code> ぶんにへんこうしよう:</p>
 <pre><code class="lang-typescript">let response = 0
 radio.onReceivedString(function (receivedString) {
     switch (receivedString) {
@@ -1755,9 +1755,9 @@ radio.onReceivedString(function (receivedString) {
             response = input.temperature()
     }
     radio.sendValue(receivedString, response)
-})</code></pre><p>The <code>receivedString</code> parameter is what the <code>switch</code> statement is "switching" on inside the <code>( )</code>. This means it's going to select a case that matches the current value of <code>receivedString</code>. A case is made with a <code>case</code> statement inside the <code>{ }</code> of the <code>switch</code>. Under the <code>case</code> statement is the code you want to run for that particular case. You can have multiple cases and run different code for each.</p>
-<p>The cases can have more than one line of code and they end with a <code>break</code> statement. If the <code>break</code> isn't at the end of the <code>case</code>, the code in the next <code>case</code> will run too, all the way until the next <code>break</code>. For our command responder, we'll put in a <code>break</code> for every <code>case</code>.</p>
-<p>The complete command responder code using the <code>switch</code> looks like this:</p>
+})</code></pre><p><code>receivedString</code> ひきすうは、<code>switch</code> ぶんが <code>( )</code> のなかで「きりかえ」をおこなうたいしょうです。これは、<code>receivedString</code> のげんざいのあたいといっちするけーすをせんたくすることをいみします。けーすは、<code>switch</code> の <code>{ }</code> のなかの <code>case</code> ぶんでつくられます。<code>case</code> ぶんのしたには、そのけーすでじっこうしたいこーどがあります。ふくすうのけーすをもち、それぞれにことなるこーどをじっこうできます。</p>
+<p>けーすにはふくすうぎょうのこーどをもつことができ、さいごは <code>break</code> ぶんでおわります。<code>break</code> が <code>case</code> のさいごにないと、つぎの <code>case</code> のこーどもじっこうされてしまい、つぎの <code>break</code> までつづきます。こまんどおうとうぷろぐらむでは、すべての <code>case</code> に <code>break</code> をいれます。</p>
+<p><code>switch</code> をつかったかんぜんなこまんどおうとうぷろぐらむのこーどはつぎのとおりです:</p>
 <pre><code class="lang-typescript">let response = 0
 radio.onReceivedString(function (receivedString) {
     switch (receivedString) {
@@ -1777,10 +1777,10 @@ radio.onReceivedString(function (receivedString) {
             response = 0
     }
     radio.sendValue(receivedString, response)
-})</code></pre><p>All of the cases after the first one replace the <code>||logic:else if||</code> blocks. Also, you see that at the end of the <code>switch</code> there is a <code>default</code> statement. This is similar to the <code>||logic:else||</code> part of the <code>||logic:if then else||</code> block. It takes care of all other values of <code>receivedString</code> that don't match any of the cases in <code>switch</code>. You could put a <code>break</code> at the end of <code>default</code> but it's not necessary since it's the last part of the <code>switch</code> statement.</p>
-<h2>Try it!</h2><p>If you have a second micro:bit to use, add some sending code to the command responder program we have already. Try sending one of the commands:</p>
+})</code></pre><p>さいしょのけーすののちのすべてのけーすは、<code>||logic:else if||</code> ぶろっくのかわりになります。また、<code>switch</code> のさいごには <code>default</code> ぶんがあるのがわかります。これは、<code>||logic:if then else||</code> ぶろっくの <code>||logic:else||</code> のぶぶんににています。<code>switch</code> のどのけーすにもあわない <code>receivedString</code> のほかのすべてのあたいにたいおうします。<code>default</code> のさいごに <code>break</code> をおくこともできますが、<code>switch</code> ぶんのさいごのぶぶんなのでひつようありません。</p>
+<h2>やってみよう！</h2><p>つかうことのできる2つめの micro:bit があるばあいは、すでにつくったこまんどおうとうぷろぐらむに、そうしんするこーどをついかしよう。こまんどの1つをそうしんしてみよう:</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
-radio.sendString("temp")</code></pre><p>Download and try both the <code>||logic:if then||</code> and the <code>switch</code> statement versions of the program on each micro:bit. See if each version works the same.</p>
+radio.sendString("temp")</code></pre><p><code>||logic:if then||</code> と <code>switch</code> ぶんのりょうほうのばーじょんのぷろぐらむを、それぞれの micro:bit にだうんろーどしてためそう。どちらのばーじょんもおなじようにうごくかかくにんしよう。</p>
 <pre><code class="lang-package">radio</code></pre>
     </div>
 

@@ -1,8 +1,8 @@
-# Coding with micro:bit video series for teachers
+# せんせいのためのこーでぃんぐ
 
 
 
-## Videos
+## どうが
 
 ```codecard
 [
@@ -86,7 +86,7 @@
 ]
 ```
 
-## See Also
+## もっとみる
 
-[YouTube Playlist](https://www.youtube.com/playlist?list=PLmqeu38gRdJVCMUhgmF8OrjOhYpYtoh9U)
+[YouTubeぷれいりすと](https://www.youtube.com/playlist?list=PLmqeu38gRdJVCMUhgmF8OrjOhYpYtoh9U)
 

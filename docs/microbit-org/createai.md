@@ -1,8 +1,8 @@
 # CreateAI
 
-Projects to get learners started quickly with AI and machine learning on the micro:bit.
+がくしゅうしゃがmicro:bitでAIときかいがくしゅうをすばやくはじめられるぷろじぇくと。
 
-## Projects
+## ぷろじぇくと
 
 ```codecard
 [{

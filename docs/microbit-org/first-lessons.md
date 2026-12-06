@@ -1,8 +1,8 @@
-# First Lessons with MakeCode and the micro:bit
+# MakeCodeとmicro:bitのさいしょのれっすん
 
-Six projects featured in our starter [lessons](https://microbit.org/teach/lessons/first-lessons-with-makecode-and-the-microbit/) and companion [PD course](https://microbit.thinkific.com/courses/first-lessons-with-makecode-and-the-micro-bit).
+わたしたちのにゅうもん [れっすん](https://microbit.org/teach/lessons/first-lessons-with-makecode-and-the-microbit/) と、ふずいする [PDこーす](https://microbit.thinkific.com/courses/first-lessons-with-makecode-and-the-micro-bit) でしょうかいされている6つのぷろじぇくと。
 
-## Lessons
+## れっすん
 
 ```codecard
 [{

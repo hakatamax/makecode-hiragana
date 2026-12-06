@@ -1,8 +1,8 @@
-# MakeCode for micro:bit 2020
+# ふかぼり
 
-Deep dive of the features of the MakeCode for micro:bit  2020 editor. Try them out at https://makecode.microbit.org/
+MakeCode for micro:bit 2020えでぃたのきのうをふかくほりさげます。https://makecode.microbit.org/ でためしてみよう
 
-## Videos
+## どうが
 
 ```codecard
 [
@@ -107,7 +107,7 @@ Deep dive of the features of the MakeCode for micro:bit  2020 editor. Try them o
 ]
 ```
 
-## See Also
+## もっとみる
 
-[YouTube Playlist](https://www.youtube.com/playlist?list=PLMMBk9hE-SepwjCAK7cY-jvq6KeQKda8x)
+[YouTubeぷれいりすと](https://www.youtube.com/playlist?list=PLMMBk9hE-SepwjCAK7cY-jvq6KeQKda8x)
 
