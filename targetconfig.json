@@ -496,6 +496,7 @@
         ]
     },
     "galleries": {
+        "このサイトについて": "hiragana-info",
         "Tutorials": "tutorials",
         "Tutorials for the new micro:bit (V2)": "tutorials-v2",
         "Games": "projects/games",

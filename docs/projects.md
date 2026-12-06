@@ -3,6 +3,11 @@
 ```codecard
 [
     {
+        "name": "このサイトについて",
+        "url": "/hiragana-info",
+        "imageUrl": "/docs/static/logo-hiragana.square.black.svg"
+    },
+    {
         "name": "Tutorials",
         "url": "/tutorials",
         "imageUrl": "/docs/static/mb/projects/a1-display.png",
@@ -138,6 +143,7 @@
 
 ## See Also
 
+[このサイトについて](/hiragana-info),
 [Tutorials](/tutorials),
 [Tutorials for the new micro:bit (V2)](/tutorials-v2),
 [Games](/projects/games),

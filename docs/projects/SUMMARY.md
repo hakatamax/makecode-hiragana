@@ -1,5 +1,7 @@
 # Projects
 
+* [このサイトについて](/hiragana-info)
+  * [このサイトについて](/about-hiragana)
 * [Tutorials](/tutorials)
   * [Flashing Heart](/projects/flashing-heart)
   * [Name Tag](/projects/name-tag)
