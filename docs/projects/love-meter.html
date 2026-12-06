@@ -1694,23 +1694,23 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Love Meter</h1><h2>Introduction</h2><p>How much love 😍 are you emitting today? Create a 💓 LOVE METER 💓 machine with your micro:bit!</p>
+        <h1>らぶめーたー</h1><h2>はじめに</h2><p>きょうはどれくらいあい 😍 をだしているかな？ micro:bitで 💓 らぶめーたー 💓 のきかいをつくろう！</p>
 <p><img class="ui image" src="/static/mb/projects/love-meter/love-meter.gif" alt="Love meter banner message" loading="lazy" /></p>
-<h2>Step 1</h2><p>We'll use this <code>||input:on pin pressed||</code> block to run code when pin <strong>0</strong> on the micro:bit is pressed. From the <code>||basic:Basic||</code> Toolbox category, drag a <code>||basic:show number||</code> block and drop into the <code>||input:on pin pressed||</code> block.</p>
+<h2>すてっぷ 1</h2><p>この <code>||input:on pin pressed||</code> ぶろっくをつかって、micro:bitのぴん <strong>0</strong> がおされたときにこーどをじっこうしよう。<code>||basic:Basic||</code> つーるぼっくすかてごりから <code>||basic:show number||</code> ぶろっくをどらっぐして、<code>||input:on pin pressed||</code> ぶろっくのなかにいれよう。</p>
 <pre><code class="lang-blocks">input.onPinPressed(TouchPin.P0, function() {
     //@highlight
     basic.showNumber(0)
-})</code></pre><h2>Step 2</h2><p>From the <code>||math:Math||</code> category, get a <code>||Math:pick random||</code> block and drop it into the <code>||basic:show number||</code> block replacing 0.</p>
+})</code></pre><h2>すてっぷ 2</h2><p><code>||math:Math||</code> かてごりから <code>||Math:pick random||</code> ぶろっくをとって、<code>||basic:show number||</code> ぶろっくの0のかわりにいれよう。</p>
 <pre><code class="lang-blocks">input.onPinPressed(TouchPin.P0, function() {
     //@highlight
     basic.showNumber(randint(0, 100))
-})</code></pre><h2>Step 3</h2><p>Now let's be sure to label our Love Machine! From the <code>||basic:Basic||</code> Toolbox category, drag an <code>||basic:on start||</code> block and drop it anywhere on the Workspace. Then get a <code>||basic:show string||</code> block and place it in the <code>||basic:on start||</code> block.  Type the words "LOVE METER" into the <code>||basic:show string||</code> block.</p>
+})</code></pre><h2>すてっぷ 3</h2><p>らぶましんになまえをつけよう！ <code>||basic:Basic||</code> つーるぼっくすかてごりから <code>||basic:on start||</code> ぶろっくをどらっぐして、わーくすぺーすのどこかにおこう。それから <code>||basic:show string||</code> ぶろっくをとって、<code>||basic:on start||</code> ぶろっくのなかにいれよう。<code>||basic:show string||</code> ぶろっくに "LOVE METER" とにゅうりょくしよう。</p>
 <pre><code class="lang-blocks">//@highlight
 basic.showString("LOVE METER")
 input.onPinPressed(TouchPin.P0, function() {
     basic.showNumber(randint(0, 100))
-})</code></pre><h2>Step 4</h2><p>Let's test our code. Press <strong>Pin 0</strong> on the micro:bit on-screen simulator (bottom left). Numbers between 0-25 = 🖤 No Love, 26-50 = 🫶 BFF Love, 51-75 = 💘 Brokenhearted Love, 76-100 = 💖🔥 Fiery Hot Love!</p>
-<h2>Step 5</h2><p>If you have a micro:bit device, connect it to your computer and click the <code>|Download|</code> button. Follow the instructions to transfer your code onto the micro:bit. Once your code has been downloaded, hold the <strong>GND</strong> pin with one hand and touch the <strong>0</strong> pin with the other hand. Your micro:bit 💓 LOVE METER 💓 machine will detect the love current flowing through your body!</p>
+})</code></pre><h2>すてっぷ 4</h2><p>こーどをてすとしよう。がめんのmicro:bitしみゅれーた（ひだりした）の <strong>Pin 0</strong> をおしてみよう。0-25 = 🖤 あいなし、26-50 = 🫶 だいしんゆうのあい、51-75 = 💘 しつれんのあい、76-100 = 💖🔥 もえるようなあい！</p>
+<h2>すてっぷ 5</h2><p>micro:bit のきかいをもっていたら、こんぴゅーたにつないで <code>|Download|</code> ぼたんをくりっくしよう。あんないのとうりにこーどを micro:bit におくろう。こーどがだうんろーどできたら、かたてで <strong>GND</strong> ぴんをもって、もうかたほうのてで <strong>0</strong> ぴんにさわってみよう。micro:bitの 💓 らぶめーたー 💓 が、からだをとうるあいのでんりゅうをかんじとるよ！</p>
 <pre><code class="lang-blockconfig.global">randint(0, 100)</code></pre><pre><code class="lang-validation.global"># BlocksExistValidator</code></pre><pre><code class="lang-template">input.onPinPressed(TouchPin.P0, function() {})</code></pre>
     </div>
 

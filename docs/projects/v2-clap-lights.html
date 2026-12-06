@@ -1694,17 +1694,17 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Clap Lights</h1><h2>Introduction</h2><p>The new micro:bits have a microphone to help them detect sound 🎤</p>
-<p>Let's learn how to use a clap 👏 to switch your micro:bit's lights on and off!</p>
+        <h1>てびょうしらいと</h1><h2>はじめに</h2><p>あたらしい micro:bit には、おとをかんじとるためのまいくがついているよ 🎤</p>
+<p>てびょうし 👏 で micro:bit のらいとをつけたりけしたりするほうほうをまなぼう！</p>
 <p><img class="ui image" src="/static/mb/projects/clap-lights.png" alt="Clap lights banner message" loading="lazy" /></p>
-<h2>Setting up the sound input</h2><p>■ From the <code>||input:Input||</code> category, find the <code>||input:on [loud] sound||</code> container and add it to your workspace.</p>
+<h2>おとの にゅうりょくの じゅんび</h2><p>■ <code>||input:Input||</code> かてごりから <code>||input:on [loud] sound||</code> こんてなをみつけて、わーくすぺーすについかしよう。</p>
 <pre><code class="lang-blocks">// @highlight
 input.onSound(DetectedSound.Loud, function () {
 
-})</code></pre><h2>Creating a lightsOn variable</h2><p>Let's begin by creating a <a href="#variable"><strong><em>variable</em></strong></a> to keep track of whether the micro:bit's lights are on or off.</p>
-<p>■ In the <code>||variables:Variables||</code> category, click on <code>Make a Variable...</code> and make a variable named <code>lightsOn</code>.</p>
-<h2>Displaying LEDs part 1</h2><p>In this step, we'll be using an <a href="#ifthenelse"><strong><em>if then / else</em></strong></a> statement.</p>
-<p>■ From the <code>||logic:Logic||</code> category, grab an <code>||logic:if &lt;true&gt; then / else||</code> block and snap it into your <code>||input(noclick):on [loud] sound||</code> container.<br />■ Look in the <code>||variables:Variables||</code> category. Find the new <code>||variables:lightsOn||</code> variable and snap it in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> value in your <code>||logic(noclick):if &lt;true&gt; then / else||</code> statement.</p>
+})</code></pre><h2>lightsOn へんすうを つくる</h2><p>まず <a href="#variable"><strong><em>へんすう</em></strong></a> をつくって、micro:bit のらいとがついているかきえているかをおぼえておこう。</p>
+<p>■ <code>||variables:Variables||</code> かてごりで <code>へんすうをついかする...</code> をくりっくして、<code>lightsOn</code> というなまえのへんすうをつくろう。</p>
+<h2>LEDを みせる その1</h2><p>このすてっぷでは <a href="#ifthenelse"><strong><em>もし〜なら / でなければ</em></strong></a> のぶんをつかうよ。</p>
+<p>■ <code>||logic:Logic||</code> かてごりから <code>||logic:if &lt;true&gt; then / else||</code> ぶろっくをとって、<code>||input(noclick):on [loud] sound||</code> こんてなのなかにはめよう。<br />■ <code>||variables:Variables||</code> かてごりをみてみよう。あたらしい <code>||variables:lightsOn||</code> へんすうをみつけて、<code>||logic(noclick):if &lt;true&gt; then / else||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> のあたいの <strong>かわり</strong> にはめよう。</p>
 <pre><code class="lang-blocks">let lightsOn = 0
 input.onSound(DetectedSound.Loud, function () {
     // @highlight
@@ -1713,7 +1713,7 @@ input.onSound(DetectedSound.Loud, function () {
     } else {
     	
     }
-})</code></pre><h2>Displaying LEDs part 2</h2><p>■ From <code>||basic:Basic||</code>, grab <code>||basic:show leds||</code> and snap it into the <strong>top container</strong> of your <code>||logic(noclick):if then / else||</code> statement.<br />■ Set the lights to a pattern you like!<br />💡 In the hint, we chose to turn on all of the outside lights. Feel free to make your own design 🎨</p>
+})</code></pre><h2>LEDを みせる その2</h2><p>■ <code>||basic:Basic||</code> から <code>||basic:show leds||</code> をとって、<code>||logic(noclick):if then / else||</code> ぶんの <strong>うえのこんてな</strong> にはめよう。<br />■ らいとをすきなもようにせっていしよう！<br />💡 ひんとでは、そとがわのらいとをぜんぶつけることにしたよ。じゆうにじぶんのでざいんをつくってね 🎨</p>
 <pre><code class="lang-blocks">let lightsOn = 0
 input.onSound(DetectedSound.Loud, function () {
     if (lightsOn) {
@@ -1727,7 +1727,7 @@ input.onSound(DetectedSound.Loud, function () {
             `)
     } else {
     }
-})</code></pre><h2>Clearing the screen</h2><p>■ From <code>||basic:Basic||</code>, find <code>||basic:clear screen||</code> and snap it into the <strong>bottom container</strong> of your <code>||logic(noclick):if then / else||</code> section.<br />💡 This will turn the display off if <code>lightsOn</code> is <strong>not</strong> <code>true</code>.</p>
+})</code></pre><h2>がめんを けす</h2><p>■ <code>||basic:Basic||</code> から <code>||basic:clear screen||</code> をみつけて、<code>||logic(noclick):if then / else||</code> のぶぶんの <strong>したのこんてな</strong> にはめよう。<br />💡 こうすると、<code>lightsOn</code> が <code>true</code> で <strong>ない</strong> ときにひょうじがきえるよ。</p>
 <pre><code class="lang-blocks">let lightsOn = 0
 input.onSound(DetectedSound.Loud, function () {
     if (lightsOn) {
@@ -1742,8 +1742,8 @@ input.onSound(DetectedSound.Loud, function () {
         // @highlight
     	basic.clearScreen()
     }
-})</code></pre><h2>Setting the lightsOn variable</h2><p>Just like we'd toggle a light switch, each time we clap, we want to <strong>flip</strong> the variable <code>lightsOn</code> to the <strong>opposite</strong> of what it was before.</p>
-<p>■ From <code>||variables:Variables||</code>, locate <code>||variables:set [lightsOn] to [0]||</code> and snap it in at the <strong>very top</strong> of your <code>||input(noclick):on [loud] sound||</code> container.<br />■ From the <code>||logic:Logic||</code> category, find the <code>||logic:not &lt;&gt;||</code> operator and use it to <strong>replace the <code>[0]</code></strong> in <code>||variables(noclick):set [lightsOn] to [0]||</code>.<br />■ From <code>||variables:Variables||</code>, grab <code>||variables:lightsOn||</code> and snap it into the <strong>empty part</strong> of the <code>||logic(noclick):not &lt;&gt;||</code> operator.</p>
+})</code></pre><h2>lightsOn へんすうを せっていする</h2><p>でんきのすいっちをきりかえるように、てをたたくたびにへんすう <code>lightsOn</code> をまえと <strong>はんたい</strong> に <strong>ひっくりかえし</strong> たいよね。</p>
+<p>■ <code>||variables:Variables||</code> から <code>||variables:set [lightsOn] to [0]||</code> をみつけて、<code>||input(noclick):on [loud] sound||</code> こんてなの <strong>いちばんうえ</strong> にはめよう。<br />■ <code>||logic:Logic||</code> かてごりから <code>||logic:not &lt;&gt;||</code> えんざんをみつけて、<code>||variables(noclick):set [lightsOn] to [0]||</code> の <strong><code>[0]</code> といれかえよう</strong>。<br />■ <code>||variables:Variables||</code> から <code>||variables:lightsOn||</code> をとって、<code>||logic(noclick):not &lt;&gt;||</code> えんざんの <strong>そらのぶぶん</strong> にはめよう。</p>
 <pre><code class="lang-blocks">let lightsOn = false
 input.onSound(DetectedSound.Loud, function () {
     // @highlight
@@ -1759,12 +1759,12 @@ input.onSound(DetectedSound.Loud, function () {
     } else {
     	basic.clearScreen()
     }
-})</code></pre><h2>Testing in the simulator</h2><p>■ Check out the simulator!<br />■ Click on the pink slider bar beneath the microphone icon and drag it up and down.<br />💡 Right now, your micro:bit thinks that anything above 128 is loud. Every time the sound goes &gt; 128, your lights should switch on/off.</p>
-<h2>Set loud sound threshold</h2><p>Your micro:bit might detect sounds when you don't want it to. Setting a <a href="#soundThreshold"><strong><em>sound threshold</em></strong></a> could help 🔉🔊</p>
-<p>■ Click on the <code>||input:Input||</code> category. A new category should show up beneath it called <code>||input:...more||</code>.<br />■ From <code>||input:...more||</code>, grab <code>||input:set [loud] sound threshold to [128]||</code> and snap it into your <strong>empty</strong> <code>||basic(noclick):on start||</code> container.<br />💡 Try to change the value of your sound threshold so that every time you clap, your lights will turn on if they are off and vice versa.</p>
+})</code></pre><h2>しみゅれーたで てすと</h2><p>■ しみゅれーたをみてみよう！<br />■ まいくのあいこんのしたにあるぴんくのすらいだーばーをくりっくして、じょうげにどらっぐしよう。<br />💡 いまは、micro:bit は128よりおおきいおとはぜんぶおおきいおとだとおもっているよ。おとが128をこえるたびに、らいとがついたりきえたりするはずだよ。</p>
+<h2>おおきいおとの しきいあたいを せっていする</h2><p>micro:bit が、してほしくないときにおとをかんじとってしまうかもしれない。<a href="#soundThreshold"><strong><em>おとのしきいあたい</em></strong></a> をせっていするとたすけになるよ 🔉🔊</p>
+<p>■ <code>||input:Input||</code> かてごりをくりっくしよう。そのしたに <code>||input:...more||</code> というあたらしいかてごりがあらわれるはずだよ。<br />■ <code>||input:...more||</code> から <code>||input:set [loud] sound threshold to [128]||</code> をとって、からっぽの <code>||basic(noclick):on start||</code> こんてなのなかにはめよう。<br />💡 おとのしきいあたいのあたいをかえてみて、てをたたくたびに、らいとがきえていたらつき、ついていたらきえるようにしてみよう。</p>
 <pre><code class="lang-blocks">// @highlight
-input.setSoundThreshold(SoundThreshold.Loud, 128)</code></pre><h2>Testing, round 2</h2><p>Don't forget to test your code in the simulator!</p>
-<p>If you have a new micro:bit (the one with the <strong>shiny gold</strong> logo at the top), download this code and try it out!</p>
+input.setSoundThreshold(SoundThreshold.Loud, 128)</code></pre><h2>てすと、だい2かい</h2><p>しみゅれーたでこーどをてすとするのをわすれないでね！</p>
+<p>あたらしい micro:bit（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！</p>
 <pre><code class="lang-blocks">let lightsOn = false
 input.onSound(DetectedSound.Loud, function () {
     lightsOn = !(lightsOn)

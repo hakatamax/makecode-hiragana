@@ -1694,35 +1694,35 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Pet Hamster</h1><h2>Introduction</h2><p><img class="ui image" src="/static/mb/projects/pet-hamster.png" alt="Pet hamster banner message" loading="lazy" /></p>
-<h2>Cyrus's asleep face</h2><p>Cyrus is a very sleepy hamster. In fact, Cyrus is almost always sleeping.</p>
-<p>■ From the <code>||basic:Basic||</code> category, find <code>||basic:show icon [ ]||</code> and snap it into your <code>||basic:on start||</code> container. Set it to show the asleep <code>-_-</code> face.<br />💡 In the <code>show icon</code> dropdown menu options, you can hover to see what each design is called!</p>
+        <h1>ぺっとはむすたー</h1><h2>はじめに</h2><p><img class="ui image" src="/static/mb/projects/pet-hamster.png" alt="Pet hamster banner message" loading="lazy" /></p>
+<h2>さいらすの ねがお</h2><p>さいらすはとてもねむたがりのはむすたー。じつは、さいらすはほとんどいつもねている。</p>
+<p>■ <code>||basic:Basic||</code> かてごりから <code>||basic:show icon [ ]||</code> をみつけて、<code>||basic:on start||</code> こんてなのなかにはめよう。ねむっている <code>-_-</code> のかおをひょうじするようにせっていしよう。<br />💡 <code>show icon</code> のどろっぷだうんめにゅーのせんたくしにかーそるをあわせると、それぞれのでざいんのなまえがみられるよ！</p>
 <pre><code class="lang-blocks">//@highlight
-basic.showIcon(IconNames.Asleep)</code></pre><h2>Giggly Cyrus</h2><p>Pressing Cyrus's logo tickles them!</p>
-<p>■ From <code>||input:Input||</code>, find the <code>||input:on logo [pressed]||</code> container and drag it into your workspace.<br />■ Go to <code>||basic:Basic||</code> and grab <strong>another</strong> <code>||basic:show icon [ ]||</code>. Snap it into your <strong>empty</strong> <code>||input(noclick):on logo [pressed]||</code> container. Set the icon (Cyrus's face) to happy <code>:)</code>.</p>
+basic.showIcon(IconNames.Asleep)</code></pre><h2>くすくすわらう さいらす</h2><p>さいらすのろごをおすと、くすぐったがるよ！</p>
+<p>■ <code>||input:Input||</code> から <code>||input:on logo [pressed]||</code> こんてなをみつけて、わーくすぺーすにどらっぐしよう。<br />■ <code>||basic:Basic||</code> にいって、<strong>もう1つ</strong> <code>||basic:show icon [ ]||</code> をとろう。からっぽの <code>||input(noclick):on logo [pressed]||</code> こんてなのなかにはめよう。あいこん（さいらすのかお）をうれしい <code>:)</code> にせっていしよう。</p>
 <pre><code class="lang-blocks">//@highlight
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     //@highlight
     basic.showIcon(IconNames.Happy)
-})</code></pre><h2>Tickle sound</h2><p>■ From the <code>||music:Music||</code> category, get a <code>||music:play [melody jump up] [in background]||</code> and add it to the <strong>bottom</strong> of your <code>||input(noclick):on logo [pressed]||</code> container. Change the playback mode to <code>||music(noclick):[until done]||</code>.</p>
+})</code></pre><h2>くすぐる おと</h2><p>■ <code>||music:Music||</code> かてごりから <code>||music:play [melody jump up] [in background]||</code> をとって、<code>||input(noclick):on logo [pressed]||</code> こんてなの <strong>いちばんした</strong> についかしよう。さいせいのしかたを <code>||music(noclick):[until done]||</code> にかえよう。</p>
 <pre><code class="lang-blocks">input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     basic.showIcon(IconNames.Happy)
     //@highlight
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.JumpUp), music.PlaybackMode.UntilDone)
-})</code></pre><h2>Dizzy Cyrus</h2><p>Whenever Cyrus is shaken, they get sad 🙁</p>
-<p>■ From <code>||input:Input||</code>, find <code>||input:on [shake]||</code> and drag it into your workspace.<br />■ From the <code>||basic:Basic||</code> category, grab <code>||basic:show icon [ ]||</code> and snap it into your <strong>new</strong> <code>||input(noclick):on [shake]||</code> container. Set the icon (Cyrus's face) to sad <code>:(</code>.</p>
+})</code></pre><h2>めまいの さいらす</h2><p>さいらすはふられるといつも、かなしくなる 🙁</p>
+<p>■ <code>||input:Input||</code> から <code>||input:on [shake]||</code> をみつけて、わーくすぺーすにどらっぐしよう。<br />■ <code>||basic:Basic||</code> かてごりから <code>||basic:show icon [ ]||</code> をとって、<strong>あたらしい</strong> <code>||input(noclick):on [shake]||</code> こんてなのなかにはめよう。あいこん（さいらすのかお）をかなしい <code>:(</code> にせっていしよう。</p>
 <pre><code class="lang-blocks">//@highlight
 input.onGesture(Gesture.Shake, function () {
     //@highlight
     basic.showIcon(IconNames.Sad)
-})</code></pre><h2>Dizzy sound</h2><p>■ From the <code>||music:Music||</code> category, find the <code>||music:play [melody dadadum] [in background]||</code> block and add it to the <strong>bottom</strong> of your <code>||input(noclick):on [shake]||</code> container. Change the playback mode to <code>||music(noclick):[until done]||</code>.
-■ Click on the <strong>dropdown</strong> and set it so Cyrus plays a sad sound until done.</p>
+})</code></pre><h2>めまいの おと</h2><p>■ <code>||music:Music||</code> かてごりから <code>||music:play [melody dadadum] [in background]||</code> ぶろっくをみつけて、<code>||input(noclick):on [shake]||</code> こんてなの <strong>いちばんした</strong> についかしよう。さいせいのしかたを <code>||music(noclick):[until done]||</code> にかえよう。
+■ <strong>どろっぷだうん</strong> をくりっくして、さいらすがかなしいおとをさいごまでならすようにせっていしよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {
     basic.showIcon(IconNames.Sad)
     //@highlight
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.Wawawawaa), music.PlaybackMode.UntilDone)
-})</code></pre><h2>Cyrus's default face pt. 1</h2><p>Let's ensure that Cyrus will always go back to sleep after being shaken or tickled.</p>
-<p>■ Right click the <code>||basic(noclick):show icon[-_-]||</code> block in your workspace (inside the <code>||basic(noclick):on start||</code> container) and choose <strong>Duplicate</strong>.<br />■ Snap your copied block in at the <strong>very bottom</strong> of your <code>||input(noclick):on [shake]||</code> container.</p>
+})</code></pre><h2>さいらすの いつものかお その1</h2><p>ふられたりくすぐられたりしたのち、さいらすがいつもねむりにもどるようにしよう。</p>
+<p>■ わーくすぺーすの <code>||basic(noclick):show icon[-_-]||</code> ぶろっく（<code>||basic(noclick):on start||</code> こんてなのなかにある）をみぎくりっくして、<strong>ふくせい</strong> をえらぼう。<br />■ こぴーしたぶろっくを、<code>||input(noclick):on [shake]||</code> こんてなの <strong>いちばんした</strong> にはめよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {
     basic.showIcon(IconNames.Sad)
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.Wawawawaa), music.PlaybackMode.UntilDone)
@@ -1733,7 +1733,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     basic.showIcon(IconNames.Happy)
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.JumpUp), music.PlaybackMode.UntilDone)
 })
-basic.showIcon(IconNames.Asleep)</code></pre><h2>Cyrus's default face pt. 2</h2><p>■ Duplicate the <code>||basic(noclick):show icon[-_-]||</code> block again and this time snap it in at the <strong>very bottom</strong> of your <code>||input(noclick):on logo [pressed]||</code> container.</p>
+basic.showIcon(IconNames.Asleep)</code></pre><h2>さいらすの いつものかお その2</h2><p>■ <code>||basic(noclick):show icon[-_-]||</code> ぶろっくをもういちどふくせいして、こんどは <code>||input(noclick):on logo [pressed]||</code> こんてなの <strong>いちばんした</strong> にはめよう。</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {
     basic.showIcon(IconNames.Sad)
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.Wawawawaa), music.PlaybackMode.UntilDone)
@@ -1745,9 +1745,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     //@highlight
     basic.showIcon(IconNames.Asleep)
 })
-basic.showIcon(IconNames.Asleep)</code></pre><h2>Testing in the simulator</h2><p>Check out the simulator and make sure your speakers are on 🔊</p>
-<p>Play with Cyrus to see how they react 🐹<br /><strong>Click on the SHAKE button</strong> to shake Cyrus.<br /><strong>Touch the gold logo at the top</strong> to tickle Cyrus.</p>
-<p>If you have a new micro:bit (the one with the <strong>shiny gold</strong> logo at the top), download this code and try it out!</p>
+basic.showIcon(IconNames.Asleep)</code></pre><h2>しみゅれーたで てすと</h2><p>しみゅれーたをみて、すぴーかーがおんになっているかかくにんしよう 🔊</p>
+<p>さいらすとあそんで、どうはんのうするかみてみよう 🐹<br /><strong>SHAKEぼたんをくりっく</strong> してさいらすをふろう。<br /><strong>うえにあるきんのろごにふる</strong> とさいらすをくすぐれるよ。</p>
+<p>あたらしい micro:bit（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！</p>
 <pre><code class="lang-blocks">input.onGesture(Gesture.Shake, function () {
     basic.showIcon(IconNames.Sad)
     music._playDefaultBackground(music.builtInPlayableMelody(Melodies.Wawawawaa), music.PlaybackMode.UntilDone)

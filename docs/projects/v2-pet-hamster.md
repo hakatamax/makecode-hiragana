@@ -1,27 +1,27 @@
-# Pet Hamster
+# ぺっとはむすたー
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
 ![Pet hamster banner message](/static/mb/projects/pet-hamster.png)
 
-## {Cyrus's asleep face}
+## {さいらすの ねがお}
 
-Cyrus is a very sleepy hamster. In fact, Cyrus is almost always sleeping.
+さいらすはとてもねむたがりのはむすたー。じつは、さいらすはほとんどいつもねている。
 
-■ From the ``||basic:Basic||`` category, find ``||basic:show icon [ ]||`` and snap it into your ``||basic:on start||`` container. Set it to show the asleep ``-_-`` face.  
-💡 In the ``show icon`` dropdown menu options, you can hover to see what each design is called!
+■ ``||basic:Basic||`` かてごりから ``||basic:show icon [ ]||`` をみつけて、``||basic:on start||`` こんてなのなかにはめよう。ねむっている ``-_-`` のかおをひょうじするようにせっていしよう。  
+💡 ``show icon`` のどろっぷだうんめにゅーのせんたくしにかーそるをあわせると、それぞれのでざいんのなまえがみられるよ！
 
 ```blocks
 //@highlight
 basic.showIcon(IconNames.Asleep)
 ```
 
-## {Giggly Cyrus}
+## {くすくすわらう さいらす}
 
-Pressing Cyrus's logo tickles them!
+さいらすのろごをおすと、くすぐったがるよ！
 
-■ From ``||input:Input||``, find the ``||input:on logo [pressed]||`` container and drag it into your workspace.  
-■ Go to ``||basic:Basic||`` and grab **another** ``||basic:show icon [ ]||``. Snap it into your **empty** ``||input(noclick):on logo [pressed]||`` container. Set the icon (Cyrus's face) to happy ``:)``.
+■ ``||input:Input||`` から ``||input:on logo [pressed]||`` こんてなをみつけて、わーくすぺーすにどらっぐしよう。  
+■ ``||basic:Basic||`` にいって、**もう1つ** ``||basic:show icon [ ]||`` をとろう。からっぽの ``||input(noclick):on logo [pressed]||`` こんてなのなかにはめよう。あいこん（さいらすのかお）をうれしい ``:)`` にせっていしよう。
 
 ```blocks
 //@highlight
@@ -31,9 +31,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## {Tickle sound}
+## {くすぐる おと}
 
-■ From the ``||music:Music||`` category, get a ``||music:play [melody jump up] [in background]||`` and add it to the **bottom** of your ``||input(noclick):on logo [pressed]||`` container. Change the playback mode to ``||music(noclick):[until done]||``.
+■ ``||music:Music||`` かてごりから ``||music:play [melody jump up] [in background]||`` をとって、``||input(noclick):on logo [pressed]||`` こんてなの **いちばんした** についかしよう。さいせいのしかたを ``||music(noclick):[until done]||`` にかえよう。
 
 ```blocks
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
@@ -43,12 +43,12 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## {Dizzy Cyrus}
+## {めまいの さいらす}
 
-Whenever Cyrus is shaken, they get sad 🙁
+さいらすはふられるといつも、かなしくなる 🙁
 
-■ From ``||input:Input||``, find ``||input:on [shake]||`` and drag it into your workspace.  
-■ From the ``||basic:Basic||`` category, grab ``||basic:show icon [ ]||`` and snap it into your **new** ``||input(noclick):on [shake]||`` container. Set the icon (Cyrus's face) to sad ``:(``.
+■ ``||input:Input||`` から ``||input:on [shake]||`` をみつけて、わーくすぺーすにどらっぐしよう。  
+■ ``||basic:Basic||`` かてごりから ``||basic:show icon [ ]||`` をとって、**あたらしい** ``||input(noclick):on [shake]||`` こんてなのなかにはめよう。あいこん（さいらすのかお）をかなしい ``:(`` にせっていしよう。
 
 ```blocks
 //@highlight
@@ -58,10 +58,10 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Dizzy sound}
+## {めまいの おと}
 
-■ From the ``||music:Music||`` category, find the ``||music:play [melody dadadum] [in background]||`` block and add it to the **bottom** of your ``||input(noclick):on [shake]||`` container. Change the playback mode to ``||music(noclick):[until done]||``.
-■ Click on the **dropdown** and set it so Cyrus plays a sad sound until done.
+■ ``||music:Music||`` かてごりから ``||music:play [melody dadadum] [in background]||`` ぶろっくをみつけて、``||input(noclick):on [shake]||`` こんてなの **いちばんした** についかしよう。さいせいのしかたを ``||music(noclick):[until done]||`` にかえよう。
+■ **どろっぷだうん** をくりっくして、さいらすがかなしいおとをさいごまでならすようにせっていしよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {
@@ -71,12 +71,12 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-## {Cyrus's default face pt. 1}
+## {さいらすの いつものかお その1}
 
-Let's ensure that Cyrus will always go back to sleep after being shaken or tickled.
+ふられたりくすぐられたりしたのち、さいらすがいつもねむりにもどるようにしよう。
 
-■ Right click the ``||basic(noclick):show icon[-_-]||`` block in your workspace (inside the ``||basic(noclick):on start||`` container) and choose **Duplicate**.  
-■ Snap your copied block in at the **very bottom** of your ``||input(noclick):on [shake]||`` container.
+■ わーくすぺーすの ``||basic(noclick):show icon[-_-]||`` ぶろっく（``||basic(noclick):on start||`` こんてなのなかにある）をみぎくりっくして、**ふくせい** をえらぼう。  
+■ こぴーしたぶろっくを、``||input(noclick):on [shake]||`` こんてなの **いちばんした** にはめよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {
@@ -92,9 +92,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 basic.showIcon(IconNames.Asleep)
 ```
 
-## {Cyrus's default face pt. 2}
+## {さいらすの いつものかお その2}
 
-■ Duplicate the ``||basic(noclick):show icon[-_-]||`` block again and this time snap it in at the **very bottom** of your ``||input(noclick):on logo [pressed]||`` container.
+■ ``||basic(noclick):show icon[-_-]||`` ぶろっくをもういちどふくせいして、こんどは ``||input(noclick):on logo [pressed]||`` こんてなの **いちばんした** にはめよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {
@@ -111,15 +111,15 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 basic.showIcon(IconNames.Asleep)
 ```
 
-## {Testing in the simulator}
+## {しみゅれーたで てすと}
 
-Check out the simulator and make sure your speakers are on 🔊
+しみゅれーたをみて、すぴーかーがおんになっているかかくにんしよう 🔊
 
-Play with Cyrus to see how they react 🐹  
-**Click on the SHAKE button** to shake Cyrus.  
-**Touch the gold logo at the top** to tickle Cyrus.
+さいらすとあそんで、どうはんのうするかみてみよう 🐹  
+**SHAKEぼたんをくりっく** してさいらすをふろう。  
+**うえにあるきんのろごにふる** とさいらすをくすぐれるよ。
 
-If you have a new @boardname@ (the one with the **shiny gold** logo at the top), download this code and try it out!
+あたらしい @boardname@（うえに **ぴかぴかのきんのろご** があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！
 
 ```blocks
 input.onGesture(Gesture.Shake, function () {

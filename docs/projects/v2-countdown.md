@@ -1,21 +1,21 @@
-# Countdown
+# かうんとだうん
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
 🎇3...🎇2...🎇1...  
 🎆GO!🎆
 
-Let's create a musical countdown using the new @boardname@ with sound!
+おとのでるあたらしい @boardname@ をつかって、おんがくのかうんとだうんをつくろう！
 
 ![Countdown banner message](/static/mb/projects/countdown.png)
 
-## {Setting up the loop}
+## {るーぷの じゅんび}
 
-We'll begin by using a [__*for loop*__](#forLoop "repeat code for a given number of times using an index") to recreate the same sound 3 times.
+まず [__*forるーぷ*__](#forLoop "いんでっくすをつかって、きめられたかいすうだけこーどをくりかえす") をつかって、おなじおとを3かいならすことからはじめよう。
 
-■ From the ``||loops:Loops||`` category in your toolbox, find the ``||loops:for [index] from 0 to [4]||`` loop and add it to your ``||basic(noclick):on start||`` container.  
-■ Change your loop to count from ``0`` to **``2``**.  
-💡 This means the loop will count 0-1-2 instead of what we want, which is 3-2-1. We will worry about this later!
+■ つーるぼっくすの ``||loops:Loops||`` かてごりから ``||loops:for [index] from 0 to [4]||`` るーぷをみつけて、``||basic(noclick):on start||`` こんてなについかしよう。  
+■ るーぷが ``0`` から **``2``** までかぞえるようにかえよう。  
+💡 つまりるーぷは0-1-2とかぞえるけれど、ほんとうは3-2-1とかぞえたいよね。これはあとでかんがえよう！
 
 ```blocks
 // @highlight
@@ -24,11 +24,11 @@ for (let index = 0; index <= 2; index++) {
 }
 ```
 
-## {Play music}
+## {おんがくを ならす}
 
-■ From ``||music:Music||``, grab ``||music:play tone [Middle C] for [1 beat] [until done]||`` and snap it into your empty ``for`` loop.  
-💡 Your simulator might start playing music. You can mute it if distracting.  
-■ 1 beat is a little long. Use the **dropdown** to set the tone to play for ``||music(noclick):1/4 beat||``.
+■ ``||music:Music||`` から ``||music:play tone [Middle C] for [1 beat] [until done]||`` をとって、からっぽの ``for`` るーぷのなかにはめよう。  
+💡 しみゅれーたがおんがくをならしはじめるかもしれない。きになるときはおとをけしてもいいよ。  
+■ 1びーとはすこしながいよね。**どろっぷだうん** をつかって、おとが ``||music(noclick):1/4 beat||`` のながさでなるようにせっていしよう。
 
 ```blocks
 for (let index = 0; index <= 2; index++) {
@@ -37,13 +37,13 @@ for (let index = 0; index <= 2; index++) {
 }
 ```
 
-## {Showing a number}
+## {かずを みせる}
 
-With every tone, we also want to **display** our countdown.
+おとといっしょに、かうんとだうんも **ひょうじ** したいよね。
 
-■ From ``||basic:Basic||``, find ``||basic:show number [0]||`` and snap it in at the **bottom** of your ``for`` loop.  
-■ From your ``||loops(noclick):for [index] from 0 to [2]||`` loop condition, click and drag out the **red** ``||variables(noclick):index||`` variable.  
-■ Use the ``||variables(noclick):index||`` that you dragged out to **replace** the ``0`` in ``||basic(noclick):show number [0]||``.
+■ ``||basic:Basic||`` から ``||basic:show number [0]||`` をみつけて、``for`` るーぷの **いちばんした** にはめよう。  
+■ ``||loops(noclick):for [index] from 0 to [2]||`` るーぷのじょうけんから、**あかい** ``||variables(noclick):index||`` へんすうをくりっくしてひきだそう。  
+■ ひきだした ``||variables(noclick):index||`` をつかって、``||basic(noclick):show number [0]||`` の ``0`` と **いれかえよう**。
 
 ```blocks
 for (let index = 0; index <= 2; index++) {
@@ -53,16 +53,16 @@ for (let index = 0; index <= 2; index++) {
 }
 ```
 
-## {Inverting the number}
+## {かずを ぎゃくに する}
 
-If you take a look at your simulator, you'll notice the @boardname@ flashing 0-1-2. We want it to say 3-2-1! Let's learn a trick to change that.
+しみゅれーたをみると、@boardname@ が0-1-2とてんめつしているのにきづくよね。ほんとうは3-2-1といわせたい！ それをかえるこつをまなぼう。
 
-■ From the ``||math:Math||`` category, snap ``||math:[0] - [0]||`` in to **replace** ``||variables(noclick):index||`` in your ``||basic(noclick):show number [index]||`` block.  
-💡 You should now have a greyed out ``index`` variable in your workspace. We'll use that in the next step.  
-■ Pick up the greyed out ``||variables(noclick):index||`` variable and snap it in to the **right side** of your ``||math:[0] - [0]||`` operator.  
-💡 Can't find ``||variables(noclick):index||``? Try moving your ``||basic(noclick):on start||`` container to see if ``||variables(noclick):index||`` is hiding behind it!  
-■ Set the **left side** of your ``||math(noclick):[0]-[index]||`` operator to **``3``**.  
-💡 Why does this work? Every time we loop, our ``index`` variable will grow by 1 and our @boardname@ will output: 3-0 = **3** ➡️ 3-1 = **2** ➡️ 3-2 = **1**!
+■ ``||math:Math||`` かてごりから ``||math:[0] - [0]||`` をはめて、``||basic(noclick):show number [index]||`` ぶろっくの ``||variables(noclick):index||`` と **いれかえよう**。  
+💡 わーくすぺーすにはいいろになった ``index`` へんすうがあるはずだよ。つぎのすてっぷでつかうよ。  
+■ はいいろになった ``||variables(noclick):index||`` へんすうをひろって、``||math:[0] - [0]||`` えんざんの **みぎがわ** にはめよう。  
+💡 ``||variables(noclick):index||`` がみつからない？ ``||basic(noclick):on start||`` こんてなをうごかして、``||variables(noclick):index||`` がうしろにかくれていないかみてみよう！  
+■ ``||math(noclick):[0]-[index]||`` えんざんの **ひだりがわ** を **``3``** にせっていしよう。  
+💡 なぜこれでうまくいくのかな？ るーぷするたびに ``index`` へんすうは1ずつおおきくなって、@boardname@ は 3-0 = **3** ➡️ 3-1 = **2** ➡️ 3-2 = **1** とだすからだよ！
 
 ```blocks
 for (let index = 0; index <= 2; index++) {
@@ -72,10 +72,10 @@ for (let index = 0; index <= 2; index++) {
 }
 ```
 
-## {Printing "GO!"}
+## {「GO!」を みせる}
 
-■ From ``||basic:Basic||``, grab ``||basic:show string ["Hello!"]||`` and snap it into the **very bottom** of your ``||basic(noclick):on start||`` container.  
-■ Replace ``Hello!`` with the word ``GO!``
+■ ``||basic:Basic||`` から ``||basic:show string ["Hello!"]||`` をとって、``||basic(noclick):on start||`` こんてなの **いちばんした** にはめよう。  
+■ ``Hello!`` を ``GO!`` ということばにおきかえよう
 
 ```blocks
 for (let index = 0; index <= 2; index++) {
@@ -86,12 +86,12 @@ for (let index = 0; index <= 2; index++) {
 basic.showString("GO!")
 ```
 
-## {Adding a "GO!" noise}
+## {「GO!」の おとを たす}
 
-■ From the ``||music:Music||`` category, grab ``||music:play tone [Middle C] for [1 beat] [until done]||`` and place it **above** your ``||basic(noclick):show string ["GO!"]||`` block and **below** your ``||loops(noclick):for||`` loop.  
-💡 This will let your @boardname@ play the sound and show ``GO!`` at the same time.  
-■ Set the ``||music(noclick):tone||`` to be ``Middle G``.  
-💡 ``Middle G`` is also tone ``392``.
+■ ``||music:Music||`` かてごりから ``||music:play tone [Middle C] for [1 beat] [until done]||`` をとって、``||basic(noclick):show string ["GO!"]||`` ぶろっくの **うえ** で、``||loops(noclick):for||`` るーぷの **した** におこう。  
+💡 こうすると @boardname@ がおとをならしながら ``GO!`` をどうじにみせられるよ。  
+■ ``||music(noclick):tone||`` を ``Middle G`` にせっていしよう。  
+💡 ``Middle G`` はおとのたかさ ``392`` のことでもあるよ。
 
 ```blocks
 for (let index = 0; index <= 2; index++) {
@@ -103,11 +103,11 @@ music.play(music.tonePlayable(392, music.beat(BeatFraction.Whole)), music.Playba
 basic.showString("GO!")
 ```
 
-## {Testing in the simulator}
+## {しみゅれーたで てすと}
 
-Make sure your speakers are on and check out the simulator!  
+すぴーかーがおんになっているかかくにんして、しみゅれーたをみてみよう！  
 
-If you have a @boardname@ with sound (the one with the **shiny gold** logo at the top), no need to plug in an external speaker - just download this code and try it out!
+おとのでる @boardname@（うえに **ぴかぴかのきんのろご** があるもの）をもっていたら、そとのすぴーかーをつなぐひつようはないよ - このこーどをだうんろーどしてためしてみよう！
 
 ```blocks
 for (let index = 0; index <= 2; index++) {

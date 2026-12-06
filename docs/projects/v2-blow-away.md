@@ -1,20 +1,20 @@
-# Blow Away
+# ふきとばせ
 
-## {Introduction pt. 1 @unplugged}
+## {はじめに その1 @unplugged}
 
-👻 Oh, no! Your @boardname@ is being haunted by a ghost named Haven 👻
+👻 たいへん！ @boardname@ にへいぶんというなまえのおばけがとりついているよ 👻
 
-For this tutorial, we'll learn how to blow Haven away 🌬️
+このちゅーとりあるでは、へいぶんをふきとばすほうほうをまなぼう 🌬️
 
 ![Blow away banner message](/static/mb/projects/blow-away.png)
 
-## {Haunted ghost setup}
+## {おばけの じゅんび}
 
-A wild Haven has appeared!
+やせいのへいぶんがあらわれた！
 
-■ From the ``||basic:Basic||`` category, find ``||basic:show icon [ ]||`` and add it to your ``||basic:on start||`` container.  
-■ Click the heart icon and set it to show a ghost.  
-💡 In the ``show icon`` dropdown menu options, you can hover to see what each design is called.
+■ ``||basic:Basic||`` かてごりから ``||basic:show icon [ ]||`` をみつけて、``||basic:on start||`` こんてなについかしよう。  
+■ はーとのあいこんをくりっくして、おばけをひょうじするようにせっていしよう。  
+💡 ``show icon`` のどろっぷだうんめにゅーのせんたくしにかーそるをあわせると、それぞれのでざいんのなまえがみられるよ。
 
 ```blocks
 // @highlight
@@ -23,10 +23,10 @@ basic.showIcon(IconNames.Ghost)
 
 ---
 
-## {Loop setup}
+## {るーぷの じゅんび}
 
-■ From the ``||loops:Loops||`` category, find the ``||loops:repeat [4] times||`` loop and snap it into your empty ``||basic(noclick):forever||`` container.   
-💡 Why do we need a [__*repeat loop*__](#repeatLoop "repeat code for a given number of times") when we already have a ``forever`` container? Because ``forever`` has an embedded delay that we want to avoid!
+■ ``||loops:Loops||`` かてごりから ``||loops:repeat [4] times||`` るーぷをみつけて、からっぽの ``||basic(noclick):forever||`` こんてなのなかにはめよう。   
+💡 ``forever`` こんてながもうあるのに、なぜ [__*くりかえしるーぷ*__](#repeatLoop "きめられたかいすうだけこーどをくりかえす") がひつようなのかな？ ``forever`` には、さけたいまちじかんがくみこまれているからだよ！
 
 ```blocks
 basic.forever(function () {
@@ -37,13 +37,13 @@ basic.forever(function () {
 })
 ```
 
-## {Conditional setup}
+## {じょうけんの じゅんび}
 
-Haven hates noise and will blow away if things get too loud. Let's use an [__*if statement*__](#ifstatement "if this condition is met, do something") to check for sounds.
+へいぶんはさわがしいのがきらいで、おとがおおきすぎるとふきとんでしまうよ。[__*もしぶん*__](#ifstatement "このじょうけんがあえば、なにかをする") をつかっておとをちぇっくしよう。
 
-■ From ``||logic:Logic||``, grab an ``||logic:if <true> then||`` statement and snap it into your empty ``||loops(noclick):repeat [4] times do||`` loop.  
-■ Go back to ``||logic:Logic||`` to get a ``||logic:<[0] [=] [0]>||`` comparison.  
-■ Snap ``||logic:<[0] [=] [0]>||`` in to **replace** the ``||logic(noclick):<true>||`` condition for your ``||logic(noclick):if then||`` statement.
+■ ``||logic:Logic||`` から ``||logic:if <true> then||`` ぶんをとって、からっぽの ``||loops(noclick):repeat [4] times do||`` るーぷのなかにはめよう。  
+■ ``||logic:Logic||`` にもどって ``||logic:<[0] [=] [0]>||`` のくらべるぶろっくをとろう。  
+■ ``||logic:<[0] [=] [0]>||`` をはめて、``||logic(noclick):if then||`` ぶんの ``||logic(noclick):<true>||`` のじょうけんと **いれかえよう**。
 
 ```blocks
 basic.forever(function () {
@@ -57,14 +57,14 @@ basic.forever(function () {
 })
 ```
 
-## {Blow sound}
+## {ふきとばす おと}
 
-We'll be using a [__*sound threshold*__](#soundThreshold "a number for how loud a sound needs to be to trigger an event. 0 = silence to 255 = maximum noise") to act as Haven's ears.
+[__*おとのしきいあたい*__](#soundThreshold "いべんとをおこすために、どれくらいおおきなおとがひつようかをあらわすかず。0 = しずか、255 = さいだいのおと") をへいぶんのみみのかわりにつかおう。
 
-■ From the ``||input:Input||`` category, drag ``||input:sound level||`` in to **replace** the **_left_ ``0``** of your ``||logic(noclick):<[0] [=] [0]>||`` comparison.  
-■ Using the dropdown in the **middle** of ``||logic(noclick):[sound level] [=] [0]||``, change the comparison to be **``>``** (greater than).  
-■ Finally, have the **right side** of the comparison say ``128`` so your full comparison reads: **``sound level > 128``**.  
-💡 This means Haven will hear any sound above ``128``.
+■ ``||input:Input||`` かてごりから ``||input:sound level||`` をどらっぐして、``||logic(noclick):<[0] [=] [0]>||`` のくらべるぶろっくの **ひだりの** ``0`` と **いれかえよう**。  
+■ ``||logic(noclick):[sound level] [=] [0]||`` の **しんんなか** のどろっぷだうんをつかって、くらべほうを **``>``**（よりおおきい）にかえよう。  
+■ さいごに、くらべるぶろっくの **みぎがわ** が ``128`` になるようにして、ぜんたいが **``sound level > 128``** とよめるようにしよう。  
+💡 これは、へいぶんが ``128`` よりおおきいおとならなんでもきこえるということだよ。
 
 ```blocks
 basic.forever(function () {
@@ -77,22 +77,22 @@ basic.forever(function () {
 })
 ```
 
-## {Making variables}
+## {へんすうを つくる}
 
-Let's create some [__*variables*__](#variable "a holder for information that may change") to keep track of Haven's movement.
+へいぶんのうごきをおぼえておくために [__*へんすう*__](#variable "かわるかもしれないじょうほうをいれておくもの") をつくろう。
 
-■  In the ``||variables:Variables||`` category, click on ``Make a Variable...`` and make a variable named ``col``.  
-💡 ``col`` is short for "column".  
-■  Make **another** variable and name it ``row``.
+■  ``||variables:Variables||`` かてごりで ``へんすうをついかする...`` をくりっくして、``col`` というなまえのへんすうをつくろう。  
+💡 ``col`` は "column"（れつ）のみじかいかたちだよ。  
+■  **もう1つ** へんすうをつくって、``row`` というなまえをつけよう。
 
-## {Displacing LEDs part 1}
+## {LEDを ずらす その1}
 
-To show Haven is blowing away, we want to move a random set of lights sideways.
+へいぶんがふきとんでいるのをみせるために、らんだむならいとのあつまりをよこにうごかしたいよね。
 
-■ Your ``||variables:Variables||`` category should now have the option to ``||variables:set [row] to [0]||``. Drag that block into your empty ``||logic(noclick):if then||`` statement.  
-■ From the ``||math:Math||`` category, find ``||math:pick random [0] to [10]||`` and snap that in to **replace** the ``[0]`` in your ``||variables(noclick):set [row] to [0]||`` block.  
-■ Change the maximum number from ``10`` to **``4``**.  
-💡 We are setting the maximum random value to 4 because the lights on the @boardname@ are numbered 0, 1, 2, 3, and 4 for columns and rows.
+■ ``||variables:Variables||`` かてごりに ``||variables:set [row] to [0]||`` というせんたくしがあるはずだよ。そのぶろっくをからっぽの ``||logic(noclick):if then||`` ぶんのなかにどらっぐしよう。  
+■ ``||math:Math||`` かてごりから ``||math:pick random [0] to [10]||`` をみつけてはめて、``||variables(noclick):set [row] to [0]||`` ぶろっくの ``[0]`` と **いれかえよう**。  
+■ さいだいのかずを ``10`` から **``4``** にかえよう。  
+💡 らんだむなあたいのさいだいを4にしているのは、@boardname@ のらいとのれつとぎょうが0、1、2、3、4とばんごうがついているからだよ。
 
 ```blocks
 let row = 0
@@ -106,12 +106,12 @@ basic.forever(function () {
 })
 ```
 
-## {Displacing LEDs part 2}
+## {LEDを ずらす その2}
 
-■ Go back into ``||variables:Variables||`` and drag out another ``||variables:set [row] to [0]||``. Place this one below the last one (at **the end**) of your `if then` statement.  
-■ Using the **dropdown menu**, set the new block to read ``||variables(noclick):set [col] to [0]||``.  
-■ From the ``||math:Math||`` category, grab another ``||math:pick random [0] to [10]||`` and snap that in to **replace** the ``[0]`` in your ``||variables(noclick):set [col] to [0]||`` block.  
-■ Change the maximum number from ``10`` to **``4``**.  
+■ ``||variables:Variables||`` にもどって、もう1つ ``||variables:set [row] to [0]||`` をひきだそう。これを `if then` ぶんのさいご（**いちばんした**）におこう。  
+■ **どろっぷだうんめにゅー** をつかって、あたらしいぶろっくが ``||variables(noclick):set [col] to [0]||`` とよめるようにせっていしよう。  
+■ ``||math:Math||`` かてごりから、もう1つ ``||math:pick random [0] to [10]||`` をとってはめて、``||variables(noclick):set [col] to [0]||`` ぶろっくの ``[0]`` と **いれかえよう**。  
+■ さいだいのかずを ``10`` から **``4``** にかえよう。  
 
 ```blocks
 let col = 0
@@ -127,13 +127,13 @@ basic.forever(function () {
 })
 ```
 
-## {Conditioning on one point}
+## {1つの てんで じょうけんづけ}
 
-Time to move some lights around!
+らいとをうごかすじかんだよ！
 
-■ From ``||logic:Logic||``, grab another ``||logic:if <true> then||`` and snap it at the **inside and at the bottom of** your ``||loops(noclick):repeat [4] times do||`` loop, right below your ``||logic(noclick):if [sound level] [>] [128]||`` statement.  
-■ From the ``||led:Led||`` category, find ``||led:point x [0] y [0]||`` and drag it in to **replace** the ``||logic(noclick):<true>||`` condition in the **new** ``||logic(noclick):if then||`` statement.  
-💡 This block will test if the light is on at the the given ``x`` and ``y`` coordinate points.
+■ ``||logic:Logic||`` から、もう1つ ``||logic:if <true> then||`` をとって、``||loops(noclick):repeat [4] times do||`` るーぷの **うちがわのいちばんした**、``||logic(noclick):if [sound level] [>] [128]||`` ぶんのすぐしたにはめよう。  
+■ ``||led:Led||`` かてごりから ``||led:point x [0] y [0]||`` をみつけてどらっぐし、**あたらしい** ``||logic(noclick):if then||`` ぶんの ``||logic(noclick):<true>||`` のじょうけんと **いれかえよう**。  
+💡 このぶろっくは、きめられた ``x`` と ``y`` のざひょうのてんでらいとがついているかをてすとするよ。
 
 ```blocks
 let col = 0
@@ -150,12 +150,12 @@ basic.forever(function () {
 })
 ```
 
-## {Unplotting and replotting LEDs}
+## {LEDを けして つけなおす}
 
-To create the animation effect of Haven blowing away, we will turn off (or ``unplot``) a light that is on and then turn it on again (``plot`` it) in a different spot.
+へいぶんがふきとぶあにめーしょんのこうかをつくるために、ついているらいとをけして（``unplot``）、ちがうばしょでもういちどつけよう（``plot``）。
 
-■ From ``||led:Led||``, grab ``||led:unplot x [0] y [0]||`` and snap it inside the **empty** ``||logic(noclick):if <point x [0] y [0]> then||`` statement.  
-■ Go back to ``||led:Led||`` and get ``||led:plot x [0] y [0]||``. Snap that in **beneath** the ``||led(noclick):unplot x [0] y [0]||`` block that you just added.
+■ ``||led:Led||`` から ``||led:unplot x [0] y [0]||`` をとって、からっぽの ``||logic(noclick):if <point x [0] y [0]> then||`` ぶんのなかにはめよう。  
+■ ``||led:Led||`` にもどって ``||led:plot x [0] y [0]||`` をとろう。いまついかした ``||led(noclick):unplot x [0] y [0]||`` ぶろっくの **した** にはめよう。
 
 ```blocks
 let col = 0
@@ -175,14 +175,14 @@ basic.forever(function () {
 })
 ```
 
-## Setting variables
+## へんすうを せっていする
 
-Notice how you have **three** blocks from the ``||led:Led||`` category. All three have ``||led(noclick):x||`` ``[0]`` and ``||led(noclick):y||`` ``[0]`` coordinates. In these **two** steps, we will set it so that every ``||led(noclick):x||`` is followed by the ``||variables:col||`` variable and every ``||led(noclick):y||`` is followed by the ``||variables(noclick):row||`` variable.  
-■ From ``||variables:Variables||``, get three copies of ``||variables:col||``, and use them to **replace the ``x`` values** in the following three blocks:  
+``||led:Led||`` かてごりのぶろっくが **3つ** あることにきづいてね。3つとも ``||led(noclick):x||`` ``[0]`` と ``||led(noclick):y||`` ``[0]`` のざひょうをもっているよ。この **2つ** のすてっぷでは、ぜんぶの ``||led(noclick):x||`` のうしろに ``||variables:col||`` へんすうが、ぜんぶの ``||led(noclick):y||`` のうしろに ``||variables(noclick):row||`` へんすうがくるようにせっていしよう。  
+■ ``||variables:Variables||`` から ``||variables:col||`` を3つとって、つぎの3つのぶろっくの **``x`` のあたいといれかえよう**：  
 **1.** ``||led(noclick):point x [0] y [0]||``  
 **2.** ``||led(noclick):unplot x [0] y [0]||``  
 **3.** ``||led(noclick):plot x [0] y [0]||``  
-■ Go into ``||variables:Variables||``, get three copies of ``||variables:row||``, and use them to **replace the ``y`` values** in the same three blocks.
+■ ``||variables:Variables||`` にいって ``||variables:row||`` を3つとって、おなじ3つのぶろっくの **``y`` のあたいといれかえよう**。
 
 ```blocks
 let col = 0
@@ -202,14 +202,14 @@ basic.forever(function () {
 })
 ```
 
-## {Moving LEDs}
+## {LEDを うごかす}
 
-Right now, we are unplotting and replotting in the same spot. What we want to do  is move the lights we're turning back on just a smidge to the right every time until there's nothing left on the grid.
+いまは、おなじばしょでらいとをけしてつけなおしているよね。ほんとうは、つけなおすらいとをまいかいほんのすこしみぎにうごかして、こうしのうえになにものこらなくなるまでつづけたいんだ。
 
-■ From ``||math:Math||``, find the ``||math:[0] [+] [0]||`` operation and use it to **replace** ``||variables(noclick):col||`` in your ``||led(noclick):plot x [col] y [row]||`` block.  
-💡 If you move your entire ``||basic(noclick):forever||`` container, you should find a greyed out ``col`` variable in your workspace.  
-■ Take the greyed out ``||variables(noclick):col||`` variable (or get a new one) and use it to **replace** the **_first_ ``[0]``** so the operation reads ``||math(noclick):[col] [+] [0]||``.  
-■ Replace the **_second_ ``[0]``** with **``[1]``** so the operation reads ``||math(noclick):[col] [+] [1]||``.
+■ ``||math:Math||`` から ``||math:[0] [+] [0]||`` えんざんをみつけて、``||led(noclick):plot x [col] y [row]||`` ぶろっくの ``||variables(noclick):col||`` と **いれかえよう**。  
+💡 ``||basic(noclick):forever||`` こんてなぜんたいをうごかすと、わーくすぺーすにはいいろになった ``col`` へんすうがみつかるはずだよ。  
+■ はいいろになった ``||variables(noclick):col||`` へんすう（またはあたらしいもの）をとって、**さいしょの ``[0]``** といれかえて、えんざんが ``||math(noclick):[col] [+] [0]||`` とよめるようにしよう。  
+■ **2ばんめの ``[0]``** を **``[1]``** といれかえて、えんざんが ``||math(noclick):[col] [+] [1]||`` とよめるようにしよう。
 
 ```blocks
 let col = 0
@@ -229,14 +229,14 @@ basic.forever(function () {
 })
 ```
 
-## {Testing in the simulator}
+## {しみゅれーたで てすと}
 
-Check out the simulator!
+しみゅれーたをみてみよう！
 
-■ Click on the pink bar underneath the microphone icon. Drag it above the sound number you chose (we used ``128``!) to blow Haven away.  
-■ If you have a new @boardname@ (the one with the **shiny gold** logo at the top), download this code and try it out!  
-💡 Blow close to the @boardname@ and watch Haven swoosh away 💨  
-💡 Use your @boardname@'s reset button (it's on the back!) to bring Haven back 👻
+■ まいくのあいこんのしたにあるぴんくのばーをくりっくしよう。えらんだおとのかず（わたしたちは ``128`` をつかったよ！）よりうえにどらっぐして、へいぶんをふきとばそう。  
+■ あたらしい @boardname@（うえに **ぴかぴかのきんのろご** があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！  
+💡 @boardname@ のちかくでふいて、へいぶんがとんでいくのをみよう 💨  
+💡 @boardname@ のりせっとぼたん（うしろにあるよ！）をつかって、へいぶんをつれもどそう 👻
 
 ```blocks
 let col = 0

@@ -1694,26 +1694,26 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Cat Napping</h1><h2>Introduction</h2><p>Lychee the cat loves the sun and wants to know if your home has a good sunbathing spot. Are you up for the challenge?</p>
+        <h1>ねこのおひるね</h1><h2>はじめに</h2><p>ねこのらいちはたいようがだいすきで、いえによいひなたぼっこのばしょがあるかしりたがっているよ。ちょうせんしてみる？</p>
 <p><img class="ui image" src="/static/mb/projects/cat-napping/1_lychee.png" alt="Cat Tanning banner message, an image of a cat" loading="lazy" /></p>
-<h2>Setting logging to false on start</h2><p>First, we want to make sure we know when our micro:bit is collecting data. To do this, let's create a <a href="#boolean"><strong><em>boolean</em></strong></a> <a href="#variable"><strong><em>variable</em></strong></a> and use it to track when the micro:bit is logging data. We'll start with the logging variable set to false.</p>
-<p>■ In the <code>||variables:Variables||</code> category, click on <code>Make a Variable...</code> and make a variable named <code>logging</code>.<br />■ From the <code>||variables:Variables||</code> category, grab the <code>||variables:set [logging] to [0]||</code> block and snap it into the empty <code>||basic(noclick):on start||</code> container.<br />■ From the <code>||logic:Logic||</code> category, grab a <code>||logic:&lt;false&gt;||</code> argument and snap it in to <strong>replace</strong> the <code>||variables(noclick):[0]||</code> value in your <code>||variables(noclick):set [logging] to [0]||</code> statement.</p>
+<h2>はじめに logging を false に せっていする</h2><p>まず、micro:bitがいつでーたをあつめているかわかるようにしたいよね。そのために <a href="#boolean"><strong><em>しんぎち</em></strong></a> の <a href="#variable"><strong><em>へんすう</em></strong></a> をつくって、micro:bit がでーたをきろくしているかんをおいかけよう。きろくのへんすうはfalseにせっていしてはじめよう。</p>
+<p>■ <code>||variables:Variables||</code> かてごりで <code>へんすうをついかする...</code> をくりっくして、<code>logging</code> というなまえのへんすうをつくろう。<br />■ <code>||variables:Variables||</code> かてごりから <code>||variables:set [logging] to [0]||</code> ぶろっくをとって、からっぽの <code>||basic(noclick):on start||</code> こんてなのなかにはめよう。<br />■ <code>||logic:Logic||</code> かてごりから <code>||logic:&lt;false&gt;||</code> ひきすうをとってはめて、<code>||variables(noclick):set [logging] to [0]||</code> ぶんの <code>||variables(noclick):[0]||</code> のあたいと <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">let logging = false
-logging = false</code></pre><h2>Toggle logging on A press</h2><p>Let's give Lychee some control over when she wants to start and stop logging data on the micro:bit.</p>
-<p>■ From the <code>||input:Input||</code> category, grab a <code>||input:on button [A] pressed||</code> container and drag it into your workspace. Then, grab a <code>||variables:set [logging] to [0]||</code> block from <code>||variables:Variables||</code> and snap it inside of your <code>||input(noclick):on button [A] pressed||</code> container.<br />■ From the <code>||logic:Logic||</code> category, grab a <code>||logic:&lt;not []&gt;||</code> argument and snap it in to <strong>replace</strong> the <code>0</code> argument. Go back to the <code>||variables:Variables||</code> category, grab a <code>||variables:logging||</code> variable and snap it in to <strong>replace</strong> the empty <code>||logic(noclick):&lt;&gt;||</code> in the <code>||logic(noclick):not &lt;&gt;||</code> statement.</p>
-<p>✋🛑 Take a moment to help Lychee answer the following question: <em>What is happening every time she presses the A button?</em></p>
+logging = false</code></pre><h2>Aを おして logging を きりかえる</h2><p>らいちが、micro:bit のでーたきろくをいつはじめてやめるかをきめられるようにしよう。</p>
+<p>■ <code>||input:Input||</code> かてごりから <code>||input:on button [A] pressed||</code> こんてなをとって、わーくすぺーすにどらっぐしよう。それから <code>||variables:Variables||</code> から <code>||variables:set [logging] to [0]||</code> ぶろっくをとって、<code>||input(noclick):on button [A] pressed||</code> こんてなのなかにはめよう。<br />■ <code>||logic:Logic||</code> かてごりから <code>||logic:&lt;not []&gt;||</code> ひきすうをとってはめて、<code>0</code> ひきすうと <strong>いれかえよう</strong>。<code>||variables:Variables||</code> かてごりにもどって <code>||variables:logging||</code> へんすうをとってはめて、<code>||logic(noclick):not &lt;&gt;||</code> ぶんのからっぽの <code>||logic(noclick):&lt;&gt;||</code> と <strong>いれかえよう</strong>。</p>
+<p>✋🛑 すこしとまって、らいちがつぎのしつもんにこたえるのをてつだってあげよう: <em>Aぼたんをおすたびに、なにがおきているのかな？</em></p>
 <pre><code class="lang-blocks">let logging = false
 input.onButtonPressed(Button.A, function () {
     logging = !(logging)
-})</code></pre><h2>Visual logging indicators</h2><p>It would help to know when the micro:bit is logging data and when it isn't. For this step, we will be building out a visual indicator using an <a href="#ifthenelse"><strong><em>if then / else</em></strong></a> statement.</p>
-<p>■ From the <code>||logic:Logic||</code> category, grab an <code>||logic:if &lt;true&gt; then / else||</code> statement and snap it in at the <strong>bottom</strong> of your <code>||input(noclick):on button [A] pressed||</code> container.<br />■ From <code>||variables:Variables||</code>, grab a <code>||variables:logging||</code> variable and snap it in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> condition in your <code>||logic(noclick):if then / else||</code> statement.  </p>
+})</code></pre><h2>めでみえる きろくの あいず</h2><p>micro:bit がでーたをきろくしているときと、していないときがわかるとべんりだよね。このすてっぷでは、<a href="#ifthenelse"><strong><em>もし〜なら / でなければ</em></strong></a> のぶんをつかって、めでみえるあいずをつくっていくよ。</p>
+<p>■ <code>||logic:Logic||</code> かてごりから <code>||logic:if &lt;true&gt; then / else||</code> ぶんをとって、<code>||input(noclick):on button [A] pressed||</code> こんてなの <strong>いちばんした</strong> にはめよう。<br />■ <code>||variables:Variables||</code> から <code>||variables:logging||</code> へんすうをとってはめて、<code>||logic(noclick):if then / else||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> のじょうけんと <strong>いれかえよう</strong>。  </p>
 <pre><code class="lang-blocks">let logging = false
 input.onButtonPressed(Button.A, function () {
     logging = !(logging)
     if (logging) {
     } else {
     }
-})</code></pre><h2>Set the indicator icon</h2><p>■ Let's display an image when the micro:bit is logging data. From the <code>||basic:Basic||</code> category, grab a <code>||basic:show icon [ ]||</code> block and snap it into the empty <strong>top container</strong> of your <code>||logic(noclick):if then / else||</code> statement.<br />■ Set it to show the "target" icon (it looks like an empty sun - scroll down to find it!).  This will show whenever your micro:bit is collecting data.<br />💡 In the <code>show icon</code> dropdown menu options, you can hover to see what each design is called.</p>
+})</code></pre><h2>あいずの あいこんを せっていする</h2><p>■ micro:bit がでーたをきろくしているときにがぞうをひょうじしよう。<code>||basic:Basic||</code> かてごりから <code>||basic:show icon [ ]||</code> ぶろっくをとって、<code>||logic(noclick):if then / else||</code> ぶんのからっぽの <strong>うえのこんてな</strong> にはめよう。<br />■ "target"（てき）のあいこんをひょうじするようにせっていしよう（そらのたいようのようにみえるよ - したにすくろーるしてみつけよう！）。これは micro:bit がでーたをあつめているかんずっとひょうじされるよ。<br />💡 <code>show icon</code> のどろっぷだうんめにゅーのせんたくしにかーそるをあわせると、それぞれのでざいんのなまえがみられるよ。</p>
 <pre><code class="lang-blocks">let logging = false
 input.onButtonPressed(Button.A, function () {
     logging = !(logging)
@@ -1721,8 +1721,8 @@ input.onButtonPressed(Button.A, function () {
         basic.showIcon(IconNames.Target)
     } else {
     }
-})</code></pre><h2>Auditory logging indicators</h2><p>Let's now add an auditory indicator that your micro:bit is logging data!</p>
-<p>■ From the <code>||music:Music||</code> category, grab a <code>||music:play sound [dadadum] [in background]||</code> block and snap it into the <strong>bottom</strong> of the <strong>top container</strong> of your <code>||logic(noclick):if then / else||</code> statement.<br />■ Click on the <code>[dadadum]</code> dropdown and select <code>nyan</code>, then set the playback mode to <code>||music(noclick):[until done]||</code>. Your block should now say <code>||music(noclick):play melody [nyan] [until done]||</code>.</p>
+})</code></pre><h2>おとの きろくの あいず</h2><p>こんどは、micro:bit がでーたをきろくしていることがおとでわかるあいずをついかしよう！</p>
+<p>■ <code>||music:Music||</code> かてごりから <code>||music:play sound [dadadum] [in background]||</code> ぶろっくをとって、<code>||logic(noclick):if then / else||</code> ぶんの <strong>うえのこんてな</strong> の <strong>いちばんした</strong> にはめよう。<br />■ <code>[dadadum]</code> どろっぷだうんをくりっくして <code>nyan</code> をえらび、さいせいのしかたを <code>||music(noclick):[until done]||</code> にせっていしよう。ぶろっくは <code>||music(noclick):play melody [nyan] [until done]||</code> とよめるようになるはずだよ。</p>
 <pre><code class="lang-blocks">let logging = false
 input.onButtonPressed(Button.A, function () {
     logging = !(logging)
@@ -1731,7 +1731,7 @@ input.onButtonPressed(Button.A, function () {
         music.play(music.builtInPlayableMelody(Melodies.Nyan), music.PlaybackMode.UntilDone)
     } else {
     }
-})</code></pre><h2>Logging off indicator</h2><p>■ Let's clear the board when the micro:bit is not logging data. From the <code>||basic:Basic||</code> category, grab a <code>||basic:clear screen||</code> block and snap it into the empty <strong>bottom container</strong> of your <code>||logic(noclick):if then / else||</code> statement.</p>
+})</code></pre><h2>きろくが おふの ときの あいず</h2><p>■ micro:bit がでーたをきろくしていないときはぼーどをけそう。<code>||basic:Basic||</code> かてごりから <code>||basic:clear screen||</code> ぶろっくをとって、<code>||logic(noclick):if then / else||</code> ぶんのからっぽの <strong>したのこんてな</strong> にはめよう。</p>
 <pre><code class="lang-blocks">let logging = false
 input.onButtonPressed(Button.A, function () {
     logging = !(logging)
@@ -1741,18 +1741,18 @@ input.onButtonPressed(Button.A, function () {
     } else {
         basic.clearScreen()
     }
-})</code></pre><h2>Time interval for data logging</h2><p>Let's set up the data logging for Lychee! In order to get Lychee a good amount of data without running out of memory, we should collect one data point for her every minute.</p>
-<p>■ From the <code>||loops:Loops||</code> category, grab a <code>||loops:every [500] ms||</code> container and add it to your workspace.<br />■ Click on the the <code>500</code> dropdown and select <code>1 minute</code>. <br />
-💡 1 minute is equivalent to 60000ms, which is what the number will automatically change to.</p>
+})</code></pre><h2>でーたきろくの かんかく</h2><p>らいちのためにでーたきろくをせっていしよう！ めもりがたりなくならないようにしながら、らいちにじゅうぶんなでーたをあつめるために、1ふんごとに1つのでーたをあつめることにしよう。</p>
+<p>■ <code>||loops:Loops||</code> かてごりから <code>||loops:every [500] ms||</code> こんてなをとって、わーくすぺーすについかしよう。<br />■ <code>500</code> のどろっぷだうんをくりっくして <code>1 minute</code> をえらぼう。 <br />
+💡 1ふんは60000msとおなじで、すうじはじどうてきにそれにかわるよ。</p>
 <pre><code class="lang-blocks">loops.everyInterval(60000, function () {
-})</code></pre><h2>Setting up a logging variable</h2><p>Now, let's use an <a href="#ifthen"><strong><em>if then</em></strong></a> statement to track when the micro:bit is logging data.</p>
-<p>■ From the <code>||logic:Logic||</code> category, grab a <code>||logic:if &lt;true&gt; then||</code> statement and snap it into your <code>||loops(noclick):every [600000] ms||</code> container.<br />■ From the <code>||variables:Variables||</code> category, drag out a <code>||variables:logging||</code> variable and snap it in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> argument in the <code>||logic(noclick):if &lt;true&gt; then||</code> statement.</p>
+})</code></pre><h2>logging へんすうの じゅんび</h2><p>こんどは <a href="#ifthen"><strong><em>もし〜なら</em></strong></a> のぶんをつかって、micro:bit がでーたをきろくしているかんをおいかけよう。</p>
+<p>■ <code>||logic:Logic||</code> かてごりから <code>||logic:if &lt;true&gt; then||</code> ぶんをとって、<code>||loops(noclick):every [600000] ms||</code> こんてなのなかにはめよう。<br />■ <code>||variables:Variables||</code> かてごりから <code>||variables:logging||</code> へんすうをひきだしてはめて、<code>||logic(noclick):if &lt;true&gt; then||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> ひきすうと <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">let logging = false
 loops.everyInterval(60000, function () {
     if (logging) {
     }
-})</code></pre><h2>Setting up logging - Part 1</h2><p>Lychee loves her sun spots because they provide a nice, sunny and warm place to nap. So, we'll need to measure the <strong>temperature</strong> and <strong>light</strong> in different places around the house.</p>
-<p>■ From the <code>||datalogger:Data Logger||</code> category, grab a <code>||datalogger:log data [column [""] value [0]] +||</code> block and snap it <strong>inside</strong> the <code>||logic(noclick):if [logging] then||</code> statement.<br />■ Click on the <code>""</code> after the word <code>column</code> and type in "<code>temp</code>".<br />■ From the <code>||input:Input||</code> category, select the <code>||input:temperature (°C)||</code> parameter and drag it in to <strong>replace</strong> the <code>0</code> after the word <code>value</code>.</p>
+})</code></pre><h2>きろくの じゅんび - その1</h2><p>らいちはひなたのばしょがだいすき。きもちよくひなたぼっこしてねむれるばしょだからだね。だから、いえのなかのいろいろなばしょの <strong>おんど</strong> と <strong>あかるさ</strong> をはかるひつようがあるよ。</p>
+<p>■ <code>||datalogger:Data Logger||</code> かてごりから <code>||datalogger:log data [column [""] value [0]] +||</code> ぶろっくをとって、<code>||logic(noclick):if [logging] then||</code> ぶんの <strong>なか</strong> にはめよう。<br />■ <code>column</code> ということばのうしろの <code>""</code> をくりっくして、"<code>temp</code>" とにゅうりょくしよう。<br />■ <code>||input:Input||</code> かてごりから <code>||input:temperature (°C)||</code> ぱらめーたをえらんでどらっぐし、<code>value</code> ということばのうしろの <code>0</code> と <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">let logging = false
 loops.everyInterval(60000, function () {
     if (logging) {
@@ -1761,7 +1761,7 @@ loops.everyInterval(60000, function () {
             datalogger.createCV("temp", input.temperature())
         )
     }
-})</code></pre><h2>Setting up logging - Part 2</h2><p>■ On the right of the <code>||input(noclick):temperature (°C)||</code> input that you just snapped in, there is a ➕ button. Click on it. You should now see a new row that says <code>||datalogger(noclick):column [""] value [0]||</code>.<br />■ Click on the empty <code>""</code> after the word <code>column</code> and type in "<code>light</code>".<br />■ From the <code>||input:Input||</code> category, select the <code>||input:light level||</code> parameter and drag it in to <strong>replace</strong> the <code>0</code> parameter after the word <code>value</code>.</p>
+})</code></pre><h2>きろくの じゅんび - その2</h2><p>■ いまはめた <code>||input(noclick):temperature (°C)||</code> にゅうりょくのみぎがわに ➕ ぼたんがあるよ。くりっくしてみよう。<code>||datalogger(noclick):column [""] value [0]||</code> とかかれたあたらしいぎょうがみえるはずだよ。<br />■ <code>column</code> ということばのうしろのからっぽの <code>""</code> をくりっくして、"<code>light</code>" とにゅうりょくしよう。<br />■ <code>||input:Input||</code> かてごりから <code>||input:light level||</code> ぱらめーたをえらんでどらっぐし、<code>value</code> ということばのうしろの <code>0</code> ぱらめーたと <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">let logging = false
 loops.everyInterval(60000, function () {
     if (logging) {
@@ -1771,13 +1771,13 @@ loops.everyInterval(60000, function () {
             datalogger.createCV("light", input.lightLevel())
         )
     }
-})</code></pre><h2>Time to log data!</h2><p>You did it! If you have a micro:bit V2 (the one with the <strong>shiny gold</strong> logo at the top), download this code and try it out!</p>
-<p>■ Find a sun spot in your house and press the <code>A</code> button to start logging data - your display should show an icon and play a sound to indicate that you are logging data.<br />■ After some time (we recommend at least an hour), press the <code>A</code> button again to stop logging data - your display should clear to indicate that you are not logging data.</p>
-<h2>Reviewing your data</h2><p>Now that you have logged some data, plug your micro:bit into a laptop or desktop computer. The micro:bit will appear like a USB drive called MICROBIT. Look in there and you'll see a file called MY_DATA:</p>
+})</code></pre><h2>でーたを きろくしよう！</h2><p>できたね！ micro:bit V2（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！</p>
+<p>■ いえのなかでひなたのばしょをみつけて、<code>A</code> ぼたんをおしてでーたきろくをはじめよう - ひょうじにあいこんがでておとがなって、でーたをきろくしていることがわかるはずだよ。<br />■ しばらくしたら（すくなくとも1じかんがおすすめ）、<code>A</code> ぼたんをもういちどおしてでーたきろくをとめよう - ひょうじがきえて、でーたをきろくしていないことがわかるはずだよ。</p>
+<h2>でーたを みてみよう</h2><p>でーたをきろくしたら、micro:bit をのーとぱそこんやですくとっぷこんぴゅーたにつなごう。micro:bit はMICROBITというなまえのUSBどらいぶのようにあらわれるよ。なかをみると、MY_DATAというふぁいるがあるよ：</p>
 <p><img class="ui image" src="/static/mb/projects/cat-napping/11_mydata.png" alt="MY_DATA file highlighted in file folder" loading="lazy" /></p>
-<p>Double-click on MY_DATA to open it in a web browser and you'll see a table with your data:</p>
+<p>MY_DATAをだぶるくりっくしてうぇぶぶらうざでひらくと、でーたのおもてがみられるよ：</p>
 <p><img class="ui image" src="/static/mb/projects/cat-napping/11_datafile.png" alt="Image of sample data file" loading="lazy" /></p>
-<h2>Lychee's preferences</h2><p>Does your home have a good sunbathing spot for Lychee? Compare the light and temperature levels you record for different areas around your house! The sunniest and warmest spots will likely be her favorite ☀️😻</p>
+<h2>らいちの おきにいり</h2><p>いえにらいちのためのよいひなたぼっこのばしょはあるかな？ いえのなかのいろいろなばしょできろくしたあかるさとおんどをくらべてみよう！ いちばんひあたりがよくてあたたかいばしょが、きっとかのじょのおきにいりだよ ☀️😻</p>
 <pre><code class="lang-template">//</code></pre><pre><code class="lang-package">datalogger</code></pre>
     </div>
 

@@ -1,14 +1,14 @@
-# Dice
+# さいころ
 
-## {Introduction @unplugged}
+## {はじめに @unplugged}
 
-Let's create some digital 🎲 dice 🎲 with our micro:bit!
+micro:bitででじたるの 🎲 さいころ 🎲 をつくろう！
 
 ![A microbit dice](/static/mb/projects/dice.png)
 
-## {Step 1}
+## {すてっぷ 1}
 
-The ``||input:on shake||`` block runs code when you shake 👋 the @boardname@. From the ``||basic:Basic||`` category, get a ``||basic:show number||`` block and place it inside the ``||input:on shake||`` block to display a number.
+``||input:on shake||`` ぶろっくは、@boardname@ をふった 👋 ときにこーどをじっこうするよ。``||basic:Basic||`` かてごりから ``||basic:show number||`` ぶろっくをとって、``||input:on shake||`` ぶろっくのなかにいれて、すうじをひょうじしよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function() {
@@ -17,13 +17,13 @@ input.onGesture(Gesture.Shake, function() {
 })
 ```
 
-## {Step 2}
+## {すてっぷ 2}
 
-Press the white **SHAKE** button on the micro:bit on-screen simulator, or move your cursor quickly back and forth over the simulator. Do you see the number 0 appear?  ⭐ Great job! ⭐
+がめんのmicro:bitしみゅれーたのしろい **SHAKE** ぼたんをおすか、しみゅれーたのうえでかーそるをすばやくさゆうにうごかしてみよう。すうじの0がみえるかな？  ⭐ よくできました！ ⭐
 
-## {Step 3}
+## {すてっぷ 3}
 
-But we don't want to show 0 on our dice all the time. From the ``||math:Math||`` Toolbox category, drag a ``||Math:pick random||`` block and drop it into the ``||basic:show number||`` block replacing the **0**.
+でも、さいころにいつも0がでるのはこまるよね。``||math:Math||`` つーるぼっくすかてごりから ``||Math:pick random||`` ぶろっくをどらっぐして、``||basic:show number||`` ぶろっくの **0** のかわりにいれよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function() {
@@ -32,9 +32,9 @@ input.onGesture(Gesture.Shake, function() {
 })
 ```
 
-## {Step 4}
+## {すてっぷ 4}
 
-A typical dice shows values from 1 to 6 dots. So, in the ``||Math:pick random||`` block, change the minimum value to **1** and the maximum value to **6**.
+ふつうのさいころは1から6のめがでるよね。だから ``||Math:pick random||`` ぶろっくで、さいしょうのあたいを **1** に、さいだいのあたいを **6** にかえよう。
 
 ```blocks
 input.onGesture(Gesture.Shake, function() {
@@ -43,16 +43,16 @@ input.onGesture(Gesture.Shake, function() {
 })
 ```
 
-## {Step 5}
+## {すてっぷ 5}
 
-Press the white **SHAKE** button again on the micro:bit simulator. Do you see random numbers between 1 and 6 appear? ⭐ Great job! ⭐
+micro:bitしみゅれーたのしろい **SHAKE** ぼたんをもういちどおしてみよう。1から6のらんだむなすうじがみえるかな？ ⭐ よくできました！ ⭐
 
-## {Step 6}
+## {すてっぷ 6}
 
-If you have a @boardname@ device, connect it to your computer and click the ``|Download|`` button. Follow the instructions to transfer your code onto the @boardname@. Once your code has been downloaded, attach your micro:bit to a battery pack and use it as digital 🎲 dice for your next boardgame!
+@boardname@ のきかいをもっていたら、こんぴゅーたにつないで ``|Download|`` ぼたんをくりっくしよう。あんないのとうりにこーどを @boardname@ におくろう。こーどがだうんろーどできたら、micro:bitにでんちぱっくをつけて、つぎのぼーどげーむででじたる 🎲 さいころとしてつかおう！
 
-## {Step 7}
-Go further - Try adding some Music blocks to make a sound when you shake your dice, or use the micro:bit LED lights to show number values. Want to learn how the micro:bit motion detector or accelerometer works? [Watch this video](https://youtu.be/byngcwjO51U).
+## {すてっぷ 7}
+もっとすすもう - さいころをふったときにおとがでるようにおんがくぶろっくをついかしたり、micro:bitのLEDらいとですうじをあらわしたりしてみよう。micro:bitのうごきせんさーやかそくどせんさーのしくみをしりたいときは [このどうがをみよう](https://youtu.be/byngcwjO51U)。
 
 ```validation.global
 # BlocksExistValidator

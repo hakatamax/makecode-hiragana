@@ -1,22 +1,22 @@
-# Flashing Heart
+# てんめつはーと
 
-## Code a Flashing Heart @unplugged
+## てんめつはーとを つくろう @unplugged
 
-Code the lights on the micro:bit into a flashing heart animation! 💖
+micro:bitのらいとで、てんめつするはーとのあにめーしょんをつくろう！ 💖
 
 ![Heart shape in the LEDs](/static/mb/projects/flashing-heart/sim.gif)
 
-## {Step 1 @fullscreen}
+## {すてっぷ 1 @fullscreen}
 
-Click on the ``||basic:Basic||`` category in the Toolbox. 
-Drag the ``||basic:show leds||`` block into the ``||basic:forever||`` block. 
-Then in the ``||basic:show leds||`` block, click on the squares to draw a heart design.
+つーるぼっくすの ``||basic:Basic||`` かてごりをくりっくしよう。 
+``||basic:show leds||`` ぶろっくを ``||basic:forever||`` ぶろっくのなかにどらっぐしよう。 
+それから ``||basic:show leds||`` ぶろっくのしかくをくりっくして、はーとのかたちをえがこう。
 
 ![An animation that shows how to drag a block and paint a heart](/static/mb/projects/flashing-heart/showleds.gif)
 
-## {Step 2}
+## {すてっぷ 2}
 
-Drag another ``||basic:show leds||`` block underneath the first.
+もう1つ ``||basic:show leds||`` ぶろっくを、さいしょのぶろっくのしたにどらっぐしよう。
 
 ```blocks
 basic.forever(function() {
@@ -35,17 +35,17 @@ basic.forever(function() {
 })
 ```
 
-## {Step 3}
+## {すてっぷ 3}
 
-Look at the @boardname@ on the screen. Do you see a flashing heart animation? ⭐ Great job! ⭐ 
+がめんの @boardname@ をみてみよう。はーとがてんめつするあにめーしょんがみえるかな？ ⭐ よくできました！ ⭐ 
 
-## {Step 4}
+## {すてっぷ 4}
 
-If you have a @boardname@ device, connect it to your computer and click the ``|Download|`` button. Follow the instructions to transfer your code onto the @boardname@ and watch the hearts flash! 
+@boardname@ のきかいをもっていたら、こんぴゅーたにつないで ``|Download|`` ぼたんをくりっくしよう。あんないのとうりにこーどを @boardname@ におくると、はーとがてんめつするよ！ 
 
-## {Step 5}
+## {すてっぷ 5}
 
-Go further - try adding more ``||basic:show leds||`` blocks to create a longer animation! Learn more about how the @boardname@ lights work by watching [this video](https://youtu.be/qqBmvHD5bCw).
+もっとすすもう - ``||basic:show leds||`` ぶろっくをふやして、もっとながいあにめーしょんをつくってみよう！ @boardname@ のらいとのしくみは [このどうが](https://youtu.be/qqBmvHD5bCw) でまなべるよ。
 
 ```template
 basic.forever(function() {})

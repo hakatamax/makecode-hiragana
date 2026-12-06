@@ -1694,21 +1694,21 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Blow Away</h1><h2>Introduction pt. 1</h2><p>👻 Oh, no! Your micro:bit is being haunted by a ghost named Haven 👻</p>
-<p>For this tutorial, we'll learn how to blow Haven away 🌬️</p>
+        <h1>ふきとばせ</h1><h2>はじめに その1</h2><p>👻 たいへん！ micro:bit にへいぶんというなまえのおばけがとりついているよ 👻</p>
+<p>このちゅーとりあるでは、へいぶんをふきとばすほうほうをまなぼう 🌬️</p>
 <p><img class="ui image" src="/static/mb/projects/blow-away.png" alt="Blow away banner message" loading="lazy" /></p>
-<h2>Haunted ghost setup</h2><p>A wild Haven has appeared!</p>
-<p>■ From the <code>||basic:Basic||</code> category, find <code>||basic:show icon [ ]||</code> and add it to your <code>||basic:on start||</code> container.<br />■ Click the heart icon and set it to show a ghost.<br />💡 In the <code>show icon</code> dropdown menu options, you can hover to see what each design is called.</p>
+<h2>おばけの じゅんび</h2><p>やせいのへいぶんがあらわれた！</p>
+<p>■ <code>||basic:Basic||</code> かてごりから <code>||basic:show icon [ ]||</code> をみつけて、<code>||basic:on start||</code> こんてなについかしよう。<br />■ はーとのあいこんをくりっくして、おばけをひょうじするようにせっていしよう。<br />💡 <code>show icon</code> のどろっぷだうんめにゅーのせんたくしにかーそるをあわせると、それぞれのでざいんのなまえがみられるよ。</p>
 <pre><code class="lang-blocks">// @highlight
 basic.showIcon(IconNames.Ghost)</code></pre><hr />
-<h2>Loop setup</h2><p>■ From the <code>||loops:Loops||</code> category, find the <code>||loops:repeat [4] times||</code> loop and snap it into your empty <code>||basic(noclick):forever||</code> container.<br />💡 Why do we need a <a href="#repeatLoop"><strong><em>repeat loop</em></strong></a> when we already have a <code>forever</code> container? Because <code>forever</code> has an embedded delay that we want to avoid!</p>
+<h2>るーぷの じゅんび</h2><p>■ <code>||loops:Loops||</code> かてごりから <code>||loops:repeat [4] times||</code> るーぷをみつけて、からっぽの <code>||basic(noclick):forever||</code> こんてなのなかにはめよう。<br />💡 <code>forever</code> こんてながもうあるのに、なぜ <a href="#repeatLoop"><strong><em>くりかえしるーぷ</em></strong></a> がひつようなのかな？ <code>forever</code> には、さけたいまちじかんがくみこまれているからだよ！</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     // @highlight
     for (let index = 0; index &lt; 4; index++) {
             
     }
-})</code></pre><h2>Conditional setup</h2><p>Haven hates noise and will blow away if things get too loud. Let's use an <a href="#ifstatement"><strong><em>if statement</em></strong></a> to check for sounds.</p>
-<p>■ From <code>||logic:Logic||</code>, grab an <code>||logic:if &lt;true&gt; then||</code> statement and snap it into your empty <code>||loops(noclick):repeat [4] times do||</code> loop.<br />■ Go back to <code>||logic:Logic||</code> to get a <code>||logic:&lt;[0] [=] [0]&gt;||</code> comparison.<br />■ Snap <code>||logic:&lt;[0] [=] [0]&gt;||</code> in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> condition for your <code>||logic(noclick):if then||</code> statement.</p>
+})</code></pre><h2>じょうけんの じゅんび</h2><p>へいぶんはさわがしいのがきらいで、おとがおおきすぎるとふきとんでしまうよ。<a href="#ifstatement"><strong><em>もしぶん</em></strong></a> をつかっておとをちぇっくしよう。</p>
+<p>■ <code>||logic:Logic||</code> から <code>||logic:if &lt;true&gt; then||</code> ぶんをとって、からっぽの <code>||loops(noclick):repeat [4] times do||</code> るーぷのなかにはめよう。<br />■ <code>||logic:Logic||</code> にもどって <code>||logic:&lt;[0] [=] [0]&gt;||</code> のくらべるぶろっくをとろう。<br />■ <code>||logic:&lt;[0] [=] [0]&gt;||</code> をはめて、<code>||logic(noclick):if then||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> のじょうけんと <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     // @highlight
     for (let index = 0; index &lt; 4; index++) {
@@ -1717,8 +1717,8 @@ basic.showIcon(IconNames.Ghost)</code></pre><hr />
             
         }   
     }
-})</code></pre><h2>Blow sound</h2><p>We'll be using a <a href="#soundThreshold"><strong><em>sound threshold</em></strong></a> to act as Haven's ears.</p>
-<p>■ From the <code>||input:Input||</code> category, drag <code>||input:sound level||</code> in to <strong>replace</strong> the <strong><em>left</em> <code>0</code></strong> of your <code>||logic(noclick):&lt;[0] [=] [0]&gt;||</code> comparison.<br />■ Using the dropdown in the <strong>middle</strong> of <code>||logic(noclick):[sound level] [=] [0]||</code>, change the comparison to be <strong><code>&gt;</code></strong> (greater than).<br />■ Finally, have the <strong>right side</strong> of the comparison say <code>128</code> so your full comparison reads: <strong><code>sound level &gt; 128</code></strong>.<br />💡 This means Haven will hear any sound above <code>128</code>.</p>
+})</code></pre><h2>ふきとばす おと</h2><p><a href="#soundThreshold"><strong><em>おとのしきいあたい</em></strong></a> をへいぶんのみみのかわりにつかおう。</p>
+<p>■ <code>||input:Input||</code> かてごりから <code>||input:sound level||</code> をどらっぐして、<code>||logic(noclick):&lt;[0] [=] [0]&gt;||</code> のくらべるぶろっくの <strong>ひだりの</strong> <code>0</code> と <strong>いれかえよう</strong>。<br />■ <code>||logic(noclick):[sound level] [=] [0]||</code> の <strong>しんんなか</strong> のどろっぷだうんをつかって、くらべほうを <strong><code>&gt;</code></strong>（よりおおきい）にかえよう。<br />■ さいごに、くらべるぶろっくの <strong>みぎがわ</strong> が <code>128</code> になるようにして、ぜんたいが <strong><code>sound level &gt; 128</code></strong> とよめるようにしよう。<br />💡 これは、へいぶんが <code>128</code> よりおおきいおとならなんでもきこえるということだよ。</p>
 <pre><code class="lang-blocks">basic.forever(function () {
     for (let index = 0; index &lt; 4; index++) {
         // @highlight
@@ -1726,10 +1726,10 @@ basic.showIcon(IconNames.Ghost)</code></pre><hr />
             
         }   
     }
-})</code></pre><h2>Making variables</h2><p>Let's create some <a href="#variable"><strong><em>variables</em></strong></a> to keep track of Haven's movement.</p>
-<p>■  In the <code>||variables:Variables||</code> category, click on <code>Make a Variable...</code> and make a variable named <code>col</code>.<br />💡 <code>col</code> is short for "column".<br />■  Make <strong>another</strong> variable and name it <code>row</code>.</p>
-<h2>Displacing LEDs part 1</h2><p>To show Haven is blowing away, we want to move a random set of lights sideways.</p>
-<p>■ Your <code>||variables:Variables||</code> category should now have the option to <code>||variables:set [row] to [0]||</code>. Drag that block into your empty <code>||logic(noclick):if then||</code> statement.<br />■ From the <code>||math:Math||</code> category, find <code>||math:pick random [0] to [10]||</code> and snap that in to <strong>replace</strong> the <code>[0]</code> in your <code>||variables(noclick):set [row] to [0]||</code> block.<br />■ Change the maximum number from <code>10</code> to <strong><code>4</code></strong>.<br />💡 We are setting the maximum random value to 4 because the lights on the micro:bit are numbered 0, 1, 2, 3, and 4 for columns and rows.</p>
+})</code></pre><h2>へんすうを つくる</h2><p>へいぶんのうごきをおぼえておくために <a href="#variable"><strong><em>へんすう</em></strong></a> をつくろう。</p>
+<p>■  <code>||variables:Variables||</code> かてごりで <code>へんすうをついかする...</code> をくりっくして、<code>col</code> というなまえのへんすうをつくろう。<br />💡 <code>col</code> は "column"（れつ）のみじかいかたちだよ。<br />■  <strong>もう1つ</strong> へんすうをつくって、<code>row</code> というなまえをつけよう。</p>
+<h2>LEDを ずらす その1</h2><p>へいぶんがふきとんでいるのをみせるために、らんだむならいとのあつまりをよこにうごかしたいよね。</p>
+<p>■ <code>||variables:Variables||</code> かてごりに <code>||variables:set [row] to [0]||</code> というせんたくしがあるはずだよ。そのぶろっくをからっぽの <code>||logic(noclick):if then||</code> ぶんのなかにどらっぐしよう。<br />■ <code>||math:Math||</code> かてごりから <code>||math:pick random [0] to [10]||</code> をみつけてはめて、<code>||variables(noclick):set [row] to [0]||</code> ぶろっくの <code>[0]</code> と <strong>いれかえよう</strong>。<br />■ さいだいのかずを <code>10</code> から <strong><code>4</code></strong> にかえよう。<br />💡 らんだむなあたいのさいだいを4にしているのは、micro:bit のらいとのれつとぎょうが0、1、2、3、4とばんごうがついているからだよ。</p>
 <pre><code class="lang-blocks">let row = 0
 basic.forever(function () {
     for (let index = 0; index &lt; 4; index++) {
@@ -1738,7 +1738,7 @@ basic.forever(function () {
             row = randint(0, 4)    
         }   
     }
-})</code></pre><h2>Displacing LEDs part 2</h2><p>■ Go back into <code>||variables:Variables||</code> and drag out another <code>||variables:set [row] to [0]||</code>. Place this one below the last one (at <strong>the end</strong>) of your <code>if then</code> statement.<br />■ Using the <strong>dropdown menu</strong>, set the new block to read <code>||variables(noclick):set [col] to [0]||</code>.<br />■ From the <code>||math:Math||</code> category, grab another <code>||math:pick random [0] to [10]||</code> and snap that in to <strong>replace</strong> the <code>[0]</code> in your <code>||variables(noclick):set [col] to [0]||</code> block.<br />■ Change the maximum number from <code>10</code> to <strong><code>4</code></strong>.  </p>
+})</code></pre><h2>LEDを ずらす その2</h2><p>■ <code>||variables:Variables||</code> にもどって、もう1つ <code>||variables:set [row] to [0]||</code> をひきだそう。これを <code>if then</code> ぶんのさいご（<strong>いちばんした</strong>）におこう。<br />■ <strong>どろっぷだうんめにゅー</strong> をつかって、あたらしいぶろっくが <code>||variables(noclick):set [col] to [0]||</code> とよめるようにせっていしよう。<br />■ <code>||math:Math||</code> かてごりから、もう1つ <code>||math:pick random [0] to [10]||</code> をとってはめて、<code>||variables(noclick):set [col] to [0]||</code> ぶろっくの <code>[0]</code> と <strong>いれかえよう</strong>。<br />■ さいだいのかずを <code>10</code> から <strong><code>4</code></strong> にかえよう。  </p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.forever(function () {
@@ -1749,8 +1749,8 @@ basic.forever(function () {
             col = randint(0, 4)         
         }   
     }
-})</code></pre><h2>Conditioning on one point</h2><p>Time to move some lights around!</p>
-<p>■ From <code>||logic:Logic||</code>, grab another <code>||logic:if &lt;true&gt; then||</code> and snap it at the <strong>inside and at the bottom of</strong> your <code>||loops(noclick):repeat [4] times do||</code> loop, right below your <code>||logic(noclick):if [sound level] [&gt;] [128]||</code> statement.<br />■ From the <code>||led:Led||</code> category, find <code>||led:point x [0] y [0]||</code> and drag it in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> condition in the <strong>new</strong> <code>||logic(noclick):if then||</code> statement.<br />💡 This block will test if the light is on at the the given <code>x</code> and <code>y</code> coordinate points.</p>
+})</code></pre><h2>1つの てんで じょうけんづけ</h2><p>らいとをうごかすじかんだよ！</p>
+<p>■ <code>||logic:Logic||</code> から、もう1つ <code>||logic:if &lt;true&gt; then||</code> をとって、<code>||loops(noclick):repeat [4] times do||</code> るーぷの <strong>うちがわのいちばんした</strong>、<code>||logic(noclick):if [sound level] [&gt;] [128]||</code> ぶんのすぐしたにはめよう。<br />■ <code>||led:Led||</code> かてごりから <code>||led:point x [0] y [0]||</code> をみつけてどらっぐし、<strong>あたらしい</strong> <code>||logic(noclick):if then||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> のじょうけんと <strong>いれかえよう</strong>。<br />💡 このぶろっくは、きめられた <code>x</code> と <code>y</code> のざひょうのてんでらいとがついているかをてすとするよ。</p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.forever(function () {
@@ -1762,8 +1762,8 @@ basic.forever(function () {
         // @highlight
         if (led.point(0, 0)) { }
     }
-})</code></pre><h2>Unplotting and replotting LEDs</h2><p>To create the animation effect of Haven blowing away, we will turn off (or <code>unplot</code>) a light that is on and then turn it on again (<code>plot</code> it) in a different spot.</p>
-<p>■ From <code>||led:Led||</code>, grab <code>||led:unplot x [0] y [0]||</code> and snap it inside the <strong>empty</strong> <code>||logic(noclick):if &lt;point x [0] y [0]&gt; then||</code> statement.<br />■ Go back to <code>||led:Led||</code> and get <code>||led:plot x [0] y [0]||</code>. Snap that in <strong>beneath</strong> the <code>||led(noclick):unplot x [0] y [0]||</code> block that you just added.</p>
+})</code></pre><h2>LEDを けして つけなおす</h2><p>へいぶんがふきとぶあにめーしょんのこうかをつくるために、ついているらいとをけして（<code>unplot</code>）、ちがうばしょでもういちどつけよう（<code>plot</code>）。</p>
+<p>■ <code>||led:Led||</code> から <code>||led:unplot x [0] y [0]||</code> をとって、からっぽの <code>||logic(noclick):if &lt;point x [0] y [0]&gt; then||</code> ぶんのなかにはめよう。<br />■ <code>||led:Led||</code> にもどって <code>||led:plot x [0] y [0]||</code> をとろう。いまついかした <code>||led(noclick):unplot x [0] y [0]||</code> ぶろっくの <strong>した</strong> にはめよう。</p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.forever(function () {
@@ -1778,7 +1778,7 @@ basic.forever(function () {
             led.plot(0, 0)
         }
     }
-})</code></pre><h2>Setting variables</h2><p>Notice how you have <strong>three</strong> blocks from the <code>||led:Led||</code> category. All three have <code>||led(noclick):x||</code> <code>[0]</code> and <code>||led(noclick):y||</code> <code>[0]</code> coordinates. In these <strong>two</strong> steps, we will set it so that every <code>||led(noclick):x||</code> is followed by the <code>||variables:col||</code> variable and every <code>||led(noclick):y||</code> is followed by the <code>||variables(noclick):row||</code> variable.<br />■ From <code>||variables:Variables||</code>, get three copies of <code>||variables:col||</code>, and use them to <strong>replace the <code>x</code> values</strong> in the following three blocks:<br /><strong>1.</strong> <code>||led(noclick):point x [0] y [0]||</code><br /><strong>2.</strong> <code>||led(noclick):unplot x [0] y [0]||</code><br /><strong>3.</strong> <code>||led(noclick):plot x [0] y [0]||</code><br />■ Go into <code>||variables:Variables||</code>, get three copies of <code>||variables:row||</code>, and use them to <strong>replace the <code>y</code> values</strong> in the same three blocks.</p>
+})</code></pre><h2>へんすうを せっていする</h2><p><code>||led:Led||</code> かてごりのぶろっくが <strong>3つ</strong> あることにきづいてね。3つとも <code>||led(noclick):x||</code> <code>[0]</code> と <code>||led(noclick):y||</code> <code>[0]</code> のざひょうをもっているよ。この <strong>2つ</strong> のすてっぷでは、ぜんぶの <code>||led(noclick):x||</code> のうしろに <code>||variables:col||</code> へんすうが、ぜんぶの <code>||led(noclick):y||</code> のうしろに <code>||variables(noclick):row||</code> へんすうがくるようにせっていしよう。<br />■ <code>||variables:Variables||</code> から <code>||variables:col||</code> を3つとって、つぎの3つのぶろっくの <strong><code>x</code> のあたいといれかえよう</strong>：<br /><strong>1.</strong> <code>||led(noclick):point x [0] y [0]||</code><br /><strong>2.</strong> <code>||led(noclick):unplot x [0] y [0]||</code><br /><strong>3.</strong> <code>||led(noclick):plot x [0] y [0]||</code><br />■ <code>||variables:Variables||</code> にいって <code>||variables:row||</code> を3つとって、おなじ3つのぶろっくの <strong><code>y</code> のあたいといれかえよう</strong>。</p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.forever(function () {
@@ -1793,8 +1793,8 @@ basic.forever(function () {
             led.plot(col, row)
         }
     }
-})</code></pre><h2>Moving LEDs</h2><p>Right now, we are unplotting and replotting in the same spot. What we want to do  is move the lights we're turning back on just a smidge to the right every time until there's nothing left on the grid.</p>
-<p>■ From <code>||math:Math||</code>, find the <code>||math:[0] [+] [0]||</code> operation and use it to <strong>replace</strong> <code>||variables(noclick):col||</code> in your <code>||led(noclick):plot x [col] y [row]||</code> block.<br />💡 If you move your entire <code>||basic(noclick):forever||</code> container, you should find a greyed out <code>col</code> variable in your workspace.<br />■ Take the greyed out <code>||variables(noclick):col||</code> variable (or get a new one) and use it to <strong>replace</strong> the <strong><em>first</em> <code>[0]</code></strong> so the operation reads <code>||math(noclick):[col] [+] [0]||</code>.<br />■ Replace the <strong><em>second</em> <code>[0]</code></strong> with <strong><code>[1]</code></strong> so the operation reads <code>||math(noclick):[col] [+] [1]||</code>.</p>
+})</code></pre><h2>LEDを うごかす</h2><p>いまは、おなじばしょでらいとをけしてつけなおしているよね。ほんとうは、つけなおすらいとをまいかいほんのすこしみぎにうごかして、こうしのうえになにものこらなくなるまでつづけたいんだ。</p>
+<p>■ <code>||math:Math||</code> から <code>||math:[0] [+] [0]||</code> えんざんをみつけて、<code>||led(noclick):plot x [col] y [row]||</code> ぶろっくの <code>||variables(noclick):col||</code> と <strong>いれかえよう</strong>。<br />💡 <code>||basic(noclick):forever||</code> こんてなぜんたいをうごかすと、わーくすぺーすにはいいろになった <code>col</code> へんすうがみつかるはずだよ。<br />■ はいいろになった <code>||variables(noclick):col||</code> へんすう（またはあたらしいもの）をとって、<strong>さいしょの <code>[0]</code></strong> といれかえて、えんざんが <code>||math(noclick):[col] [+] [0]||</code> とよめるようにしよう。<br />■ <strong>2ばんめの <code>[0]</code></strong> を <strong><code>[1]</code></strong> といれかえて、えんざんが <code>||math(noclick):[col] [+] [1]||</code> とよめるようにしよう。</p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.forever(function () {
@@ -1809,8 +1809,8 @@ basic.forever(function () {
             led.plot(col + 1, row)
         }
     }
-})</code></pre><h2>Testing in the simulator</h2><p>Check out the simulator!</p>
-<p>■ Click on the pink bar underneath the microphone icon. Drag it above the sound number you chose (we used <code>128</code>!) to blow Haven away.<br />■ If you have a new micro:bit (the one with the <strong>shiny gold</strong> logo at the top), download this code and try it out!<br />💡 Blow close to the micro:bit and watch Haven swoosh away 💨<br />💡 Use your micro:bit's reset button (it's on the back!) to bring Haven back 👻</p>
+})</code></pre><h2>しみゅれーたで てすと</h2><p>しみゅれーたをみてみよう！</p>
+<p>■ まいくのあいこんのしたにあるぴんくのばーをくりっくしよう。えらんだおとのかず（わたしたちは <code>128</code> をつかったよ！）よりうえにどらっぐして、へいぶんをふきとばそう。<br />■ あたらしい micro:bit（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）をもっていたら、このこーどをだうんろーどしてためしてみよう！<br />💡 micro:bit のちかくでふいて、へいぶんがとんでいくのをみよう 💨<br />💡 micro:bit のりせっとぼたん（うしろにあるよ！）をつかって、へいぶんをつれもどそう 👻</p>
 <pre><code class="lang-blocks">let col = 0
 let row = 0
 basic.showIcon(IconNames.Ghost)

@@ -1694,27 +1694,27 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Morse Chat</h1><h2>Introducing Sky</h2><p>🐷 Meet Sky, the pig! Sky can only communicate using <strong><em>Morse code</em></strong>.</p>
-<p>Luckily, you can use your micro:bit with sound to talk to Sky 👋</p>
+        <h1>もーるすちゃっと</h1><h2>すかいに であう</h2><p>🐷 ぶたのすかいにあおう！ すかいは <strong><em>もーるすしんごう</em></strong> でしかおはなしできないんだ。</p>
+<p>でもだいじょうぶ、おとのでる micro:bit をつかえばすかいとおはなしできるよ 👋</p>
 <p><img class="ui image" src="/static/mb/projects/morse-chat.png" alt="Morse chat banner message" loading="lazy" /></p>
-<h2>Setup</h2><p>Let's start by making a way to send Morse code messages.</p>
-<p>~hint What is Morse code? 🤷🏽</p>
+<h2>じゅんび</h2><p>もーるすしんごうのめっせーじをおくるしくみをつくることからはじめよう。</p>
+<p>~hint もーるすしんごうってなに？ 🤷🏽</p>
 <hr />
-<p>Morse code is an alphabet composed of dots (short signals) and dashes (long signals). The message
-<strong>"Hi there!"</strong> is <strong>".... ..  - .... . .-. . -.-.--"</strong> in Morse code.</p>
+<p>もーるすしんごうは、てん（みじかいしんごう）とせん（ながいしんごう）でできたもじのしくみだよ。めっせーじ
+<strong>"Hi there!"</strong> はもーるすしんごうで <strong>".... ..  - .... . .-. . -.-.--"</strong> になるよ。</p>
 <p>hint~</p>
-<p>■ From the <code>||radio:Radio||</code> category, get a <code>||radio:radio set group [1]||</code> and drop it into your empty <code>||basic:on start||</code> container. You can leave the group ID at <code>1</code> or change it to something different (the radio group ID is like a channel number to talk on).<br />■ From the <code>||input:Input||</code> category in the toolbox, drag an <code>||input:on logo [pressed]||</code> container into to your workspace.<br />■ From the <code>||radio:Radio||</code> category, get <code>||radio:radio send number [0]||</code> and snap it into your empty <code>||input:on logo [pressed]||</code> container.</p>
+<p>■ <code>||radio:Radio||</code> かてごりから <code>||radio:radio set group [1]||</code> をとって、からっぽの <code>||basic:on start||</code> こんてなのなかにいれよう。ぐるーぷIDは <code>1</code> のままでも、ちがうものにかえてもいいよ（むせんぐるーぷIDは、おはなしするちゃんねるのばんごうのようなものだよ）。<br />■ つーるぼっくすの <code>||input:Input||</code> かてごりから <code>||input:on logo [pressed]||</code> こんてなをわーくすぺーすにどらっぐしよう。<br />■ <code>||radio:Radio||</code> かてごりから <code>||radio:radio send number [0]||</code> をとって、からっぽの <code>||input:on logo [pressed]||</code> こんてなのなかにはめよう。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     radio.sendNumber(0)
-})</code></pre><h2>Sending different messages pt. 1</h2><p>■ From <code>||input:Input||</code>, grab <strong>another</strong> <code>||input:on logo [pressed]||</code> container and add it to your workspace.<br />💡 This container is greyed out because it matches another. Let's change that!<br />■ On the greyed-out <code>||input(noclick):on logo [pressed]||</code> container, click on the <strong><code>pressed</code></strong> dropdown and set it to <code>||input(noclick):long pressed||</code>.</p>
+})</code></pre><h2>ちがう めっせーじを おくる その1</h2><p>■ <code>||input:Input||</code> から <strong>もう1つ</strong> <code>||input:on logo [pressed]||</code> こんてなをとって、わーくすぺーすについかしよう。<br />💡 このこんてなは、べつのこんてなといっちしているのではいいろになっているよ。それをかえよう！<br />■ はいいろになった <code>||input(noclick):on logo [pressed]||</code> こんてなの <strong><code>pressed</code></strong> どろっぷだうんをくりっくして、<code>||input(noclick):long pressed||</code> にせっていしよう。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 // @highlight
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
 })
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     radio.sendNumber(0)
-})</code></pre><h2>Sending different messages pt. 2</h2><p>■ From the <code>||radio:Radio||</code> category, get a <code>||radio:radio send number [0]||</code> block and snap it into your <strong>empty</strong> <code>||input(noclick):on logo [long pressed]||</code> container.<br />■ Set the number to be <code>1</code>.</p>
+})</code></pre><h2>ちがう めっせーじを おくる その2</h2><p>■ <code>||radio:Radio||</code> かてごりから <code>||radio:radio send number [0]||</code> ぶろっくをとって、からっぽの <code>||input(noclick):on logo [long pressed]||</code> こんてなのなかにはめよう。<br />■ すうじを <code>1</code> にせっていしよう。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     // @highlight
@@ -1722,8 +1722,8 @@ input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
 })
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     radio.sendNumber(0)
-})</code></pre><h2>Receiving different messages</h2><p>To ensure Sky gets the right message, we will use an <a href="#ifthenelse"><strong><em>if then / else</em></strong></a> conditional statement.</p>
-<p>■ From <code>||radio:Radio||</code>, find the <code>||radio:on radio received [receivedNumber]||</code> container and add it to your workspace.<br />■ From <code>||logic:Logic||</code>, grab an <code>||logic:if &lt;true&gt; then / else||</code> statement and snap it into your <strong>new</strong> <code>||radio(noclick):on radio received [receivedNumber]||</code> container.<br />■ Go back to the <code>||logic:Logic||</code> category, grab <code>||logic:&lt;[0] [=] [0]&gt;||</code>, and click it in to <strong>replace</strong> the <code>||logic(noclick):&lt;true&gt;||</code> argument in your <code>||logic(noclick):if &lt;true&gt; then / else||</code> statement.</p>
+})</code></pre><h2>ちがう めっせーじを うけとる</h2><p>すかいにただしいめっせーじがとどくように、<a href="#ifthenelse"><strong><em>もし〜なら / でなければ</em></strong></a> のじょうけんぶんをつかおう。</p>
+<p>■ <code>||radio:Radio||</code> から <code>||radio:on radio received [receivedNumber]||</code> こんてなをみつけて、わーくすぺーすについかしよう。<br />■ <code>||logic:Logic||</code> から <code>||logic:if &lt;true&gt; then / else||</code> ぶんをとって、<strong>あたらしい</strong> <code>||radio(noclick):on radio received [receivedNumber]||</code> こんてなのなかにはめよう。<br />■ <code>||logic:Logic||</code> かてごりにもどって <code>||logic:&lt;[0] [=] [0]&gt;||</code> をとり、<code>||logic(noclick):if &lt;true&gt; then / else||</code> ぶんの <code>||logic(noclick):&lt;true&gt;||</code> ひきすうの <strong>かわりに</strong> くりっくしていれよう。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     // @highlight
     if (0 == 0) {
@@ -1731,7 +1731,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     } else {
     	
     }
-})</code></pre><h2>Conditioning on the input</h2><p>■ From your <code>||radio:on radio received [receivedNumber]||</code> container, grab the <strong><code>receivedNumber</code></strong> input and drag out a copy.<br />■ Use your copy of <strong><code>receivedNumber</code></strong> to replace the <code>[0]</code> on the <strong>left side</strong> of <code>||logic(noclick):&lt;[0] [=] [0]&gt;||</code>.</p>
+})</code></pre><h2>にゅうりょくで じょうけんづけ</h2><p>■ <code>||radio:on radio received [receivedNumber]||</code> こんてなから <strong><code>receivedNumber</code></strong> にゅうりょくをとって、こぴーをひきだそう。<br />■ <strong><code>receivedNumber</code></strong> のこぴーをつかって、<code>||logic(noclick):&lt;[0] [=] [0]&gt;||</code> の <strong>ひだりがわ</strong> の <code>[0]</code> といれかえよう。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     // @highlight
     if (receivedNumber == 0) {
@@ -1739,7 +1739,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     } else {
     	
     }
-})</code></pre><h2>Displaying a message pt. 1</h2><p>■ We want to display a dash if the logo is long pressed.  From <code>||basic:Basic||</code>, grab <code>||basic:show leds||</code> and snap it into the empty <strong>bottom container</strong> of your <code>||logic(noclick):if then / else||</code> statement.<br />■ Turn on 3 LEDs in a row to be a dash: -</p>
+})</code></pre><h2>めっせーじを みせる その1</h2><p>■ ろごがなげししされたらせんをひょうじしたいよね。<code>||basic:Basic||</code> から <code>||basic:show leds||</code> をとって、<code>||logic(noclick):if then / else||</code> ぶんのからっぽの <strong>したのこんてな</strong> にはめよう。<br />■ LEDをよこに3つつけて、せんにしよう: -</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
     } else {
@@ -1752,7 +1752,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
             . . . . .
             `)
     }
-})</code></pre><h2>Playing a sound pt. 1</h2><p>■ From the <code>||music:Music||</code> category, grab a <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> block and snap it at the <strong>end</strong> of the <strong>bottom container</strong> in your <code>||logic(noclick):if then / else||</code> statement.</p>
+})</code></pre><h2>おとを ならす その1</h2><p>■ <code>||music:Music||</code> かてごりから <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> ぶろっくをとって、<code>||logic(noclick):if then / else||</code> ぶんの <strong>したのこんてな</strong> の <strong>さいご</strong> にはめよう。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
     } else {
@@ -1766,7 +1766,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
         // @highlight
         music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
     }
-})</code></pre><h2>Displaying a message pt. 2</h2><p>■ We want to display a dot if the logo is pressed. From <code>||basic:Basic||</code>, grab another <code>||basic:show leds||</code> and snap it into the <strong>top container</strong> of your <code>||logic(noclick):if then / else||</code> statement.<br />■ Turn on a single LED to make a dot: .</p>
+})</code></pre><h2>めっせーじを みせる その2</h2><p>■ ろごがおされたらてんをひょうじしたいよね。<code>||basic:Basic||</code> から、もう1つ <code>||basic:show leds||</code> をとって、<code>||logic(noclick):if then / else||</code> ぶんの <strong>うえのこんてな</strong> にはめよう。<br />■ LEDを1つつけて、てんにしよう: .</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         // @highlight
@@ -1787,7 +1787,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
             `)
         music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
     }
-})</code></pre><h2>Playing a sound pt. 2</h2><p>■ From the <code>||music:Music||</code> category, grab <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> and snap it in at the <strong>end</strong> of the <strong>top container</strong> in your <code>||logic(noclick):if then / else||</code> statement.<br />■ Dots are shorter than dashes! Set the tone to play for <code>1/4 beat</code>.</p>
+})</code></pre><h2>おとを ならす その2</h2><p>■ <code>||music:Music||</code> かてごりから、もう1つ <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> ぶろっくをとって、<code>||logic(noclick):if then / else||</code> ぶんの <strong>うえのこんてな</strong> の <strong>さいご</strong> にはめよう。<br />■ てんはせんよりみじかいよね！ おとが <code>1/4 beat</code> のながさでなるようにせっていしよう。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         basic.showLeds(`
@@ -1809,7 +1809,7 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
             `)
         music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
     }
-})</code></pre><h2>Clearing the screens</h2><p>■ From <code>||basic:Basic||</code>, find <code>||basic:clear screen||</code> and snap it in at the <strong>very bottom</strong> of your <code>||radio(noclick):on radio received [receivedNumber]||</code> container.</p>
+})</code></pre><h2>がめんを けす</h2><p>■ <code>||basic:Basic||</code> から <code>||basic:clear screen||</code> をみつけて、<code>||radio(noclick):on radio received [receivedNumber]||</code> こんてなの <strong>いちばんした</strong> にはめよう。</p>
 <pre><code class="lang-blocks">radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
         basic.showLeds(`
@@ -1834,8 +1834,8 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     }
     // @highlight
     basic.clearScreen()
-})</code></pre><h2>Testing in the simulator - Connect!</h2><p>Test what you've created. Remember to turn your sound on!</p>
-<p>■ Touch the gold <strong>micro:bit logo</strong> at the top of your micro:bit on the simulator. You'll notice that a second micro:bit appears. This is the micro:bit for Sky 🐖<br />💡 If your screen is too small, you might not be able to see it.</p>
+})</code></pre><h2>しみゅれーたで てすと - つなごう！</h2><p>つくったものをてすとしよう。おとをおんにするのをわすれないでね！</p>
+<p>■ しみゅれーたの micro:bit のうえにあるきんの <strong>micro:bitろご</strong> にさわってみよう。2つめの micro:bit があらわれるのにきづくよね。これはすかいの micro:bit だよ 🐖<br />💡 がめんがちーさすぎると、みえないかもしれないよ。</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {
@@ -1866,7 +1866,7 @@ input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
 })
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
     radio.sendNumber(0)
-})</code></pre><h2>Testing in the simulator - Send message</h2><p>■ Touch the logo again to send messages to Sky 🐖<br /><strong>Press</strong> to send a dot.<br /><strong>Long press</strong> (count to 3!) to send a dash.<br />■ If you have multiple micro:bits with sound (they have <strong>shiny gold</strong> logos at the top), download this code and try it out!</p>
+})</code></pre><h2>しみゅれーたで てすと - めっせーじを おくろう</h2><p>■ ろごにもういちどさわって、すかいにめっせーじをおくろう 🐖<br /><strong>おす</strong> とてんがおくれるよ。<br /><strong>なげしし</strong>（3つかぞえて！）するとせんがおくれるよ。<br />■ おとのでる micro:bit がふくすうあったら（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）、このこーどをだうんろーどしてためしてみよう！</p>
 <pre><code class="lang-blocks">radio.setGroup(1)
 radio.onReceivedNumber(function (receivedNumber) {
     if (receivedNumber == 0) {

@@ -1694,29 +1694,29 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Micro Chat</h1><h2>Introduction</h2><p><img class="ui image" src="/static/mb/projects/a9-radio.png" alt="Two micro:bit connected via radio" loading="lazy" /></p>
-<p>Use the micro:bit 📻 radio to send and receive 💬 messages between micro:bits!</p>
-<h2>Step 1</h2><p>From the <code>||radio:Radio||</code> Toolbox category, drag a <code>||radio:radio set group||</code> block into the <code>||basic:on start||</code> block. This will act as the channel over which we'll send messages. Only micro:bits who are in the same group will be able to send and receive messages between them.</p>
-<pre><code class="lang-blocks">radio.setGroup(1)</code></pre><h2>Step 2</h2><p>From the <code>||input:Input||</code> Toolbox category, drag an <code>||input:on button A pressed||</code> block onto the Workspace.</p>
-<pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {})</code></pre><h2>Step 3</h2><p>From the <code>||radio:Radio||</code> category, drag a <code>||radio:radio send string||</code> block into the <code>||input:on button A pressed||</code> block and type a message. When we press button A on our micro:bit, we'll send this message to every micro:bit nearby in group 1.</p>
+        <h1>まいくろちゃっと</h1><h2>はじめに</h2><p><img class="ui image" src="/static/mb/projects/a9-radio.png" alt="Two micro:bit connected via radio" loading="lazy" /></p>
+<p>micro:bitの 📻 むせんをつかって、micro:bitどうしで 💬 めっせーじをおくったりうけとったりしよう！</p>
+<h2>すてっぷ 1</h2><p><code>||radio:Radio||</code> つーるぼっくすかてごりから <code>||radio:radio set group||</code> ぶろっくを <code>||basic:on start||</code> ぶろっくのなかにどらっぐしよう。これはめっせーじをおくるとおりみちになるよ。おなじぐるーぷにはいっているmicro:bitどうしだけが、めっせーじをおくったりうけとったりできるよ。</p>
+<pre><code class="lang-blocks">radio.setGroup(1)</code></pre><h2>すてっぷ 2</h2><p><code>||input:Input||</code> つーるぼっくすかてごりから <code>||input:on button A pressed||</code> ぶろっくをわーくすぺーすにどらっぐしよう。</p>
+<pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {})</code></pre><h2>すてっぷ 3</h2><p><code>||radio:Radio||</code> かてごりから <code>||radio:radio send string||</code> ぶろっくを <code>||input:on button A pressed||</code> ぶろっくのなかにどらっぐして、めっせーじをにゅうりょくしよう。micro:bitのぼたんAをおすと、このめっせーじがぐるーぷ1にいるちかくのぜんぶのmicro:bitにおくられるよ。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     radio.sendString("Micro Chat!")
-})</code></pre><h2>Step 4</h2><p>From the <code>||radio:Radio||</code> category, drag an <code>||radio:on radio received string||</code> block onto the Workspace. </p>
+})</code></pre><h2>すてっぷ 4</h2><p><code>||radio:Radio||</code> かてごりから <code>||radio:on radio received string||</code> ぶろっくをわーくすぺーすにどらっぐしよう。 </p>
 <pre><code class="lang-blocks">radio.onReceivedString(function (receivedString) {
-})</code></pre><h2>Step 5</h2><p>From the <code>||basic:Basic||</code> category, get a <code>||basic:show string||</code> block and drop it in the <code>||radio:on radio received string||</code> block. </p>
+})</code></pre><h2>すてっぷ 5</h2><p><code>||basic:Basic||</code> かてごりから <code>||basic:show string||</code> ぶろっくをとって、<code>||radio:on radio received string||</code> ぶろっくのなかにいれよう。 </p>
 <pre><code class="lang-blocks">radio.onReceivedString(function (receivedString) {
     basic.showString("Hello!");
-})</code></pre><h2>Step 6</h2><p>Pull the <code>||variables:receivedString||</code> variable block out of the <code>||radio:on received string||</code> block and put it into the <code>||basic:show string||</code> block replacing "Hello!"</p>
+})</code></pre><h2>すてっぷ 6</h2><p><code>||radio:on received string||</code> ぶろっくから <code>||variables:receivedString||</code> へんすうぶろっくをひきだして、<code>||basic:show string||</code> ぶろっくの "Hello!" のかわりにいれよう</p>
 <pre><code class="lang-blocks">radio.onReceivedString(function (receivedString) {
     basic.showString(receivedString);
-})</code></pre><h2>Step 7</h2><p>Let's test our code! In the micro:bit on-screen simulator, press button <strong>A</strong>. You should see a second micro:bit appear. Now try pressing <strong>A</strong> again. Do you see your message appear on the second micro:bit?  ⭐ Great job! ⭐ </p>
+})</code></pre><h2>すてっぷ 7</h2><p>こーどをてすとしよう！ がめんのmicro:bitしみゅれーたでぼたん <strong>A</strong> をおしてみよう。2つめの micro:bit があらわれるはずだよ。こんどは <strong>A</strong> をもういちどおしてみよう。2つめのmicro:bitにめっせーじがみえるかな？  ⭐ よくできました！ ⭐ </p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() {
     radio.sendString("Micro Chat!");
 })
 radio.onReceivedString(function (receivedString) {
     basic.showString(receivedString);
-})</code></pre><h2>Step 8</h2><p>If you have a micro:bit device, connect it to your computer and click the <code>|Download|</code> button. Follow the instructions to transfer your code onto the micro:bit.  If you have two micro:bits, download the program to each one. Press button <strong>A</strong> on one and see if the other gets the message!</p>
-<h2>Step 9</h2><p>Go further - try using different buttons to send a mix of messages 📝, or send secret 🔒 messages to different radio groups!</p>
+})</code></pre><h2>すてっぷ 8</h2><p>micro:bit のきかいをもっていたら、こんぴゅーたにつないで <code>|Download|</code> ぼたんをくりっくしよう。あんないのとうりにこーどを micro:bit におくろう。micro:bitが2つあったら、それぞれにぷろぐらむをだうんろーどしよう。1つのぼたん <strong>A</strong> をおして、もう1つにめっせーじがとどくかみてみよう！</p>
+<h2>すてっぷ 9</h2><p>もっとすすもう - ちがうぼたんをつかって、いろいろなめっせーじ 📝 をおくったり、ちがうむせんぐるーぷにひみつ 🔒 のめっせーじをおくったりしてみよう！</p>
 <pre><code class="lang-template">//</code></pre><pre><code class="lang-package">radio</code></pre>
     </div>
 

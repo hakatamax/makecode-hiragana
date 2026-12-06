@@ -1694,45 +1694,45 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Countdown</h1><h2>Introduction</h2><p>🎇3...🎇2...🎇1...<br />🎆GO!🎆</p>
-<p>Let's create a musical countdown using the new micro:bit with sound!</p>
+        <h1>かうんとだうん</h1><h2>はじめに</h2><p>🎇3...🎇2...🎇1...<br />🎆GO!🎆</p>
+<p>おとのでるあたらしい micro:bit をつかって、おんがくのかうんとだうんをつくろう！</p>
 <p><img class="ui image" src="/static/mb/projects/countdown.png" alt="Countdown banner message" loading="lazy" /></p>
-<h2>Setting up the loop</h2><p>We'll begin by using a <a href="#forLoop"><strong><em>for loop</em></strong></a> to recreate the same sound 3 times.</p>
-<p>■ From the <code>||loops:Loops||</code> category in your toolbox, find the <code>||loops:for [index] from 0 to [4]||</code> loop and add it to your <code>||basic(noclick):on start||</code> container.<br />■ Change your loop to count from <code>0</code> to <strong><code>2</code></strong>.<br />💡 This means the loop will count 0-1-2 instead of what we want, which is 3-2-1. We will worry about this later!</p>
+<h2>るーぷの じゅんび</h2><p>まず <a href="#forLoop"><strong><em>forるーぷ</em></strong></a> をつかって、おなじおとを3かいならすことからはじめよう。</p>
+<p>■ つーるぼっくすの <code>||loops:Loops||</code> かてごりから <code>||loops:for [index] from 0 to [4]||</code> るーぷをみつけて、<code>||basic(noclick):on start||</code> こんてなについかしよう。<br />■ るーぷが <code>0</code> から <strong><code>2</code></strong> までかぞえるようにかえよう。<br />💡 つまりるーぷは0-1-2とかぞえるけれど、ほんとうは3-2-1とかぞえたいよね。これはあとでかんがえよう！</p>
 <pre><code class="lang-blocks">// @highlight
 for (let index = 0; index &lt;= 2; index++) {
 	
-}</code></pre><h2>Play music</h2><p>■ From <code>||music:Music||</code>, grab <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> and snap it into your empty <code>for</code> loop.<br />💡 Your simulator might start playing music. You can mute it if distracting.<br />■ 1 beat is a little long. Use the <strong>dropdown</strong> to set the tone to play for <code>||music(noclick):1/4 beat||</code>.</p>
+}</code></pre><h2>おんがくを ならす</h2><p>■ <code>||music:Music||</code> から <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> をとって、からっぽの <code>for</code> るーぷのなかにはめよう。<br />💡 しみゅれーたがおんがくをならしはじめるかもしれない。きになるときはおとをけしてもいいよ。<br />■ 1びーとはすこしながいよね。<strong>どろっぷだうん</strong> をつかって、おとが <code>||music(noclick):1/4 beat||</code> のながさでなるようにせっていしよう。</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     // @highlight
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
-}</code></pre><h2>Showing a number</h2><p>With every tone, we also want to <strong>display</strong> our countdown.</p>
-<p>■ From <code>||basic:Basic||</code>, find <code>||basic:show number [0]||</code> and snap it in at the <strong>bottom</strong> of your <code>for</code> loop.<br />■ From your <code>||loops(noclick):for [index] from 0 to [2]||</code> loop condition, click and drag out the <strong>red</strong> <code>||variables(noclick):index||</code> variable.<br />■ Use the <code>||variables(noclick):index||</code> that you dragged out to <strong>replace</strong> the <code>0</code> in <code>||basic(noclick):show number [0]||</code>.</p>
+}</code></pre><h2>かずを みせる</h2><p>おとといっしょに、かうんとだうんも <strong>ひょうじ</strong> したいよね。</p>
+<p>■ <code>||basic:Basic||</code> から <code>||basic:show number [0]||</code> をみつけて、<code>for</code> るーぷの <strong>いちばんした</strong> にはめよう。<br />■ <code>||loops(noclick):for [index] from 0 to [2]||</code> るーぷのじょうけんから、<strong>あかい</strong> <code>||variables(noclick):index||</code> へんすうをくりっくしてひきだそう。<br />■ ひきだした <code>||variables(noclick):index||</code> をつかって、<code>||basic(noclick):show number [0]||</code> の <code>0</code> と <strong>いれかえよう</strong>。</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
     // @highlight
     basic.showNumber(index)
-}</code></pre><h2>Inverting the number</h2><p>If you take a look at your simulator, you'll notice the micro:bit flashing 0-1-2. We want it to say 3-2-1! Let's learn a trick to change that.</p>
-<p>■ From the <code>||math:Math||</code> category, snap <code>||math:[0] - [0]||</code> in to <strong>replace</strong> <code>||variables(noclick):index||</code> in your <code>||basic(noclick):show number [index]||</code> block.<br />💡 You should now have a greyed out <code>index</code> variable in your workspace. We'll use that in the next step.<br />■ Pick up the greyed out <code>||variables(noclick):index||</code> variable and snap it in to the <strong>right side</strong> of your <code>||math:[0] - [0]||</code> operator.<br />💡 Can't find <code>||variables(noclick):index||</code>? Try moving your <code>||basic(noclick):on start||</code> container to see if <code>||variables(noclick):index||</code> is hiding behind it!<br />■ Set the <strong>left side</strong> of your <code>||math(noclick):[0]-[index]||</code> operator to <strong><code>3</code></strong>.<br />💡 Why does this work? Every time we loop, our <code>index</code> variable will grow by 1 and our micro:bit will output: 3-0 = <strong>3</strong> ➡️ 3-1 = <strong>2</strong> ➡️ 3-2 = <strong>1</strong>!</p>
+}</code></pre><h2>かずを ぎゃくに する</h2><p>しみゅれーたをみると、micro:bit が0-1-2とてんめつしているのにきづくよね。ほんとうは3-2-1といわせたい！ それをかえるこつをまなぼう。</p>
+<p>■ <code>||math:Math||</code> かてごりから <code>||math:[0] - [0]||</code> をはめて、<code>||basic(noclick):show number [index]||</code> ぶろっくの <code>||variables(noclick):index||</code> と <strong>いれかえよう</strong>。<br />💡 わーくすぺーすにはいいろになった <code>index</code> へんすうがあるはずだよ。つぎのすてっぷでつかうよ。<br />■ はいいろになった <code>||variables(noclick):index||</code> へんすうをひろって、<code>||math:[0] - [0]||</code> えんざんの <strong>みぎがわ</strong> にはめよう。<br />💡 <code>||variables(noclick):index||</code> がみつからない？ <code>||basic(noclick):on start||</code> こんてなをうごかして、<code>||variables(noclick):index||</code> がうしろにかくれていないかみてみよう！<br />■ <code>||math(noclick):[0]-[index]||</code> えんざんの <strong>ひだりがわ</strong> を <strong><code>3</code></strong> にせっていしよう。<br />💡 なぜこれでうまくいくのかな？ るーぷするたびに <code>index</code> へんすうは1ずつおおきくなって、micro:bit は 3-0 = <strong>3</strong> ➡️ 3-1 = <strong>2</strong> ➡️ 3-2 = <strong>1</strong> とだすからだよ！</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
     // @highlight
     basic.showNumber(3 - index)
-}</code></pre><h2>Printing "GO!"</h2><p>■ From <code>||basic:Basic||</code>, grab <code>||basic:show string ["Hello!"]||</code> and snap it into the <strong>very bottom</strong> of your <code>||basic(noclick):on start||</code> container.<br />■ Replace <code>Hello!</code> with the word <code>GO!</code></p>
+}</code></pre><h2>「GO!」を みせる</h2><p>■ <code>||basic:Basic||</code> から <code>||basic:show string ["Hello!"]||</code> をとって、<code>||basic(noclick):on start||</code> こんてなの <strong>いちばんした</strong> にはめよう。<br />■ <code>Hello!</code> を <code>GO!</code> ということばにおきかえよう</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
     basic.showNumber(3 - index)
 }
 // @highlight
-basic.showString("GO!")</code></pre><h2>Adding a "GO!" noise</h2><p>■ From the <code>||music:Music||</code> category, grab <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> and place it <strong>above</strong> your <code>||basic(noclick):show string ["GO!"]||</code> block and <strong>below</strong> your <code>||loops(noclick):for||</code> loop.<br />💡 This will let your micro:bit play the sound and show <code>GO!</code> at the same time.<br />■ Set the <code>||music(noclick):tone||</code> to be <code>Middle G</code>.<br />💡 <code>Middle G</code> is also tone <code>392</code>.</p>
+basic.showString("GO!")</code></pre><h2>「GO!」の おとを たす</h2><p>■ <code>||music:Music||</code> かてごりから <code>||music:play tone [Middle C] for [1 beat] [until done]||</code> をとって、<code>||basic(noclick):show string ["GO!"]||</code> ぶろっくの <strong>うえ</strong> で、<code>||loops(noclick):for||</code> るーぷの <strong>した</strong> におこう。<br />💡 こうすると micro:bit がおとをならしながら <code>GO!</code> をどうじにみせられるよ。<br />■ <code>||music(noclick):tone||</code> を <code>Middle G</code> にせっていしよう。<br />💡 <code>Middle G</code> はおとのたかさ <code>392</code> のことでもあるよ。</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
     basic.showNumber(3 - index)
 }
 // @highlight
 music.play(music.tonePlayable(392, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
-basic.showString("GO!")</code></pre><h2>Testing in the simulator</h2><p>Make sure your speakers are on and check out the simulator!  </p>
-<p>If you have a micro:bit with sound (the one with the <strong>shiny gold</strong> logo at the top), no need to plug in an external speaker - just download this code and try it out!</p>
+basic.showString("GO!")</code></pre><h2>しみゅれーたで てすと</h2><p>すぴーかーがおんになっているかかくにんして、しみゅれーたをみてみよう！  </p>
+<p>おとのでる micro:bit（うえに <strong>ぴかぴかのきんのろご</strong> があるもの）をもっていたら、そとのすぴーかーをつなぐひつようはないよ - このこーどをだうんろーどしてためしてみよう！</p>
 <pre><code class="lang-blocks">for (let index = 0; index &lt;= 2; index++) {
     music.play(music.tonePlayable(262, music.beat(BeatFraction.Quarter)), music.PlaybackMode.UntilDone)
     basic.showNumber(3 - index)

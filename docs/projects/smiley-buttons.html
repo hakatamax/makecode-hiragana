@@ -1694,24 +1694,24 @@
 					</button>
 					
     <div class="ui text">
-        <h1>Smiley Buttons</h1><h2>Code a micro:bit emoji!</h2><p>Program the buttons on the micro:bit to show a happy 😀 or sad face 🙁</p>
+        <h1>にこにこぼたん</h1><h2>micro:bitの えもじを つくろう！</h2><p>micro:bit のぼたんをぷろぐらむして、うれしいかお 😀 とかなしいかお 🙁 をだそう</p>
 <p><img class="ui image" src="/static/mb/projects/smiley-buttons/sim.gif" alt="Pressing the A and B buttons" loading="lazy" /></p>
-<h2>Step 1</h2><p>Let's show a happy face when we press button <strong>A</strong>.<br />Click on the <code>||basic:Basic||</code> category in the Toolbox. Drag a <code>||basic:show icon||</code> block into the <code>||input:on button A pressed||</code> block.<br />In the <code>||basic:show icon||</code> block, click on the Heart icon to open the menu. Select a Happy Face icon.</p>
+<h2>すてっぷ 1</h2><p>ぼたん <strong>A</strong> をおしたら、うれしいかおをだしてみよう。<br />つーるぼっくすの <code>||basic:Basic||</code> かてごりをくりっくしよう。<code>||basic:show icon||</code> ぶろっくを <code>||input:on button A pressed||</code> ぶろっくのなかにどらっぐしよう。<br /><code>||basic:show icon||</code> ぶろっくのはーとのあいこんをくりっくしてめにゅーをひらき、うれしいかおのあいこんをえらぼう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.A, function() { 
     basic.showIcon(IconNames.Happy)
-})</code></pre><h2>Step 2</h2><p>In the micro:bit simulator on the screen, press the <strong>A</strong> button. Do you see a happy face? ⭐ Great job! ⭐</p>
-<h2>Step 3</h2><p>Now let's show a sad face when we press button <strong>B</strong>.<br />Click on the <code>||input:Input||</code> category in the Toolbox. 
-Drag another <code>||input:on button A pressed||</code> block onto the coding workspace (you can place this anywhere). 
-Click on the <strong>A</strong> button drop-down menu, and select <strong>B</strong>.</p>
-<pre><code class="lang-blocks">input.onButtonPressed(Button.B, function() {})</code></pre><h2>Step 4</h2><p>From the <code>||basic:Basic||</code> category, drag another <code>||basic:show icon||</code> block into the <code>||input:on button B pressed||</code> block. 
-In this <code>||basic:show icon||</code> block, click on the Heart icon to open the menu. 
-Select a Sad Face icon.</p>
+})</code></pre><h2>すてっぷ 2</h2><p>がめんの micro:bit しみゅれーたで <strong>A</strong> ぼたんをおしてみよう。うれしいかおがみえるかな？ ⭐ よくできました！ ⭐</p>
+<h2>すてっぷ 3</h2><p>こんどはぼたん <strong>B</strong> をおしたら、かなしいかおをだしてみよう。<br />つーるぼっくすの <code>||input:Input||</code> かてごりをくりっくしよう。 
+もう1つ <code>||input:on button A pressed||</code> ぶろっくをこーどをかくばしょにどらっぐしよう（おくばしょはどこでもいいよ）。 
+<strong>A</strong> ぼたんのどろっぷだうんめにゅーをくりっくして、<strong>B</strong> をえらぼう。</p>
+<pre><code class="lang-blocks">input.onButtonPressed(Button.B, function() {})</code></pre><h2>すてっぷ 4</h2><p><code>||basic:Basic||</code> かてごりから、もう1つ <code>||basic:show icon||</code> ぶろっくを <code>||input:on button B pressed||</code> ぶろっくのなかにどらっぐしよう。 
+この <code>||basic:show icon||</code> ぶろっくのはーとのあいこんをくりっくして、めにゅーをひらこう。 
+かなしいかおのあいこんをえらぼう。</p>
 <pre><code class="lang-blocks">input.onButtonPressed(Button.B, function() {
     basic.showIcon(IconNames.Sad)
-})</code></pre><h2>Step 5</h2><p>In the micro:bit simulator on the screen, press the <strong>B</strong> button. Do you see a sad face? ⭐ Great job! ⭐</p>
-<h2>Step 6</h2><p>If you have a micro:bit device, connect it to your computer and click the <code>|Download|</code> button. Follow the instructions to transfer your code onto the micro:bit. Try pressing the <strong>A</strong> and <strong>B</strong> buttons on the micro:bit to see your happy 😀 and sad 🙁 emojis!</p>
-<h2>Step 7</h2><p>Go further - try adding a secret emoji that appears when <strong>A</strong> and <strong>B</strong> buttons are pressed together! 
-Learn more about how the micro:bit buttons work by watching <a target="_blank" href="https://youtu.be/t_Qujjd_38o">this video</a>.</p>
+})</code></pre><h2>すてっぷ 5</h2><p>がめんの micro:bit しみゅれーたで <strong>B</strong> ぼたんをおしてみよう。かなしいかおがみえるかな？ ⭐ よくできました！ ⭐</p>
+<h2>すてっぷ 6</h2><p>micro:bit のきかいをもっていたら、こんぴゅーたにつないで <code>|Download|</code> ぼたんをくりっくしよう。あんないのとうりにこーどを micro:bit におくろう。micro:bitの <strong>A</strong> ぼたんと <strong>B</strong> ぼたんをおして、うれしい 😀 かおとかなしい 🙁 かおのえもじをみてみよう！</p>
+<h2>すてっぷ 7</h2><p>もっとすすもう - <strong>A</strong> と <strong>B</strong> のぼたんをいっしょにおしたときにでる、ひみつのえもじをついかしてみよう！ 
+micro:bit のぼたんのしくみは <a target="_blank" href="https://youtu.be/t_Qujjd_38o">このどうが</a> でまなべるよ。</p>
 <pre><code class="lang-template">input.onButtonPressed(Button.A, function() {})</code></pre>
     </div>
 
